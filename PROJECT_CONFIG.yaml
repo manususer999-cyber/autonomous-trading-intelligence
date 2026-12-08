@@ -1,0 +1,42 @@
+project:
+  name: autonomous-trading-intelligence
+  status: bootstrap_draft_pending_owner_review
+  primary_language: Arabic
+  secondary_language: English
+  timezone_for_market_records: UTC
+  created_on: 2026-12-08
+repository:
+  default_branch: main
+  approval_branch_pattern: "proposal/* or bootstrap/*"
+  pull_request_required_for_knowledge_changes: true
+  direct_push_to_main: prohibited_by_policy
+  auto_merge: false
+  visibility: private
+knowledge_states:
+  - RAW_SOURCE
+  - DRAFT
+  - TESTABLE_HYPOTHESIS
+  - VALIDATED_CANDIDATE
+  - APPROVED
+  - REJECTED
+  - SUPERSEDED
+required_provenance:
+  - source_url_or_artifact_id
+  - provider_or_author
+  - publication_or_observation_time_utc
+  - retrieval_time_utc
+  - market_or_data_scope
+  - units_and_method
+  - limitations_and_missingness
+  - content_hash_when_archived
+research_policy:
+  preregister_before_evaluation: true
+  out_of_sample_required_for_rule_adoption: true
+  preserve_failed_hypotheses: true
+  uncalibrated_probabilities_allowed: false
+  automatic_trade_execution: false
+  background_monitoring_claims_allowed_only_if_independently_configured_and_tested: true
+privacy:
+  migrate_personal_portfolio_records_without_explicit_scope_approval: false
+  commit_credentials_or_api_keys: false
+  commit_raw_account_exports_by_default: false

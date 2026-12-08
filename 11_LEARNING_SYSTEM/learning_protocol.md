@@ -1,0 +1,3 @@
+# Continuous Learning Protocol
+
+On each requested analysis or review: (1) retrieve the latest related approved framework and cases; (2) identify what changed and what remains valid; (3) register source/data gaps; (4) research relevant concepts from primary/reliable sources; (5) draft additions in candidate state; (6) test claims when possible using preregistered definitions and point-in-time data; (7) preserve contradictions and failures; (8) create a PR for substantive change; (9) wait for owner review; (10) record the final decision/version. Do not claim learning until it is committed to the repository.
