@@ -55,3 +55,7 @@
 [2]: https://bybit-exchange.github.io/docs/v5/market/recent-trade "Bybit V5 Recent Trade Documentation"
 
 [3]: https://developers.binance.com/en/docs/catalog/core-trading-spot-trading/api/rest-api/market "Binance Spot Market Data Documentation"
+
+
+
+**Related PR:** [#3](https://github.com/manususer999-cyber/autonomous-trading-intelligence/pull/3) — this report is the sole change in the review proposal and remains unmerged.
