@@ -15,3 +15,14 @@ On each requested analysis or review: (1) retrieve the latest related approved f
 - **مراجعة:** افتح PR للمقترح. لا يتحول أي مرشح إلى `APPROVED` قبل قرار المالك ووجوده في `main`.
 
 هذه الحلقة توثّق تحديث المعرفة فقط؛ لا تعني تدريبًا ذاتيًا للنموذج ولا مراقبة أو تداولًا آليًا. «التعلم الدائم» غير متحقق قبل كتابة المصدر والادعاء والحالة والقرار فعليًا في المستودع.
+
+
+## Historical blind cases and maturity timing — 2026-12-09 — DRAFT, not approved
+
+A hidden-outcome exercise is prospective OOS only when the forecast is frozen before the evaluated outcome window begins. If the window has elapsed in calendar time before registration or forecast freeze, label it `retrospective_blind`; withholding the data from the analyst reduces direct leakage but does not restore prospective timing. Preserve the initial registration timestamp and add corrections append-only. Hash the forecast and the registration before requesting any hidden candles, then record the data retrieval time and source-response hash.
+
+At evaluation, retain the original asset, venue, pair, market, interval, cutoff, confirmation, invalidation, target, expiry, censor-gap, and same-bar rules. Filter candles by interval end, not just candle start; exclude the unfinished boundary candle. Report the raw event sequence in UTC as well as one status label. Do not treat a wick or OHLCV as CVD, aggressor flow, or an executable fill.
+
+If a censor gap could contain an earlier trigger, stop, target, or retest, say that its order is unknown. Do not count a target area as a successful directional target merely because price later crossed it from the wrong side. If the original rule does not define whether a condition applies only to the trigger candle or to all prior candles, keep both readings visible; do not silently add the missing restriction. Distinguish scenario-status evaluation from simulated P&L. A P&L claim requires preregistered entry, fill, fees, spread, slippage, exit, and position sizing.
+
+The AAVE case `ATI-BLIND-CHART-AAVE-2026-12-04-v1` is an example of this timing distinction: the evaluation window ended at 2026-12-09 00:00 UTC, before the forecast freeze receipt at 01:08:01 UTC. It is therefore retrospective blind, not prospective OOS. Its single-case result is process evidence only; it cannot establish general accuracy or profitability.

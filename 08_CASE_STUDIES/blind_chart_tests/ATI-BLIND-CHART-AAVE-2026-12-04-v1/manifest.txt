@@ -1,0 +1,12 @@
+Case: blind process test, not strategy-performance evidence
+Instrument: AAVEUSDT, Bybit V5 Spot
+Cutoff: 2026-12-04T00:00:00Z; only candles whose interval end <= cutoff included
+Excluded current/incomplete candles at cutoff: 4h and daily bars starting 2026-12-04; weekly bar starting 2026-11-30
+Source files: /home/ubuntu/projects/crypto-29342f23/research_20261204/watchlist_entry_conditions/bybit_postclose_raw_20261204T0000Z/AAVEUSDT_{4h,1d,1w}_kline.json
+Volume unit: AAVE base asset; turnover unit: USDT quote
+OBV: cumulative +volume if close > previous close, -volume if close < previous close, unchanged if equal; separately calculated per timeframe from oldest available bar.
+RVOL: current completed volume / median of preceding 20 completed candles on the same interval and venue; earlier rows blank.
+4h: rows=999, last_completed_end=2026-12-04T00:00:00+00:00, last_close=92.93, last_vol=68602.9402
+1d: rows=999, last_completed_end=2026-12-04T00:00:00+00:00, last_close=92.93, last_vol=331952.3706
+1w: rows=271, last_completed_end=2026-11-30T00:00:00+00:00, last_close=91.69, last_vol=2843451.6561
+No post-cutoff price/outcome data included.

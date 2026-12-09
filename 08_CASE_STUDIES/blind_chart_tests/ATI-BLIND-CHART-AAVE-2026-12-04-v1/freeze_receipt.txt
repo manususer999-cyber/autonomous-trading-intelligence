@@ -1,0 +1,11 @@
+ATI-BLIND-CHART-AAVE-2026-12-04-v1 freeze receipt
+Forecast file: forecast_ATI-BLIND-CHART-AAVE-2026-12-04-v1.md
+Forecast SHA-256: a40b16690ae4fe93773c735c6cb84b3b285a12b674adb51525e08817fe948eaf
+Forecast bytes: 3538
+Preregistration file: preregistration.md
+Preregistration SHA-256: 6023a5a7a3f954a6e7af00ca1ea5e37e4f85408769bcb8e7cf27bbdddc83397d
+Frozen at UTC: 2026-12-09T01:08:01+00:00
+Sequence: forecast saved and hashed before any post-cutoff AAVE data request.
+Classification: retrospective blind case; evaluation window ended before forecast freeze. This is not prospective live OOS evidence.
+
+Append-only archive note (2026-12-09T01:31:00Z): the working receipt names the original forecast file as `forecast_ATI-BLIND-CHART-AAVE-2026-12-04-v1.md`; the repository copy is `frozen_forecast.md`. The archived copy has the same recorded SHA-256 `a40b16690ae4fe93773c735c6cb84b3b285a12b674adb51525e08817fe948eaf`.
