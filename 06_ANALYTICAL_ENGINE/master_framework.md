@@ -30,3 +30,14 @@ Record provenance, assumptions, counter-scenarios, next review time/event, missi
 ## أثر التحليل
 
 اربط التقرير ببطاقة معرفة أو حالة تاريخية أو `experiment_id` متى توفر، واكتب كيف تغير الاستنتاج مقارنة بآخر فرضية ذات صلة. النتائج غير المكتملة أو التي لم تنضج بعد تبقى معلقة ولا تُقيّم بأثر رجعي.
+
+
+## Learning-cycle supplement — 2026-12-09 — DRAFT, not approved
+
+This supplement records case-specific research controls. It does not change an approved trading rule or the core order of analysis.
+
+For planetary timing claims, preserve the chart label and spoken value separately. Record the celestial body, longitude in degrees and arcminutes, centre, coordinate plane and epoch, tropical/sidereal convention, apparent/geometric mode, ephemeris/version, UTC event time and price-feed candle convention. Do not infer a charting tool’s ephemeris settings from its logo or from common practice. Reproduce selected timestamps under named conventions, then enumerate every eligible event before comparing outcomes. Treat 216.50° and 216.95° as separate candidate hypotheses.
+
+For Elliott claims, check mandatory standard-impulse rules before discussing guidelines. Keep diagonal counts separate from standard impulses; treat prior-wave-four territory as a candidate zone, not a mandatory floor. A triangle needs its defined A–E structure. A count visible in the source is not an independent blind count.
+
+For any blinded case, record the cutoff, completed-bar filter, forecast text hash, freeze time, hidden-data retrieval time, censor gaps, event statuses, and target/invalidation order. If the registered horizon ended before the forecast was frozen, call the case retrospective blind, not prospective OOS. Preserve raw trigger/confirmation/invalidation/target milestones separately from the status label. If a censor gap or underspecified target convention changes the classification, report the competing reading and do not retune the frozen forecast.
