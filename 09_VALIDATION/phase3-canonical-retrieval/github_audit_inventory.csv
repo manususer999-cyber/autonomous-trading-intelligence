@@ -1,0 +1,8 @@
+branch,head_sha,file_count,pr_number,pr_state,pr_base,knowledge_index_present,index_records,concept_rows,concept_statuses,relationship_rows,contradiction_rows,notes
+main,7cd2c09840a898d75aa5b3da7550eba292be50a7,1,,,,false,0,0,none,0,0,"README only; no index or knowledge records"
+bootstrap/knowledge-governance,29c179d08176e9be241df7cbd06fec50447cce35,67,1,open,main,false,0,3,3 DRAFT,3,2 OPEN,"No canonical knowledge_index.csv"
+bootstrap/initial-architecture,8003144cc75ac9579c86dae573ceb0c51bcdafe5,84,2,open,main,true,0,3,3 DRAFT,3,2 OPEN,"Index header only; retrieval protocol also permits candidate material to be shown"
+workflow/learning-evolution-test-20261208,40a0996a8731c26a75befea019cc754ffd70b6a3,2,3,open,main,false,0,0,none,0,0,"One report; not an automation implementation"
+audit/five-phase-review-20261208,6e5d878f8867a40a2ebcba5e10dfbd1e504360e6,3,4,open,main,false,0,0,none,0,0,"Two reports; no knowledge index or concept records"
+learning/karim-videos-aave-blind-20261209,5f649b6c5718138f9c95b0bca9cb4a307439adfc,100,5,open,bootstrap/initial-architecture,true,3,6,6 DRAFT,7,9 OPEN,"Index records: one TESTABLE_HYPOTHESIS and two DRAFT"
+validation/karim-knowledge-transfer-20261209,e4d2163826274ffac5f5405fdda9d9a070aec6e5,209,6,open,bootstrap/initial-architecture,true,0,3,3 DRAFT,3,2 OPEN,"Validation artifacts; not an approved knowledge source"
