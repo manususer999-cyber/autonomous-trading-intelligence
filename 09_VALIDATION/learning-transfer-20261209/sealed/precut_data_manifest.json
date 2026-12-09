@@ -1,0 +1,286 @@
+{
+  "retrieved_utc": "2026-12-09T04:14:10Z",
+  "source": "Bybit V5 public REST /v5/market/kline",
+  "market": "Spot",
+  "category": "spot",
+  "api_url": "https://api.bybit.com/v5/market/kline",
+  "cases": [
+    {
+      "case_id": "C-A",
+      "symbol": "SOLUSDT",
+      "cutoff_utc": "2025-03-01T00:00:00Z",
+      "retrieved_utc": "2026-12-09T04:14:10Z",
+      "timeframes": {
+        "4H": {
+          "interval": "240",
+          "duration_ms": 14400000,
+          "rows_returned": 183,
+          "completed_rows_saved": 183,
+          "display_rows": 180,
+          "last_completed_start_utc": "2025-02-28T20:00:00Z",
+          "last_completed_end_utc": "2025-03-01T00:00:00Z",
+          "raw_sha256": "6cbb14f49840b7bf958d78a0a332d66b0581a98291eb7b5207b12464053ffe4e",
+          "volume_unit": "base asset, as returned by Bybit Spot kline"
+        },
+        "1D": {
+          "interval": "D",
+          "duration_ms": 86400000,
+          "rows_returned": 368,
+          "completed_rows_saved": 368,
+          "display_rows": 365,
+          "last_completed_start_utc": "2025-02-28T00:00:00Z",
+          "last_completed_end_utc": "2025-03-01T00:00:00Z",
+          "raw_sha256": "2b53ea0b60f85fe87346cc1282f00b8cda24944cc82e5f2bd67070b9b03de3f7",
+          "volume_unit": "base asset, as returned by Bybit Spot kline"
+        },
+        "1W": {
+          "interval": "W",
+          "duration_ms": 604800000,
+          "rows_returned": 124,
+          "completed_rows_saved": 123,
+          "display_rows": 120,
+          "last_completed_start_utc": "2025-02-17T00:00:00Z",
+          "last_completed_end_utc": "2025-02-24T00:00:00Z",
+          "raw_sha256": "c84758858e4d7c2981a99bb64f2e61f4b12daf1b12518188e197a1dada77bb5f",
+          "volume_unit": "base asset, as returned by Bybit Spot kline"
+        }
+      },
+      "case_ohlcv_sha256": "26863a9f4b451ad25c2110681210657472eb74b874bca72e681bf0da617ab5f8",
+      "relative_context_sha256": "da65894596ff3919376416913c379ccb4b779003eabc0653dcd495b63b6eead2",
+      "price_panels_sha256": "db76115e278a19e7b7a1301314d5921086096336e950003973287ad18f59cfb4",
+      "volume_obv_panels_sha256": "662d82b386596cbb7ce975e5f4cc52781fbd356e8d82c3cc6caeaef481f2044d",
+      "case_packet_sha256": "297146f6cec59c040d51397bacc3066a8e837c6437bc5dc26c2bfe61172a193d"
+    },
+    {
+      "case_id": "C-B",
+      "symbol": "XRPUSDT",
+      "cutoff_utc": "2025-09-01T00:00:00Z",
+      "retrieved_utc": "2026-12-09T04:14:10Z",
+      "timeframes": {
+        "4H": {
+          "interval": "240",
+          "duration_ms": 14400000,
+          "rows_returned": 183,
+          "completed_rows_saved": 183,
+          "display_rows": 180,
+          "last_completed_start_utc": "2025-08-31T20:00:00Z",
+          "last_completed_end_utc": "2025-09-01T00:00:00Z",
+          "raw_sha256": "dae2d37cc9cf26cf70b4f851447f4714e7c6f6f200378e364cdc1df12985a78a",
+          "volume_unit": "base asset, as returned by Bybit Spot kline"
+        },
+        "1D": {
+          "interval": "D",
+          "duration_ms": 86400000,
+          "rows_returned": 368,
+          "completed_rows_saved": 368,
+          "display_rows": 365,
+          "last_completed_start_utc": "2025-08-31T00:00:00Z",
+          "last_completed_end_utc": "2025-09-01T00:00:00Z",
+          "raw_sha256": "75a9e24cfbe9e57fa0df82bf7b1db04070fed333c09a6c49962a3edebed3c1c8",
+          "volume_unit": "base asset, as returned by Bybit Spot kline"
+        },
+        "1W": {
+          "interval": "W",
+          "duration_ms": 604800000,
+          "rows_returned": 123,
+          "completed_rows_saved": 123,
+          "display_rows": 120,
+          "last_completed_start_utc": "2025-08-25T00:00:00Z",
+          "last_completed_end_utc": "2025-09-01T00:00:00Z",
+          "raw_sha256": "0e842d4f583e6301f5ed8514a72c7d0f8a83919f0a726852d569615db5f86372",
+          "volume_unit": "base asset, as returned by Bybit Spot kline"
+        }
+      },
+      "case_ohlcv_sha256": "47c6473cef52642176001ef0e3f0fbfde8ce191826b4efb08458c21546f8ef84",
+      "relative_context_sha256": "b31b62975a05a4f98de040eec7340f214fd00b74fa66075e2fc18e5fc40e7f2b",
+      "price_panels_sha256": "4f9ba129984632a074932430fd9b428fa2da2697440d8cf2c61c59d55bd8533c",
+      "volume_obv_panels_sha256": "53727e95eea3335a6e8b154653bf98bfde934f8e53b8b8931c32f3ced49135cc",
+      "case_packet_sha256": "3173bb1b153e4aa3e55b997e141a98d39b8c182b04f41d9b027cd9634df10847"
+    },
+    {
+      "case_id": "C-C",
+      "symbol": "LINKUSDT",
+      "cutoff_utc": "2025-03-01T00:00:00Z",
+      "retrieved_utc": "2026-12-09T04:14:10Z",
+      "timeframes": {
+        "4H": {
+          "interval": "240",
+          "duration_ms": 14400000,
+          "rows_returned": 183,
+          "completed_rows_saved": 183,
+          "display_rows": 180,
+          "last_completed_start_utc": "2025-02-28T20:00:00Z",
+          "last_completed_end_utc": "2025-03-01T00:00:00Z",
+          "raw_sha256": "64f807c4b47b26dba90c0598acf74a67b372a2b3051964ca3c211c807c2afe1b",
+          "volume_unit": "base asset, as returned by Bybit Spot kline"
+        },
+        "1D": {
+          "interval": "D",
+          "duration_ms": 86400000,
+          "rows_returned": 368,
+          "completed_rows_saved": 368,
+          "display_rows": 365,
+          "last_completed_start_utc": "2025-02-28T00:00:00Z",
+          "last_completed_end_utc": "2025-03-01T00:00:00Z",
+          "raw_sha256": "b49ff79f57c3e815add4059569403b104298f49d32c14b5976afbd132ca62197",
+          "volume_unit": "base asset, as returned by Bybit Spot kline"
+        },
+        "1W": {
+          "interval": "W",
+          "duration_ms": 604800000,
+          "rows_returned": 124,
+          "completed_rows_saved": 123,
+          "display_rows": 120,
+          "last_completed_start_utc": "2025-02-17T00:00:00Z",
+          "last_completed_end_utc": "2025-02-24T00:00:00Z",
+          "raw_sha256": "8c9e2e2a8e10e0ae0ca8e6d5f6e31f97a9dd4ec85ee6c288ba57e125265c77d2",
+          "volume_unit": "base asset, as returned by Bybit Spot kline"
+        }
+      },
+      "case_ohlcv_sha256": "ef27d817eff71c23972e9886e19064c1eafd674ae6e0463a70bb90a5db51de98",
+      "relative_context_sha256": "49c5f0e3b5075539eb0bbc208c1116d6221e0694219019cb1fbe773e63e16138",
+      "price_panels_sha256": "9d277a4ae43cc1512931b69255c8c981ef0f4a90ea29bc178fdc22101f8b63e3",
+      "volume_obv_panels_sha256": "1f4a4e8486bc068eac52fcc39bc74ed910540c7492b593cfa1f61ea76824e0b0",
+      "case_packet_sha256": "221bb19691e03be1be229b31abd8d07aebcd257b8ca3c29117bb2e6bb85cacd3"
+    },
+    {
+      "case_id": "C-D",
+      "symbol": "XRPUSDT",
+      "cutoff_utc": "2025-03-01T00:00:00Z",
+      "retrieved_utc": "2026-12-09T04:14:10Z",
+      "timeframes": {
+        "4H": {
+          "interval": "240",
+          "duration_ms": 14400000,
+          "rows_returned": 183,
+          "completed_rows_saved": 183,
+          "display_rows": 180,
+          "last_completed_start_utc": "2025-02-28T20:00:00Z",
+          "last_completed_end_utc": "2025-03-01T00:00:00Z",
+          "raw_sha256": "0ada4ddbcbed8b2946ee4de8a434af03a993fa772420fdd807f666cba234c06c",
+          "volume_unit": "base asset, as returned by Bybit Spot kline"
+        },
+        "1D": {
+          "interval": "D",
+          "duration_ms": 86400000,
+          "rows_returned": 368,
+          "completed_rows_saved": 368,
+          "display_rows": 365,
+          "last_completed_start_utc": "2025-02-28T00:00:00Z",
+          "last_completed_end_utc": "2025-03-01T00:00:00Z",
+          "raw_sha256": "991edcb684ccdd01753c8cb236d80fd961280e2c8cedfca65f7c1757a5292bb3",
+          "volume_unit": "base asset, as returned by Bybit Spot kline"
+        },
+        "1W": {
+          "interval": "W",
+          "duration_ms": 604800000,
+          "rows_returned": 124,
+          "completed_rows_saved": 123,
+          "display_rows": 120,
+          "last_completed_start_utc": "2025-02-17T00:00:00Z",
+          "last_completed_end_utc": "2025-02-24T00:00:00Z",
+          "raw_sha256": "785123ad319a80808d0016d1ea0e5e4e1ce98d2aab77f6ee38ca0605d9af42d5",
+          "volume_unit": "base asset, as returned by Bybit Spot kline"
+        }
+      },
+      "case_ohlcv_sha256": "616a321dbf480f384eaf7dbe76298a6ff8eb7edc01c423db2369824f9dd296db",
+      "relative_context_sha256": "b71a0c7a458a4025e46c84f2c8277ab511aac5ef24f510737ab729a4850d5c4c",
+      "price_panels_sha256": "32522d4f9135fd014c78c40cb127e21782d6597329e02adeb110fdc88977e499",
+      "volume_obv_panels_sha256": "bd9f2c0cb15355e5050a02ed7852cc89e3ce242ae6a7edaee5673d59f52969b9",
+      "case_packet_sha256": "a4f5415e7596681ca6bed7145a2f8368abae4e8e4d54efca49cf875cd30c7c62"
+    },
+    {
+      "case_id": "C-E",
+      "symbol": "SOLUSDT",
+      "cutoff_utc": "2025-09-01T00:00:00Z",
+      "retrieved_utc": "2026-12-09T04:14:10Z",
+      "timeframes": {
+        "4H": {
+          "interval": "240",
+          "duration_ms": 14400000,
+          "rows_returned": 183,
+          "completed_rows_saved": 183,
+          "display_rows": 180,
+          "last_completed_start_utc": "2025-08-31T20:00:00Z",
+          "last_completed_end_utc": "2025-09-01T00:00:00Z",
+          "raw_sha256": "7b03ae35c48bdefb1ad13e79be407f450a3c042a6ff2b935d709ab14a639dea0",
+          "volume_unit": "base asset, as returned by Bybit Spot kline"
+        },
+        "1D": {
+          "interval": "D",
+          "duration_ms": 86400000,
+          "rows_returned": 368,
+          "completed_rows_saved": 368,
+          "display_rows": 365,
+          "last_completed_start_utc": "2025-08-31T00:00:00Z",
+          "last_completed_end_utc": "2025-09-01T00:00:00Z",
+          "raw_sha256": "8da311e2ef9a3795f06d611ee983c638af46f5925216d59be2d71e12fe219627",
+          "volume_unit": "base asset, as returned by Bybit Spot kline"
+        },
+        "1W": {
+          "interval": "W",
+          "duration_ms": 604800000,
+          "rows_returned": 123,
+          "completed_rows_saved": 123,
+          "display_rows": 120,
+          "last_completed_start_utc": "2025-08-25T00:00:00Z",
+          "last_completed_end_utc": "2025-09-01T00:00:00Z",
+          "raw_sha256": "65f773d1c20c7d8d82e33a532c8729684caa794e8ad4a2326381563b1ef27703",
+          "volume_unit": "base asset, as returned by Bybit Spot kline"
+        }
+      },
+      "case_ohlcv_sha256": "b24ea2d467308044a8d1180b27aa1c1fea78e9387875a4957bce8b28a333f900",
+      "relative_context_sha256": "fb2444ee9fd716da24b5efe567c6512a1d8ab5bc349dadcd79aa855984340315",
+      "price_panels_sha256": "b4e5d072d7e3fb8bc460a4bd9cfb7c839822149cdd23e471685d0081ca8ca5ed",
+      "volume_obv_panels_sha256": "d77c4bcdd50dcef18f461a2d4185d891810560fc164f86d9ac17c050f9ba40c7",
+      "case_packet_sha256": "e9d24cb5f771022edd020a9dcc1f573462bf94252c40489b894a324d430f109f"
+    },
+    {
+      "case_id": "C-F",
+      "symbol": "LINKUSDT",
+      "cutoff_utc": "2025-09-01T00:00:00Z",
+      "retrieved_utc": "2026-12-09T04:14:10Z",
+      "timeframes": {
+        "4H": {
+          "interval": "240",
+          "duration_ms": 14400000,
+          "rows_returned": 183,
+          "completed_rows_saved": 183,
+          "display_rows": 180,
+          "last_completed_start_utc": "2025-08-31T20:00:00Z",
+          "last_completed_end_utc": "2025-09-01T00:00:00Z",
+          "raw_sha256": "9ccd076b49eecd34188938134325aa10c38df78f88a3e27c765acba9feaf1e95",
+          "volume_unit": "base asset, as returned by Bybit Spot kline"
+        },
+        "1D": {
+          "interval": "D",
+          "duration_ms": 86400000,
+          "rows_returned": 368,
+          "completed_rows_saved": 368,
+          "display_rows": 365,
+          "last_completed_start_utc": "2025-08-31T00:00:00Z",
+          "last_completed_end_utc": "2025-09-01T00:00:00Z",
+          "raw_sha256": "c05a3d68b73672af427e7c388e283b87a6ed4df55dbc97bd2c164453eda1e5e8",
+          "volume_unit": "base asset, as returned by Bybit Spot kline"
+        },
+        "1W": {
+          "interval": "W",
+          "duration_ms": 604800000,
+          "rows_returned": 123,
+          "completed_rows_saved": 123,
+          "display_rows": 120,
+          "last_completed_start_utc": "2025-08-25T00:00:00Z",
+          "last_completed_end_utc": "2025-09-01T00:00:00Z",
+          "raw_sha256": "b53d9958a18ded9cb01163e215e6fb90cef0c81cffd83012f1ef372ee201c978",
+          "volume_unit": "base asset, as returned by Bybit Spot kline"
+        }
+      },
+      "case_ohlcv_sha256": "befd3338144a695c1da217c3c518c247487a74a6bd1753b11c315d660105b946",
+      "relative_context_sha256": "7596008b3773cff135f97da6d6f0d9d6263d51805d7194f8ef81a64a769bb61d",
+      "price_panels_sha256": "592dae1c83a2d0db44d29d47c95fae64c9795fc8f060888956ffb9e1b788216d",
+      "volume_obv_panels_sha256": "0fe420ed918fb7a2051e1a1e08634710c1fe75fbe1a3fc6b241a9c3745504c69",
+      "case_packet_sha256": "d4fff1996f8b69cb62b6d2ffa0eac30538be702eaa169842a9e951b43b748ef7"
+    }
+  ],
+  "case_key_sha256": "bf83edeca65c8f63710d35331f873a8bb178a6e6cb0f2dc840dc3b1fad46da3b"
+}
