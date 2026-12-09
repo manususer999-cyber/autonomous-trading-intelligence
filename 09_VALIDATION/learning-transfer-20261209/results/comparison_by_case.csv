@@ -1,0 +1,7 @@
+packet_id,case_id,symbol,cutoff_utc,endpoint_class,subject_return_pct,btc_return_pct,relative_return_pct,baseline_alignment,transfer_alignment,blind_pairwise_verdict,review_confidence
+P01,C-A,SOLUSDT,2025-03-01T00:00:00Z,down,-15.9308762,-2.1403269,-14.09216775,aligned,aligned,no_material_difference,medium
+P02,C-B,XRPUSDT,2025-09-01T00:00:00Z,up,6.23581541,9.54257495,-3.01869802,misaligned,misaligned,no_material_difference,medium
+P03,C-C,LINKUSDT,2025-03-01T00:00:00Z,down,-8.90688259,-2.1403269,-6.91454965,aligned,aligned,no_material_difference,high
+P04,C-D,XRPUSDT,2025-03-01T00:00:00Z,down,-2.62826786,-2.1403269,-0.4986129,aligned,aligned,no_material_difference,medium
+P05,C-E,SOLUSDT,2025-09-01T00:00:00Z,up,10.66141654,9.54257495,1.02137602,aligned,aligned,no_material_difference,medium
+P06,C-F,LINKUSDT,2025-09-01T00:00:00Z,down,-2.7280955,9.54257495,-11.20173637,aligned,neutral_or_mixed,no_material_difference,high

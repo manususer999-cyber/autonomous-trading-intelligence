@@ -1,0 +1,98 @@
+{
+  "freeze_id": "ATI-KARIM-XFER-20261209-v1.0-ANALYSES-FROZEN",
+  "frozen_utc": "2026-12-09T04:19:53Z",
+  "workflow_job_id": "29b04959bbb2",
+  "workflow_completed_utc": "2026-12-09T04:18:13Z",
+  "source_file": "/home/ubuntu/.manus-jobs/29b04959bbb2/output.txt",
+  "source_sha256": "bc99de3ae6322345bbc1df2e8553764640a70baa9da048e6d36f42457fd33d67",
+  "result_count": 12,
+  "successful_result_count": 12,
+  "expected_case_phase_pairs": 12,
+  "files": [
+    {
+      "path": "sealed/frozen_analyses/C-A_baseline.json",
+      "case_id": "C-A",
+      "phase": "Baseline",
+      "sha256": "9e85edb982c8ed17d108ce20c7d9f696e6f6173411f34b542234346a8996d9c2",
+      "bytes": 12298
+    },
+    {
+      "path": "sealed/frozen_analyses/C-A_transfer.json",
+      "case_id": "C-A",
+      "phase": "Knowledge Transfer",
+      "sha256": "4cd9ec792b20f1cab1bed8bca057b20a2b6b3b67d78e5f1526f4678d287c3116",
+      "bytes": 13841
+    },
+    {
+      "path": "sealed/frozen_analyses/C-B_baseline.json",
+      "case_id": "C-B",
+      "phase": "Baseline",
+      "sha256": "b78a402ff796dd01c9341d3ca56a6fd21c6b6d87abcc4e6e42b6c76c784e8949",
+      "bytes": 13398
+    },
+    {
+      "path": "sealed/frozen_analyses/C-B_transfer.json",
+      "case_id": "C-B",
+      "phase": "Knowledge Transfer",
+      "sha256": "5aa63359500504a6deda7a05071fd996ced6b315ce09abe87c340eaa36f999d0",
+      "bytes": 13360
+    },
+    {
+      "path": "sealed/frozen_analyses/C-C_baseline.json",
+      "case_id": "C-C",
+      "phase": "Baseline",
+      "sha256": "c01a48358192bf0b4c92a0cda8ce482c1af605a433d15735c71aa71cd9ddac47",
+      "bytes": 13662
+    },
+    {
+      "path": "sealed/frozen_analyses/C-C_transfer.json",
+      "case_id": "C-C",
+      "phase": "Knowledge Transfer",
+      "sha256": "b74ff426de238457bbbd1e5ea32c8a2409cd8edfe64268c0995404d115815f80",
+      "bytes": 13722
+    },
+    {
+      "path": "sealed/frozen_analyses/C-D_baseline.json",
+      "case_id": "C-D",
+      "phase": "Baseline",
+      "sha256": "d8f71740cbe9cf231ed2cadc4d4d2e1c8ee585faab641c319dab6ff6055a71c3",
+      "bytes": 13035
+    },
+    {
+      "path": "sealed/frozen_analyses/C-D_transfer.json",
+      "case_id": "C-D",
+      "phase": "Knowledge Transfer",
+      "sha256": "dbd1ad1c32165ce07ae725a8e599661fee5d4fe6eac1a819d215768fd7c8777f",
+      "bytes": 14501
+    },
+    {
+      "path": "sealed/frozen_analyses/C-E_baseline.json",
+      "case_id": "C-E",
+      "phase": "Baseline",
+      "sha256": "7540ac22374388579a65b56d0f61df7c895b9d9b643473ab30b4b17a720c4a89",
+      "bytes": 13654
+    },
+    {
+      "path": "sealed/frozen_analyses/C-E_transfer.json",
+      "case_id": "C-E",
+      "phase": "Knowledge Transfer",
+      "sha256": "73380bb7bc5d09d80a5653b07341791a48f1fa9e8c6c4df78e67447aec3f38cd",
+      "bytes": 12300
+    },
+    {
+      "path": "sealed/frozen_analyses/C-F_baseline.json",
+      "case_id": "C-F",
+      "phase": "Baseline",
+      "sha256": "21cdd926e09fdb82459a69da9cb3a995796aba6a1cd5bfaee62e61e0439b2e43",
+      "bytes": 12396
+    },
+    {
+      "path": "sealed/frozen_analyses/C-F_transfer.json",
+      "case_id": "C-F",
+      "phase": "Knowledge Transfer",
+      "sha256": "68f004a34e20ad8e1a79c79394b9a56642f8c87f726ab4e0e632e383ee04643d",
+      "bytes": 12114
+    }
+  ],
+  "integrity_note": "Exact complete workflow results preserved as JSON. Hashes are for fixity verification; files are frozen before outcome retrieval. Filesystem read-only permissions are supplemental; Git commit and hashes define the durable freeze."
+}

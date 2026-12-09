@@ -1,0 +1,180 @@
+{
+  "study_id": "ATI-KARIM-XFER-20261209-v1.0",
+  "evaluation_freeze": "2026-12-09T04:26:25Z",
+  "case_count": 6,
+  "blind_pairwise_verdict_counts": {
+    "no_material_difference": 6
+  },
+  "directional_alignment": {
+    "baseline_aligned": 5,
+    "transfer_aligned": 4,
+    "baseline_not_aligned": 1,
+    "transfer_not_aligned": 2
+  },
+  "dimension_summary": [
+    {
+      "dimension": "structure",
+      "baseline_mean": 2.0,
+      "transfer_mean": 2.0,
+      "median_paired_difference_transfer_minus_baseline": 0.0,
+      "transfer_better_cases": 0,
+      "equal_cases": 6,
+      "transfer_worse_cases": 0
+    },
+    {
+      "dimension": "scenario_paths",
+      "baseline_mean": 2.0,
+      "transfer_mean": 2.0,
+      "median_paired_difference_transfer_minus_baseline": 0.0,
+      "transfer_better_cases": 0,
+      "equal_cases": 6,
+      "transfer_worse_cases": 0
+    },
+    {
+      "dimension": "invalidation",
+      "baseline_mean": 2.0,
+      "transfer_mean": 1.8333333333333333,
+      "median_paired_difference_transfer_minus_baseline": 0.0,
+      "transfer_better_cases": 0,
+      "equal_cases": 5,
+      "transfer_worse_cases": 1
+    },
+    {
+      "dimension": "levels_and_triggers",
+      "baseline_mean": 2.0,
+      "transfer_mean": 2.0,
+      "median_paired_difference_transfer_minus_baseline": 0.0,
+      "transfer_better_cases": 0,
+      "equal_cases": 6,
+      "transfer_worse_cases": 0
+    },
+    {
+      "dimension": "volume_obv",
+      "baseline_mean": 2.0,
+      "transfer_mean": 2.0,
+      "median_paired_difference_transfer_minus_baseline": 0.0,
+      "transfer_better_cases": 0,
+      "equal_cases": 6,
+      "transfer_worse_cases": 0
+    },
+    {
+      "dimension": "risk_rr",
+      "baseline_mean": 1.8333333333333333,
+      "transfer_mean": 1.8333333333333333,
+      "median_paired_difference_transfer_minus_baseline": 0.0,
+      "transfer_better_cases": 0,
+      "equal_cases": 6,
+      "transfer_worse_cases": 0
+    },
+    {
+      "dimension": "knowledge_retrieval",
+      "baseline_mean": 1.8333333333333333,
+      "transfer_mean": 2.0,
+      "median_paired_difference_transfer_minus_baseline": 0.0,
+      "transfer_better_cases": 1,
+      "equal_cases": 5,
+      "transfer_worse_cases": 0
+    },
+    {
+      "dimension": "incremental_analytical_value",
+      "baseline_mean": 0.6666666666666666,
+      "transfer_mean": 0.6666666666666666,
+      "median_paired_difference_transfer_minus_baseline": 0.0,
+      "transfer_better_cases": 0,
+      "equal_cases": 6,
+      "transfer_worse_cases": 0
+    }
+  ],
+  "case_summary": [
+    {
+      "packet_id": "P01",
+      "case_id": "C-A",
+      "symbol": "SOLUSDT",
+      "cutoff_utc": "2025-03-01T00:00:00Z",
+      "endpoint_class": "down",
+      "subject_return_pct": -15.9308762,
+      "btc_return_pct": -2.1403269,
+      "relative_return_pct": -14.09216775,
+      "baseline_alignment": "aligned",
+      "transfer_alignment": "aligned",
+      "blind_pairwise_verdict": "no_material_difference",
+      "review_confidence": "medium"
+    },
+    {
+      "packet_id": "P02",
+      "case_id": "C-B",
+      "symbol": "XRPUSDT",
+      "cutoff_utc": "2025-09-01T00:00:00Z",
+      "endpoint_class": "up",
+      "subject_return_pct": 6.23581541,
+      "btc_return_pct": 9.54257495,
+      "relative_return_pct": -3.01869802,
+      "baseline_alignment": "misaligned",
+      "transfer_alignment": "misaligned",
+      "blind_pairwise_verdict": "no_material_difference",
+      "review_confidence": "medium"
+    },
+    {
+      "packet_id": "P03",
+      "case_id": "C-C",
+      "symbol": "LINKUSDT",
+      "cutoff_utc": "2025-03-01T00:00:00Z",
+      "endpoint_class": "down",
+      "subject_return_pct": -8.90688259,
+      "btc_return_pct": -2.1403269,
+      "relative_return_pct": -6.91454965,
+      "baseline_alignment": "aligned",
+      "transfer_alignment": "aligned",
+      "blind_pairwise_verdict": "no_material_difference",
+      "review_confidence": "high"
+    },
+    {
+      "packet_id": "P04",
+      "case_id": "C-D",
+      "symbol": "XRPUSDT",
+      "cutoff_utc": "2025-03-01T00:00:00Z",
+      "endpoint_class": "down",
+      "subject_return_pct": -2.62826786,
+      "btc_return_pct": -2.1403269,
+      "relative_return_pct": -0.4986129,
+      "baseline_alignment": "aligned",
+      "transfer_alignment": "aligned",
+      "blind_pairwise_verdict": "no_material_difference",
+      "review_confidence": "medium"
+    },
+    {
+      "packet_id": "P05",
+      "case_id": "C-E",
+      "symbol": "SOLUSDT",
+      "cutoff_utc": "2025-09-01T00:00:00Z",
+      "endpoint_class": "up",
+      "subject_return_pct": 10.66141654,
+      "btc_return_pct": 9.54257495,
+      "relative_return_pct": 1.02137602,
+      "baseline_alignment": "aligned",
+      "transfer_alignment": "aligned",
+      "blind_pairwise_verdict": "no_material_difference",
+      "review_confidence": "medium"
+    },
+    {
+      "packet_id": "P06",
+      "case_id": "C-F",
+      "symbol": "LINKUSDT",
+      "cutoff_utc": "2025-09-01T00:00:00Z",
+      "endpoint_class": "down",
+      "subject_return_pct": -2.7280955,
+      "btc_return_pct": 9.54257495,
+      "relative_return_pct": -11.20173637,
+      "baseline_alignment": "aligned",
+      "transfer_alignment": "neutral_or_mixed",
+      "blind_pairwise_verdict": "no_material_difference",
+      "review_confidence": "high"
+    }
+  ],
+  "limits": [
+    "descriptive n=6 only",
+    "two cutoff dates, repeated assets and shared BTC windows are not independent",
+    "no calibrated probability model",
+    "no entries, position sizing, fees, slippage or execution model; no P&L/expectancy/max drawdown"
+  ]
+}

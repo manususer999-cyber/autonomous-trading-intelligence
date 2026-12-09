@@ -1,0 +1,9 @@
+dimension,baseline_mean,transfer_mean,median_paired_difference_transfer_minus_baseline,transfer_better_cases,equal_cases,transfer_worse_cases
+structure,2.0,2.0,0.0,0,6,0
+scenario_paths,2.0,2.0,0.0,0,6,0
+invalidation,2.0,1.8333333333333333,0.0,0,5,1
+levels_and_triggers,2.0,2.0,0.0,0,6,0
+volume_obv,2.0,2.0,0.0,0,6,0
+risk_rr,1.8333333333333333,1.8333333333333333,0.0,0,6,0
+knowledge_retrieval,1.8333333333333333,2.0,0.0,1,5,0
+incremental_analytical_value,0.6666666666666666,0.6666666666666666,0.0,0,6,0
