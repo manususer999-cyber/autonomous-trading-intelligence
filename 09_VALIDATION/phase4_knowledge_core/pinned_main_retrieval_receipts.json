@@ -1,0 +1,20 @@
+{
+  "run_type": "actual_main_corpus_retrieval",
+  "knowledge_source": {
+    "ref": "origin/main",
+    "commit": "7cd2c09840a898d75aa5b3da7550eba292be50a7",
+    "index_path": "01_KNOWLEDGE/knowledge_index.csv",
+    "index_present": false,
+    "index_sha256": null,
+    "record_count": 0,
+    "knowledge_source": "origin/main only"
+  },
+  "packet_count": 6,
+  "approved_retrieved_total": 0,
+  "result": "no_approved_knowledge_available_for_all_packets",
+  "precision": null,
+  "recall": null,
+  "metric_status": "not_calculable_zero_denominator",
+  "reason": "The pinned main index has no approved concepts or labelled positive retrievals. This is a missing approved corpus, not a successful retrieval score.",
+  "origin": "Exact summary of /tmp/phase4_main_retrieval_receipts.json generated in the earlier main-only diagnostic."
+}
