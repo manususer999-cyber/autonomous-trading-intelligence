@@ -64,7 +64,7 @@
 
 ## مخرجات المستودع وحالة الاعتماد
 
-أُنشئ تحديث على فرع `learning/karim-videos-aave-blind-20261209` مشتق من `bootstrap/initial-architecture` عند commit `8003144cc75ac9579c86dae573ceb0c51bcdafe5`. لم يتغير `main`. يتضمن التحديث قاعدة Mars، وتدقيق إليوت، وإضافات مقترحة للإطار التحليلي وبروتوكول التعلم، والمواد الصوتية/البصرية المتاحة، وملفات اختبار AAVE ونتيجته، وسجل المصادر والتناقضات والتحقق. جميع المعرفة الجديدة موسومة `DRAFT` أو `TESTABLE_HYPOTHESIS`؛ لا شيء معتمد أو مدموج.
+أُنشئ تحديث على فرع `learning/karim-videos-aave-blind-20261209` مشتق من `bootstrap/initial-architecture` عند commit `8003144cc75ac9579c86dae573ceb0c51bcdafe5`، وفتح PR #5 للمراجعة فقط.[23] لم يتغير `main`. يتضمن التحديث قاعدة Mars، وتدقيق إليوت، وإضافات مقترحة للإطار التحليلي وبروتوكول التعلم، والمواد الصوتية/البصرية المتاحة، وملفات اختبار AAVE ونتيجته، وسجل المصادر والتناقضات والتحقق. جميع المعرفة الجديدة موسومة `DRAFT` أو `TESTABLE_HYPOTHESIS`؛ لا شيء معتمد أو مدموج.
 
 إدراج الملفات على فرع أو PR لا يجعلها ذاكرة معتمدة دائمة. تصبح كذلك فقط بعد مراجعة المستخدم ودمج المقترح وفق سياسة المستودع. لم أنفذ أمر تداول، ولم أغير جدولًا أو Trigger.
 
@@ -96,3 +96,4 @@
 [20]: https://bybit-exchange.github.io/docs/v5/market/kline "Bybit V5 Market Kline documentation"
 [21]: ../../../08_CASE_STUDIES/blind_chart_tests/ATI-BLIND-CHART-AAVE-2026-12-04-v1/outcome_review.md "AAVE blind case outcome review"
 [22]: ../../../09_VALIDATION/test_protocol.md "Repository validation protocol"
+[23]: https://github.com/manususer999-cyber/autonomous-trading-intelligence/pull/5 "Pull Request 5 for owner review"
