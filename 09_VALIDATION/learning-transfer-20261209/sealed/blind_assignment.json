@@ -1,0 +1,42 @@
+{
+  "assignment_generated_utc": "2026-12-09T04:21Z",
+  "randomization": "Python OS-entropy seed; mapping withheld from evaluators",
+  "assignments": [
+    {
+      "packet_id": "P01",
+      "case_id": "C-A",
+      "X": "Baseline",
+      "Y": "Knowledge Transfer"
+    },
+    {
+      "packet_id": "P02",
+      "case_id": "C-B",
+      "X": "Baseline",
+      "Y": "Knowledge Transfer"
+    },
+    {
+      "packet_id": "P03",
+      "case_id": "C-C",
+      "X": "Knowledge Transfer",
+      "Y": "Baseline"
+    },
+    {
+      "packet_id": "P04",
+      "case_id": "C-D",
+      "X": "Baseline",
+      "Y": "Knowledge Transfer"
+    },
+    {
+      "packet_id": "P05",
+      "case_id": "C-E",
+      "X": "Baseline",
+      "Y": "Knowledge Transfer"
+    },
+    {
+      "packet_id": "P06",
+      "case_id": "C-F",
+      "X": "Knowledge Transfer",
+      "Y": "Baseline"
+    }
+  ]
+}
