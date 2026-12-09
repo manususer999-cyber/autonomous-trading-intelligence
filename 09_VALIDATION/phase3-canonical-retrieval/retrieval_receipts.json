@@ -1,0 +1,178 @@
+{
+  "run_type": "actual_main_corpus_retrieval",
+  "knowledge_source": {
+    "ref": "origin/main",
+    "commit": "7cd2c09840a898d75aa5b3da7550eba292be50a7",
+    "index_path": "01_KNOWLEDGE/knowledge_index.csv",
+    "index_present": false,
+    "index_sha256": null,
+    "record_count": 0,
+    "knowledge_source": "origin/main only"
+  },
+  "packet_count": 6,
+  "approved_retrieved_total": 0,
+  "receipts": [
+    {
+      "packet_id": "case-01",
+      "source": {
+        "ref": "origin/main",
+        "commit": "7cd2c09840a898d75aa5b3da7550eba292be50a7",
+        "index_path": "01_KNOWLEDGE/knowledge_index.csv",
+        "index_present": false,
+        "index_sha256": null,
+        "record_count": 0,
+        "knowledge_source": "origin/main only"
+      },
+      "result": "no_approved_knowledge_available",
+      "retrieved": [],
+      "excluded": [],
+      "expected_main_approved_ids": [],
+      "missed_expected_ids": [],
+      "missed_ids_unlabelled": false,
+      "false_retrieval_ids": [],
+      "metrics": {
+        "precision": null,
+        "recall": null,
+        "status": "not_calculable_zero_denominator",
+        "retrieved_count": 0,
+        "expected_count": 0
+      }
+    },
+    {
+      "packet_id": "case-02",
+      "source": {
+        "ref": "origin/main",
+        "commit": "7cd2c09840a898d75aa5b3da7550eba292be50a7",
+        "index_path": "01_KNOWLEDGE/knowledge_index.csv",
+        "index_present": false,
+        "index_sha256": null,
+        "record_count": 0,
+        "knowledge_source": "origin/main only"
+      },
+      "result": "no_approved_knowledge_available",
+      "retrieved": [],
+      "excluded": [],
+      "expected_main_approved_ids": [],
+      "missed_expected_ids": [],
+      "missed_ids_unlabelled": false,
+      "false_retrieval_ids": [],
+      "metrics": {
+        "precision": null,
+        "recall": null,
+        "status": "not_calculable_zero_denominator",
+        "retrieved_count": 0,
+        "expected_count": 0
+      }
+    },
+    {
+      "packet_id": "case-03",
+      "source": {
+        "ref": "origin/main",
+        "commit": "7cd2c09840a898d75aa5b3da7550eba292be50a7",
+        "index_path": "01_KNOWLEDGE/knowledge_index.csv",
+        "index_present": false,
+        "index_sha256": null,
+        "record_count": 0,
+        "knowledge_source": "origin/main only"
+      },
+      "result": "no_approved_knowledge_available",
+      "retrieved": [],
+      "excluded": [],
+      "expected_main_approved_ids": [],
+      "missed_expected_ids": [],
+      "missed_ids_unlabelled": false,
+      "false_retrieval_ids": [],
+      "metrics": {
+        "precision": null,
+        "recall": null,
+        "status": "not_calculable_zero_denominator",
+        "retrieved_count": 0,
+        "expected_count": 0
+      }
+    },
+    {
+      "packet_id": "case-04",
+      "source": {
+        "ref": "origin/main",
+        "commit": "7cd2c09840a898d75aa5b3da7550eba292be50a7",
+        "index_path": "01_KNOWLEDGE/knowledge_index.csv",
+        "index_present": false,
+        "index_sha256": null,
+        "record_count": 0,
+        "knowledge_source": "origin/main only"
+      },
+      "result": "no_approved_knowledge_available",
+      "retrieved": [],
+      "excluded": [],
+      "expected_main_approved_ids": [],
+      "missed_expected_ids": [],
+      "missed_ids_unlabelled": false,
+      "false_retrieval_ids": [],
+      "metrics": {
+        "precision": null,
+        "recall": null,
+        "status": "not_calculable_zero_denominator",
+        "retrieved_count": 0,
+        "expected_count": 0
+      }
+    },
+    {
+      "packet_id": "case-05",
+      "source": {
+        "ref": "origin/main",
+        "commit": "7cd2c09840a898d75aa5b3da7550eba292be50a7",
+        "index_path": "01_KNOWLEDGE/knowledge_index.csv",
+        "index_present": false,
+        "index_sha256": null,
+        "record_count": 0,
+        "knowledge_source": "origin/main only"
+      },
+      "result": "no_approved_knowledge_available",
+      "retrieved": [],
+      "excluded": [],
+      "expected_main_approved_ids": [],
+      "missed_expected_ids": [],
+      "missed_ids_unlabelled": false,
+      "false_retrieval_ids": [],
+      "metrics": {
+        "precision": null,
+        "recall": null,
+        "status": "not_calculable_zero_denominator",
+        "retrieved_count": 0,
+        "expected_count": 0
+      }
+    },
+    {
+      "packet_id": "case-06",
+      "source": {
+        "ref": "origin/main",
+        "commit": "7cd2c09840a898d75aa5b3da7550eba292be50a7",
+        "index_path": "01_KNOWLEDGE/knowledge_index.csv",
+        "index_present": false,
+        "index_sha256": null,
+        "record_count": 0,
+        "knowledge_source": "origin/main only"
+      },
+      "result": "no_approved_knowledge_available",
+      "retrieved": [],
+      "excluded": [],
+      "expected_main_approved_ids": [],
+      "missed_expected_ids": [],
+      "missed_ids_unlabelled": false,
+      "false_retrieval_ids": [],
+      "metrics": {
+        "precision": null,
+        "recall": null,
+        "status": "not_calculable_zero_denominator",
+        "retrieved_count": 0,
+        "expected_count": 0
+      }
+    }
+  ],
+  "aggregate_metrics": {
+    "precision": null,
+    "recall": null,
+    "status": "not_calculable_zero_denominator",
+    "reason": "The pinned main index has no approved concepts or labelled positive retrievals."
+  }
+}

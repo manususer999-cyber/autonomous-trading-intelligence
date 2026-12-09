@@ -1,0 +1,7 @@
+number,title,state,head_branch,head_sha,base_branch,merged_at,changed_files,url
+1,"Bootstrap knowledge base and governance (draft for review)",open,bootstrap/knowledge-governance,29c179d08176e9be241df7cbd06fec50447cce35,main,,67,https://github.com/manususer999-cyber/autonomous-trading-intelligence/pull/1
+2,"Bootstrap initial architecture for Autonomous Trading Intelligence Lab",open,bootstrap/initial-architecture,8003144cc75ac9579c86dae573ceb0c51bcdafe5,main,,84,https://github.com/manususer999-cyber/autonomous-trading-intelligence/pull/2
+3,"Scheduled Learning & Evolution: initial test report (2026-12-08)",open,workflow/learning-evolution-test-20261208,40a0996a8731c26a75befea019cc754ffd70b6a3,main,,1,https://github.com/manususer999-cyber/autonomous-trading-intelligence/pull/3
+4,"Add five-phase project audit (2026-12-08)",open,audit/five-phase-review-20261208,6e5d878f8867a40a2ebcba5e10dfbd1e504360e6,main,,2,https://github.com/manususer999-cyber/autonomous-trading-intelligence/pull/4
+5,"Add Karim Mars/Elliott and blind AAVE learning cycle (draft)",open,learning/karim-videos-aave-blind-20261209,5f649b6c5718138f9c95b0bca9cb4a307439adfc,bootstrap/initial-architecture,,28,https://github.com/manususer999-cyber/autonomous-trading-intelligence/pull/5
+6,"Independent validation: Karim knowledge-transfer cycle",open,validation/karim-knowledge-transfer-20261209,e4d2163826274ffac5f5405fdda9d9a070aec6e5,bootstrap/initial-architecture,,125,https://github.com/manususer999-cyber/autonomous-trading-intelligence/pull/6

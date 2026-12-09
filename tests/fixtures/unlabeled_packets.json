@@ -1,0 +1,11 @@
+{
+  "fixture_origin": "Inputs abstracted from six anonymized chart packets in validation/karim-knowledge-transfer-20261209 at e4d2163826274ffac5f5405fdda9d9a070aec6e5; these files are query inputs only, never a knowledge source.",
+  "packets": [
+    {"packet_id":"case-01","asset":"crypto","market_type":"spot","timeframes":["4h","1d","1w"],"features":["spot","ohlcv","base-volume","rvol","obv","btc-reference","relative-performance","hidden-cutoff","no-aggressor-side"],"relative_vs_btc_pct":{"30d":-20.1441,"90d":-28.7310,"180d":-21.6755},"expected_main_approved_ids":[]},
+    {"packet_id":"case-02","asset":"crypto","market_type":"spot","timeframes":["4h","1d","1w"],"features":["spot","ohlcv","base-volume","rvol","obv","btc-reference","relative-performance","hidden-cutoff","no-aggressor-side"],"relative_vs_btc_pct":{"30d":-1.9009,"90d":23.5910,"180d":-8.7877},"expected_main_approved_ids":[]},
+    {"packet_id":"case-03","asset":"crypto","market_type":"spot","timeframes":["4h","1d","1w"],"features":["spot","ohlcv","base-volume","rvol","obv","btc-reference","relative-performance","hidden-cutoff","no-aggressor-side"],"relative_vs_btc_pct":{"30d":-22.9279,"90d":-10.8322,"180d":-2.9077},"expected_main_approved_ids":[]},
+    {"packet_id":"case-04","asset":"crypto","market_type":"spot","timeframes":["4h","1d","1w"],"features":["spot","ohlcv","base-volume","rvol","obv","btc-reference","relative-performance","hidden-cutoff","no-aggressor-side"],"relative_vs_btc_pct":{"30d":-13.9761,"90d":25.7072,"180d":166.4219},"expected_main_approved_ids":[]},
+    {"packet_id":"case-05","asset":"crypto","market_type":"spot","timeframes":["4h","1d","1w"],"features":["spot","ohlcv","base-volume","rvol","obv","btc-reference","relative-performance","hidden-cutoff","no-aggressor-side"],"relative_vs_btc_pct":{"30d":29.0648,"90d":25.1228,"180d":11.7589},"expected_main_approved_ids":[]},
+    {"packet_id":"case-06","asset":"crypto","market_type":"spot","timeframes":["4h","1d","1w"],"features":["spot","ohlcv","base-volume","rvol","obv","btc-reference","relative-performance","hidden-cutoff","no-aggressor-side"],"relative_vs_btc_pct":{"30d":51.1128,"90d":61.1594,"180d":25.9273},"expected_main_approved_ids":[]}
+  ]
+}
