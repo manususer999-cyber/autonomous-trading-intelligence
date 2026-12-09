@@ -1,0 +1,46 @@
+{
+  "freeze_id": "ATI-KARIM-XFER-20261209-v1.0-BLIND-SCORES-FROZEN",
+  "frozen_utc": "2026-12-09T04:26:25Z",
+  "workflow_job_id": "e26367b7d68c",
+  "completed_utc": "2026-12-09T04:24:30Z",
+  "raw_workflow_sha256": "294726cdfe89196234e7a45bad753769f920278aaae979241553e2380d27c427",
+  "reviewed_packet_count": 6,
+  "blind_labels_preserved": [
+    "X",
+    "Y"
+  ],
+  "assignment_map_not_included": true,
+  "files": [
+    {
+      "path": "sealed/blind_evaluations/P01.json",
+      "sha256": "80ebbc2d990320dcfb1fa79b0f155eff4d0b0b6cd6d2ca0cdf8dd74072b8b746",
+      "bytes": 13713
+    },
+    {
+      "path": "sealed/blind_evaluations/P02.json",
+      "sha256": "da7a3d02fe559cfadf40de842e2e3576784b93b4962a37dcd517ff8414d66329",
+      "bytes": 13092
+    },
+    {
+      "path": "sealed/blind_evaluations/P03.json",
+      "sha256": "97940078e51d26eeee928627d5319f890731a7d734bb52f44de8a27e904dc969",
+      "bytes": 15515
+    },
+    {
+      "path": "sealed/blind_evaluations/P04.json",
+      "sha256": "c9cabe52b737a2329b43668c3e82b95d397df3fa12c418e59adb9587519a397f",
+      "bytes": 9337
+    },
+    {
+      "path": "sealed/blind_evaluations/P05.json",
+      "sha256": "a58ec9aca68ec902aa5f51c94a1c65f1af69c7b1b0c268552f31b10fe0208ca3",
+      "bytes": 14995
+    },
+    {
+      "path": "sealed/blind_evaluations/P06.json",
+      "sha256": "b23f15525ed4103d9045b811bd2309977a7ecc5206600c110ab42e46cdc18881",
+      "bytes": 12582
+    }
+  ],
+  "note": "Blind reviewer scores and pairwise verdicts frozen before joining the hidden X/Y-to-phase assignment."
+}

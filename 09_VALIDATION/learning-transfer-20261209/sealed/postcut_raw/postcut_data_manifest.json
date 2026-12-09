@@ -1,0 +1,132 @@
+{
+  "protocol_id": "ATI-KARIM-XFER-20261209-v1.0",
+  "retrieved_utc": "2026-12-09T04:21:07Z",
+  "source": "Bybit V5 public REST /v5/market/kline",
+  "api_url": "https://api.bybit.com/v5/market/kline",
+  "market": "Spot",
+  "data_type": "OHLCV",
+  "daily_window": "30 completed daily bars starting cutoff+1d through cutoff+30d; cutoff+0d isolation bar excluded",
+  "4h_window": "180 completed 4H bars in the same post-censor 30-day evaluation span",
+  "cases": [
+    {
+      "case_id": "C-A",
+      "cutoff_utc": "2025-03-01T00:00:00Z",
+      "retrieved_utc": "2026-12-09T04:21:07Z",
+      "source": "Bybit V5 public REST /v5/market/kline",
+      "subject_symbol": "SOLUSDT",
+      "market": "Spot",
+      "daily_eval_bars": 30,
+      "4h_eval_bars": 180,
+      "censor_day_excluded": true,
+      "subject_return_pct": -15.9308762,
+      "btc_return_pct": -2.1403269,
+      "relative_return_pct": -14.09216775,
+      "raw_sha256": "be0cb8144dcb4def5a360ee34dbdd9367ddd05341814c93fa1a5ac42684ef0a4",
+      "blinded_files": {
+        "subject_daily.csv": "2db17c1a5b594954709525deef717075ba292f0134c9ac7dbdb3f06944f12957",
+        "subject_4h.csv": "8b5e10adc6dfcd26ca3ca7af615d46fa0584e2f0eb664578e507f24a03aa732a",
+        "btc_daily.csv": "082e6fff4dc958b52de3f3f890a1ab8a854a0d68731ea8442752c2dd737469f8"
+      }
+    },
+    {
+      "case_id": "C-B",
+      "cutoff_utc": "2025-09-01T00:00:00Z",
+      "retrieved_utc": "2026-12-09T04:21:07Z",
+      "source": "Bybit V5 public REST /v5/market/kline",
+      "subject_symbol": "XRPUSDT",
+      "market": "Spot",
+      "daily_eval_bars": 30,
+      "4h_eval_bars": 180,
+      "censor_day_excluded": true,
+      "subject_return_pct": 6.23581541,
+      "btc_return_pct": 9.54257495,
+      "relative_return_pct": -3.01869802,
+      "raw_sha256": "28a00e5d9e841b99accddb08fd1cd2496dd440f4a429e447ab4e3718c3097006",
+      "blinded_files": {
+        "subject_daily.csv": "8cf647424b7f402341ad097ad96fd02348bc3b60d5b25277864782f9322ba99d",
+        "subject_4h.csv": "1f413c1bc5e43e169efed4eb237c2fb7f01aa892db8e85851e5c03bf7909a5aa",
+        "btc_daily.csv": "973351db61fdc05c73597be93e8118e452e60e817698130e37cd6551680c593f"
+      }
+    },
+    {
+      "case_id": "C-C",
+      "cutoff_utc": "2025-03-01T00:00:00Z",
+      "retrieved_utc": "2026-12-09T04:21:07Z",
+      "source": "Bybit V5 public REST /v5/market/kline",
+      "subject_symbol": "LINKUSDT",
+      "market": "Spot",
+      "daily_eval_bars": 30,
+      "4h_eval_bars": 180,
+      "censor_day_excluded": true,
+      "subject_return_pct": -8.90688259,
+      "btc_return_pct": -2.1403269,
+      "relative_return_pct": -6.91454965,
+      "raw_sha256": "f3b29207907f655c9d12dd2bc8344458e9e8226196f6e5bc1cd83c59a9fca775",
+      "blinded_files": {
+        "subject_daily.csv": "c1497027536d77a422e1c67fc3cd6a65e94908077074c6d900f7895e16cf763a",
+        "subject_4h.csv": "9f5d875c2d42cf2118836419d8b5131acaaa8588b0652a065fa60c3c021a269d",
+        "btc_daily.csv": "082e6fff4dc958b52de3f3f890a1ab8a854a0d68731ea8442752c2dd737469f8"
+      }
+    },
+    {
+      "case_id": "C-D",
+      "cutoff_utc": "2025-03-01T00:00:00Z",
+      "retrieved_utc": "2026-12-09T04:21:07Z",
+      "source": "Bybit V5 public REST /v5/market/kline",
+      "subject_symbol": "XRPUSDT",
+      "market": "Spot",
+      "daily_eval_bars": 30,
+      "4h_eval_bars": 180,
+      "censor_day_excluded": true,
+      "subject_return_pct": -2.62826786,
+      "btc_return_pct": -2.1403269,
+      "relative_return_pct": -0.4986129,
+      "raw_sha256": "51dd01361eea8e510382389031f2928f723620596482cc8d9dd87763919a011a",
+      "blinded_files": {
+        "subject_daily.csv": "06e039ca1ff025ae6f336ffed94c3552b21215e8883b41562fef1ccabaa83507",
+        "subject_4h.csv": "7f7401bf553d1e216e3d8c72432d4ebddd19b87ce72847ef1e4bbee0bd9ffde8",
+        "btc_daily.csv": "082e6fff4dc958b52de3f3f890a1ab8a854a0d68731ea8442752c2dd737469f8"
+      }
+    },
+    {
+      "case_id": "C-E",
+      "cutoff_utc": "2025-09-01T00:00:00Z",
+      "retrieved_utc": "2026-12-09T04:21:07Z",
+      "source": "Bybit V5 public REST /v5/market/kline",
+      "subject_symbol": "SOLUSDT",
+      "market": "Spot",
+      "daily_eval_bars": 30,
+      "4h_eval_bars": 180,
+      "censor_day_excluded": true,
+      "subject_return_pct": 10.66141654,
+      "btc_return_pct": 9.54257495,
+      "relative_return_pct": 1.02137602,
+      "raw_sha256": "47c5127fe4b5edf130a50162829b959e7230b81eefbdf56122f7132c515d9665",
+      "blinded_files": {
+        "subject_daily.csv": "817ff33e8110343b0ea7a06b618e778b688d97738f2d34a877b6347f19d2ca67",
+        "subject_4h.csv": "3ad594795b712eae088b90ae4891df34f76d9ecbf3ba330444101bda37a39095",
+        "btc_daily.csv": "973351db61fdc05c73597be93e8118e452e60e817698130e37cd6551680c593f"
+      }
+    },
+    {
+      "case_id": "C-F",
+      "cutoff_utc": "2025-09-01T00:00:00Z",
+      "retrieved_utc": "2026-12-09T04:21:07Z",
+      "source": "Bybit V5 public REST /v5/market/kline",
+      "subject_symbol": "LINKUSDT",
+      "market": "Spot",
+      "daily_eval_bars": 30,
+      "4h_eval_bars": 180,
+      "censor_day_excluded": true,
+      "subject_return_pct": -2.7280955,
+      "btc_return_pct": 9.54257495,
+      "relative_return_pct": -11.20173637,
+      "raw_sha256": "9da5d68c6198f412a88fa1042e2e5d0603460b16d8799c97265aafbc7f00f16c",
+      "blinded_files": {
+        "subject_daily.csv": "baf268106c504713ebcf382ba44795978143813f4e78ce6f2706f9b4665f8e7c",
+        "subject_4h.csv": "1c6edb707e4b95d9b161635f12add1210e148cd98c2d596b1e87a77ea00e1fe9",
+        "btc_daily.csv": "973351db61fdc05c73597be93e8118e452e60e817698130e37cd6551680c593f"
+      }
+    }
+  ]
+}
