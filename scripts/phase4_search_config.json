@@ -1,0 +1,27 @@
+{
+  "schema_version": "phase4-weighted-fields-v1",
+  "status": "EXPERIMENTAL_UNCALIBRATED",
+  "field_weights": {
+    "search_title": 5.0,
+    "search_tags": 3.0,
+    "search_definition": 2.0,
+    "search_application_conditions": 1.5,
+    "search_limitations": 1.0,
+    "search_examples": 0.5
+  },
+  "bm25": {
+    "k1": 1.2,
+    "b": 0.75
+  },
+  "candidate_policy": {
+    "minimum_score": 0.0,
+    "note": "No calibrated acceptance threshold. Return only records with positive lexical match and rank by weighted score."
+  },
+  "normalization": {
+    "unicode_casefold": true,
+    "remove_arabic_diacritics_and_tatweel": true,
+    "normalize_alef_variants": true,
+    "normalize_alif_maqsura": true,
+    "stemming": false
+  }
+}

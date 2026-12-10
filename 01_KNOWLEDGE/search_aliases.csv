@@ -1,0 +1,53 @@
+knowledge_id,alias,language,alias_type,notes
+K-P4-001,swing point,en,synonym,market-structure label
+K-P4-001,pivot high,en,synonym,market-structure label
+K-P4-001,قمة محورية,ar,synonym,وسم بنية سعرية
+K-P4-001,قاع محوري,ar,synonym,وسم بنية سعرية
+K-P4-002,OHLCV bar,en,synonym,bar data aggregation
+K-P4-002,intrabar sequence,en,related_term,information loss
+K-P4-002,تجميع الشموع,ar,synonym,تجميع بيانات السعر
+K-P4-002,ترتيب الصفقات داخل الشمعة,ar,related_term,معلومة لا يحفظها التجميع القياسي
+K-P4-003,relative volume,en,synonym,volume baseline concept
+K-P4-003,base volume,en,related_term,volume-unit context
+K-P4-003,حجم التداول,ar,synonym,مشاركة السوق
+K-P4-003,وحدة الحجم,ar,related_term,measurement unit
+K-P4-004,on-balance volume,en,synonym,indicator name
+K-P4-004,OBV divergence,en,related_term,indicator comparison
+K-P4-004,حجم التوازن,ar,synonym,اسم المؤشر
+K-P4-004,تباعد OBV,ar,related_term,indicator comparison
+K-P4-005,cumulative volume delta,en,synonym,trade-level signed flow
+K-P4-005,order flow imbalance,en,related_term,distinct metric family
+K-P4-005,تدفق دلتا الحجم التراكمي,ar,synonym,تدفق صفقات موقع
+K-P4-005,جهة المبادرة,ar,related_term,aggressor-side interpretation
+K-P4-006,order book depth,en,synonym,displayed liquidity
+K-P4-006,resting orders,en,related_term,unexecuted orders
+K-P4-006,دفتر الأوامر,ar,synonym,أوامر معروضة
+K-P4-006,عمق السوق,ar,related_term,سيولة معروضة
+K-P4-007,time bucket alignment,en,synonym,resampling boundaries
+K-P4-007,resampling,en,related_term,time aggregation
+K-P4-007,محاذاة الأطر الزمنية,ar,synonym,توحيد حدود الفترات
+K-P4-007,إعادة أخذ العينات,ar,related_term,تجميع زمني
+K-P4-008,higher timeframe candle,en,synonym,HTF bar
+K-P4-008,lookahead bias,en,related_term,information leakage
+K-P4-008,شمعة إطار أعلى,ar,synonym,شمعة غير مكتملة
+K-P4-008,تسرب المستقبل,ar,related_term,معلومة غير متاحة وقت القرار
+K-P4-009,statistical independence,en,synonym,dependence distinction
+K-P4-009,correlated evidence,en,related_term,shared information
+K-P4-009,الاستقلال الإحصائي,ar,synonym,تمييز الارتباط عن الاستقلال
+K-P4-009,ترابط الأدلة,ar,related_term,اعتماد الإشارات
+K-P4-010,multiple testing,en,synonym,trial selection
+K-P4-010,backtest overfitting,en,related_term,selection bias
+K-P4-010,فرط المواءمة,ar,synonym,اختيار أفضل نتيجة داخل العينة
+K-P4-010,تعدد الاختبارات,ar,related_term,تجارب متعددة
+K-P4-011,point-in-time data,en,synonym,data available at decision time
+K-P4-011,data provenance,en,related_term,lineage and version
+K-P4-011,البيانات المتاحة وقت القرار,ar,synonym,زمن المعرفة
+K-P4-011,منشأ البيانات,ar,related_term,مصدر واشتقاق
+K-P4-012,execution slippage,en,synonym,fill uncertainty
+K-P4-012,scenario invalidation,en,related_term,analytical condition
+K-P4-012,انزلاق التنفيذ,ar,synonym,فرق سعر التنفيذ المتوقع والفعلي
+K-P4-012,إبطال السيناريو,ar,related_term,شرط فشل
+K-P4-013,aggregated taker delta,en,synonym,Binance Spot Kline measure
+K-P4-013,taker-buy volume,en,related_term,documented aggregate field
+K-P4-013,دلتا taker المجمعة,ar,synonym,مقياس تجميعي للشمعة
+K-P4-013,حجم شراء taker,ar,related_term,حقل تجميعي موثق
