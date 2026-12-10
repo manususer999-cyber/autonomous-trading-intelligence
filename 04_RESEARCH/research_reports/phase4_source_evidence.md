@@ -20,7 +20,7 @@
 
 الرابط: https://developers.binance.com/en/docs/catalog/core-trading-spot-trading/api/rest-api/market
 
-الموضع: GET `/api/v3/klines`، حقول الاستجابة [0]–[11] وملاحظات `timeZone`. توثق الصفحة وقت الفتح والإغلاق والسعر والحجم الأساسي وحجم عملة التسعير وعدد الصفقات وحجم شراء taker. تعريفات الحقول تخص Binance؛ لا تُسقط على مزود آخر.
+الموضع: GET `/api/v3/klines`، حقول الاستجابة [0]–[11] وملاحظات `timeZone`. توثق الصفحة وقت الفتح والإغلاق والسعر وإجمالي الحجم الأساسي وحجم عملة التسعير وعدد الصفقات وحجم شراء taker بالوحدتين. في شمعة مكتملة ووفق مخطط Binance Spot، يمكن اشتقاق دلتا مجمعة للشمعة بوحدة الأصل `2 × takerBuyBase − totalBase` أو بوحدة التسعير `2 × takerBuyQuote − totalQuote`، مع تطابق النطاق والوحدة ودلالة الحقول. هذه ليست سلسلة صفقات ولا CVD داخل الشمعة؛ لا تنقل دلالة الحقول إلى مزود أو منتج آخر.
 
 ### S-P4-04 — pandas: DataFrame.resample
 
@@ -44,7 +44,7 @@
 
 الرابط: https://developers.binance.com/en/docs/catalog/core-trading-spot-trading/api/ws-streams/~
 
-الموضع: “Aggregate Trade Streams” و“Trade Streams”، الحقول `p`, `q`, `T`, `m`. تسجل الرسائل السعر والكمية والوقت وحقل ما إذا كان المشتري صانع السوق. يجب توثيق تحويل `m` إلى جهة taker وعدم استنتاج دلتا من شموع فقط.
+الموضع: “Aggregate Trade Streams” و“Trade Streams”، الحقول `p`, `q`, `T`, `m`. تسجل الرسائل السعر والكمية والوقت وحقل ما إذا كان المشتري صانع السوق. من هذه البيانات يمكن بناء تدفق على مستوى الصفقة بعد تطبيق معنى `m` الموثق والتحقق من التغطية. لا يُستنتج تدفق موقع من OHLCV القياسي أو OBV. حقول taker-buy في Kline مسار منفصل ينتج دلتا على مستوى الشمعة فقط ولا يعيد بناء ترتيب الصفقات.
 
 ### S-P4-08 — Cont, Kukanov & Stoikov: The Price Impact of Order Book Events
 

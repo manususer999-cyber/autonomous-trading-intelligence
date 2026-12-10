@@ -16,7 +16,7 @@ State observed OHLC, completed highs/lows/closes, and the pivot rule before assi
 
 ## 4. Separate the measurement families
 
-Report bar volume with its unit and same-source baseline. Compute OBV only from consistent OHLCV and read it as its own cumulative path. Compute CVD only from executed trades with a verified aggressor-side field. Describe order-book depth separately from executions. Missing raw data means the corresponding inference is unavailable.
+Report bar volume with its unit and same-source baseline. Compute OBV only from consistent OHLCV and read it as its own cumulative path. Compute trade-level CVD only from executed trades with a verified aggressor-side field. If the provider documents aggregated taker-buy volume in a candle schema, a bar-level delta may be calculated as `2 × takerBuy − total` in the same unit and scope; label it candle-aggregated taker delta, not trade-level CVD, and do not infer intrabar sequence. Describe order-book depth separately from executions. Missing or undocumented fields make the corresponding inference unavailable.
 
 ## 5. Align timeframes and information availability
 
