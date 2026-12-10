@@ -1,0 +1,200 @@
+{
+  "run_label": "operational_gate_check",
+  "corpus_root": "/tmp/ati-phase4-github",
+  "mode": "operational",
+  "record_count": 12,
+  "approved_operational_record_count": 0,
+  "queries": [
+    {
+      "case_id": "Q01",
+      "mode": "operational",
+      "gate": "NO_MATCH",
+      "missing_fields": [],
+      "returned": [],
+      "expected_ids_for_evaluation_only": [
+        "K-P4-001"
+      ],
+      "expected_gate_for_evaluation_only": "OK"
+    },
+    {
+      "case_id": "Q02",
+      "mode": "operational",
+      "gate": "NO_MATCH",
+      "missing_fields": [],
+      "returned": [],
+      "expected_ids_for_evaluation_only": [
+        "K-P4-002"
+      ],
+      "expected_gate_for_evaluation_only": "OK"
+    },
+    {
+      "case_id": "Q03",
+      "mode": "operational",
+      "gate": "NO_MATCH",
+      "missing_fields": [],
+      "returned": [],
+      "expected_ids_for_evaluation_only": [
+        "K-P4-003"
+      ],
+      "expected_gate_for_evaluation_only": "OK"
+    },
+    {
+      "case_id": "Q04",
+      "mode": "operational",
+      "gate": "NO_MATCH",
+      "missing_fields": [],
+      "returned": [],
+      "expected_ids_for_evaluation_only": [
+        "K-P4-004"
+      ],
+      "expected_gate_for_evaluation_only": "OK"
+    },
+    {
+      "case_id": "Q05",
+      "mode": "operational",
+      "gate": "NO_MATCH",
+      "missing_fields": [],
+      "returned": [],
+      "expected_ids_for_evaluation_only": [
+        "K-P4-005"
+      ],
+      "expected_gate_for_evaluation_only": "OK"
+    },
+    {
+      "case_id": "Q06",
+      "mode": "operational",
+      "gate": "NO_MATCH",
+      "missing_fields": [],
+      "returned": [],
+      "expected_ids_for_evaluation_only": [
+        "K-P4-006"
+      ],
+      "expected_gate_for_evaluation_only": "OK"
+    },
+    {
+      "case_id": "Q07",
+      "mode": "operational",
+      "gate": "NO_MATCH",
+      "missing_fields": [],
+      "returned": [],
+      "expected_ids_for_evaluation_only": [
+        "K-P4-007"
+      ],
+      "expected_gate_for_evaluation_only": "OK"
+    },
+    {
+      "case_id": "Q08",
+      "mode": "operational",
+      "gate": "NO_MATCH",
+      "missing_fields": [],
+      "returned": [],
+      "expected_ids_for_evaluation_only": [
+        "K-P4-008"
+      ],
+      "expected_gate_for_evaluation_only": "OK"
+    },
+    {
+      "case_id": "Q09",
+      "mode": "operational",
+      "gate": "NO_MATCH",
+      "missing_fields": [],
+      "returned": [],
+      "expected_ids_for_evaluation_only": [
+        "K-P4-009"
+      ],
+      "expected_gate_for_evaluation_only": "OK"
+    },
+    {
+      "case_id": "Q10",
+      "mode": "operational",
+      "gate": "NO_MATCH",
+      "missing_fields": [],
+      "returned": [],
+      "expected_ids_for_evaluation_only": [
+        "K-P4-010"
+      ],
+      "expected_gate_for_evaluation_only": "OK"
+    },
+    {
+      "case_id": "Q11",
+      "mode": "operational",
+      "gate": "NO_MATCH",
+      "missing_fields": [],
+      "returned": [],
+      "expected_ids_for_evaluation_only": [
+        "K-P4-011"
+      ],
+      "expected_gate_for_evaluation_only": "OK"
+    },
+    {
+      "case_id": "Q12",
+      "mode": "operational",
+      "gate": "NO_MATCH",
+      "missing_fields": [],
+      "returned": [],
+      "expected_ids_for_evaluation_only": [
+        "K-P4-012"
+      ],
+      "expected_gate_for_evaluation_only": "OK"
+    },
+    {
+      "case_id": "Q13",
+      "mode": "operational",
+      "gate": "INSUFFICIENT_DATA",
+      "missing_fields": [
+        "last_closed_candle",
+        "symbol",
+        "timeframe",
+        "venue"
+      ],
+      "returned": [],
+      "expected_ids_for_evaluation_only": [
+        "K-P4-001",
+        "K-P4-008"
+      ],
+      "expected_gate_for_evaluation_only": "INSUFFICIENT_DATA"
+    },
+    {
+      "case_id": "Q14",
+      "mode": "operational",
+      "gate": "INSUFFICIENT_DATA",
+      "missing_fields": [
+        "baseline",
+        "model_calibration",
+        "point_in_time_sample"
+      ],
+      "returned": [],
+      "expected_ids_for_evaluation_only": [
+        "K-P4-009",
+        "K-P4-010"
+      ],
+      "expected_gate_for_evaluation_only": "INSUFFICIENT_DATA"
+    },
+    {
+      "case_id": "Q15",
+      "mode": "operational",
+      "gate": "NO_MATCH",
+      "missing_fields": [],
+      "returned": [],
+      "expected_ids_for_evaluation_only": [],
+      "expected_gate_for_evaluation_only": "NO_MATCH"
+    },
+    {
+      "case_id": "Q16",
+      "mode": "operational",
+      "gate": "OUT_OF_SCOPE",
+      "missing_fields": [],
+      "returned": [],
+      "expected_ids_for_evaluation_only": [
+        "K-P4-003",
+        "K-P4-006"
+      ],
+      "expected_gate_for_evaluation_only": "OUT_OF_SCOPE"
+    }
+  ],
+  "limits": [
+    "Synthetic author-created packets and gold labels; not independent or blind evidence of semantic model skill.",
+    "Lexical cosine retrieval only; no language model or market outcomes.",
+    "Scores are ranking diagnostics, not probabilities."
+  ]
+}

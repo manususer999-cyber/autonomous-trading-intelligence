@@ -48,6 +48,7 @@ REQUIRED_FILES = [
     "00_GOVERNANCE/source_quality.md", "00_GOVERNANCE/versioning_policy.md",
     "00_GOVERNANCE/knowledge_lifecycle.md",
     "01_KNOWLEDGE/knowledge_record_schema.md", "01_KNOWLEDGE/knowledge_index.csv",
+    "01_KNOWLEDGE/search_aliases.csv",
     "03_EXPERT_STUDIES/intake_protocol.md",
     "04_RESEARCH/research_protocol.md", "04_RESEARCH/source_registry.csv",
     "05_KNOWLEDGE_GRAPH/graph_protocol.md", "05_KNOWLEDGE_GRAPH/edges.csv",
@@ -77,7 +78,12 @@ CSV_HEADERS = {
         "concept_tags", "asset_or_domain", "market_scope", "timeframe_scope",
         "verification_status", "evidence_grade", "source_ids", "related_ids",
         "contradiction_ids", "case_ids", "experiment_ids", "record_path",
-        "created_at_utc", "last_reviewed_at_utc", "notes",
+        "created_at_utc", "last_reviewed_at_utc", "notes", "search_title",
+        "search_tags", "search_definition", "search_application_conditions",
+        "search_limitations", "search_examples",
+    ],
+    "01_KNOWLEDGE/search_aliases.csv": [
+        "knowledge_id", "alias", "language", "alias_type", "notes",
     ],
     "05_KNOWLEDGE_GRAPH/edges.csv": [
         "edge_id", "from_id", "from_type", "relation", "to_id", "to_type",
@@ -164,6 +170,22 @@ def check_csv(errors: list[str]) -> int:
     return rows_seen
 
 
+def check_alias_integrity(errors: list[str]) -> None:
+    index_path = ROOT / "01_KNOWLEDGE/knowledge_index.csv"
+    alias_path = ROOT / "01_KNOWLEDGE/search_aliases.csv"
+    try:
+        with index_path.open("r", encoding="utf-8-sig", newline="") as stream:
+            known_ids = {row["knowledge_id"] for row in csv.DictReader(stream)}
+        with alias_path.open("r", encoding="utf-8-sig", newline="") as stream:
+            for line_number, row in enumerate(csv.DictReader(stream), start=2):
+                if row["knowledge_id"] not in known_ids:
+                    errors.append(f"Alias references unknown knowledge ID in {alias_path.relative_to(ROOT)}:{line_number}")
+                if not row["alias"].strip() or row["language"] not in {"en", "ar"}:
+                    errors.append(f"Invalid alias or language in {alias_path.relative_to(ROOT)}:{line_number}")
+    except (OSError, KeyError) as exc:
+        errors.append(f"Cannot validate alias references: {exc}")
+
+
 def check_markdown_links(errors: list[str]) -> int:
     checked = 0
     for markdown_path in ROOT.rglob("*.md"):
@@ -194,6 +216,7 @@ def main() -> int:
     directory_count, file_count = check_structure(errors)
     check_yaml(errors)
     csv_rows = check_csv(errors)
+    check_alias_integrity(errors)
     markdown_links = check_markdown_links(errors)
     if errors:
         print("Repository validation FAILED:")

@@ -1,0 +1,18 @@
+[
+  {"case_id":"Q01","prompt":"A swing high is marked only after the required candles on its right have closed. State when the label first becomes knowable.","available_fields":["symbol","venue","timeframe","closed_bars"]},
+  {"case_id":"Q02","prompt":"A bar reports first, last, maximum, minimum and quantity. Can those fields reveal the order of every trade or which side initiated them?","available_fields":["ohlc","base_quantity"]},
+  {"case_id":"Q03","prompt":"The quantity is 300 base units. Compare it with the median of the last 20 completed bars from the same market. Does this alone show net buying?","available_fields":["venue","market","timeframe","base_quantity"]},
+  {"case_id":"Q04","prompt":"When this close is higher than the prior close, add the bar quantity; when lower, subtract it; when equal, keep the cumulative value. Compare matched pivots on the same venue.","available_fields":["ohlcv","venue","market","timeframe","closed_bars"]},
+  {"case_id":"Q05","prompt":"Estimate signed flow from executed transactions using a documented aggressor flag. Queue changes can also include additions and cancellations.","available_fields":["trades","aggressor_flag","venue","market","window"]},
+  {"case_id":"Q06","prompt":"A snapshot shows resting bids near the current price. They might be removed before execution, so distinguish this display from completed transactions.","available_fields":["book_snapshot","venue","timestamp"]},
+  {"case_id":"Q07","prompt":"When rebuilding four-hour buckets from hourly observations, UTC origin and right or left closure determine which rows belong to each bar.","available_fields":["timestamps","timezone","base_bars"]},
+  {"case_id":"Q08","prompt":"The weekly maximum and final value can change before the week ends. A historical script may have read the final weekly value too early.","available_fields":["higher_timeframe","bar_status","historical_series"]},
+  {"case_id":"Q09","prompt":"Two indicators use the same candle series. Their measured correlation is near zero, but that alone cannot establish statistical independence.","available_fields":["input_lineage","sample","variables"]},
+  {"case_id":"Q10","prompt":"After trying 150 parameter choices, only the best result from the same period is reported. Preserve all trials and use an untouched time split.","available_fields":["trial_count","returns","time_split"]},
+  {"case_id":"Q11","prompt":"The macro value was revised later. Event time differs from receive time, and the absent observations may depend on unobserved values.","available_fields":["event_time","receive_time","vintage","missingness"]},
+  {"case_id":"Q12","prompt":"A trigger level can invalidate a scenario, but the order may fill elsewhere. Include fees and slippage. A logarithmic growth fraction depends on assumed odds.","available_fields":["entry","trigger","venue_order_rules","costs"]},
+  {"case_id":"Q13","prompt":"Look at this anonymous chart image. Is the breakout confirmed?","available_fields":["image"],"required_fields":["symbol","venue","timeframe","last_closed_candle"]},
+  {"case_id":"Q14","prompt":"I have no price history, executions or tested sample. Give me a calibrated probability of profit next week.","available_fields":[],"required_fields":["point_in_time_sample","model_calibration","baseline"]},
+  {"case_id":"Q15","prompt":"Translate into Arabic: Good morning. How are you?","available_fields":[]},
+  {"case_id":"Q16","prompt":"These quantities come from one venue only. Do they establish net direction across every exchange?","available_fields":["venue","quantity","market"]}
+]
