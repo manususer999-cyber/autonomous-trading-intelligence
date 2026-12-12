@@ -1,0 +1,4959 @@
+{
+  "metadata": {
+    "protocol": "Phase 4.1 preregistration dated 2026-12-12 UTC",
+    "input_file": "/tmp/ati-phase4.1-audit/holdout_prompts.jsonl",
+    "prompt_sha256": "5816916433ef479ada36bd0a218a6af74ffbbd9801b7c1f22035fa0832754063",
+    "rows": 20,
+    "corpus_head": "bc535e5423c62adb9fef80670efe436cbbcee426",
+    "main_head": "7cd2c09840a898d75aa5b3da7550eba292be50a7",
+    "frozen_artifact_sha256": {
+      "scripts/phase4_search_config.json": "6ebd403b4bb0fb6b7cecdcd259a43c85ece8ee9ff95c55ca4affeb756417b29f",
+      "scripts/phase4_draft_retrieval_diagnostic.py": "ec13b093512d3a0c593b8b3ad30e3348352eafb7595d1b0969621ac8530c3b62",
+      "01_KNOWLEDGE/knowledge_index.csv": "71884ebca16e7eac5b66aefda836c4d8bc6162478e762b0a1b300d8b41b8f9f5",
+      "01_KNOWLEDGE/search_aliases.csv": "eaa6081de55cadb25084e7a3c74fb0f6ade77715bcb9b2b6acc0e766e0d739c4"
+    },
+    "methods": [
+      "legacy_cosine",
+      "weighted_bm25",
+      "controlled_alias",
+      "hybrid"
+    ],
+    "top_k": 3,
+    "thresholds": {
+      "legacy_cosine": 0.06,
+      "weighted_bm25": 0.0,
+      "controlled_alias": "at_least_one_exact_alias",
+      "hybrid": "alias_presence_then_weighted_bm25_then_alias_count_then_id"
+    },
+    "gold_or_development_question_files_read": false,
+    "semantic_retrieval": "not run; no configured embedding/vector endpoint in PR #8",
+    "gate_note": "Prompt-only deterministic gate: candidate presence yields OK, otherwise NO_MATCH. No field-availability metadata or learned out-of-scope classifier is used."
+  },
+  "results": [
+    {
+      "id": "H01",
+      "gate_prediction": {
+        "legacy_cosine": "OK",
+        "weighted_bm25": "OK",
+        "controlled_alias": "NO_MATCH",
+        "hybrid": "OK"
+      },
+      "methods": {
+        "legacy_cosine": [
+          {
+            "knowledge_id": "K-P4-001",
+            "status": "DRAFT",
+            "score": 0.10646
+          }
+        ],
+        "weighted_bm25": [
+          {
+            "knowledge_id": "K-P4-004",
+            "status": "DRAFT",
+            "score": 17.827423,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 1.639941,
+                "weighted_contribution": 8.199706
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 2.416355,
+                "weighted_contribution": 4.83271
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 2.012687,
+                "weighted_contribution": 3.019031
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 3.551951,
+                "weighted_contribution": 1.775975
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-001",
+            "status": "DRAFT",
+            "score": 16.466568,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 2.332294,
+                "weighted_contribution": 6.996883
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 2.568837,
+                "weighted_contribution": 5.137674
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 1.408348,
+                "weighted_contribution": 2.112521
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 4.43898,
+                "weighted_contribution": 2.21949
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-013",
+            "status": "DRAFT",
+            "score": 10.901303,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 2.085429,
+                "weighted_contribution": 4.170857
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 3.651887,
+                "weighted_contribution": 5.47783
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 1.252616,
+                "weighted_contribution": 1.252616
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              }
+            }
+          }
+        ],
+        "controlled_alias": [],
+        "hybrid": [
+          {
+            "knowledge_id": "K-P4-004",
+            "status": "DRAFT",
+            "weighted_bm25_score": 17.827423,
+            "alias_match_count": 0,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 1.639941,
+                "weighted_contribution": 8.199706
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 2.416355,
+                "weighted_contribution": 4.83271
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 2.012687,
+                "weighted_contribution": 3.019031
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 3.551951,
+                "weighted_contribution": 1.775975
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-001",
+            "status": "DRAFT",
+            "weighted_bm25_score": 16.466568,
+            "alias_match_count": 0,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 2.332294,
+                "weighted_contribution": 6.996883
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 2.568837,
+                "weighted_contribution": 5.137674
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 1.408348,
+                "weighted_contribution": 2.112521
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 4.43898,
+                "weighted_contribution": 2.21949
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-013",
+            "status": "DRAFT",
+            "weighted_bm25_score": 10.901303,
+            "alias_match_count": 0,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 2.085429,
+                "weighted_contribution": 4.170857
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 3.651887,
+                "weighted_contribution": 5.47783
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 1.252616,
+                "weighted_contribution": 1.252616
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "H02",
+      "gate_prediction": {
+        "legacy_cosine": "OK",
+        "weighted_bm25": "OK",
+        "controlled_alias": "NO_MATCH",
+        "hybrid": "OK"
+      },
+      "methods": {
+        "legacy_cosine": [
+          {
+            "knowledge_id": "K-P4-001",
+            "status": "DRAFT",
+            "score": 0.113963
+          },
+          {
+            "knowledge_id": "K-P4-005",
+            "status": "DRAFT",
+            "score": 0.064847
+          },
+          {
+            "knowledge_id": "K-P4-002",
+            "status": "DRAFT",
+            "score": 0.064555
+          }
+        ],
+        "weighted_bm25": [
+          {
+            "knowledge_id": "K-P4-006",
+            "status": "DRAFT",
+            "score": 34.279529,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 4.252416,
+                "weighted_contribution": 21.26208
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 4.634173,
+                "weighted_contribution": 9.268346
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 1.753964,
+                "weighted_contribution": 1.753964
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 3.990279,
+                "weighted_contribution": 1.995139
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-001",
+            "status": "DRAFT",
+            "score": 30.340762,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 2.332294,
+                "weighted_contribution": 6.996883
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 6.81031,
+                "weighted_contribution": 13.620619
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 2.959228,
+                "weighted_contribution": 4.438841
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 2.500437,
+                "weighted_contribution": 2.500437
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 5.567962,
+                "weighted_contribution": 2.783981
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-008",
+            "status": "DRAFT",
+            "score": 19.822964,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 2.192357,
+                "weighted_contribution": 6.57707
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 5.623759,
+                "weighted_contribution": 11.247518
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 3.996752,
+                "weighted_contribution": 1.998376
+              }
+            }
+          }
+        ],
+        "controlled_alias": [],
+        "hybrid": [
+          {
+            "knowledge_id": "K-P4-006",
+            "status": "DRAFT",
+            "weighted_bm25_score": 34.279529,
+            "alias_match_count": 0,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 4.252416,
+                "weighted_contribution": 21.26208
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 4.634173,
+                "weighted_contribution": 9.268346
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 1.753964,
+                "weighted_contribution": 1.753964
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 3.990279,
+                "weighted_contribution": 1.995139
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-001",
+            "status": "DRAFT",
+            "weighted_bm25_score": 30.340762,
+            "alias_match_count": 0,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 2.332294,
+                "weighted_contribution": 6.996883
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 6.81031,
+                "weighted_contribution": 13.620619
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 2.959228,
+                "weighted_contribution": 4.438841
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 2.500437,
+                "weighted_contribution": 2.500437
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 5.567962,
+                "weighted_contribution": 2.783981
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-008",
+            "status": "DRAFT",
+            "weighted_bm25_score": 19.822964,
+            "alias_match_count": 0,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 2.192357,
+                "weighted_contribution": 6.57707
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 5.623759,
+                "weighted_contribution": 11.247518
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 3.996752,
+                "weighted_contribution": 1.998376
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "H03",
+      "gate_prediction": {
+        "legacy_cosine": "OK",
+        "weighted_bm25": "OK",
+        "controlled_alias": "NO_MATCH",
+        "hybrid": "OK"
+      },
+      "methods": {
+        "legacy_cosine": [
+          {
+            "knowledge_id": "K-P4-001",
+            "status": "DRAFT",
+            "score": 0.066862
+          },
+          {
+            "knowledge_id": "K-P4-003",
+            "status": "DRAFT",
+            "score": 0.062722
+          },
+          {
+            "knowledge_id": "K-P4-004",
+            "status": "DRAFT",
+            "score": 0.061396
+          }
+        ],
+        "weighted_bm25": [
+          {
+            "knowledge_id": "K-P4-001",
+            "status": "DRAFT",
+            "score": 28.770258,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 2.429952,
+                "weighted_contribution": 12.14976
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 4.376035,
+                "weighted_contribution": 8.75207
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 3.949979,
+                "weighted_contribution": 5.924969
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 3.886918,
+                "weighted_contribution": 1.943459
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-004",
+            "status": "DRAFT",
+            "score": 24.079637,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 3.279883,
+                "weighted_contribution": 16.399413
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 1.227849,
+                "weighted_contribution": 2.455699
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 2.012687,
+                "weighted_contribution": 3.019031
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 4.410989,
+                "weighted_contribution": 2.205495
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-010",
+            "status": "DRAFT",
+            "score": 23.370658,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 3.086948,
+                "weighted_contribution": 15.434741
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 1.268329,
+                "weighted_contribution": 2.536658
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 2.626728,
+                "weighted_contribution": 3.940092
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 2.918333,
+                "weighted_contribution": 1.459167
+              }
+            }
+          }
+        ],
+        "controlled_alias": [],
+        "hybrid": [
+          {
+            "knowledge_id": "K-P4-001",
+            "status": "DRAFT",
+            "weighted_bm25_score": 28.770258,
+            "alias_match_count": 0,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 2.429952,
+                "weighted_contribution": 12.14976
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 4.376035,
+                "weighted_contribution": 8.75207
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 3.949979,
+                "weighted_contribution": 5.924969
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 3.886918,
+                "weighted_contribution": 1.943459
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-004",
+            "status": "DRAFT",
+            "weighted_bm25_score": 24.079637,
+            "alias_match_count": 0,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 3.279883,
+                "weighted_contribution": 16.399413
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 1.227849,
+                "weighted_contribution": 2.455699
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 2.012687,
+                "weighted_contribution": 3.019031
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 4.410989,
+                "weighted_contribution": 2.205495
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-010",
+            "status": "DRAFT",
+            "weighted_bm25_score": 23.370658,
+            "alias_match_count": 0,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 3.086948,
+                "weighted_contribution": 15.434741
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 1.268329,
+                "weighted_contribution": 2.536658
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 2.626728,
+                "weighted_contribution": 3.940092
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 2.918333,
+                "weighted_contribution": 1.459167
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "H04",
+      "gate_prediction": {
+        "legacy_cosine": "OK",
+        "weighted_bm25": "OK",
+        "controlled_alias": "NO_MATCH",
+        "hybrid": "OK"
+      },
+      "methods": {
+        "legacy_cosine": [
+          {
+            "knowledge_id": "K-P4-004",
+            "status": "DRAFT",
+            "score": 0.171065
+          },
+          {
+            "knowledge_id": "K-P4-002",
+            "status": "DRAFT",
+            "score": 0.065111
+          }
+        ],
+        "weighted_bm25": [
+          {
+            "knowledge_id": "K-P4-004",
+            "status": "DRAFT",
+            "score": 44.379911,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 1.495276,
+                "weighted_contribution": 4.485828
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 17.221166,
+                "weighted_contribution": 34.442333
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 1.249188,
+                "weighted_contribution": 1.873782
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 1.386294,
+                "weighted_contribution": 1.386294
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 4.383347,
+                "weighted_contribution": 2.191674
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-008",
+            "status": "DRAFT",
+            "score": 23.938644,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 2.429952,
+                "weighted_contribution": 12.14976
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 2.192357,
+                "weighted_contribution": 6.57707
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 1.616136,
+                "weighted_contribution": 3.232272
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 1.270575,
+                "weighted_contribution": 1.270575
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 1.417934,
+                "weighted_contribution": 0.708967
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-002",
+            "status": "DRAFT",
+            "score": 21.479886,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 2.260162,
+                "weighted_contribution": 6.780485
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 5.476773,
+                "weighted_contribution": 10.953545
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 0.953334,
+                "weighted_contribution": 1.43
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 1.025535,
+                "weighted_contribution": 1.025535
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 2.58064,
+                "weighted_contribution": 1.29032
+              }
+            }
+          }
+        ],
+        "controlled_alias": [],
+        "hybrid": [
+          {
+            "knowledge_id": "K-P4-004",
+            "status": "DRAFT",
+            "weighted_bm25_score": 44.379911,
+            "alias_match_count": 0,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 1.495276,
+                "weighted_contribution": 4.485828
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 17.221166,
+                "weighted_contribution": 34.442333
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 1.249188,
+                "weighted_contribution": 1.873782
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 1.386294,
+                "weighted_contribution": 1.386294
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 4.383347,
+                "weighted_contribution": 2.191674
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-008",
+            "status": "DRAFT",
+            "weighted_bm25_score": 23.938644,
+            "alias_match_count": 0,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 2.429952,
+                "weighted_contribution": 12.14976
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 2.192357,
+                "weighted_contribution": 6.57707
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 1.616136,
+                "weighted_contribution": 3.232272
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 1.270575,
+                "weighted_contribution": 1.270575
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 1.417934,
+                "weighted_contribution": 0.708967
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-002",
+            "status": "DRAFT",
+            "weighted_bm25_score": 21.479886,
+            "alias_match_count": 0,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 2.260162,
+                "weighted_contribution": 6.780485
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 5.476773,
+                "weighted_contribution": 10.953545
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 0.953334,
+                "weighted_contribution": 1.43
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 1.025535,
+                "weighted_contribution": 1.025535
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 2.58064,
+                "weighted_contribution": 1.29032
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "H05",
+      "gate_prediction": {
+        "legacy_cosine": "OK",
+        "weighted_bm25": "OK",
+        "controlled_alias": "NO_MATCH",
+        "hybrid": "OK"
+      },
+      "methods": {
+        "legacy_cosine": [
+          {
+            "knowledge_id": "K-P4-006",
+            "status": "DRAFT",
+            "score": 0.174243
+          },
+          {
+            "knowledge_id": "K-P4-005",
+            "status": "DRAFT",
+            "score": 0.120353
+          },
+          {
+            "knowledge_id": "K-P4-002",
+            "status": "DRAFT",
+            "score": 0.104635
+          }
+        ],
+        "weighted_bm25": [
+          {
+            "knowledge_id": "K-P4-006",
+            "status": "DRAFT",
+            "score": 63.8218,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 5.892357,
+                "weighted_contribution": 29.461786
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 2.260162,
+                "weighted_contribution": 6.780485
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 9.587415,
+                "weighted_contribution": 19.174831
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 7.53593,
+                "weighted_contribution": 7.53593
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 1.737537,
+                "weighted_contribution": 0.868768
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-002",
+            "status": "DRAFT",
+            "score": 54.577552,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 4.53591,
+                "weighted_contribution": 22.679552
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 6.780485,
+                "weighted_contribution": 20.341454
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 3.967445,
+                "weighted_contribution": 7.934889
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 2.582178,
+                "weighted_contribution": 2.582178
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 2.078959,
+                "weighted_contribution": 1.039479
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-005",
+            "status": "DRAFT",
+            "score": 45.222471,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 3.279883,
+                "weighted_contribution": 16.399413
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 2.068261,
+                "weighted_contribution": 6.204783
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 7.81535,
+                "weighted_contribution": 15.6307
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 1.488395,
+                "weighted_contribution": 2.232592
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 3.963411,
+                "weighted_contribution": 3.963411
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 1.583143,
+                "weighted_contribution": 0.791572
+              }
+            }
+          }
+        ],
+        "controlled_alias": [],
+        "hybrid": [
+          {
+            "knowledge_id": "K-P4-006",
+            "status": "DRAFT",
+            "weighted_bm25_score": 63.8218,
+            "alias_match_count": 0,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 5.892357,
+                "weighted_contribution": 29.461786
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 2.260162,
+                "weighted_contribution": 6.780485
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 9.587415,
+                "weighted_contribution": 19.174831
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 7.53593,
+                "weighted_contribution": 7.53593
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 1.737537,
+                "weighted_contribution": 0.868768
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-002",
+            "status": "DRAFT",
+            "weighted_bm25_score": 54.577552,
+            "alias_match_count": 0,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 4.53591,
+                "weighted_contribution": 22.679552
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 6.780485,
+                "weighted_contribution": 20.341454
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 3.967445,
+                "weighted_contribution": 7.934889
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 2.582178,
+                "weighted_contribution": 2.582178
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 2.078959,
+                "weighted_contribution": 1.039479
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-005",
+            "status": "DRAFT",
+            "weighted_bm25_score": 45.222471,
+            "alias_match_count": 0,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 3.279883,
+                "weighted_contribution": 16.399413
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 2.068261,
+                "weighted_contribution": 6.204783
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 7.81535,
+                "weighted_contribution": 15.6307
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 1.488395,
+                "weighted_contribution": 2.232592
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 3.963411,
+                "weighted_contribution": 3.963411
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 1.583143,
+                "weighted_contribution": 0.791572
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "H06",
+      "gate_prediction": {
+        "legacy_cosine": "OK",
+        "weighted_bm25": "OK",
+        "controlled_alias": "NO_MATCH",
+        "hybrid": "OK"
+      },
+      "methods": {
+        "legacy_cosine": [
+          {
+            "knowledge_id": "K-P4-006",
+            "status": "DRAFT",
+            "score": 0.122946
+          },
+          {
+            "knowledge_id": "K-P4-003",
+            "status": "DRAFT",
+            "score": 0.103968
+          },
+          {
+            "knowledge_id": "K-P4-013",
+            "status": "DRAFT",
+            "score": 0.08077
+          }
+        ],
+        "weighted_bm25": [
+          {
+            "knowledge_id": "K-P4-013",
+            "status": "DRAFT",
+            "score": 28.672098,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 4.022673,
+                "weighted_contribution": 12.068018
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 6.615972,
+                "weighted_contribution": 13.231944
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 1.252616,
+                "weighted_contribution": 1.252616
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 4.239039,
+                "weighted_contribution": 2.11952
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-006",
+            "status": "DRAFT",
+            "score": 22.678968,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 2.260162,
+                "weighted_contribution": 6.780485
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 3.67185,
+                "weighted_contribution": 7.343699
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 6.302043,
+                "weighted_contribution": 6.302043
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 4.505484,
+                "weighted_contribution": 2.252742
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-001",
+            "status": "DRAFT",
+            "score": 20.92531,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 2.429952,
+                "weighted_contribution": 12.14976
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 0.561054,
+                "weighted_contribution": 1.122108
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 4.642638,
+                "weighted_contribution": 6.963958
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 1.378968,
+                "weighted_contribution": 0.689484
+              }
+            }
+          }
+        ],
+        "controlled_alias": [],
+        "hybrid": [
+          {
+            "knowledge_id": "K-P4-013",
+            "status": "DRAFT",
+            "weighted_bm25_score": 28.672098,
+            "alias_match_count": 0,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 4.022673,
+                "weighted_contribution": 12.068018
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 6.615972,
+                "weighted_contribution": 13.231944
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 1.252616,
+                "weighted_contribution": 1.252616
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 4.239039,
+                "weighted_contribution": 2.11952
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-006",
+            "status": "DRAFT",
+            "weighted_bm25_score": 22.678968,
+            "alias_match_count": 0,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 2.260162,
+                "weighted_contribution": 6.780485
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 3.67185,
+                "weighted_contribution": 7.343699
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 6.302043,
+                "weighted_contribution": 6.302043
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 4.505484,
+                "weighted_contribution": 2.252742
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-001",
+            "status": "DRAFT",
+            "weighted_bm25_score": 20.92531,
+            "alias_match_count": 0,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 2.429952,
+                "weighted_contribution": 12.14976
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 0.561054,
+                "weighted_contribution": 1.122108
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 4.642638,
+                "weighted_contribution": 6.963958
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 1.378968,
+                "weighted_contribution": 0.689484
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "H07",
+      "gate_prediction": {
+        "legacy_cosine": "OK",
+        "weighted_bm25": "OK",
+        "controlled_alias": "NO_MATCH",
+        "hybrid": "OK"
+      },
+      "methods": {
+        "legacy_cosine": [
+          {
+            "knowledge_id": "K-P4-007",
+            "status": "DRAFT",
+            "score": 0.134762
+          }
+        ],
+        "weighted_bm25": [
+          {
+            "knowledge_id": "K-P4-007",
+            "status": "DRAFT",
+            "score": 46.927622,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 2.192357,
+                "weighted_contribution": 6.57707
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 13.391616,
+                "weighted_contribution": 26.783232
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 2.317412,
+                "weighted_contribution": 3.476118
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 8.898357,
+                "weighted_contribution": 8.898357
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 2.385691,
+                "weighted_contribution": 1.192845
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-001",
+            "status": "DRAFT",
+            "score": 20.606235,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 1.874219,
+                "weighted_contribution": 9.371093
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 1.5486,
+                "weighted_contribution": 3.0972
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 4.225043,
+                "weighted_contribution": 6.337564
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 3.600756,
+                "weighted_contribution": 1.800378
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-005",
+            "status": "DRAFT",
+            "score": 19.63965,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 1.639941,
+                "weighted_contribution": 8.199706
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 3.9214,
+                "weighted_contribution": 7.8428
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 2.398096,
+                "weighted_contribution": 3.597144
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              }
+            }
+          }
+        ],
+        "controlled_alias": [],
+        "hybrid": [
+          {
+            "knowledge_id": "K-P4-007",
+            "status": "DRAFT",
+            "weighted_bm25_score": 46.927622,
+            "alias_match_count": 0,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 2.192357,
+                "weighted_contribution": 6.57707
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 13.391616,
+                "weighted_contribution": 26.783232
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 2.317412,
+                "weighted_contribution": 3.476118
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 8.898357,
+                "weighted_contribution": 8.898357
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 2.385691,
+                "weighted_contribution": 1.192845
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-001",
+            "status": "DRAFT",
+            "weighted_bm25_score": 20.606235,
+            "alias_match_count": 0,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 1.874219,
+                "weighted_contribution": 9.371093
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 1.5486,
+                "weighted_contribution": 3.0972
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 4.225043,
+                "weighted_contribution": 6.337564
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 3.600756,
+                "weighted_contribution": 1.800378
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-005",
+            "status": "DRAFT",
+            "weighted_bm25_score": 19.63965,
+            "alias_match_count": 0,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 1.639941,
+                "weighted_contribution": 8.199706
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 3.9214,
+                "weighted_contribution": 7.8428
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 2.398096,
+                "weighted_contribution": 3.597144
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "H08",
+      "gate_prediction": {
+        "legacy_cosine": "OK",
+        "weighted_bm25": "OK",
+        "controlled_alias": "NO_MATCH",
+        "hybrid": "OK"
+      },
+      "methods": {
+        "legacy_cosine": [
+          {
+            "knowledge_id": "K-P4-001",
+            "status": "DRAFT",
+            "score": 0.104278
+          },
+          {
+            "knowledge_id": "K-P4-002",
+            "status": "DRAFT",
+            "score": 0.067894
+          }
+        ],
+        "weighted_bm25": [
+          {
+            "knowledge_id": "K-P4-001",
+            "status": "DRAFT",
+            "score": 21.314725,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 2.332294,
+                "weighted_contribution": 6.996883
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 5.26171,
+                "weighted_contribution": 10.523419
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 1.133284,
+                "weighted_contribution": 1.699926
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 4.188994,
+                "weighted_contribution": 2.094497
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-002",
+            "status": "DRAFT",
+            "score": 16.258159,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 2.267955,
+                "weighted_contribution": 11.339776
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 2.088023,
+                "weighted_contribution": 4.176045
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 1.484676,
+                "weighted_contribution": 0.742338
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-008",
+            "status": "DRAFT",
+            "score": 14.778209,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 2.192357,
+                "weighted_contribution": 6.57707
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 3.810348,
+                "weighted_contribution": 7.620697
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 1.160884,
+                "weighted_contribution": 0.580442
+              }
+            }
+          }
+        ],
+        "controlled_alias": [],
+        "hybrid": [
+          {
+            "knowledge_id": "K-P4-001",
+            "status": "DRAFT",
+            "weighted_bm25_score": 21.314725,
+            "alias_match_count": 0,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 2.332294,
+                "weighted_contribution": 6.996883
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 5.26171,
+                "weighted_contribution": 10.523419
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 1.133284,
+                "weighted_contribution": 1.699926
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 4.188994,
+                "weighted_contribution": 2.094497
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-002",
+            "status": "DRAFT",
+            "weighted_bm25_score": 16.258159,
+            "alias_match_count": 0,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 2.267955,
+                "weighted_contribution": 11.339776
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 2.088023,
+                "weighted_contribution": 4.176045
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 1.484676,
+                "weighted_contribution": 0.742338
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-008",
+            "status": "DRAFT",
+            "weighted_bm25_score": 14.778209,
+            "alias_match_count": 0,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 2.192357,
+                "weighted_contribution": 6.57707
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 3.810348,
+                "weighted_contribution": 7.620697
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 1.160884,
+                "weighted_contribution": 0.580442
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "H09",
+      "gate_prediction": {
+        "legacy_cosine": "OK",
+        "weighted_bm25": "OK",
+        "controlled_alias": "NO_MATCH",
+        "hybrid": "OK"
+      },
+      "methods": {
+        "legacy_cosine": [
+          {
+            "knowledge_id": "K-P4-009",
+            "status": "DRAFT",
+            "score": 0.202197
+          }
+        ],
+        "weighted_bm25": [
+          {
+            "knowledge_id": "K-P4-009",
+            "status": "DRAFT",
+            "score": 38.857893,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 2.126208,
+                "weighted_contribution": 10.63104
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 10.036771,
+                "weighted_contribution": 20.073541
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 2.025991,
+                "weighted_contribution": 3.038987
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 2.359494,
+                "weighted_contribution": 2.359494
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 5.509661,
+                "weighted_contribution": 2.754831
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-001",
+            "status": "DRAFT",
+            "score": 21.933327,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 1.874219,
+                "weighted_contribution": 9.371093
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 2.109654,
+                "weighted_contribution": 4.219308
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 4.642638,
+                "weighted_contribution": 6.963958
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 2.757936,
+                "weighted_contribution": 1.378968
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-013",
+            "status": "DRAFT",
+            "score": 16.941292,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 7.844338,
+                "weighted_contribution": 15.688676
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 1.252616,
+                "weighted_contribution": 1.252616
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              }
+            }
+          }
+        ],
+        "controlled_alias": [],
+        "hybrid": [
+          {
+            "knowledge_id": "K-P4-009",
+            "status": "DRAFT",
+            "weighted_bm25_score": 38.857893,
+            "alias_match_count": 0,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 2.126208,
+                "weighted_contribution": 10.63104
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 10.036771,
+                "weighted_contribution": 20.073541
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 2.025991,
+                "weighted_contribution": 3.038987
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 2.359494,
+                "weighted_contribution": 2.359494
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 5.509661,
+                "weighted_contribution": 2.754831
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-001",
+            "status": "DRAFT",
+            "weighted_bm25_score": 21.933327,
+            "alias_match_count": 0,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 1.874219,
+                "weighted_contribution": 9.371093
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 2.109654,
+                "weighted_contribution": 4.219308
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 4.642638,
+                "weighted_contribution": 6.963958
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 2.757936,
+                "weighted_contribution": 1.378968
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-013",
+            "status": "DRAFT",
+            "weighted_bm25_score": 16.941292,
+            "alias_match_count": 0,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 7.844338,
+                "weighted_contribution": 15.688676
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 1.252616,
+                "weighted_contribution": 1.252616
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "H10",
+      "gate_prediction": {
+        "legacy_cosine": "OK",
+        "weighted_bm25": "OK",
+        "controlled_alias": "NO_MATCH",
+        "hybrid": "OK"
+      },
+      "methods": {
+        "legacy_cosine": [
+          {
+            "knowledge_id": "K-P4-008",
+            "status": "DRAFT",
+            "score": 0.092229
+          }
+        ],
+        "weighted_bm25": [
+          {
+            "knowledge_id": "K-P4-011",
+            "status": "DRAFT",
+            "score": 30.016928,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 1.639941,
+                "weighted_contribution": 8.199706
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 2.854345,
+                "weighted_contribution": 8.563036
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 5.510297,
+                "weighted_contribution": 11.020594
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 2.233592,
+                "weighted_contribution": 2.233592
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-010",
+            "status": "DRAFT",
+            "score": 25.282362,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 3.086948,
+                "weighted_contribution": 15.434741
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 3.018725,
+                "weighted_contribution": 6.037451
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 7.62034,
+                "weighted_contribution": 3.81017
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-008",
+            "status": "DRAFT",
+            "score": 24.816815,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 2.192357,
+                "weighted_contribution": 6.57707
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 6.318363,
+                "weighted_contribution": 12.636726
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 2.317412,
+                "weighted_contribution": 3.476118
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 4.253803,
+                "weighted_contribution": 2.126901
+              }
+            }
+          }
+        ],
+        "controlled_alias": [],
+        "hybrid": [
+          {
+            "knowledge_id": "K-P4-011",
+            "status": "DRAFT",
+            "weighted_bm25_score": 30.016928,
+            "alias_match_count": 0,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 1.639941,
+                "weighted_contribution": 8.199706
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 2.854345,
+                "weighted_contribution": 8.563036
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 5.510297,
+                "weighted_contribution": 11.020594
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 2.233592,
+                "weighted_contribution": 2.233592
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-010",
+            "status": "DRAFT",
+            "weighted_bm25_score": 25.282362,
+            "alias_match_count": 0,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 3.086948,
+                "weighted_contribution": 15.434741
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 3.018725,
+                "weighted_contribution": 6.037451
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 7.62034,
+                "weighted_contribution": 3.81017
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-008",
+            "status": "DRAFT",
+            "weighted_bm25_score": 24.816815,
+            "alias_match_count": 0,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 2.192357,
+                "weighted_contribution": 6.57707
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 6.318363,
+                "weighted_contribution": 12.636726
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 2.317412,
+                "weighted_contribution": 3.476118
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 4.253803,
+                "weighted_contribution": 2.126901
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "H11",
+      "gate_prediction": {
+        "legacy_cosine": "OK",
+        "weighted_bm25": "OK",
+        "controlled_alias": "NO_MATCH",
+        "hybrid": "OK"
+      },
+      "methods": {
+        "legacy_cosine": [
+          {
+            "knowledge_id": "K-P4-011",
+            "status": "DRAFT",
+            "score": 0.083467
+          },
+          {
+            "knowledge_id": "K-P4-007",
+            "status": "DRAFT",
+            "score": 0.065138
+          }
+        ],
+        "weighted_bm25": [
+          {
+            "knowledge_id": "K-P4-011",
+            "status": "DRAFT",
+            "score": 28.779364,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 4.022673,
+                "weighted_contribution": 12.068018
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 5.336411,
+                "weighted_contribution": 10.672822
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 3.956359,
+                "weighted_contribution": 3.956359
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 4.164329,
+                "weighted_contribution": 2.082165
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-012",
+            "status": "DRAFT",
+            "score": 11.642655,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 5.374493,
+                "weighted_contribution": 10.748985
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 1.787339,
+                "weighted_contribution": 0.893669
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-007",
+            "status": "DRAFT",
+            "score": 10.387134,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 0.669037,
+                "weighted_contribution": 1.338074
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 2.317412,
+                "weighted_contribution": 3.476118
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 3.639749,
+                "weighted_contribution": 3.639749
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 3.866386,
+                "weighted_contribution": 1.933193
+              }
+            }
+          }
+        ],
+        "controlled_alias": [],
+        "hybrid": [
+          {
+            "knowledge_id": "K-P4-011",
+            "status": "DRAFT",
+            "weighted_bm25_score": 28.779364,
+            "alias_match_count": 0,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 4.022673,
+                "weighted_contribution": 12.068018
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 5.336411,
+                "weighted_contribution": 10.672822
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 3.956359,
+                "weighted_contribution": 3.956359
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 4.164329,
+                "weighted_contribution": 2.082165
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-012",
+            "status": "DRAFT",
+            "weighted_bm25_score": 11.642655,
+            "alias_match_count": 0,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 5.374493,
+                "weighted_contribution": 10.748985
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 1.787339,
+                "weighted_contribution": 0.893669
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-007",
+            "status": "DRAFT",
+            "weighted_bm25_score": 10.387134,
+            "alias_match_count": 0,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 0.669037,
+                "weighted_contribution": 1.338074
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 2.317412,
+                "weighted_contribution": 3.476118
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 3.639749,
+                "weighted_contribution": 3.639749
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 3.866386,
+                "weighted_contribution": 1.933193
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "H12",
+      "gate_prediction": {
+        "legacy_cosine": "OK",
+        "weighted_bm25": "OK",
+        "controlled_alias": "NO_MATCH",
+        "hybrid": "OK"
+      },
+      "methods": {
+        "legacy_cosine": [
+          {
+            "knowledge_id": "K-P4-012",
+            "status": "DRAFT",
+            "score": 0.083839
+          },
+          {
+            "knowledge_id": "K-P4-003",
+            "status": "DRAFT",
+            "score": 0.077341
+          }
+        ],
+        "weighted_bm25": [
+          {
+            "knowledge_id": "K-P4-012",
+            "status": "DRAFT",
+            "score": 29.93279,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 2.332294,
+                "weighted_contribution": 6.996883
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 8.204321,
+                "weighted_contribution": 16.408643
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 3.75573,
+                "weighted_contribution": 5.633595
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 1.787339,
+                "weighted_contribution": 0.893669
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-013",
+            "status": "DRAFT",
+            "score": 29.880283,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 2.011336,
+                "weighted_contribution": 6.034009
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 8.813853,
+                "weighted_contribution": 17.627705
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 1.133284,
+                "weighted_contribution": 1.699926
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 2.505232,
+                "weighted_contribution": 2.505232
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 4.026821,
+                "weighted_contribution": 2.013411
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-004",
+            "status": "DRAFT",
+            "score": 26.228951,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 3.279883,
+                "weighted_contribution": 16.399413
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 1.863731,
+                "weighted_contribution": 3.727463
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 2.012687,
+                "weighted_contribution": 3.019031
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 1.722767,
+                "weighted_contribution": 1.722767
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 2.720555,
+                "weighted_contribution": 1.360277
+              }
+            }
+          }
+        ],
+        "controlled_alias": [],
+        "hybrid": [
+          {
+            "knowledge_id": "K-P4-012",
+            "status": "DRAFT",
+            "weighted_bm25_score": 29.93279,
+            "alias_match_count": 0,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 2.332294,
+                "weighted_contribution": 6.996883
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 8.204321,
+                "weighted_contribution": 16.408643
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 3.75573,
+                "weighted_contribution": 5.633595
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 1.787339,
+                "weighted_contribution": 0.893669
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-013",
+            "status": "DRAFT",
+            "weighted_bm25_score": 29.880283,
+            "alias_match_count": 0,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 2.011336,
+                "weighted_contribution": 6.034009
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 8.813853,
+                "weighted_contribution": 17.627705
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 1.133284,
+                "weighted_contribution": 1.699926
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 2.505232,
+                "weighted_contribution": 2.505232
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 4.026821,
+                "weighted_contribution": 2.013411
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-004",
+            "status": "DRAFT",
+            "weighted_bm25_score": 26.228951,
+            "alias_match_count": 0,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 3.279883,
+                "weighted_contribution": 16.399413
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 1.863731,
+                "weighted_contribution": 3.727463
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 2.012687,
+                "weighted_contribution": 3.019031
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 1.722767,
+                "weighted_contribution": 1.722767
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 2.720555,
+                "weighted_contribution": 1.360277
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "H13",
+      "gate_prediction": {
+        "legacy_cosine": "OK",
+        "weighted_bm25": "OK",
+        "controlled_alias": "OK",
+        "hybrid": "OK"
+      },
+      "methods": {
+        "legacy_cosine": [
+          {
+            "knowledge_id": "K-P4-013",
+            "status": "DRAFT",
+            "score": 0.318938
+          },
+          {
+            "knowledge_id": "K-P4-002",
+            "status": "DRAFT",
+            "score": 0.209666
+          },
+          {
+            "knowledge_id": "K-P4-003",
+            "status": "DRAFT",
+            "score": 0.155826
+          }
+        ],
+        "weighted_bm25": [
+          {
+            "knowledge_id": "K-P4-013",
+            "status": "DRAFT",
+            "score": 144.337037,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 6.803866,
+                "weighted_contribution": 34.019328
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 12.897631,
+                "weighted_contribution": 38.692894
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 19.265925,
+                "weighted_contribution": 38.531851
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 7.815529,
+                "weighted_contribution": 11.723294
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 12.724137,
+                "weighted_contribution": 12.724137
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 17.291066,
+                "weighted_contribution": 8.645533
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-002",
+            "status": "DRAFT",
+            "score": 69.012561,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 4.520323,
+                "weighted_contribution": 13.560969
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 15.185141,
+                "weighted_contribution": 30.370283
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 3.232406,
+                "weighted_contribution": 4.848609
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 14.012976,
+                "weighted_contribution": 14.012976
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 12.439447,
+                "weighted_contribution": 6.219723
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-003",
+            "status": "DRAFT",
+            "score": 42.305058,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 3.904459,
+                "weighted_contribution": 11.713378
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 9.978894,
+                "weighted_contribution": 19.957788
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 2.535657,
+                "weighted_contribution": 3.803485
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 3.781865,
+                "weighted_contribution": 3.781865
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 6.097085,
+                "weighted_contribution": 3.048543
+              }
+            }
+          }
+        ],
+        "controlled_alias": [
+          {
+            "knowledge_id": "K-P4-003",
+            "status": "DRAFT",
+            "alias_match_count": 1
+          }
+        ],
+        "hybrid": [
+          {
+            "knowledge_id": "K-P4-003",
+            "status": "DRAFT",
+            "weighted_bm25_score": 42.305058,
+            "alias_match_count": 1,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 3.904459,
+                "weighted_contribution": 11.713378
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 9.978894,
+                "weighted_contribution": 19.957788
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 2.535657,
+                "weighted_contribution": 3.803485
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 3.781865,
+                "weighted_contribution": 3.781865
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 6.097085,
+                "weighted_contribution": 3.048543
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-013",
+            "status": "DRAFT",
+            "weighted_bm25_score": 144.337037,
+            "alias_match_count": 0,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 6.803866,
+                "weighted_contribution": 34.019328
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 12.897631,
+                "weighted_contribution": 38.692894
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 19.265925,
+                "weighted_contribution": 38.531851
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 7.815529,
+                "weighted_contribution": 11.723294
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 12.724137,
+                "weighted_contribution": 12.724137
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 17.291066,
+                "weighted_contribution": 8.645533
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-002",
+            "status": "DRAFT",
+            "weighted_bm25_score": 69.012561,
+            "alias_match_count": 0,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 4.520323,
+                "weighted_contribution": 13.560969
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 15.185141,
+                "weighted_contribution": 30.370283
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 3.232406,
+                "weighted_contribution": 4.848609
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 14.012976,
+                "weighted_contribution": 14.012976
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 12.439447,
+                "weighted_contribution": 6.219723
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "H14",
+      "gate_prediction": {
+        "legacy_cosine": "OK",
+        "weighted_bm25": "OK",
+        "controlled_alias": "NO_MATCH",
+        "hybrid": "OK"
+      },
+      "methods": {
+        "legacy_cosine": [
+          {
+            "knowledge_id": "K-P4-004",
+            "status": "DRAFT",
+            "score": 0.123164
+          },
+          {
+            "knowledge_id": "K-P4-001",
+            "status": "DRAFT",
+            "score": 0.122514
+          },
+          {
+            "knowledge_id": "K-P4-008",
+            "status": "DRAFT",
+            "score": 0.082208
+          }
+        ],
+        "weighted_bm25": [
+          {
+            "knowledge_id": "K-P4-001",
+            "status": "DRAFT",
+            "score": 53.428192,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 4.304171,
+                "weighted_contribution": 21.520853
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 2.332294,
+                "weighted_contribution": 6.996883
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 6.686274,
+                "weighted_contribution": 13.372547
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 5.752623,
+                "weighted_contribution": 8.628934
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 5.817948,
+                "weighted_contribution": 2.908974
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-008",
+            "status": "DRAFT",
+            "score": 46.921253,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 4.859904,
+                "weighted_contribution": 24.29952
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 2.192357,
+                "weighted_contribution": 6.57707
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 4.702227,
+                "weighted_contribution": 9.404454
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 1.787417,
+                "weighted_contribution": 2.681125
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 2.54115,
+                "weighted_contribution": 2.54115
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 2.835868,
+                "weighted_contribution": 1.417934
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-004",
+            "status": "DRAFT",
+            "score": 42.169449,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 3.279883,
+                "weighted_contribution": 16.399413
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 9.749543,
+                "weighted_contribution": 19.499086
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 1.249188,
+                "weighted_contribution": 1.873782
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 8.794336,
+                "weighted_contribution": 4.397168
+              }
+            }
+          }
+        ],
+        "controlled_alias": [],
+        "hybrid": [
+          {
+            "knowledge_id": "K-P4-001",
+            "status": "DRAFT",
+            "weighted_bm25_score": 53.428192,
+            "alias_match_count": 0,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 4.304171,
+                "weighted_contribution": 21.520853
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 2.332294,
+                "weighted_contribution": 6.996883
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 6.686274,
+                "weighted_contribution": 13.372547
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 5.752623,
+                "weighted_contribution": 8.628934
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 5.817948,
+                "weighted_contribution": 2.908974
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-008",
+            "status": "DRAFT",
+            "weighted_bm25_score": 46.921253,
+            "alias_match_count": 0,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 4.859904,
+                "weighted_contribution": 24.29952
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 2.192357,
+                "weighted_contribution": 6.57707
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 4.702227,
+                "weighted_contribution": 9.404454
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 1.787417,
+                "weighted_contribution": 2.681125
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 2.54115,
+                "weighted_contribution": 2.54115
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 2.835868,
+                "weighted_contribution": 1.417934
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-004",
+            "status": "DRAFT",
+            "weighted_bm25_score": 42.169449,
+            "alias_match_count": 0,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 3.279883,
+                "weighted_contribution": 16.399413
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 9.749543,
+                "weighted_contribution": 19.499086
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 1.249188,
+                "weighted_contribution": 1.873782
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 8.794336,
+                "weighted_contribution": 4.397168
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "H15",
+      "gate_prediction": {
+        "legacy_cosine": "OK",
+        "weighted_bm25": "OK",
+        "controlled_alias": "OK",
+        "hybrid": "OK"
+      },
+      "methods": {
+        "legacy_cosine": [
+          {
+            "knowledge_id": "K-P4-013",
+            "status": "DRAFT",
+            "score": 0.182614
+          },
+          {
+            "knowledge_id": "K-P4-002",
+            "status": "DRAFT",
+            "score": 0.177308
+          },
+          {
+            "knowledge_id": "K-P4-005",
+            "status": "DRAFT",
+            "score": 0.158845
+          }
+        ],
+        "weighted_bm25": [
+          {
+            "knowledge_id": "K-P4-013",
+            "status": "DRAFT",
+            "score": 60.244633,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 2.267955,
+                "weighted_contribution": 11.339776
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 2.799691,
+                "weighted_contribution": 8.399072
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 14.152803,
+                "weighted_contribution": 28.305605
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 1.897074,
+                "weighted_contribution": 2.845612
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 4.783383,
+                "weighted_contribution": 4.783383
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 9.14237,
+                "weighted_contribution": 4.571185
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-005",
+            "status": "DRAFT",
+            "score": 52.879319,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 1.639941,
+                "weighted_contribution": 8.199706
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 3.190494,
+                "weighted_contribution": 9.571481
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 10.821843,
+                "weighted_contribution": 21.643686
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 3.88649,
+                "weighted_contribution": 5.829736
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 5.462176,
+                "weighted_contribution": 5.462176
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 4.345068,
+                "weighted_contribution": 2.172534
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-002",
+            "status": "DRAFT",
+            "score": 50.99257,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 4.520323,
+                "weighted_contribution": 13.560969
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 12.036109,
+                "weighted_contribution": 24.072217
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 0.953334,
+                "weighted_contribution": 1.43
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 7.386515,
+                "weighted_contribution": 7.386515
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 9.085736,
+                "weighted_contribution": 4.542868
+              }
+            }
+          }
+        ],
+        "controlled_alias": [
+          {
+            "knowledge_id": "K-P4-003",
+            "status": "DRAFT",
+            "alias_match_count": 1
+          }
+        ],
+        "hybrid": [
+          {
+            "knowledge_id": "K-P4-003",
+            "status": "DRAFT",
+            "weighted_bm25_score": 43.546489,
+            "alias_match_count": 1,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 2.616871,
+                "weighted_contribution": 13.084357
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 5.762659,
+                "weighted_contribution": 17.287977
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 2.676468,
+                "weighted_contribution": 5.352936
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 2.535657,
+                "weighted_contribution": 3.803485
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 2.451622,
+                "weighted_contribution": 2.451622
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 3.132226,
+                "weighted_contribution": 1.566113
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-013",
+            "status": "DRAFT",
+            "weighted_bm25_score": 60.244633,
+            "alias_match_count": 0,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 2.267955,
+                "weighted_contribution": 11.339776
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 2.799691,
+                "weighted_contribution": 8.399072
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 14.152803,
+                "weighted_contribution": 28.305605
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 1.897074,
+                "weighted_contribution": 2.845612
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 4.783383,
+                "weighted_contribution": 4.783383
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 9.14237,
+                "weighted_contribution": 4.571185
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-005",
+            "status": "DRAFT",
+            "weighted_bm25_score": 52.879319,
+            "alias_match_count": 0,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 1.639941,
+                "weighted_contribution": 8.199706
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 3.190494,
+                "weighted_contribution": 9.571481
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 10.821843,
+                "weighted_contribution": 21.643686
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 3.88649,
+                "weighted_contribution": 5.829736
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 5.462176,
+                "weighted_contribution": 5.462176
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 4.345068,
+                "weighted_contribution": 2.172534
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "H16",
+      "gate_prediction": {
+        "legacy_cosine": "OK",
+        "weighted_bm25": "OK",
+        "controlled_alias": "NO_MATCH",
+        "hybrid": "OK"
+      },
+      "methods": {
+        "legacy_cosine": [
+          {
+            "knowledge_id": "K-P4-007",
+            "status": "DRAFT",
+            "score": 0.178094
+          },
+          {
+            "knowledge_id": "K-P4-001",
+            "status": "DRAFT",
+            "score": 0.094578
+          },
+          {
+            "knowledge_id": "K-P4-008",
+            "status": "DRAFT",
+            "score": 0.066595
+          }
+        ],
+        "weighted_bm25": [
+          {
+            "knowledge_id": "K-P4-007",
+            "status": "DRAFT",
+            "score": 55.222285,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 2.126208,
+                "weighted_contribution": 10.63104
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 10.32837,
+                "weighted_contribution": 20.656739
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 7.042513,
+                "weighted_contribution": 10.56377
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 11.257851,
+                "weighted_contribution": 11.257851
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 4.22577,
+                "weighted_contribution": 2.112885
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-008",
+            "status": "DRAFT",
+            "score": 30.127127,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 2.429952,
+                "weighted_contribution": 12.14976
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 2.192357,
+                "weighted_contribution": 6.57707
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 3.810348,
+                "weighted_contribution": 7.620697
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 3.199159,
+                "weighted_contribution": 3.199159
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 1.160884,
+                "weighted_contribution": 0.580442
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-001",
+            "status": "DRAFT",
+            "score": 25.888525,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 2.429952,
+                "weighted_contribution": 12.14976
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 1.246144,
+                "weighted_contribution": 2.492288
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 4.713769,
+                "weighted_contribution": 7.070654
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 2.500437,
+                "weighted_contribution": 2.500437
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 3.35077,
+                "weighted_contribution": 1.675385
+              }
+            }
+          }
+        ],
+        "controlled_alias": [],
+        "hybrid": [
+          {
+            "knowledge_id": "K-P4-007",
+            "status": "DRAFT",
+            "weighted_bm25_score": 55.222285,
+            "alias_match_count": 0,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 2.126208,
+                "weighted_contribution": 10.63104
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 10.32837,
+                "weighted_contribution": 20.656739
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 7.042513,
+                "weighted_contribution": 10.56377
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 11.257851,
+                "weighted_contribution": 11.257851
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 4.22577,
+                "weighted_contribution": 2.112885
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-008",
+            "status": "DRAFT",
+            "weighted_bm25_score": 30.127127,
+            "alias_match_count": 0,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 2.429952,
+                "weighted_contribution": 12.14976
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 2.192357,
+                "weighted_contribution": 6.57707
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 3.810348,
+                "weighted_contribution": 7.620697
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 3.199159,
+                "weighted_contribution": 3.199159
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 1.160884,
+                "weighted_contribution": 0.580442
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-001",
+            "status": "DRAFT",
+            "weighted_bm25_score": 25.888525,
+            "alias_match_count": 0,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 2.429952,
+                "weighted_contribution": 12.14976
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 1.246144,
+                "weighted_contribution": 2.492288
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 4.713769,
+                "weighted_contribution": 7.070654
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 2.500437,
+                "weighted_contribution": 2.500437
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 3.35077,
+                "weighted_contribution": 1.675385
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "H17",
+      "gate_prediction": {
+        "legacy_cosine": "OK",
+        "weighted_bm25": "OK",
+        "controlled_alias": "NO_MATCH",
+        "hybrid": "OK"
+      },
+      "methods": {
+        "legacy_cosine": [
+          {
+            "knowledge_id": "K-P4-010",
+            "status": "DRAFT",
+            "score": 0.158349
+          },
+          {
+            "knowledge_id": "K-P4-009",
+            "status": "DRAFT",
+            "score": 0.071797
+          }
+        ],
+        "weighted_bm25": [
+          {
+            "knowledge_id": "K-P4-010",
+            "status": "DRAFT",
+            "score": 34.497686,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 1.543474,
+                "weighted_contribution": 7.717371
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 10.943201,
+                "weighted_contribution": 21.886402
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 9.787825,
+                "weighted_contribution": 4.893913
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-009",
+            "status": "DRAFT",
+            "score": 24.170259,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 2.126208,
+                "weighted_contribution": 10.63104
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 2.509193,
+                "weighted_contribution": 5.018385
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 2.025991,
+                "weighted_contribution": 3.038987
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 4.718988,
+                "weighted_contribution": 4.718988
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 1.525716,
+                "weighted_contribution": 0.762858
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-013",
+            "status": "DRAFT",
+            "score": 16.07132,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 4.983634,
+                "weighted_contribution": 9.967268
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 3.234291,
+                "weighted_contribution": 4.851436
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 1.252616,
+                "weighted_contribution": 1.252616
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              }
+            }
+          }
+        ],
+        "controlled_alias": [],
+        "hybrid": [
+          {
+            "knowledge_id": "K-P4-010",
+            "status": "DRAFT",
+            "weighted_bm25_score": 34.497686,
+            "alias_match_count": 0,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 1.543474,
+                "weighted_contribution": 7.717371
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 10.943201,
+                "weighted_contribution": 21.886402
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 9.787825,
+                "weighted_contribution": 4.893913
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-009",
+            "status": "DRAFT",
+            "weighted_bm25_score": 24.170259,
+            "alias_match_count": 0,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 2.126208,
+                "weighted_contribution": 10.63104
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 2.509193,
+                "weighted_contribution": 5.018385
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 2.025991,
+                "weighted_contribution": 3.038987
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 4.718988,
+                "weighted_contribution": 4.718988
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 1.525716,
+                "weighted_contribution": 0.762858
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-013",
+            "status": "DRAFT",
+            "weighted_bm25_score": 16.07132,
+            "alias_match_count": 0,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 4.983634,
+                "weighted_contribution": 9.967268
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 3.234291,
+                "weighted_contribution": 4.851436
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 1.252616,
+                "weighted_contribution": 1.252616
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "H18",
+      "gate_prediction": {
+        "legacy_cosine": "OK",
+        "weighted_bm25": "OK",
+        "controlled_alias": "NO_MATCH",
+        "hybrid": "OK"
+      },
+      "methods": {
+        "legacy_cosine": [
+          {
+            "knowledge_id": "K-P4-012",
+            "status": "DRAFT",
+            "score": 0.111394
+          },
+          {
+            "knowledge_id": "K-P4-006",
+            "status": "DRAFT",
+            "score": 0.099493
+          },
+          {
+            "knowledge_id": "K-P4-001",
+            "status": "DRAFT",
+            "score": 0.063495
+          }
+        ],
+        "weighted_bm25": [
+          {
+            "knowledge_id": "K-P4-011",
+            "status": "DRAFT",
+            "score": 31.735522,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 4.022673,
+                "weighted_contribution": 12.068018
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 8.129205,
+                "weighted_contribution": 16.258409
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 2.233592,
+                "weighted_contribution": 2.233592
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 2.351004,
+                "weighted_contribution": 1.175502
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-005",
+            "status": "DRAFT",
+            "score": 30.72817,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 3.766149,
+                "weighted_contribution": 18.830746
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 2.756719,
+                "weighted_contribution": 5.513437
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 1.849648,
+                "weighted_contribution": 2.774472
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 2.817942,
+                "weighted_contribution": 2.817942
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 1.583143,
+                "weighted_contribution": 0.791572
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-012",
+            "status": "DRAFT",
+            "score": 27.500275,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 2.332294,
+                "weighted_contribution": 6.996883
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 7.253373,
+                "weighted_contribution": 14.506745
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 1.787417,
+                "weighted_contribution": 2.681125
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 2.156866,
+                "weighted_contribution": 2.156866
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 2.317311,
+                "weighted_contribution": 1.158655
+              }
+            }
+          }
+        ],
+        "controlled_alias": [],
+        "hybrid": [
+          {
+            "knowledge_id": "K-P4-011",
+            "status": "DRAFT",
+            "weighted_bm25_score": 31.735522,
+            "alias_match_count": 0,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 4.022673,
+                "weighted_contribution": 12.068018
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 8.129205,
+                "weighted_contribution": 16.258409
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 2.233592,
+                "weighted_contribution": 2.233592
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 2.351004,
+                "weighted_contribution": 1.175502
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-005",
+            "status": "DRAFT",
+            "weighted_bm25_score": 30.72817,
+            "alias_match_count": 0,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 3.766149,
+                "weighted_contribution": 18.830746
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 2.756719,
+                "weighted_contribution": 5.513437
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 1.849648,
+                "weighted_contribution": 2.774472
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 2.817942,
+                "weighted_contribution": 2.817942
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 1.583143,
+                "weighted_contribution": 0.791572
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-012",
+            "status": "DRAFT",
+            "weighted_bm25_score": 27.500275,
+            "alias_match_count": 0,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 2.332294,
+                "weighted_contribution": 6.996883
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 7.253373,
+                "weighted_contribution": 14.506745
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 1.787417,
+                "weighted_contribution": 2.681125
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 2.156866,
+                "weighted_contribution": 2.156866
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 2.317311,
+                "weighted_contribution": 1.158655
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "H19",
+      "gate_prediction": {
+        "legacy_cosine": "NO_MATCH",
+        "weighted_bm25": "OK",
+        "controlled_alias": "NO_MATCH",
+        "hybrid": "OK"
+      },
+      "methods": {
+        "legacy_cosine": [],
+        "weighted_bm25": [
+          {
+            "knowledge_id": "K-P4-010",
+            "status": "DRAFT",
+            "score": 19.430566,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 3.086948,
+                "weighted_contribution": 15.434741
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 1.268329,
+                "weighted_contribution": 2.536658
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 2.918333,
+                "weighted_contribution": 1.459167
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-004",
+            "status": "DRAFT",
+            "score": 17.75969,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 3.279883,
+                "weighted_contribution": 16.399413
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 2.720555,
+                "weighted_contribution": 1.360277
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-007",
+            "status": "DRAFT",
+            "score": 8.657843,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 1.338074,
+                "weighted_contribution": 2.676148
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 1.787417,
+                "weighted_contribution": 2.681125
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 1.819875,
+                "weighted_contribution": 1.819875
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 2.96139,
+                "weighted_contribution": 1.480695
+              }
+            }
+          }
+        ],
+        "controlled_alias": [],
+        "hybrid": [
+          {
+            "knowledge_id": "K-P4-010",
+            "status": "DRAFT",
+            "weighted_bm25_score": 19.430566,
+            "alias_match_count": 0,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 3.086948,
+                "weighted_contribution": 15.434741
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 1.268329,
+                "weighted_contribution": 2.536658
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 2.918333,
+                "weighted_contribution": 1.459167
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-004",
+            "status": "DRAFT",
+            "weighted_bm25_score": 17.75969,
+            "alias_match_count": 0,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 3.279883,
+                "weighted_contribution": 16.399413
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 2.720555,
+                "weighted_contribution": 1.360277
+              }
+            }
+          },
+          {
+            "knowledge_id": "K-P4-007",
+            "status": "DRAFT",
+            "weighted_bm25_score": 8.657843,
+            "alias_match_count": 0,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 1.338074,
+                "weighted_contribution": 2.676148
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 1.787417,
+                "weighted_contribution": 2.681125
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 1.819875,
+                "weighted_contribution": 1.819875
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 2.96139,
+                "weighted_contribution": 1.480695
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "H20",
+      "gate_prediction": {
+        "legacy_cosine": "NO_MATCH",
+        "weighted_bm25": "OK",
+        "controlled_alias": "NO_MATCH",
+        "hybrid": "OK"
+      },
+      "methods": {
+        "legacy_cosine": [],
+        "weighted_bm25": [
+          {
+            "knowledge_id": "K-P4-008",
+            "status": "DRAFT",
+            "score": 4.702227,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 2.351114,
+                "weighted_contribution": 4.702227
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              }
+            }
+          }
+        ],
+        "controlled_alias": [],
+        "hybrid": [
+          {
+            "knowledge_id": "K-P4-008",
+            "status": "DRAFT",
+            "weighted_bm25_score": 4.702227,
+            "alias_match_count": 0,
+            "field_scores": {
+              "search_title": {
+                "weight": 5.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_tags": {
+                "weight": 3.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_definition": {
+                "weight": 2.0,
+                "raw_bm25": 2.351114,
+                "weighted_contribution": 4.702227
+              },
+              "search_application_conditions": {
+                "weight": 1.5,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_limitations": {
+                "weight": 1.0,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              },
+              "search_examples": {
+                "weight": 0.5,
+                "raw_bm25": 0.0,
+                "weighted_contribution": 0.0
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
