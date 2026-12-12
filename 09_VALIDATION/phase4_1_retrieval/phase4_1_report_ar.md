@@ -2,6 +2,7 @@
 
 **تاريخ التنفيذ:** 2026-12-12 UTC  
 **الفرع:** `phase4.1/retrieval-quality-audit`، منشأ من `main` المثبت عند `7cd2c09840a898d75aa5b3da7550eba292be50a7`.  
+**Pull Request:** [#9 — Phase 4.1 review](https://github.com/manususer999-cyber/autonomous-trading-intelligence/pull/9) (مفتوح للمراجعة، لم يُدمج).  
 **الحالة التنفيذية:** تقرير تدقيق ومقترح مراجعة فقط. لا تغيير في `main`، ولا دمج لأي PR، ولا ترقية لأي بطاقة.
 
 ## خلاصة تنفيذية
