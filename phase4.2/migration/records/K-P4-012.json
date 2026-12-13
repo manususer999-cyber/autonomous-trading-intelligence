@@ -1,0 +1,789 @@
+{
+  "schema_version": "ati.knowledge/1.0.0-proposal",
+  "knowledge_id": "K-P4-012",
+  "revision": "0.1.0-proposal",
+  "identity": {
+    "title": "الإبطال والمخاطرة مشروطان بآلية التنفيذ",
+    "definition": "في سياق FINRA لأوامر الأسهم الأمريكية، يتحول أمر الوقف إلى أمر سوق بمجرد بلوغ سعر الوقف.",
+    "aliases": []
+  },
+  "claims": [
+    {
+      "claim_id": "K-P4-012-C01",
+      "text": "في سياق FINRA لأوامر الأسهم الأمريكية، يتحول أمر الوقف إلى أمر سوق بمجرد بلوغ سعر الوقف.",
+      "claim_type": "FACT",
+      "evidence_type": "DIRECT_SOURCE_STATEMENT",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: DIRECT_SUPPORT_WITHIN_SCOPE. إجراء التحرير: الإبقاء مع التصريح الصريح بقيد الأسهم الأمريكية والسياق الذي يصفه FINRA.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "RETAIN_WITHIN_SCOPE",
+      "reviewer_support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE",
+      "source_refs": [
+        {
+          "source_id": "S-P4-18",
+          "title": "Stop Orders in Volatile Markets",
+          "provider_or_author": "FINRA",
+          "uri": "https://www.finra.org/investors/insights/stop-orders-factors-consider-during-volatile-markets",
+          "source_type": "official_investor_guidance",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Stop/stop-limit mechanics for U.S. equity context",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "قسم “A stop order becomes a market order”.",
+          "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "في سياق FINRA لأوامر الأسهم الأمريكية، يتحول أمر الوقف إلى أمر سوق بمجرد بلوغ سعر الوقف.",
+        "claim_type": "FACT",
+        "editorial_action": "الإبقاء مع التصريح الصريح بقيد الأسهم الأمريكية والسياق الذي يصفه FINRA.",
+        "evidence_type": "DIRECT_SOURCE_STATEMENT",
+        "locator": "قسم “A stop order becomes a market order”.",
+        "source_id": "S-P4-18",
+        "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+      }
+    },
+    {
+      "claim_id": "K-P4-012-C02",
+      "text": "قد يختلف سعر تنفيذ أمر الوقف بوضوح عن سعر الوقف نفسه.",
+      "claim_type": "FACT",
+      "evidence_type": "DIRECT_SOURCE_STATEMENT",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: DIRECT_SUPPORT_WITHIN_SCOPE. إجراء التحرير: الإبقاء بصيغة احتمال، لا ضمانًا بأن الاختلاف سيقع في كل تنفيذ.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "RETAIN_WITHIN_SCOPE",
+      "reviewer_support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE",
+      "source_refs": [
+        {
+          "source_id": "S-P4-18",
+          "title": "Stop Orders in Volatile Markets",
+          "provider_or_author": "FINRA",
+          "uri": "https://www.finra.org/investors/insights/stop-orders-factors-consider-during-volatile-markets",
+          "source_type": "official_investor_guidance",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Stop/stop-limit mechanics for U.S. equity context",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "قسم “Stop Prices Aren’t Guaranteed Execution Prices”؛ وكذلك “A stop order becomes a market order”.",
+          "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "قد يختلف سعر تنفيذ أمر الوقف بوضوح عن سعر الوقف نفسه.",
+        "claim_type": "FACT",
+        "editorial_action": "الإبقاء بصيغة احتمال، لا ضمانًا بأن الاختلاف سيقع في كل تنفيذ.",
+        "evidence_type": "DIRECT_SOURCE_STATEMENT",
+        "locator": "قسم “Stop Prices Aren’t Guaranteed Execution Prices”؛ وكذلك “A stop order becomes a market order”.",
+        "source_id": "S-P4-18",
+        "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+      }
+    },
+    {
+      "claim_id": "K-P4-012-C03",
+      "text": "أمر الوقف المحدد قد لا يُنفذ إذا لم يتوفر سعر الحد أو أفضل.",
+      "claim_type": "FACT",
+      "evidence_type": "DIRECT_SOURCE_STATEMENT",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: DIRECT_SUPPORT_WITHIN_SCOPE. إجراء التحرير: الإبقاء مع فصل خطر عدم التنفيذ عن اختلاف سعر تنفيذ أمر السوق.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "RETAIN_WITHIN_SCOPE",
+      "reviewer_support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE",
+      "source_refs": [
+        {
+          "source_id": "S-P4-18",
+          "title": "Stop Orders in Volatile Markets",
+          "provider_or_author": "FINRA",
+          "uri": "https://www.finra.org/investors/insights/stop-orders-factors-consider-during-volatile-markets",
+          "source_type": "official_investor_guidance",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Stop/stop-limit mechanics for U.S. equity context",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "قسم “Stop Prices Aren’t Guaranteed Execution Prices”.",
+          "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "أمر الوقف المحدد قد لا يُنفذ إذا لم يتوفر سعر الحد أو أفضل.",
+        "claim_type": "FACT",
+        "editorial_action": "الإبقاء مع فصل خطر عدم التنفيذ عن اختلاف سعر تنفيذ أمر السوق.",
+        "evidence_type": "DIRECT_SOURCE_STATEMENT",
+        "locator": "قسم “Stop Prices Aren’t Guaranteed Execution Prices”.",
+        "source_id": "S-P4-18",
+        "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+      }
+    },
+    {
+      "claim_id": "K-P4-012-C04",
+      "text": "في المثال الثنائي للرهان المتكرر، يعبّر Kelly عن النمو اللوغاريتمي بـ G = q log(1+ℓ) + p log(1−ℓ) ويختار ℓ بتعظيم G وفق مدخلات النموذج.",
+      "claim_type": "FACT",
+      "evidence_type": "TECHNICAL_OR_MATHEMATICAL_DERIVATION",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: DIRECT_SUPPORT_WITHIN_SCOPE. إجراء التحرير: الإبقاء كاشتقاق خاص بنموذج الرهان المعروض، لا كوصفة تداول.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "RETAIN_WITHIN_SCOPE",
+      "reviewer_support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE",
+      "source_refs": [
+        {
+          "source_id": "S-P4-19",
+          "title": "A New Interpretation of Information Rate",
+          "provider_or_author": "J. L. Kelly Jr.",
+          "uri": "https://www.princeton.edu/~wbialek/rome/refs/kelly_56.pdf",
+          "source_type": "academic_paper",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Log-growth derivation and model assumptions",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "الصفحات المطبوعة 919–920؛ المثال الثنائي ومعادلة النمو وتعظيمها.",
+          "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "في المثال الثنائي للرهان المتكرر، يعبّر Kelly عن النمو اللوغاريتمي بـ G = q log(1+ℓ) + p log(1−ℓ) ويختار ℓ بتعظيم G وفق مدخلات النموذج.",
+        "claim_type": "FACT",
+        "editorial_action": "الإبقاء كاشتقاق خاص بنموذج الرهان المعروض، لا كوصفة تداول.",
+        "evidence_type": "TECHNICAL_OR_MATHEMATICAL_DERIVATION",
+        "locator": "الصفحات المطبوعة 919–920؛ المثال الثنائي ومعادلة النمو وتعظيمها.",
+        "source_id": "S-P4-19",
+        "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+      }
+    },
+    {
+      "claim_id": "K-P4-012-C05",
+      "text": "الحصة التي تعظّم نمو Kelly تعتمد على احتمالات النتائج ومضاعفات/عوائد الرهان وافتراضات النموذج؛ لذا لا تنتج من الورقة نسبة مخاطرة عامة مستقلة عن تلك المدخلات.",
+      "claim_type": "INTERPRETATION",
+      "evidence_type": "TECHNICAL_OR_MATHEMATICAL_DERIVATION",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: DIRECT_SUPPORT_WITHIN_SCOPE. إجراء التحرير: الإبقاء بوصفه تفسيرًا للمعادلات، مع عدم الادعاء بأن الورقة تضمن صلاحية تقديرات سوقية أو معايرة كريبتو.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "RETAIN_WITHIN_SCOPE",
+      "reviewer_support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE",
+      "source_refs": [
+        {
+          "source_id": "S-P4-19",
+          "title": "A New Interpretation of Information Rate",
+          "provider_or_author": "J. L. Kelly Jr.",
+          "uri": "https://www.princeton.edu/~wbialek/rome/refs/kelly_56.pdf",
+          "source_type": "academic_paper",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Log-growth derivation and model assumptions",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "الصفحات المطبوعة 919–922؛ للحالة العامة المعادلة (1)، والصفحات 925–926 لشروط النموذج والاستنتاج.",
+          "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "الحصة التي تعظّم نمو Kelly تعتمد على احتمالات النتائج ومضاعفات/عوائد الرهان وافتراضات النموذج؛ لذا لا تنتج من الورقة نسبة مخاطرة عامة مستقلة عن تلك المدخلات.",
+        "claim_type": "INTERPRETATION",
+        "editorial_action": "الإبقاء بوصفه تفسيرًا للمعادلات، مع عدم الادعاء بأن الورقة تضمن صلاحية تقديرات سوقية أو معايرة كريبتو.",
+        "evidence_type": "TECHNICAL_OR_MATHEMATICAL_DERIVATION",
+        "locator": "الصفحات المطبوعة 919–922؛ للحالة العامة المعادلة (1)، والصفحات 925–926 لشروط النموذج والاستنتاج.",
+        "source_id": "S-P4-19",
+        "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+      }
+    },
+    {
+      "claim_id": "K-P4-012-C06",
+      "text": "يتطلب تطبيق نتيجة النمو اللوغاريتمي كما تعرضها الورقة سياق الرهانات المتكررة وإعادة استثمار الأرباح وإمكان التحكم بمقدار المال المستثمر؛ وتقيّد الورقة بعض النتائج باستراتيجيات تخصيص ثابتة محددة.",
+      "claim_type": "FACT",
+      "evidence_type": "DIRECT_SOURCE_STATEMENT",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: DIRECT_SUPPORT_WITHIN_SCOPE. إجراء التحرير: الإبقاء مع تلخيص القيود، وعدم تعميم النتيجة على تداول فعلي مختلف عن النموذج.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "RETAIN_WITHIN_SCOPE",
+      "reviewer_support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE",
+      "source_refs": [
+        {
+          "source_id": "S-P4-19",
+          "title": "A New Interpretation of Information Rate",
+          "provider_or_author": "J. L. Kelly Jr.",
+          "uri": "https://www.princeton.edu/~wbialek/rome/refs/kelly_56.pdf",
+          "source_type": "academic_paper",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Log-growth derivation and model assumptions",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "الصفحات المطبوعة 925–926؛ شروط إعادة الاستثمار والتحكم بالمبلغ وحدود المقارنة بين الاستراتيجيات.",
+          "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "يتطلب تطبيق نتيجة النمو اللوغاريتمي كما تعرضها الورقة سياق الرهانات المتكررة وإعادة استثمار الأرباح وإمكان التحكم بمقدار المال المستثمر؛ وتقيّد الورقة بعض النتائج باستراتيجيات تخصيص ثابتة محددة.",
+        "claim_type": "FACT",
+        "editorial_action": "الإبقاء مع تلخيص القيود، وعدم تعميم النتيجة على تداول فعلي مختلف عن النموذج.",
+        "evidence_type": "DIRECT_SOURCE_STATEMENT",
+        "locator": "الصفحات المطبوعة 925–926؛ شروط إعادة الاستثمار والتحكم بالمبلغ وحدود المقارنة بين الاستراتيجيات.",
+        "source_id": "S-P4-19",
+        "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+      }
+    },
+    {
+      "claim_id": "K-P4-012-C07",
+      "text": "ينبغي لكل سيناريو قابل للتكذيب أن يحدد شرط تفعيل وإبطال وأفقًا وبيانات لازمة.",
+      "claim_type": "PROCEDURE",
+      "evidence_type": "PROPOSED_PROCEDURE",
+      "evidence_strength": "INSUFFICIENT",
+      "evidence_rationale": "مراجعة المصدر: UNSUPPORTED_SUSPEND. إجراء التحرير: حذفه من النواة المصدرية؛ إن أُبقي مستقبلًا فيوسم بوضوح كإجراء مقترح مستقل يحتاج سندًا/قرارًا منفصلًا.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "SUSPEND",
+      "reviewer_support_verdict": "UNSUPPORTED_SUSPEND",
+      "source_refs": [
+        {
+          "source_id": "S-P4-18",
+          "title": "Stop Orders in Volatile Markets",
+          "provider_or_author": "FINRA",
+          "uri": "https://www.finra.org/investors/insights/stop-orders-factors-consider-during-volatile-markets",
+          "source_type": "official_investor_guidance",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Stop/stop-limit mechanics for U.S. equity context",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "لا يوجد موضع داعم لهذا الإجراء في المصدرين؛ سجّل تدقيق Phase 4.1 هذا الغياب في K-P4-012، فقرتي 11–15. لا يُعد التدقيق مصدرًا بديلًا.",
+          "support_verdict": "UNSUPPORTED_SUSPEND"
+        },
+        {
+          "source_id": "S-P4-19",
+          "title": "A New Interpretation of Information Rate",
+          "provider_or_author": "J. L. Kelly Jr.",
+          "uri": "https://www.princeton.edu/~wbialek/rome/refs/kelly_56.pdf",
+          "source_type": "academic_paper",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Log-growth derivation and model assumptions",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "لا يوجد موضع داعم لهذا الإجراء في المصدرين؛ سجّل تدقيق Phase 4.1 هذا الغياب في K-P4-012، فقرتي 11–15. لا يُعد التدقيق مصدرًا بديلًا.",
+          "support_verdict": "UNSUPPORTED_SUSPEND"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "ينبغي لكل سيناريو قابل للتكذيب أن يحدد شرط تفعيل وإبطال وأفقًا وبيانات لازمة.",
+        "claim_type": "PROCEDURE",
+        "editorial_action": "حذفه من النواة المصدرية؛ إن أُبقي مستقبلًا فيوسم بوضوح كإجراء مقترح مستقل يحتاج سندًا/قرارًا منفصلًا.",
+        "evidence_type": "PROPOSED_PROCEDURE",
+        "locator": "لا يوجد موضع داعم لهذا الإجراء في المصدرين؛ سجّل تدقيق Phase 4.1 هذا الغياب في K-P4-012، فقرتي 11–15. لا يُعد التدقيق مصدرًا بديلًا.",
+        "source_id": "S-P4-18;S-P4-19",
+        "support_verdict": "UNSUPPORTED_SUSPEND"
+      }
+    },
+    {
+      "claim_id": "K-P4-012-C08",
+      "text": "الخسارة الممكنة تُحسب بصيغة عامة من فرق الدخول والخروج وحجم المركز مضافًا إليه الرسوم والانزلاق والتنفيذ، ويمكن إعلان حد أقصى للمخاطرة بافتراض fill.",
+      "claim_type": "INTERPRETATION",
+      "evidence_type": "TECHNICAL_OR_MATHEMATICAL_DERIVATION",
+      "evidence_strength": "INSUFFICIENT",
+      "evidence_rationale": "مراجعة المصدر: UNSUPPORTED_SUSPEND. إجراء التحرير: تعليق الصيغة والحد الأقصى إلى حين توثيق نموذج المنتج والكمية ووحدات العقد والتكاليف والتنفيذ بمصادر ملائمة؛ لا تنسب ذلك إلى المرجعين الحاليين.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "SUSPEND",
+      "reviewer_support_verdict": "UNSUPPORTED_SUSPEND",
+      "source_refs": [
+        {
+          "source_id": "S-P4-18",
+          "title": "Stop Orders in Volatile Markets",
+          "provider_or_author": "FINRA",
+          "uri": "https://www.finra.org/investors/insights/stop-orders-factors-consider-during-volatile-markets",
+          "source_type": "official_investor_guidance",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Stop/stop-limit mechanics for U.S. equity context",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "لا يوجد موضع في المصدرين يقرر هذه الصيغة الشاملة أو مكونات التكاليف أو حدًا أقصى للخسارة؛ S-P4-18 يدعم فقط اختلاف سعر التنفيذ/احتمال عدم تنفيذ stop-limit ضمن نطاقه.",
+          "support_verdict": "UNSUPPORTED_SUSPEND"
+        },
+        {
+          "source_id": "S-P4-19",
+          "title": "A New Interpretation of Information Rate",
+          "provider_or_author": "J. L. Kelly Jr.",
+          "uri": "https://www.princeton.edu/~wbialek/rome/refs/kelly_56.pdf",
+          "source_type": "academic_paper",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Log-growth derivation and model assumptions",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "لا يوجد موضع في المصدرين يقرر هذه الصيغة الشاملة أو مكونات التكاليف أو حدًا أقصى للخسارة؛ S-P4-18 يدعم فقط اختلاف سعر التنفيذ/احتمال عدم تنفيذ stop-limit ضمن نطاقه.",
+          "support_verdict": "UNSUPPORTED_SUSPEND"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "الخسارة الممكنة تُحسب بصيغة عامة من فرق الدخول والخروج وحجم المركز مضافًا إليه الرسوم والانزلاق والتنفيذ، ويمكن إعلان حد أقصى للمخاطرة بافتراض fill.",
+        "claim_type": "INTERPRETATION",
+        "editorial_action": "تعليق الصيغة والحد الأقصى إلى حين توثيق نموذج المنتج والكمية ووحدات العقد والتكاليف والتنفيذ بمصادر ملائمة؛ لا تنسب ذلك إلى المرجعين الحاليين.",
+        "evidence_type": "TECHNICAL_OR_MATHEMATICAL_DERIVATION",
+        "locator": "لا يوجد موضع في المصدرين يقرر هذه الصيغة الشاملة أو مكونات التكاليف أو حدًا أقصى للخسارة؛ S-P4-18 يدعم فقط اختلاف سعر التنفيذ/احتمال عدم تنفيذ stop-limit ضمن نطاقه.",
+        "source_id": "S-P4-18;S-P4-19",
+        "support_verdict": "UNSUPPORTED_SUSPEND"
+      }
+    },
+    {
+      "claim_id": "K-P4-012-C09",
+      "text": "يمكن نقل سلوك أوامر الوقف الذي يصفه FINRA إلى أسواق الكريبتو أو منصاتها.",
+      "claim_type": "HYPOTHESIS",
+      "evidence_type": "INTERPRETIVE_GUIDANCE",
+      "evidence_strength": "INSUFFICIENT",
+      "evidence_rationale": "مراجعة المصدر: UNSUPPORTED_SUSPEND. إجراء التحرير: تعليق أي تعميم؛ اشترط مواصفات موثقة مستقلة للمنصة والمنتج ونوع الأمر ومرجع المحفز والتنفيذ.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "SUSPEND",
+      "reviewer_support_verdict": "UNSUPPORTED_SUSPEND",
+      "source_refs": [
+        {
+          "source_id": "S-P4-18",
+          "title": "Stop Orders in Volatile Markets",
+          "provider_or_author": "FINRA",
+          "uri": "https://www.finra.org/investors/insights/stop-orders-factors-consider-during-volatile-markets",
+          "source_type": "official_investor_guidance",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Stop/stop-limit mechanics for U.S. equity context",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "المصدر يصف أوامر الأسهم الأمريكية؛ سجل المصدر يقيّد النطاق في S-P4-18، ولا يورد موضعًا عن منصات كريبتو.",
+          "support_verdict": "UNSUPPORTED_SUSPEND"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "يمكن نقل سلوك أوامر الوقف الذي يصفه FINRA إلى أسواق الكريبتو أو منصاتها.",
+        "claim_type": "HYPOTHESIS",
+        "editorial_action": "تعليق أي تعميم؛ اشترط مواصفات موثقة مستقلة للمنصة والمنتج ونوع الأمر ومرجع المحفز والتنفيذ.",
+        "evidence_type": "INTERPRETIVE_GUIDANCE",
+        "locator": "المصدر يصف أوامر الأسهم الأمريكية؛ سجل المصدر يقيّد النطاق في S-P4-18، ولا يورد موضعًا عن منصات كريبتو.",
+        "source_id": "S-P4-18",
+        "support_verdict": "UNSUPPORTED_SUSPEND"
+      }
+    },
+    {
+      "claim_id": "K-P4-012-C10",
+      "text": "جودة رسم السيناريو أو حساب R:R يثبت الربحية أو نتيجة تداول تجريبية.",
+      "claim_type": "INTERPRETATION",
+      "evidence_type": "EMPIRICAL_RESULT",
+      "evidence_strength": "INSUFFICIENT",
+      "evidence_rationale": "مراجعة المصدر: UNSUPPORTED_SUSPEND. إجراء التحرير: عدم تضمين أي ادعاء أداء/ربحية أو نتيجة تجريبية؛ لا توجد هنا نتيجة تداول لتقييمها.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "SUSPEND",
+      "reviewer_support_verdict": "UNSUPPORTED_SUSPEND",
+      "source_refs": [
+        {
+          "source_id": "S-P4-18",
+          "title": "Stop Orders in Volatile Markets",
+          "provider_or_author": "FINRA",
+          "uri": "https://www.finra.org/investors/insights/stop-orders-factors-consider-during-volatile-markets",
+          "source_type": "official_investor_guidance",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Stop/stop-limit mechanics for U.S. equity context",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "لا يقدم أي من المصدرين اختبارًا تجريبيًا لربحية سيناريو تداول أو R:R؛ FINRA إرشاد آلية أوامر وKelly اشتقاق نموذج رهان.",
+          "support_verdict": "UNSUPPORTED_SUSPEND"
+        },
+        {
+          "source_id": "S-P4-19",
+          "title": "A New Interpretation of Information Rate",
+          "provider_or_author": "J. L. Kelly Jr.",
+          "uri": "https://www.princeton.edu/~wbialek/rome/refs/kelly_56.pdf",
+          "source_type": "academic_paper",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Log-growth derivation and model assumptions",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "لا يقدم أي من المصدرين اختبارًا تجريبيًا لربحية سيناريو تداول أو R:R؛ FINRA إرشاد آلية أوامر وKelly اشتقاق نموذج رهان.",
+          "support_verdict": "UNSUPPORTED_SUSPEND"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "جودة رسم السيناريو أو حساب R:R يثبت الربحية أو نتيجة تداول تجريبية.",
+        "claim_type": "INTERPRETATION",
+        "editorial_action": "عدم تضمين أي ادعاء أداء/ربحية أو نتيجة تجريبية؛ لا توجد هنا نتيجة تداول لتقييمها.",
+        "evidence_type": "EMPIRICAL_RESULT",
+        "locator": "لا يقدم أي من المصدرين اختبارًا تجريبيًا لربحية سيناريو تداول أو R:R؛ FINRA إرشاد آلية أوامر وKelly اشتقاق نموذج رهان.",
+        "source_id": "S-P4-18;S-P4-19",
+        "support_verdict": "UNSUPPORTED_SUSPEND"
+      }
+    }
+  ],
+  "knowledge_state": "DRAFT",
+  "approval_state": "PENDING",
+  "knowledge_layer": "ORGANIZED_KNOWLEDGE",
+  "classification": {
+    "school": "cross_school",
+    "concept_tags": [
+      "risk",
+      "invalidation",
+      "scenario",
+      "execution"
+    ],
+    "asset_classes": []
+  },
+  "scope": {
+    "asset_or_domain": "all_assets",
+    "market": "venue_and_instrument_specific",
+    "venues": [],
+    "timeframe": "scenario_horizon",
+    "data_fields": [],
+    "units": [],
+    "scope_origin": "PR8 record-level scope fields; exact raw values retained in legacy payload; blank venues/data_fields/units mean unspecified, not universal."
+  },
+  "applicability_conditions": [
+    "يُستخدم وصف أمر الوقف ضمن نطاق الأسهم الأمريكية وآليات الأوامر التي يشرحها FINRA فقط.",
+    "يُستخدم اشتقاق Kelly فقط بوصفه نتيجة نموذج رهان متكرر بمدخلات وافتراضات محددة، مع ذكر الاعتماد على الاحتمالات والمكاسب وشروط إعادة الاستثمار والتحكم في المبلغ.",
+    "أي استخدام خارج هذا النطاق يتطلب توثيقًا مستقلًا لآلية المنتج/المنصة والبيانات والافتراضات؛ المصادر الحالية لا تحقق ذلك."
+  ],
+  "exclusion_conditions": [
+    "لا تعمم آلية FINRA على منصات الكريبتو أو Spot أو Perpetual أو الأوامر المركزية/اللامركزية دون سند مختص بالمنصة والمنتج.",
+    "لا تعامل سعر الوقف كضمان لسعر التنفيذ أو لحد أقصى للخسارة؛ ولا تفترض أن أمر الوقف المحدد سيُنفذ.",
+    "لا تعامل Kelly كنسبة مخاطرة ثابتة عامة أو كدليل على ربحية تداول أصل بعينه.",
+    "لا تستنتج أداءً تجريبيًا أو صلاحية R:R أو جودة تنبؤية من الإرشاد أو الاشتقاق الرياضي وحدهما."
+  ],
+  "invalidation_conditions": [],
+  "record_sources": [
+    {
+      "source_id": "S-P4-18",
+      "title": "Stop Orders in Volatile Markets",
+      "provider_or_author": "FINRA",
+      "uri": "https://www.finra.org/investors/insights/stop-orders-factors-consider-during-volatile-markets",
+      "source_type": "official_investor_guidance",
+      "published_at_utc": "",
+      "retrieved_at_utc": "2026-12-09",
+      "registry_claim_scope": "Stop/stop-limit mechanics for U.S. equity context",
+      "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+      "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+      "registry_status": "DRAFT",
+      "claim_locator": "RECORD_LEVEL_ONLY: PR8 source_ids; not assigned to an individual claim",
+      "support_verdict": "UNASSIGNED_RECORD_LEVEL_SOURCE"
+    },
+    {
+      "source_id": "S-P4-19",
+      "title": "A New Interpretation of Information Rate",
+      "provider_or_author": "J. L. Kelly Jr.",
+      "uri": "https://www.princeton.edu/~wbialek/rome/refs/kelly_56.pdf",
+      "source_type": "academic_paper",
+      "published_at_utc": "",
+      "retrieved_at_utc": "2026-12-09",
+      "registry_claim_scope": "Log-growth derivation and model assumptions",
+      "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+      "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+      "registry_status": "DRAFT",
+      "claim_locator": "RECORD_LEVEL_ONLY: PR8 source_ids; not assigned to an individual claim",
+      "support_verdict": "UNASSIGNED_RECORD_LEVEL_SOURCE"
+    }
+  ],
+  "relationships": [
+    {
+      "relation_type": "RELATED_TO",
+      "target_id": "K-P4-001",
+      "rationale": "أُخذت العلاقة من PR #8 related_ids؛ لم يسجل صف الفهرس تعليل العلاقة.",
+      "rationale_origin": "MIGRATION_NOTE",
+      "status": "OPEN"
+    },
+    {
+      "relation_type": "RELATED_TO",
+      "target_id": "K-P4-006",
+      "rationale": "أُخذت العلاقة من PR #8 related_ids؛ لم يسجل صف الفهرس تعليل العلاقة.",
+      "rationale_origin": "MIGRATION_NOTE",
+      "status": "OPEN"
+    },
+    {
+      "relation_type": "RELATED_TO",
+      "target_id": "K-P4-008",
+      "rationale": "أُخذت العلاقة من PR #8 related_ids؛ لم يسجل صف الفهرس تعليل العلاقة.",
+      "rationale_origin": "MIGRATION_NOTE",
+      "status": "OPEN"
+    },
+    {
+      "relation_type": "RELATED_TO",
+      "target_id": "K-P4-010",
+      "rationale": "أُخذت العلاقة من PR #8 related_ids؛ لم يسجل صف الفهرس تعليل العلاقة.",
+      "rationale_origin": "MIGRATION_NOTE",
+      "status": "OPEN"
+    }
+  ],
+  "related_cases": [],
+  "related_experiments": [],
+  "content_tests": [
+    {
+      "test_id": "K-P4-012-PT",
+      "kind": "POSITIVE",
+      "setup": "سهم أمريكي في السياق الذي تصفه FINRA؛ يبلغ السعر المحفز لأمر وقف يتحول إلى أمر سوق، مع احتمال تحرك سريع للسوق.",
+      "expected": "APPLIES",
+      "rationale": "ينطبق التحذير المحدود: سعر التنفيذ قد يختلف عن سعر الوقف. لا يثبت المثال خسارة نهائية أو نتيجة تداول.",
+      "evidence_anchor": "S-P4-18، “A stop order becomes a market order” و“Stop Prices Aren’t Guaranteed Execution Prices”.",
+      "independent_validity": "PASS"
+    },
+    {
+      "test_id": "K-P4-012-CX",
+      "kind": "COUNTEREXAMPLE",
+      "setup": "عقد دائم على منصة كريبتو؛ لا تتوفر مواصفات موثقة لمعنى سعر المحفز أو نوع الأمر أو قواعد التنفيذ/التصفية لدى المنصة.",
+      "expected": "INSUFFICIENT_DATA",
+      "rationale": "مصدر FINRA خاص بسياق الأسهم الأمريكية ولا يثبت سلوك هذه المنصة أو المنتج؛ لا يصح افتراض انتقال الآلية.",
+      "evidence_anchor": "S-P4-18، نطاق المصدر المسجل: آليات stop/stop-limit في سياق الأسهم الأمريكية؛ لا يوجد موضع عن كريبتو.",
+      "independent_validity": "PASS"
+    }
+  ],
+  "review_history": [
+    {
+      "event_id": "K-P4-012-IR-778ab5ad9989",
+      "event_type": "INDEPENDENT_REVIEW",
+      "actor": "independent validation job 778ab5ad9989",
+      "timestamp_utc": "2026-12-13T08:11:37.080Z",
+      "reference": "phase4.2/provenance/reviewer/independent_validation.json#K-P4-012",
+      "commit_sha": "bc535e5423c62adb9fef80670efe436cbbcee426",
+      "outcome": "PASS",
+      "rationale": "آلية stop/stop-limit مقيدة بسياق FINRA للأسهم الأمريكية، وKelly معروض كنموذج رهان ذي افتراضات لا كنسبة مخاطرة عامة. الصيغة الشاملة للخسارة وإجراء السيناريو غير المدعومين عُلّقا بدل تمريرهما كحقائق. Test review: الموجب يختبر تحذير سعر التنفيذ ضمن نطاق المصدر، والمثال المضاد يصنف نقل الآلية إلى عقد كريبتو بلا مواصفات على أنه بيانات غير كافية؛ كلاهما صالح."
+    }
+  ],
+  "retrieval": {
+    "search_fields": [
+      {
+        "field": "search_title",
+        "value": "الإبطال والمخاطرة مشروطان بآلية التنفيذ",
+        "origin": "PR8 knowledge_index.csv::search_title",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_tags",
+        "value": "risk; invalidation; scenario; execution; execution slippage; scenario invalidation; انزلاق التنفيذ; إبطال السيناريو",
+        "origin": "PR8 knowledge_index.csv::search_tags",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_definition",
+        "value": "السيناريو القابل للتكذيب يحدد شرط تفعيل وشرط إبطال وأفقًا وبيانات لازمة. خسارة المركز الممكنة تعتمد على فرق سعر الدخول والخروج، حجم المركز، والرسوم والانزلاق والتنفيذ؛ أمر الوقف لا يضمن سعر التنفيذ. صيغة Kelly لتعظيم النمو اللوغاريتمي تعتمد نموذج رهان واحتمالات ومكاسب معلومة نسبيًا، ولا تعطي نسبة عامة دون تقدير صالح.",
+        "origin": "PR8 knowledge_index.csv::search_definition",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_application_conditions",
+        "value": "افصل الأصل عن التنفيذ؛ استخدم سيولة ورسوم وانزلاق وساعات سوق وأمر المنصة المحددة. افصح عن فجوة التنفيذ أو احتمال عدم الامتلاء، واحتفظ بنطاقات بدل دقة زائفة.",
+        "origin": "PR8 knowledge_index.csv::search_application_conditions",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_limitations",
+        "value": "لا يجيز استعمال وقف سعري كضمان خسارة قصوى، ولا اعتماد نسبة مخاطرة ثابتة مستنتجة من Kelly بلا معايرة احتمالات وشروط النموذج، ولا استنتاج ربحية من جودة رسم السيناريو.",
+        "origin": "PR8 knowledge_index.csv::search_limitations",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_examples",
+        "value": "مثال صالح: اختبار استراتيجية مع سعر دخول وخروج قابلين للتنفيذ، رسوم وانزلاق وحد فشل محدد. مثال مضاد: R:R محسوب من إغلاق مثالي دون فحص هل لامس الهدف قبل الإبطال أو هل كان الحد قابلًا للتعبئة.",
+        "origin": "PR8 knowledge_index.csv::search_examples",
+        "weight": null,
+        "scope_gate": null
+      }
+    ],
+    "search_terms": [
+      "risk",
+      "invalidation",
+      "scenario",
+      "execution",
+      "execution slippage",
+      "scenario invalidation",
+      "انزلاق التنفيذ",
+      "إبطال السيناريو"
+    ],
+    "field_metadata": [
+      {
+        "field": "search_title",
+        "value": "الإبطال والمخاطرة مشروطان بآلية التنفيذ",
+        "origin": "PR8 knowledge_index.csv::search_title",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_tags",
+        "value": "risk; invalidation; scenario; execution; execution slippage; scenario invalidation; انزلاق التنفيذ; إبطال السيناريو",
+        "origin": "PR8 knowledge_index.csv::search_tags",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_definition",
+        "value": "السيناريو القابل للتكذيب يحدد شرط تفعيل وشرط إبطال وأفقًا وبيانات لازمة. خسارة المركز الممكنة تعتمد على فرق سعر الدخول والخروج، حجم المركز، والرسوم والانزلاق والتنفيذ؛ أمر الوقف لا يضمن سعر التنفيذ. صيغة Kelly لتعظيم النمو اللوغاريتمي تعتمد نموذج رهان واحتمالات ومكاسب معلومة نسبيًا، ولا تعطي نسبة عامة دون تقدير صالح.",
+        "origin": "PR8 knowledge_index.csv::search_definition",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_application_conditions",
+        "value": "افصل الأصل عن التنفيذ؛ استخدم سيولة ورسوم وانزلاق وساعات سوق وأمر المنصة المحددة. افصح عن فجوة التنفيذ أو احتمال عدم الامتلاء، واحتفظ بنطاقات بدل دقة زائفة.",
+        "origin": "PR8 knowledge_index.csv::search_application_conditions",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_limitations",
+        "value": "لا يجيز استعمال وقف سعري كضمان خسارة قصوى، ولا اعتماد نسبة مخاطرة ثابتة مستنتجة من Kelly بلا معايرة احتمالات وشروط النموذج، ولا استنتاج ربحية من جودة رسم السيناريو.",
+        "origin": "PR8 knowledge_index.csv::search_limitations",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_examples",
+        "value": "مثال صالح: اختبار استراتيجية مع سعر دخول وخروج قابلين للتنفيذ، رسوم وانزلاق وحد فشل محدد. مثال مضاد: R:R محسوب من إغلاق مثالي دون فحص هل لامس الهدف قبل الإبطال أو هل كان الحد قابلًا للتعبئة.",
+        "origin": "PR8 knowledge_index.csv::search_examples",
+        "weight": null,
+        "scope_gate": null
+      }
+    ]
+  },
+  "legacy_record_metadata": {
+    "created_at_utc_raw": "2026-12-09",
+    "last_reviewed_at_utc_raw": "2026-12-09",
+    "notes_raw": "record_version=0.1.0; reviewer=Manus; owner_approval=not_received; قوي لآليات أسهم FINRA وافتراضات Kelly؛ لا يعمم على منصات كريبتو بلا تحقق.",
+    "claim_type_raw": "PROCEDURE",
+    "evidence_grade_raw": "moderate",
+    "verification_status_raw": "DRAFT",
+    "record_path_raw": "01_KNOWLEDGE/core_principles/phase4_knowledge_core_drafts.md"
+  },
+  "legacy_payloads": [
+    {
+      "source_schema": "PR8 knowledge_index.csv (26 columns)",
+      "source_pr": 8,
+      "source_head_sha": "bc535e5423c62adb9fef80670efe436cbbcee426",
+      "source_path": "phase4.2/migration/fixtures/pr8_index.csv",
+      "field_order": [
+        "knowledge_id",
+        "title",
+        "claim_type",
+        "knowledge_layer",
+        "school",
+        "concept_tags",
+        "asset_or_domain",
+        "market_scope",
+        "timeframe_scope",
+        "verification_status",
+        "evidence_grade",
+        "source_ids",
+        "related_ids",
+        "contradiction_ids",
+        "case_ids",
+        "experiment_ids",
+        "record_path",
+        "created_at_utc",
+        "last_reviewed_at_utc",
+        "notes",
+        "search_title",
+        "search_tags",
+        "search_definition",
+        "search_application_conditions",
+        "search_limitations",
+        "search_examples"
+      ],
+      "fields": {
+        "knowledge_id": "K-P4-012",
+        "title": "الإبطال والمخاطرة مشروطان بآلية التنفيذ",
+        "claim_type": "PROCEDURE",
+        "knowledge_layer": "ORGANIZED_KNOWLEDGE",
+        "school": "cross_school",
+        "concept_tags": "risk;invalidation;scenario;execution",
+        "asset_or_domain": "all_assets",
+        "market_scope": "venue_and_instrument_specific",
+        "timeframe_scope": "scenario_horizon",
+        "verification_status": "DRAFT",
+        "evidence_grade": "moderate",
+        "source_ids": "S-P4-18;S-P4-19",
+        "related_ids": "K-P4-001;K-P4-006;K-P4-008;K-P4-010",
+        "contradiction_ids": "",
+        "case_ids": "",
+        "experiment_ids": "",
+        "record_path": "01_KNOWLEDGE/core_principles/phase4_knowledge_core_drafts.md",
+        "created_at_utc": "2026-12-09",
+        "last_reviewed_at_utc": "2026-12-09",
+        "notes": "record_version=0.1.0; reviewer=Manus; owner_approval=not_received; قوي لآليات أسهم FINRA وافتراضات Kelly؛ لا يعمم على منصات كريبتو بلا تحقق.",
+        "search_title": "الإبطال والمخاطرة مشروطان بآلية التنفيذ",
+        "search_tags": "risk; invalidation; scenario; execution; execution slippage; scenario invalidation; انزلاق التنفيذ; إبطال السيناريو",
+        "search_definition": "السيناريو القابل للتكذيب يحدد شرط تفعيل وشرط إبطال وأفقًا وبيانات لازمة. خسارة المركز الممكنة تعتمد على فرق سعر الدخول والخروج، حجم المركز، والرسوم والانزلاق والتنفيذ؛ أمر الوقف لا يضمن سعر التنفيذ. صيغة Kelly لتعظيم النمو اللوغاريتمي تعتمد نموذج رهان واحتمالات ومكاسب معلومة نسبيًا، ولا تعطي نسبة عامة دون تقدير صالح.",
+        "search_application_conditions": "افصل الأصل عن التنفيذ؛ استخدم سيولة ورسوم وانزلاق وساعات سوق وأمر المنصة المحددة. افصح عن فجوة التنفيذ أو احتمال عدم الامتلاء، واحتفظ بنطاقات بدل دقة زائفة.",
+        "search_limitations": "لا يجيز استعمال وقف سعري كضمان خسارة قصوى، ولا اعتماد نسبة مخاطرة ثابتة مستنتجة من Kelly بلا معايرة احتمالات وشروط النموذج، ولا استنتاج ربحية من جودة رسم السيناريو.",
+        "search_examples": "مثال صالح: اختبار استراتيجية مع سعر دخول وخروج قابلين للتنفيذ، رسوم وانزلاق وحد فشل محدد. مثال مضاد: R:R محسوب من إغلاق مثالي دون فحص هل لامس الهدف قبل الإبطال أو هل كان الحد قابلًا للتعبئة."
+      },
+      "source_registry_rows": [
+        {
+          "source_id": "S-P4-18",
+          "title": "Stop Orders in Volatile Markets",
+          "author_or_provider": "FINRA",
+          "url": "https://www.finra.org/investors/insights/stop-orders-factors-consider-during-volatile-markets",
+          "source_type": "official_investor_guidance",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "claim_scope": "Stop/stop-limit mechanics for U.S. equity context",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "status": "DRAFT"
+        },
+        {
+          "source_id": "S-P4-19",
+          "title": "A New Interpretation of Information Rate",
+          "author_or_provider": "J. L. Kelly Jr.",
+          "url": "https://www.princeton.edu/~wbialek/rome/refs/kelly_56.pdf",
+          "source_type": "academic_paper",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "claim_scope": "Log-growth derivation and model assumptions",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "status": "DRAFT"
+        }
+      ]
+    }
+  ],
+  "migration_state": "MAPPED",
+  "migration_warnings": [
+    "Evidence strength is NOT_ASSESSED per atomic claim; PR8 evidence_grade is preserved raw and is not silently equated to that scale.",
+    "Record-level source_ids are not assigned to claims; only reviewer claim-level source references are linked to claims.",
+    "Approval state PENDING is a project-policy mapping; no owner approval exists and knowledge_state remains DRAFT.",
+    "Candidate ranking is qualitative review only and does not approve or activate the record."
+  ],
+  "candidate_assessment": {
+    "shortlist_rank": 5,
+    "scores_0_to_2": {
+      "source_strength": 1,
+      "technical_accuracy": 2,
+      "applicability_clarity": 2,
+      "testability": 1,
+      "crypto_usefulness": 1,
+      "distinctness": 1
+    },
+    "rationale": "يحفظ تحذير تنفيذ موثقًا ويعرض Kelly ضمن افتراضاته، مع رفض صريح لنقل FINRA إلى الكريبتو بلا مواصفات.",
+    "remaining_limit": "الفائدة الكريبتوية غير مثبتة، والبطاقة تجمع موضوعين محدودي الصلة ولا تقدم اختبار أداء أو نتيجة تداول.",
+    "not_an_approval": true
+  }
+}

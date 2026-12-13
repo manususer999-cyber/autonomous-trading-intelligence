@@ -1,0 +1,751 @@
+{
+  "schema_version": "ati.knowledge/1.0.0-proposal",
+  "knowledge_id": "K-P4-008",
+  "revision": "0.1.0-proposal",
+  "identity": {
+    "title": "بيانات HTF غير المؤكدة ومخاطر lookahead في Pine",
+    "definition": "في Pine، قد تحتوي أشرطة الزمن الحقيقي معلومات HTF غير مؤكدة من شموع قيد التطور، ويوثق المثال قيمة high غير المؤكدة وإعادة كتابة النتائج بعد إعادة التحميل.",
+    "aliases": []
+  },
+  "claims": [
+    {
+      "claim_id": "K-P4-008-C01",
+      "text": "في Pine، قد تحتوي أشرطة الزمن الحقيقي معلومات HTF غير مؤكدة من شموع قيد التطور، ويوثق المثال قيمة high غير المؤكدة وإعادة كتابة النتائج بعد إعادة التحميل.",
+      "claim_type": "FACT",
+      "evidence_type": "DIRECT_SOURCE_STATEMENT",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: DIRECT_SUPPORT_WITHIN_SCOPE. إجراء التحرير: أُبقي الادعاء مقيدًا بـPine وبيانات HTF؛ لا أعممه على كل الحقول أو المزودين.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "RETAIN_WITHIN_SCOPE",
+      "reviewer_support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE",
+      "source_refs": [
+        {
+          "source_id": "S-P4-10",
+          "title": "Other Timeframes and Data",
+          "provider_or_author": "TradingView",
+          "uri": "https://www.tradingview.com/pine-script-docs/concepts/other-timeframes-and-data/",
+          "source_type": "official_software_docs",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Higher-timeframe values, repainting and lookahead behavior in Pine",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "Other timeframes and data → Avoiding repainting — Higher-timeframe data؛ كذلك شرح المثال في lookahead عن HTF unconfirmed high وإعادة الكتابة بعد reload.",
+          "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "في Pine، قد تحتوي أشرطة الزمن الحقيقي معلومات HTF غير مؤكدة من شموع قيد التطور، ويوثق المثال قيمة high غير المؤكدة وإعادة كتابة النتائج بعد إعادة التحميل.",
+        "claim_type": "FACT",
+        "editorial_action": "أُبقي الادعاء مقيدًا بـPine وبيانات HTF؛ لا أعممه على كل الحقول أو المزودين.",
+        "evidence_type": "DIRECT_SOURCE_STATEMENT",
+        "locator": "Other timeframes and data → Avoiding repainting — Higher-timeframe data؛ كذلك شرح المثال في lookahead عن HTF unconfirmed high وإعادة الكتابة بعد reload.",
+        "source_id": "S-P4-10",
+        "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+      }
+    },
+    {
+      "claim_id": "K-P4-008-C02",
+      "text": "في نمط Pine الموثق، تتطلب قراءة قيمة HTF سابقة مؤكدة إزاحة تاريخية مناسبة عند استخدام lookahead_on؛ لا يحدد هذا السجل صيغة برمجية بعينها.",
+      "claim_type": "FACT",
+      "evidence_type": "DIRECT_SOURCE_STATEMENT",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: DIRECT_SUPPORT_WITHIN_SCOPE. إجراء التحرير: تعميم المثال إلى شرط الإزاحة فقط؛ الصيغة high[1] غير متحققة من ملخص المصدر المحلي.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "RETAIN_WITHIN_SCOPE",
+      "reviewer_support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE",
+      "source_refs": [
+        {
+          "source_id": "S-P4-10",
+          "title": "Other Timeframes and Data",
+          "provider_or_author": "TradingView",
+          "uri": "https://www.tradingview.com/pine-script-docs/concepts/other-timeframes-and-data/",
+          "source_type": "official_software_docs",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Higher-timeframe values, repainting and lookahead behavior in Pine",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "S-P4-10، مواضع Higher timeframes وAvoiding repainting — Higher-timeframe data؛ إزاحة مناسبة موصوفة في نمط HTF، دون نقل صيغة غير متحققة من الملخص المحلي.",
+          "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "في Pine، يمكن لـrequest.security مع lookahead_on دون offset تاريخي مناسب أن يعرض high HTF النهائي على أشرطة تاريخية قبل توافره؛ وتعرض الوثيقة high[1] مع lookahead_on مثالًا للإزاحة.",
+        "claim_type": "FACT",
+        "editorial_action": "أُبقي التحذير والمثال ضمن Pine، مع التصريح أن الخطر يتعلق بغياب offset ملائم لا بالمعامل وحده في كل حالة.",
+        "evidence_type": "DIRECT_SOURCE_STATEMENT",
+        "locator": "Other timeframes and data → lookahead؛ فقرة التحذير من تسرب المستقبل ومثال high مقابل high[1] مع barmerge.lookahead_on.",
+        "source_id": "S-P4-10",
+        "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+      }
+    },
+    {
+      "claim_id": "K-P4-008-C03",
+      "text": "في نمط Pine الموثق، تتطلب قراءة قيمة HTF سابقة مؤكدة إزاحة تاريخية مناسبة عند استخدام lookahead_on؛ لا يحدد هذا السجل صيغة برمجية بعينها.",
+      "claim_type": "PROCEDURE",
+      "evidence_type": "DIRECT_SOURCE_STATEMENT",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: DIRECT_SUPPORT_WITHIN_SCOPE. إجراء التحرير: تعميم المثال إلى شرط الإزاحة فقط؛ الصيغة high[1] غير متحققة من ملخص المصدر المحلي.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "RETAIN_WITHIN_SCOPE",
+      "reviewer_support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE",
+      "source_refs": [
+        {
+          "source_id": "S-P4-10",
+          "title": "Other Timeframes and Data",
+          "provider_or_author": "TradingView",
+          "uri": "https://www.tradingview.com/pine-script-docs/concepts/other-timeframes-and-data/",
+          "source_type": "official_software_docs",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Higher-timeframe values, repainting and lookahead behavior in Pine",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "S-P4-10، مواضع Higher timeframes وAvoiding repainting — Higher-timeframe data؛ إزاحة مناسبة موصوفة في نمط HTF، دون نقل صيغة غير متحققة من الملخص المحلي.",
+          "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "في اختبار Pine الذي يتطلب قيمة HTF سابقة مؤكدة، اتّباع مثال الوثيقة بإزاحة التعبير مثل high[1] مع lookahead_on إجراء موثق لتجنب تسرب القيمة النهائية المستقبلية في النمط المعروض.",
+        "claim_type": "PROCEDURE",
+        "editorial_action": "أُبقي الإجراء بصيغة مشروطة وبنطاق Pine؛ لا أقدمه كوصفة عامة لكل منصة أو كتغطية لكل أشكال lookahead.",
+        "evidence_type": "DIRECT_SOURCE_STATEMENT",
+        "locator": "Other timeframes and data → lookahead؛ المثال ذو high[1] وشرح القيمة المؤكدة السابقة والسلوك المتسق تاريخيًا/لحظيًا.",
+        "source_id": "S-P4-10",
+        "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+      }
+    },
+    {
+      "claim_id": "K-P4-008-C04",
+      "text": "يوثق Binance Spot REST Kline وقت الفتح وحقول OHLCV ووقت الإغلاق في مخطط الاستجابة.",
+      "claim_type": "FACT",
+      "evidence_type": "DIRECT_SOURCE_STATEMENT",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: DIRECT_SUPPORT_WITHIN_SCOPE. إجراء التحرير: أُبقي وصف الحقول محصورًا في Binance Spot REST؛ لا أستنتج حالة اكتمال من وجود Close time.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "RETAIN_WITHIN_SCOPE",
+      "reviewer_support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE",
+      "source_refs": [
+        {
+          "source_id": "S-P4-03",
+          "title": "Spot REST Market API",
+          "provider_or_author": "Binance",
+          "uri": "https://developers.binance.com/en/docs/catalog/core-trading-spot-trading/api/rest-api/market",
+          "source_type": "official_api_docs",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volumes; bar-level delta formula and limitations",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; candle-aggregate delta is source-specific, claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "Spot REST Market API → Kline/Candlestick data → GET /api/v3/klines → Responses؛ وقت الفتح [0] وحقول الأسعار/الحجم [1]–[5] ووقت الإغلاق [6].",
+          "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "يوثق Binance Spot REST Kline وقت الفتح وحقول OHLCV ووقت الإغلاق في مخطط الاستجابة.",
+        "claim_type": "FACT",
+        "editorial_action": "أُبقي وصف الحقول محصورًا في Binance Spot REST؛ لا أستنتج حالة اكتمال من وجود Close time.",
+        "evidence_type": "DIRECT_SOURCE_STATEMENT",
+        "locator": "Spot REST Market API → Kline/Candlestick data → GET /api/v3/klines → Responses؛ وقت الفتح [0] وحقول الأسعار/الحجم [1]–[5] ووقت الإغلاق [6].",
+        "source_id": "S-P4-03",
+        "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+      }
+    },
+    {
+      "claim_id": "K-P4-008-C05",
+      "text": "اعتبار تحقق شرط داخل شمعة HTF مفتوحة ملاحظة غير مؤكدة لا تأكيد إغلاق، إذا نص بروتوكول الاختبار على ذلك.",
+      "claim_type": "INTERPRETATION",
+      "evidence_type": "INTERPRETIVE_GUIDANCE",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: PARTIAL_SUPPORT_NARROW. إجراء التحرير: أُبقيه تعريفًا تشغيليًا مقترحًا لا معيارًا يفرضه المصدر ولا دلالة تنبؤية لكلمة إنذار.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "NARROW",
+      "reviewer_support_verdict": "PARTIAL_SUPPORT_NARROW",
+      "source_refs": [
+        {
+          "source_id": "S-P4-10",
+          "title": "Other Timeframes and Data",
+          "provider_or_author": "TradingView",
+          "uri": "https://www.tradingview.com/pine-script-docs/concepts/other-timeframes-and-data/",
+          "source_type": "official_software_docs",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Higher-timeframe values, repainting and lookahead behavior in Pine",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "Other timeframes and data → Higher timeframes وAvoiding repainting — Higher-timeframe data، فيما يخص الفرق بين المعلومات غير المؤكدة والقيمة المؤكدة.",
+          "support_verdict": "PARTIAL_SUPPORT_NARROW"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "اعتبار تحقق شرط داخل شمعة HTF مفتوحة ملاحظة غير مؤكدة لا تأكيد إغلاق، إذا نص بروتوكول الاختبار على ذلك.",
+        "claim_type": "INTERPRETATION",
+        "editorial_action": "أُبقيه تعريفًا تشغيليًا مقترحًا لا معيارًا يفرضه المصدر ولا دلالة تنبؤية لكلمة إنذار.",
+        "evidence_type": "INTERPRETIVE_GUIDANCE",
+        "locator": "Other timeframes and data → Higher timeframes وAvoiding repainting — Higher-timeframe data، فيما يخص الفرق بين المعلومات غير المؤكدة والقيمة المؤكدة.",
+        "source_id": "S-P4-10",
+        "support_verdict": "PARTIAL_SUPPORT_NARROW"
+      }
+    },
+    {
+      "claim_id": "K-P4-008-C06",
+      "text": "مخطط Binance Spot Kline في الموضع المسجل يثبت أن شمعة مفتوحة تتغير أو أن سجل Kline نهائي عند استلامه لمجرد وجود Close time.",
+      "claim_type": "FACT",
+      "evidence_type": "DIRECT_SOURCE_STATEMENT",
+      "evidence_strength": "INSUFFICIENT",
+      "evidence_rationale": "مراجعة المصدر: UNSUPPORTED_SUSPEND. إجراء التحرير: علّقت الادعاء؛ لا أستنتج دلالة الإغلاق النهائي من تعريف الحقول وحده.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "SUSPEND",
+      "reviewer_support_verdict": "UNSUPPORTED_SUSPEND",
+      "source_refs": [
+        {
+          "source_id": "S-P4-03",
+          "title": "Spot REST Market API",
+          "provider_or_author": "Binance",
+          "uri": "https://developers.binance.com/en/docs/catalog/core-trading-spot-trading/api/rest-api/market",
+          "source_type": "official_api_docs",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volumes; bar-level delta formula and limitations",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; candle-aggregate delta is source-specific, claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "Kline/Candlestick data → GET /api/v3/klines → Responses؛ الموضع يوثق الحقول، لكنه لا يصف حالة تغير الشمعة المفتوحة أو إشارة نهائية عند الاستلام وفق مراجعة الموضع المحدد.",
+          "support_verdict": "UNSUPPORTED_SUSPEND"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "مخطط Binance Spot Kline في الموضع المسجل يثبت أن شمعة مفتوحة تتغير أو أن سجل Kline نهائي عند استلامه لمجرد وجود Close time.",
+        "claim_type": "FACT",
+        "editorial_action": "علّقت الادعاء؛ لا أستنتج دلالة الإغلاق النهائي من تعريف الحقول وحده.",
+        "evidence_type": "DIRECT_SOURCE_STATEMENT",
+        "locator": "Kline/Candlestick data → GET /api/v3/klines → Responses؛ الموضع يوثق الحقول، لكنه لا يصف حالة تغير الشمعة المفتوحة أو إشارة نهائية عند الاستلام وفق مراجعة الموضع المحدد.",
+        "source_id": "S-P4-03",
+        "support_verdict": "UNSUPPORTED_SUSPEND"
+      }
+    },
+    {
+      "claim_id": "K-P4-008-C07",
+      "text": "كل حقول OHLCV لدى جميع المزودين والأسواق تتغير أثناء تكوين شمعة HTF حتى انتهائها.",
+      "claim_type": "FACT",
+      "evidence_type": "DIRECT_SOURCE_STATEMENT",
+      "evidence_strength": "INSUFFICIENT",
+      "evidence_rationale": "مراجعة المصدر: UNSUPPORTED_SUSPEND. إجراء التحرير: حُذف التعميم؛ يقتصر ما يبقى على سلوك Pine HTF الموثق، مع بيان حدود Binance Spot.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "SUSPEND",
+      "reviewer_support_verdict": "UNSUPPORTED_SUSPEND",
+      "source_refs": [
+        {
+          "source_id": "S-P4-10",
+          "title": "Other Timeframes and Data",
+          "provider_or_author": "TradingView",
+          "uri": "https://www.tradingview.com/pine-script-docs/concepts/other-timeframes-and-data/",
+          "source_type": "official_software_docs",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Higher-timeframe values, repainting and lookahead behavior in Pine",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "S-P4-10: Higher timeframes وAvoiding repainting؛ S-P4-03: Kline/Candlestick data → GET /api/v3/klines → Responses. المواضع المسموحة لا تقدم قاعدة شاملة لكل الحقول والمزودين.",
+          "support_verdict": "UNSUPPORTED_SUSPEND"
+        },
+        {
+          "source_id": "S-P4-03",
+          "title": "Spot REST Market API",
+          "provider_or_author": "Binance",
+          "uri": "https://developers.binance.com/en/docs/catalog/core-trading-spot-trading/api/rest-api/market",
+          "source_type": "official_api_docs",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volumes; bar-level delta formula and limitations",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; candle-aggregate delta is source-specific, claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "S-P4-10: Higher timeframes وAvoiding repainting؛ S-P4-03: Kline/Candlestick data → GET /api/v3/klines → Responses. المواضع المسموحة لا تقدم قاعدة شاملة لكل الحقول والمزودين.",
+          "support_verdict": "UNSUPPORTED_SUSPEND"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "كل حقول OHLCV لدى جميع المزودين والأسواق تتغير أثناء تكوين شمعة HTF حتى انتهائها.",
+        "claim_type": "FACT",
+        "editorial_action": "حُذف التعميم؛ يقتصر ما يبقى على سلوك Pine HTF الموثق، مع بيان حدود Binance Spot.",
+        "evidence_type": "DIRECT_SOURCE_STATEMENT",
+        "locator": "S-P4-10: Higher timeframes وAvoiding repainting؛ S-P4-03: Kline/Candlestick data → GET /api/v3/klines → Responses. المواضع المسموحة لا تقدم قاعدة شاملة لكل الحقول والمزودين.",
+        "source_id": "S-P4-10;S-P4-03",
+        "support_verdict": "UNSUPPORTED_SUSPEND"
+      }
+    },
+    {
+      "claim_id": "K-P4-008-C08",
+      "text": "انتظار إغلاق HTF أو استعمال الإنذار اللحظي يحسن الدقة التنبؤية أو الربحية.",
+      "claim_type": "HYPOTHESIS",
+      "evidence_type": "EMPIRICAL_RESULT",
+      "evidence_strength": "INSUFFICIENT",
+      "evidence_rationale": "مراجعة المصدر: UNSUPPORTED_SUSPEND. إجراء التحرير: عُلّقت الفرضية؛ لا توجد نتائج تجريبية في هذه المصادر، ولا تقدم البطاقة نتائج تداول أو ربحية.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "SUSPEND",
+      "reviewer_support_verdict": "UNSUPPORTED_SUSPEND",
+      "source_refs": [
+        {
+          "source_id": "S-P4-10",
+          "title": "Other Timeframes and Data",
+          "provider_or_author": "TradingView",
+          "uri": "https://www.tradingview.com/pine-script-docs/concepts/other-timeframes-and-data/",
+          "source_type": "official_software_docs",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Higher-timeframe values, repainting and lookahead behavior in Pine",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "لا تتضمن المواضع المسجلة اختبار دقة أو نتائج تداول: S-P4-10 في lookahead وHigher timeframes؛ وS-P4-03 في Kline/Candlestick data.",
+          "support_verdict": "UNSUPPORTED_SUSPEND"
+        },
+        {
+          "source_id": "S-P4-03",
+          "title": "Spot REST Market API",
+          "provider_or_author": "Binance",
+          "uri": "https://developers.binance.com/en/docs/catalog/core-trading-spot-trading/api/rest-api/market",
+          "source_type": "official_api_docs",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volumes; bar-level delta formula and limitations",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; candle-aggregate delta is source-specific, claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "لا تتضمن المواضع المسجلة اختبار دقة أو نتائج تداول: S-P4-10 في lookahead وHigher timeframes؛ وS-P4-03 في Kline/Candlestick data.",
+          "support_verdict": "UNSUPPORTED_SUSPEND"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "انتظار إغلاق HTF أو استعمال الإنذار اللحظي يحسن الدقة التنبؤية أو الربحية.",
+        "claim_type": "HYPOTHESIS",
+        "editorial_action": "عُلّقت الفرضية؛ لا توجد نتائج تجريبية في هذه المصادر، ولا تقدم البطاقة نتائج تداول أو ربحية.",
+        "evidence_type": "EMPIRICAL_RESULT",
+        "locator": "لا تتضمن المواضع المسجلة اختبار دقة أو نتائج تداول: S-P4-10 في lookahead وHigher timeframes؛ وS-P4-03 في Kline/Candlestick data.",
+        "source_id": "S-P4-10;S-P4-03",
+        "support_verdict": "UNSUPPORTED_SUSPEND"
+      }
+    },
+    {
+      "claim_id": "K-P4-008-C09",
+      "text": "اقتراح منهجي: تحديد معيار اكتمال المصدر وتوقيت الاستلام وتسجيل لقطة البيانات قبل تفسير إشارة مباشرة.",
+      "claim_type": "PROCEDURE",
+      "evidence_type": "PROPOSED_PROCEDURE",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: PARTIAL_SUPPORT_NARROW. إجراء التحرير: يظهر كاقتراح تحوطي منفصل لا كحقيقة مصدرية أو إجراء مجرب؛ لا يدعي إثبات نهائية سجل السوق.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "NARROW",
+      "reviewer_support_verdict": "PARTIAL_SUPPORT_NARROW",
+      "source_refs": [
+        {
+          "source_id": "S-P4-03",
+          "title": "Spot REST Market API",
+          "provider_or_author": "Binance",
+          "uri": "https://developers.binance.com/en/docs/catalog/core-trading-spot-trading/api/rest-api/market",
+          "source_type": "official_api_docs",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volumes; bar-level delta formula and limitations",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; candle-aggregate delta is source-specific, claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "S-P4-03: حقول Kline ووقت الإغلاق؛ S-P4-10: الفرق بين HTF غير المؤكدة والبيانات التاريخية. لا تنص المواضع على وجوب حفظ snapshot أو آلية عامة لإثبات الاستلام.",
+          "support_verdict": "PARTIAL_SUPPORT_NARROW"
+        },
+        {
+          "source_id": "S-P4-10",
+          "title": "Other Timeframes and Data",
+          "provider_or_author": "TradingView",
+          "uri": "https://www.tradingview.com/pine-script-docs/concepts/other-timeframes-and-data/",
+          "source_type": "official_software_docs",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Higher-timeframe values, repainting and lookahead behavior in Pine",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "S-P4-03: حقول Kline ووقت الإغلاق؛ S-P4-10: الفرق بين HTF غير المؤكدة والبيانات التاريخية. لا تنص المواضع على وجوب حفظ snapshot أو آلية عامة لإثبات الاستلام.",
+          "support_verdict": "PARTIAL_SUPPORT_NARROW"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "اقتراح منهجي: تحديد معيار اكتمال المصدر وتوقيت الاستلام وتسجيل لقطة البيانات قبل تفسير إشارة مباشرة.",
+        "claim_type": "PROCEDURE",
+        "editorial_action": "يظهر كاقتراح تحوطي منفصل لا كحقيقة مصدرية أو إجراء مجرب؛ لا يدعي إثبات نهائية سجل السوق.",
+        "evidence_type": "PROPOSED_PROCEDURE",
+        "locator": "S-P4-03: حقول Kline ووقت الإغلاق؛ S-P4-10: الفرق بين HTF غير المؤكدة والبيانات التاريخية. لا تنص المواضع على وجوب حفظ snapshot أو آلية عامة لإثبات الاستلام.",
+        "source_id": "S-P4-03;S-P4-10",
+        "support_verdict": "PARTIAL_SUPPORT_NARROW"
+      }
+    }
+  ],
+  "knowledge_state": "DRAFT",
+  "approval_state": "PENDING",
+  "knowledge_layer": "ORGANIZED_KNOWLEDGE",
+  "classification": {
+    "school": "cross_school",
+    "concept_tags": [
+      "higher_timeframe",
+      "repainting",
+      "lookahead"
+    ],
+    "asset_classes": []
+  },
+  "scope": {
+    "asset_or_domain": "all_assets",
+    "market": "source_specific_market",
+    "venues": [],
+    "timeframe": "source_defined",
+    "data_fields": [],
+    "units": [],
+    "scope_origin": "PR8 record-level scope fields; exact raw values retained in legacy payload; blank venues/data_fields/units mean unspecified, not universal."
+  },
+  "applicability_conditions": [
+    "الادعاء التقني عن تغير بيانات HTF وlookahead ينطبق عند استخدام Pine Script والوظائف/الآليات التي توثقها S-P4-10.",
+    "إجراء offset مثل high[1] مع lookahead_on مقصور على النمط الموثق عندما يكون المطلوب قيمة HTF سابقة مؤكدة؛ يلزم تقييم التنفيذ المحدد.",
+    "يقتصر وصف حقول Kline على Binance Spot REST `/api/v3/klines` ومخطط الاستجابة الموثق.",
+    "أي تصنيف لحدث لحظي بوصفه غير مؤكد يجب أن يكون تعريفًا مسبقًا في بروتوكول الاختبار، لا استنتاجًا عن نجاحه التنبؤي."
+  ],
+  "exclusion_conditions": [
+    "لا تعمم سلوك Pine على Bybit أو Binance أو منصة/مزود آخر أو منتج Futures/Perpetual دون توثيق مستقل.",
+    "لا تعمم المثال على كل حقل OHLCV أو كل إعدادات Pine؛ المثال المحدد يشرح high وسياق HTF.",
+    "لا تعتبر Close time في Binance دليلًا منفردًا على أن سجل Kline كان نهائيًا عند استلامه.",
+    "لا تصف لمس مستوى أو تغيرًا داخل شمعة مفتوحة بأنه تأكيد إغلاق إلا وفق قاعدة اكتمال المصدر المحددة.",
+    "لا تستخدم البطاقة لإثبات جودة إنذار، أداء تنبؤي، أو ربحية."
+  ],
+  "invalidation_conditions": [],
+  "record_sources": [
+    {
+      "source_id": "S-P4-03",
+      "title": "Spot REST Market API",
+      "provider_or_author": "Binance",
+      "uri": "https://developers.binance.com/en/docs/catalog/core-trading-spot-trading/api/rest-api/market",
+      "source_type": "official_api_docs",
+      "published_at_utc": "",
+      "retrieved_at_utc": "2026-12-09",
+      "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volumes; bar-level delta formula and limitations",
+      "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+      "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; candle-aggregate delta is source-specific, claims remain DRAFT.",
+      "registry_status": "DRAFT",
+      "claim_locator": "RECORD_LEVEL_ONLY: PR8 source_ids; not assigned to an individual claim",
+      "support_verdict": "UNASSIGNED_RECORD_LEVEL_SOURCE"
+    },
+    {
+      "source_id": "S-P4-10",
+      "title": "Other Timeframes and Data",
+      "provider_or_author": "TradingView",
+      "uri": "https://www.tradingview.com/pine-script-docs/concepts/other-timeframes-and-data/",
+      "source_type": "official_software_docs",
+      "published_at_utc": "",
+      "retrieved_at_utc": "2026-12-09",
+      "registry_claim_scope": "Higher-timeframe values, repainting and lookahead behavior in Pine",
+      "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+      "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+      "registry_status": "DRAFT",
+      "claim_locator": "RECORD_LEVEL_ONLY: PR8 source_ids; not assigned to an individual claim",
+      "support_verdict": "UNASSIGNED_RECORD_LEVEL_SOURCE"
+    }
+  ],
+  "relationships": [
+    {
+      "relation_type": "RELATED_TO",
+      "target_id": "K-P4-001",
+      "rationale": "أُخذت العلاقة من PR #8 related_ids؛ لم يسجل صف الفهرس تعليل العلاقة.",
+      "rationale_origin": "MIGRATION_NOTE",
+      "status": "OPEN"
+    },
+    {
+      "relation_type": "RELATED_TO",
+      "target_id": "K-P4-007",
+      "rationale": "أُخذت العلاقة من PR #8 related_ids؛ لم يسجل صف الفهرس تعليل العلاقة.",
+      "rationale_origin": "MIGRATION_NOTE",
+      "status": "OPEN"
+    },
+    {
+      "relation_type": "RELATED_TO",
+      "target_id": "K-P4-011",
+      "rationale": "أُخذت العلاقة من PR #8 related_ids؛ لم يسجل صف الفهرس تعليل العلاقة.",
+      "rationale_origin": "MIGRATION_NOTE",
+      "status": "OPEN"
+    },
+    {
+      "relation_type": "RELATED_TO",
+      "target_id": "K-P4-012",
+      "rationale": "أُخذت العلاقة من PR #8 related_ids؛ لم يسجل صف الفهرس تعليل العلاقة.",
+      "rationale_origin": "MIGRATION_NOTE",
+      "status": "OPEN"
+    }
+  ],
+  "related_cases": [],
+  "related_experiments": [],
+  "content_tests": [
+    {
+      "test_id": "K-P4-008-PT",
+      "kind": "POSITIVE",
+      "setup": "في Pine، يقارن الاختبار بين قيمة HTF غير مؤكدة على شريط realtime ونمط موثق يستخدم إزاحة تاريخية مناسبة للحصول على قيمة سابقة مؤكدة؛ لا يشترط صيغة كود غير محفوظة في ملخص المصدر المحلي.",
+      "expected": "APPLIES",
+      "rationale": "يختبر المفهوم على مستوى توقيت قيمة HTF والإزاحة الموثقة، لا على صيغة high[1] بعينها.",
+      "evidence_anchor": "S-P4-10، Higher timeframes وAvoiding repainting — Higher-timeframe data.",
+      "independent_validity": "PASS"
+    },
+    {
+      "test_id": "K-P4-008-CX",
+      "kind": "COUNTEREXAMPLE",
+      "setup": "سجل Kline من Binance Spot REST يتضمن Close time، لكن لا توجد مواصفة إضافية أو قرينة استلام تحدد ما إذا كانت القيمة نهائية عند وصول هذا السجل.",
+      "expected": "INSUFFICIENT_DATA",
+      "rationale": "توثيق حقل وقت الإغلاق لا يثبت حالة نهائية السجل عند الاستلام، كما أن المصدر لا يقرر تغير الشمعة المفتوحة في الموضع المحدد.",
+      "evidence_anchor": "S-P4-03، Kline/Candlestick data → GET /api/v3/klines → Responses، الحقل [6] Close time؛ حدود الادعاء مثبتة في مراجعة PR #9 عند الفقرات 18–20 و52.",
+      "independent_validity": "PASS"
+    }
+  ],
+  "review_history": [
+    {
+      "event_id": "K-P4-008-IR-778ab5ad9989",
+      "event_type": "INDEPENDENT_REVIEW",
+      "actor": "independent validation job 778ab5ad9989",
+      "timestamp_utc": "2026-12-13T08:11:37.080Z",
+      "reference": "phase4.2/provenance/reviewer/independent_validation.json#K-P4-008",
+      "commit_sha": "bc535e5423c62adb9fef80670efe436cbbcee426",
+      "outcome": "REVISE",
+      "rationale": "التحذير الخاص بـPine/HTF وlookahead ضمن النطاق الذي يثبته S-P4-10 وتقرير PR #9، كما أن تقييد Binance Spot ورفض استنتاج نهائية السجل من Close time صحيحان. لكن المثال النصي الدقيق high[1] لا يظهر في ملخصات المصدر المرفقة، التي تثبت فقط الحاجة إلى offset مناسب. Test review: الاختبار المفاهيمي الموجب سليم من حيث النمط العام في Pine، والمثال المضاد يطلب الحكم على نهائية Kline دون دليل كافٍ، وهو اختبار صالح لـINSUFFICIENT_DATA."
+    }
+  ],
+  "retrieval": {
+    "search_fields": [
+      {
+        "field": "search_title",
+        "value": "الشمعة الأعلى غير المكتملة قد تتغير",
+        "origin": "PR8 knowledge_index.csv::search_title",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_tags",
+        "value": "higher_timeframe; repainting; lookahead; higher timeframe candle; lookahead bias; شمعة إطار أعلى; تسرب المستقبل",
+        "origin": "PR8 knowledge_index.csv::search_tags",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_definition",
+        "value": "قيمة OHLC لإطار أعلى خلال تكوينه ليست نهائية: القمة والقاع والإغلاق والحجم قد تتغير حتى انتهاء الفترة. في Pine Script، تحذر الوثائق من تسرب قيمة إطار أعلى نهائية إلى أشرطة تاريخية إذا استُخدمت `lookahead_on` دون إزاحة مناسبة. الحدث الظاهر داخل شمعة مفتوحة إنذار مبكر لا تأكيد بإغلاقها.",
+        "origin": "PR8 knowledge_index.csv::search_definition",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_application_conditions",
+        "value": "عيّن تعريف اكتمال المصدر وتوقيت الاستلام، وأزح بيانات HTF المؤكدة في الاختبارات التاريخية، واحفظ snapshot وقت القرار. قوانين منصة واحدة لا تضمن دلالات منصة أخرى.",
+        "origin": "PR8 knowledge_index.csv::search_application_conditions",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_limitations",
+        "value": "لا ينسب إلى الماضي معلومة لم تكن معروفة لحظتها، ولا يسمي لمس مستوى أو ارتفاعًا داخل الشمعة تأكيدًا مكتملًا.",
+        "origin": "PR8 knowledge_index.csv::search_limitations",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_examples",
+        "value": "مثال صالح: تسجيل سعر يخترق نطاقًا في منتصف شمعة 4H كإنذار، ثم انتظار الإغلاق لتأكيد مستقل. مثال مضاد: اختبار نموذج تاريخي يقرأ أعلى/إغلاق اليوم الكامل قبل أن تقع تلك القيم.",
+        "origin": "PR8 knowledge_index.csv::search_examples",
+        "weight": null,
+        "scope_gate": null
+      }
+    ],
+    "search_terms": [
+      "higher_timeframe",
+      "repainting",
+      "lookahead",
+      "higher timeframe candle",
+      "lookahead bias",
+      "شمعة إطار أعلى",
+      "تسرب المستقبل"
+    ],
+    "field_metadata": [
+      {
+        "field": "search_title",
+        "value": "الشمعة الأعلى غير المكتملة قد تتغير",
+        "origin": "PR8 knowledge_index.csv::search_title",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_tags",
+        "value": "higher_timeframe; repainting; lookahead; higher timeframe candle; lookahead bias; شمعة إطار أعلى; تسرب المستقبل",
+        "origin": "PR8 knowledge_index.csv::search_tags",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_definition",
+        "value": "قيمة OHLC لإطار أعلى خلال تكوينه ليست نهائية: القمة والقاع والإغلاق والحجم قد تتغير حتى انتهاء الفترة. في Pine Script، تحذر الوثائق من تسرب قيمة إطار أعلى نهائية إلى أشرطة تاريخية إذا استُخدمت `lookahead_on` دون إزاحة مناسبة. الحدث الظاهر داخل شمعة مفتوحة إنذار مبكر لا تأكيد بإغلاقها.",
+        "origin": "PR8 knowledge_index.csv::search_definition",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_application_conditions",
+        "value": "عيّن تعريف اكتمال المصدر وتوقيت الاستلام، وأزح بيانات HTF المؤكدة في الاختبارات التاريخية، واحفظ snapshot وقت القرار. قوانين منصة واحدة لا تضمن دلالات منصة أخرى.",
+        "origin": "PR8 knowledge_index.csv::search_application_conditions",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_limitations",
+        "value": "لا ينسب إلى الماضي معلومة لم تكن معروفة لحظتها، ولا يسمي لمس مستوى أو ارتفاعًا داخل الشمعة تأكيدًا مكتملًا.",
+        "origin": "PR8 knowledge_index.csv::search_limitations",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_examples",
+        "value": "مثال صالح: تسجيل سعر يخترق نطاقًا في منتصف شمعة 4H كإنذار، ثم انتظار الإغلاق لتأكيد مستقل. مثال مضاد: اختبار نموذج تاريخي يقرأ أعلى/إغلاق اليوم الكامل قبل أن تقع تلك القيم.",
+        "origin": "PR8 knowledge_index.csv::search_examples",
+        "weight": null,
+        "scope_gate": null
+      }
+    ]
+  },
+  "legacy_record_metadata": {
+    "created_at_utc_raw": "2026-12-09",
+    "last_reviewed_at_utc_raw": "2026-12-09",
+    "notes_raw": "record_version=0.1.0; reviewer=Manus; owner_approval=not_received; قوي لسلوك Pine؛ تعميم تفاصيل المصدر يحتاج توثيقًا خاصًا.",
+    "claim_type_raw": "PROCEDURE",
+    "evidence_grade_raw": "moderate",
+    "verification_status_raw": "DRAFT",
+    "record_path_raw": "01_KNOWLEDGE/core_principles/phase4_knowledge_core_drafts.md"
+  },
+  "legacy_payloads": [
+    {
+      "source_schema": "PR8 knowledge_index.csv (26 columns)",
+      "source_pr": 8,
+      "source_head_sha": "bc535e5423c62adb9fef80670efe436cbbcee426",
+      "source_path": "phase4.2/migration/fixtures/pr8_index.csv",
+      "field_order": [
+        "knowledge_id",
+        "title",
+        "claim_type",
+        "knowledge_layer",
+        "school",
+        "concept_tags",
+        "asset_or_domain",
+        "market_scope",
+        "timeframe_scope",
+        "verification_status",
+        "evidence_grade",
+        "source_ids",
+        "related_ids",
+        "contradiction_ids",
+        "case_ids",
+        "experiment_ids",
+        "record_path",
+        "created_at_utc",
+        "last_reviewed_at_utc",
+        "notes",
+        "search_title",
+        "search_tags",
+        "search_definition",
+        "search_application_conditions",
+        "search_limitations",
+        "search_examples"
+      ],
+      "fields": {
+        "knowledge_id": "K-P4-008",
+        "title": "الشمعة الأعلى غير المكتملة قد تتغير",
+        "claim_type": "PROCEDURE",
+        "knowledge_layer": "ORGANIZED_KNOWLEDGE",
+        "school": "cross_school",
+        "concept_tags": "higher_timeframe;repainting;lookahead",
+        "asset_or_domain": "all_assets",
+        "market_scope": "source_specific_market",
+        "timeframe_scope": "source_defined",
+        "verification_status": "DRAFT",
+        "evidence_grade": "moderate",
+        "source_ids": "S-P4-03;S-P4-10",
+        "related_ids": "K-P4-001;K-P4-007;K-P4-011;K-P4-012",
+        "contradiction_ids": "",
+        "case_ids": "",
+        "experiment_ids": "",
+        "record_path": "01_KNOWLEDGE/core_principles/phase4_knowledge_core_drafts.md",
+        "created_at_utc": "2026-12-09",
+        "last_reviewed_at_utc": "2026-12-09",
+        "notes": "record_version=0.1.0; reviewer=Manus; owner_approval=not_received; قوي لسلوك Pine؛ تعميم تفاصيل المصدر يحتاج توثيقًا خاصًا.",
+        "search_title": "الشمعة الأعلى غير المكتملة قد تتغير",
+        "search_tags": "higher_timeframe; repainting; lookahead; higher timeframe candle; lookahead bias; شمعة إطار أعلى; تسرب المستقبل",
+        "search_definition": "قيمة OHLC لإطار أعلى خلال تكوينه ليست نهائية: القمة والقاع والإغلاق والحجم قد تتغير حتى انتهاء الفترة. في Pine Script، تحذر الوثائق من تسرب قيمة إطار أعلى نهائية إلى أشرطة تاريخية إذا استُخدمت `lookahead_on` دون إزاحة مناسبة. الحدث الظاهر داخل شمعة مفتوحة إنذار مبكر لا تأكيد بإغلاقها.",
+        "search_application_conditions": "عيّن تعريف اكتمال المصدر وتوقيت الاستلام، وأزح بيانات HTF المؤكدة في الاختبارات التاريخية، واحفظ snapshot وقت القرار. قوانين منصة واحدة لا تضمن دلالات منصة أخرى.",
+        "search_limitations": "لا ينسب إلى الماضي معلومة لم تكن معروفة لحظتها، ولا يسمي لمس مستوى أو ارتفاعًا داخل الشمعة تأكيدًا مكتملًا.",
+        "search_examples": "مثال صالح: تسجيل سعر يخترق نطاقًا في منتصف شمعة 4H كإنذار، ثم انتظار الإغلاق لتأكيد مستقل. مثال مضاد: اختبار نموذج تاريخي يقرأ أعلى/إغلاق اليوم الكامل قبل أن تقع تلك القيم."
+      },
+      "source_registry_rows": [
+        {
+          "source_id": "S-P4-03",
+          "title": "Spot REST Market API",
+          "author_or_provider": "Binance",
+          "url": "https://developers.binance.com/en/docs/catalog/core-trading-spot-trading/api/rest-api/market",
+          "source_type": "official_api_docs",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "claim_scope": "Klines schema and documented aggregate taker-buy base/quote volumes; bar-level delta formula and limitations",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; candle-aggregate delta is source-specific, claims remain DRAFT.",
+          "status": "DRAFT"
+        },
+        {
+          "source_id": "S-P4-10",
+          "title": "Other Timeframes and Data",
+          "author_or_provider": "TradingView",
+          "url": "https://www.tradingview.com/pine-script-docs/concepts/other-timeframes-and-data/",
+          "source_type": "official_software_docs",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "claim_scope": "Higher-timeframe values, repainting and lookahead behavior in Pine",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "status": "DRAFT"
+        }
+      ]
+    }
+  ],
+  "migration_state": "MAPPED",
+  "migration_warnings": [
+    "Evidence strength is NOT_ASSESSED per atomic claim; PR8 evidence_grade is preserved raw and is not silently equated to that scale.",
+    "Record-level source_ids are not assigned to claims; only reviewer claim-level source references are linked to claims.",
+    "Approval state PENDING is a project-policy mapping; no owner approval exists and knowledge_state remains DRAFT.",
+    "Candidate ranking is qualitative review only and does not approve or activate the record."
+  ],
+  "candidate_assessment": {
+    "shortlist_rank": null,
+    "scores_0_to_2": {
+      "source_strength": 2,
+      "technical_accuracy": 2,
+      "applicability_clarity": 2,
+      "testability": 2,
+      "crypto_usefulness": 1,
+      "distinctness": 1
+    },
+    "rationale": "لم يرد ضمن الخمسة الأعلى في ترتيب المراجع المستقل؛ هذا ليس رفضاً للمفهوم.",
+    "remaining_limit": "الدرجة 0–2 لكل معيار وليست احتمالًا. المصدر قوي ومحدد للنواة المقيدة في Pine، والتصحيح التقني والشروط والاختبار المفاهيمي واضحة. الفائدة للكريبتو محدودة لأن ما يثبت مباشرة يخص Pine ومخطط Binance Spot ولا يثبت نتائج سوقية؛ والتميّز متوسط/منخفض نسبيًا بسبب تداخل موضوع الزمن والمحاذاة مع البطاقات المرتبطة. هذه الدرجات وصف للمرشح ولا تمثل توصية اعتماد.",
+    "not_an_approval": true
+  }
+}

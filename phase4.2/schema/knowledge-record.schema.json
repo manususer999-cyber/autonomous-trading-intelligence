@@ -1,0 +1,216 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/manususer999-cyber/autonomous-trading-intelligence/blob/main/phase4.2/schema/knowledge-record.schema.json",
+  "title": "ATI Canonical Knowledge Record 1.0 proposal",
+  "description": "Proposal only. A valid record is not approved, operational, or evidence of market performance.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version", "knowledge_id", "revision", "identity", "claims",
+    "knowledge_state", "approval_state", "knowledge_layer", "classification",
+    "scope", "applicability_conditions", "exclusion_conditions", "invalidation_conditions",
+    "record_sources", "relationships", "related_cases", "related_experiments", "content_tests",
+    "review_history", "retrieval", "legacy_record_metadata", "legacy_payloads",
+    "migration_state", "migration_warnings", "candidate_assessment"
+  ],
+  "properties": {
+    "schema_version": {"const": "ati.knowledge/1.0.0-proposal"},
+    "knowledge_id": {"type": "string", "minLength": 1},
+    "revision": {"type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(-[A-Za-z0-9.-]+)?$"},
+    "identity": {
+      "type": "object", "additionalProperties": false,
+      "required": ["title", "definition", "aliases"],
+      "properties": {
+        "title": {"type": "string", "minLength": 1},
+        "definition": {"type": "string", "minLength": 1},
+        "aliases": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "claims": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/claim"}},
+    "knowledge_state": {"enum": ["RAW_SOURCE", "DRAFT", "TESTABLE_HYPOTHESIS", "VALIDATED_CANDIDATE", "CONFLICTED", "APPROVED", "REJECTED", "SUPERSEDED"]},
+    "approval_state": {"enum": ["NOT_REQUESTED", "PENDING", "APPROVED", "REVOKED"]},
+    "knowledge_layer": {"enum": ["RAW_SOURCE", "ORGANIZED_KNOWLEDGE", "OPERATIONAL_KNOWLEDGE"]},
+    "classification": {
+      "type": "object", "additionalProperties": false,
+      "required": ["school", "concept_tags", "asset_classes"],
+      "properties": {
+        "school": {"type": "string"},
+        "concept_tags": {"type": "array", "items": {"type": "string"}},
+        "asset_classes": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "scope": {
+      "type": "object", "additionalProperties": false,
+      "required": ["asset_or_domain", "market", "venues", "timeframe", "data_fields", "units", "scope_origin"],
+      "properties": {
+        "asset_or_domain": {"type": "string"},
+        "market": {"type": "string"},
+        "venues": {"type": "array", "items": {"type": "string"}},
+        "timeframe": {"type": "string"},
+        "data_fields": {"type": "array", "items": {"type": "string"}},
+        "units": {"type": "array", "items": {"type": "string"}},
+        "scope_origin": {"type": "string", "minLength": 1}
+      }
+    },
+    "applicability_conditions": {"type": "array", "items": {"type": "string"}},
+    "exclusion_conditions": {"type": "array", "items": {"type": "string"}},
+    "invalidation_conditions": {"type": "array", "items": {"type": "string"}},
+    "record_sources": {"type": "array", "items": {"$ref": "#/$defs/source_ref"}},
+    "relationships": {"type": "array", "items": {"$ref": "#/$defs/relationship"}},
+    "related_cases": {"type": "array", "items": {"$ref": "#/$defs/related_artifact"}},
+    "related_experiments": {"type": "array", "items": {"$ref": "#/$defs/related_artifact"}},
+    "content_tests": {"type": "array", "items": {"$ref": "#/$defs/content_test"}},
+    "review_history": {"type": "array", "items": {"$ref": "#/$defs/review_event"}},
+    "retrieval": {
+      "type": "object", "additionalProperties": false,
+      "required": ["search_fields", "search_terms", "field_metadata"],
+      "properties": {
+        "search_fields": {"type": "array", "items": {"$ref": "#/$defs/retrieval_field"}},
+        "search_terms": {"type": "array", "items": {"type": "string"}},
+        "field_metadata": {"type": "array", "items": {"$ref": "#/$defs/retrieval_field"}}
+      }
+    },
+    "legacy_record_metadata": {
+      "type": "object", "additionalProperties": false,
+      "required": ["created_at_utc_raw", "last_reviewed_at_utc_raw", "notes_raw", "claim_type_raw", "evidence_grade_raw", "verification_status_raw", "record_path_raw"],
+      "properties": {
+        "created_at_utc_raw": {"type": "string"},
+        "last_reviewed_at_utc_raw": {"type": "string"},
+        "notes_raw": {"type": "string"},
+        "claim_type_raw": {"type": "string"},
+        "evidence_grade_raw": {"type": "string"},
+        "verification_status_raw": {"type": "string"},
+        "record_path_raw": {"type": "string"}
+      }
+    },
+    "legacy_payloads": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/legacy_payload"}},
+    "migration_state": {"enum": ["NATIVE", "MAPPED", "QUARANTINED", "UNRESOLVED"]},
+    "migration_warnings": {"type": "array", "items": {"type": "string"}},
+    "candidate_assessment": {
+      "type": "object", "additionalProperties": false,
+      "required": ["shortlist_rank", "scores_0_to_2", "rationale", "remaining_limit", "not_an_approval"],
+      "properties": {
+        "shortlist_rank": {"type": ["integer", "null"], "minimum": 1, "maximum": 5},
+        "scores_0_to_2": {"type": "object", "additionalProperties": false,
+          "required": ["source_strength", "technical_accuracy", "applicability_clarity", "testability", "crypto_usefulness", "distinctness"],
+          "properties": {
+            "source_strength": {"type": "integer", "minimum": 0, "maximum": 2},
+            "technical_accuracy": {"type": "integer", "minimum": 0, "maximum": 2},
+            "applicability_clarity": {"type": "integer", "minimum": 0, "maximum": 2},
+            "testability": {"type": "integer", "minimum": 0, "maximum": 2},
+            "crypto_usefulness": {"type": "integer", "minimum": 0, "maximum": 2},
+            "distinctness": {"type": "integer", "minimum": 0, "maximum": 2}
+          }
+        },
+        "rationale": {"type": "string"},
+        "remaining_limit": {"type": "string"},
+        "not_an_approval": {"const": true}
+      }
+    }
+  },
+  "$defs": {
+    "claim": {
+      "type": "object", "additionalProperties": false,
+      "required": ["claim_id", "text", "claim_type", "evidence_type", "evidence_strength", "evidence_rationale", "review_disposition", "reviewer_support_verdict", "source_refs", "unresolved_source_labels", "internal_refs", "source_claim_payload"],
+      "properties": {
+        "claim_id": {"type": "string", "minLength": 1},
+        "text": {"type": "string", "minLength": 1},
+        "claim_type": {"enum": ["FACT", "INTERPRETATION", "HYPOTHESIS", "PROCEDURE"]},
+        "evidence_type": {"enum": ["DIRECT_SOURCE_STATEMENT", "TECHNICAL_OR_MATHEMATICAL_DERIVATION", "EMPIRICAL_RESULT", "INTERPRETIVE_GUIDANCE", "PROPOSED_PROCEDURE", "NOT_ASSESSED"]},
+        "evidence_strength": {"enum": ["STRONG", "MODERATE", "WEAK", "INSUFFICIENT", "NOT_ASSESSED"]},
+        "evidence_rationale": {"type": "string", "minLength": 1},
+        "review_disposition": {"enum": ["RETAIN_WITHIN_SCOPE", "NARROW", "SUSPEND", "UNASSESSED"]},
+        "reviewer_support_verdict": {"type": "string"},
+        "source_refs": {"type": "array", "items": {"$ref": "#/$defs/source_ref"}},
+        "unresolved_source_labels": {"type": "array", "items": {"type": "string"}},
+        "internal_refs": {"type": "array", "items": {"type": "string"}},
+        "source_claim_payload": {"type": "object", "description": "Exact preserved reviewer claim object before Phase 4.2 post-review corrections."}
+      }
+    },
+    "source_ref": {
+      "type": "object", "additionalProperties": false,
+      "required": ["source_id", "title", "provider_or_author", "uri", "source_type", "published_at_utc", "retrieved_at_utc", "registry_claim_scope", "archive_hash", "quality_notes", "registry_status", "claim_locator", "support_verdict"],
+      "properties": {
+        "source_id": {"type": "string"}, "title": {"type": "string"},
+        "provider_or_author": {"type": "string"}, "uri": {"type": "string", "format": "uri"},
+        "source_type": {"type": "string"}, "published_at_utc": {"type": "string"},
+        "retrieved_at_utc": {"type": "string"}, "registry_claim_scope": {"type": "string"},
+        "archive_hash": {"type": "string"}, "quality_notes": {"type": "string"},
+        "registry_status": {"type": "string"}, "claim_locator": {"type": "string"},
+        "support_verdict": {"type": "string"}
+      }
+    },
+    "relationship": {
+      "type": "object", "additionalProperties": false,
+      "required": ["relation_type", "target_id", "rationale", "rationale_origin", "status"],
+      "properties": {
+        "relation_type": {"enum": ["RELATED_TO", "CONFLICTS_WITH", "SUPERSEDES", "SUPERSEDED_BY"]},
+        "target_id": {"type": "string"}, "rationale": {"type": "string"},
+        "rationale_origin": {"enum": ["LEGACY_EXPLICIT", "MIGRATION_NOTE", "REVIEWED"]},
+        "status": {"enum": ["OPEN", "RESOLVED", "RETIRED"]}
+      }
+    },
+    "related_artifact": {
+      "type": "object", "additionalProperties": false,
+      "required": ["artifact_id", "uri_or_path", "relation", "rationale"],
+      "properties": {
+        "artifact_id": {"type": "string"}, "uri_or_path": {"type": "string"},
+        "relation": {"type": "string"}, "rationale": {"type": "string"}
+      }
+    },
+    "content_test": {
+      "type": "object", "additionalProperties": false,
+      "required": ["test_id", "kind", "setup", "expected", "rationale", "evidence_anchor", "independent_validity"],
+      "properties": {
+        "test_id": {"type": "string"},
+        "kind": {"enum": ["POSITIVE", "COUNTEREXAMPLE"]},
+        "setup": {"type": "string"},
+        "expected": {"enum": ["APPLIES", "DOES_NOT_APPLY", "INSUFFICIENT_DATA"]},
+        "rationale": {"type": "string"},
+        "evidence_anchor": {"type": "string"},
+        "independent_validity": {"enum": ["PASS", "REVISED_AFTER_REVIEW", "NOT_REVIEWED"]}
+      }
+    },
+    "review_event": {
+      "type": "object", "additionalProperties": false,
+      "required": ["event_id", "event_type", "actor", "timestamp_utc", "reference", "outcome", "rationale"],
+      "properties": {
+        "event_id": {"type": "string"},
+        "event_type": {"enum": ["CONTENT_REVIEW", "SOURCE_REVIEW", "TEST", "INDEPENDENT_REVIEW", "OWNER_APPROVAL", "REJECTION", "SUPERSESSION", "REVOCATION"]},
+        "actor": {"type": "string"}, "timestamp_utc": {"type": "string", "format": "date-time"},
+        "reference": {"type": "string"}, "commit_sha": {"type": ["string", "null"]},
+        "outcome": {"type": "string"}, "rationale": {"type": "string"}
+      }
+    },
+    "retrieval_field": {
+      "type": "object", "additionalProperties": false,
+      "required": ["field", "value", "origin", "weight", "scope_gate"],
+      "properties": {
+        "field": {"type": "string"}, "value": {"type": "string"},
+        "origin": {"type": "string"}, "weight": {"type": ["number", "null"], "minimum": 0},
+        "scope_gate": {"type": ["string", "null"]}
+      }
+    },
+    "legacy_payload": {
+      "type": "object", "additionalProperties": false,
+      "required": ["source_schema", "source_pr", "source_head_sha", "source_path", "field_order", "fields", "source_registry_rows"],
+      "properties": {
+        "source_schema": {"type": "string"}, "source_pr": {"type": "integer"},
+        "source_head_sha": {"type": "string"}, "source_path": {"type": "string"},
+        "field_order": {"type": "array", "items": {"type": "string"}},
+        "fields": {"type": "object", "additionalProperties": {"type": "string"}},
+        "source_registry_rows": {"type": "array", "items": {"type": "object", "additionalProperties": {"type": "string"}}}
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"knowledge_state": {"const": "APPROVED"}}, "required": ["knowledge_state"]},
+      "then": {"properties": {"approval_state": {"const": "APPROVED"}, "review_history": {"contains": {"properties": {"event_type": {"const": "OWNER_APPROVAL"}}, "required": ["event_type", "actor", "timestamp_utc", "reference"]}}}}
+    },
+    {
+      "if": {"properties": {"approval_state": {"const": "APPROVED"}}, "required": ["approval_state"]},
+      "then": {"properties": {"knowledge_state": {"const": "APPROVED"}}}
+    }
+  ]
+}

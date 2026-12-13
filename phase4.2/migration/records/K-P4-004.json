@@ -1,0 +1,690 @@
+{
+  "schema_version": "ati.knowledge/1.0.0-proposal",
+  "knowledge_id": "K-P4-004",
+  "revision": "0.1.0-proposal",
+  "identity": {
+    "title": "OBV: حجم تراكمي موقّع بإشارة تغير الإغلاق",
+    "definition": "تعريف OBV يجمع حجم الفترة الحالية أو يطرحه أو لا يغير القيمة بحسب مقارنة الإغلاق الحالي بالسابق: أعلى/أدنى/مساوٍ على الترتيب.",
+    "aliases": []
+  },
+  "claims": [
+    {
+      "claim_id": "K-P4-004-C01",
+      "text": "تعريف OBV يجمع حجم الفترة الحالية أو يطرحه أو لا يغير القيمة بحسب مقارنة الإغلاق الحالي بالسابق: أعلى/أدنى/مساوٍ على الترتيب.",
+      "claim_type": "FACT",
+      "evidence_type": "DIRECT_SOURCE_STATEMENT",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: DIRECT_SUPPORT_WITHIN_SCOPE. إجراء التحرير: الإبقاء عليه كالنواة التعريفية؛ عرض المعادلة بوصفها إعادة ترميز مباشرة للنص.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "RETAIN_WITHIN_SCOPE",
+      "reviewer_support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE",
+      "source_refs": [
+        {
+          "source_id": "S-P4-06",
+          "title": "On-Balance Volume",
+          "provider_or_author": "StockCharts ChartSchool",
+          "uri": "https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-indicators/on-balance-volume-obv",
+          "source_type": "technical_reference",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "OBV calculation and chart interpretation sections",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "قسم “Calculating OBV”، معادلات Current OBV عند higher/lower/equal close.",
+          "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "تعريف OBV يجمع حجم الفترة الحالية أو يطرحه أو لا يغير القيمة بحسب مقارنة الإغلاق الحالي بالسابق: أعلى/أدنى/مساوٍ على الترتيب.",
+        "claim_type": "FACT",
+        "editorial_action": "الإبقاء عليه كالنواة التعريفية؛ عرض المعادلة بوصفها إعادة ترميز مباشرة للنص.",
+        "evidence_type": "DIRECT_SOURCE_STATEMENT",
+        "locator": "قسم “Calculating OBV”، معادلات Current OBV عند higher/lower/equal close.",
+        "source_id": "S-P4-06",
+        "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+      }
+    },
+    {
+      "claim_id": "K-P4-004-C02",
+      "text": "المصدر يصف OBV بأنه مجموع تراكمي، ويذكر أن القيمة المطلقة ليست موضع التركيز في تفسيره.",
+      "claim_type": "FACT",
+      "evidence_type": "DIRECT_SOURCE_STATEMENT",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: DIRECT_SUPPORT_WITHIN_SCOPE. إجراء التحرير: الإبقاء على الجزء المسند عن المجموع التراكمي والقيمة المطلقة فقط؛ حُذف تفصيل تهيئة أول قيمة لأن موضعه غير متحقق في ملف الأدلة المحلي.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "RETAIN_WITHIN_SCOPE",
+      "reviewer_support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE",
+      "source_refs": [
+        {
+          "source_id": "S-P4-06",
+          "title": "On-Balance Volume",
+          "provider_or_author": "StockCharts ChartSchool",
+          "uri": "https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-indicators/on-balance-volume-obv",
+          "source_type": "technical_reference",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "OBV calculation and chart interpretation sections",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "“Calculating OBV” لعبارة running total وinitial value؛ “Interpreting OBV” لعبارة absolute value is not important.",
+          "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "OBV مجموع تراكمي، وقيمة البدء مرتبطة بحجم الفترة الأولى بإشارته؛ والقيمة المطلقة ليست موضع التركيز في تفسير المصدر.",
+        "claim_type": "FACT",
+        "editorial_action": "الإبقاء مع توثيق اصطلاح تهيئة السلسلة عند التنفيذ وعدم مقارنة مستويات مطلقة بلا مراعاة البداية والوحدة.",
+        "evidence_type": "DIRECT_SOURCE_STATEMENT",
+        "locator": "“Calculating OBV” لعبارة running total وinitial value؛ “Interpreting OBV” لعبارة absolute value is not important.",
+        "source_id": "S-P4-06",
+        "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+      }
+    },
+    {
+      "claim_id": "K-P4-004-C03",
+      "text": "يعرض المصدر اتجاه خط OBV ومدى توافقه مع اتجاه الأصل، ويصف أنماط تباعد صاعدة/هابطة بوصفها تنبيهاً لاحتمال انعكاس.",
+      "claim_type": "INTERPRETATION",
+      "evidence_type": "INTERPRETIVE_GUIDANCE",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: DIRECT_SUPPORT_WITHIN_SCOPE. إجراء التحرير: الإبقاء كإرشاد تفسيري احتمالي؛ عدم تحويله إلى قانون أو نتيجة أداء أو قاعدة دخول.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "RETAIN_WITHIN_SCOPE",
+      "reviewer_support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE",
+      "source_refs": [
+        {
+          "source_id": "S-P4-06",
+          "title": "On-Balance Volume",
+          "provider_or_author": "StockCharts ChartSchool",
+          "uri": "https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-indicators/on-balance-volume-obv",
+          "source_type": "technical_reference",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "OBV calculation and chart interpretation sections",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "“Interpreting OBV” و“Divergences”؛ التعريفات الوصفية للتباعد وتنبيه احتمال انعكاس.",
+          "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "يعرض المصدر اتجاه خط OBV ومدى توافقه مع اتجاه الأصل، ويصف أنماط تباعد صاعدة/هابطة بوصفها تنبيهاً لاحتمال انعكاس.",
+        "claim_type": "INTERPRETATION",
+        "editorial_action": "الإبقاء كإرشاد تفسيري احتمالي؛ عدم تحويله إلى قانون أو نتيجة أداء أو قاعدة دخول.",
+        "evidence_type": "INTERPRETIVE_GUIDANCE",
+        "locator": "“Interpreting OBV” و“Divergences”؛ التعريفات الوصفية للتباعد وتنبيه احتمال انعكاس.",
+        "source_id": "S-P4-06",
+        "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+      }
+    },
+    {
+      "claim_id": "K-P4-004-C04",
+      "text": "OBV يقيس شراء taker أو تدفقاً موقعاً على مستوى الصفقة أو يساوي CVD.",
+      "claim_type": "FACT",
+      "evidence_type": "TECHNICAL_OR_MATHEMATICAL_DERIVATION",
+      "evidence_strength": "INSUFFICIENT",
+      "evidence_rationale": "مراجعة المصدر: UNSUPPORTED_SUSPEND. إجراء التحرير: تعليق هذه المساواة/الدلالة؛ يُذكر فقط أن استنتاجها لا ينتج من متغيرات معادلة OBV.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "SUSPEND",
+      "reviewer_support_verdict": "UNSUPPORTED_SUSPEND",
+      "source_refs": [
+        {
+          "source_id": "S-P4-06",
+          "title": "On-Balance Volume",
+          "provider_or_author": "StockCharts ChartSchool",
+          "uri": "https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-indicators/on-balance-volume-obv",
+          "source_type": "technical_reference",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "OBV calculation and chart interpretation sections",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "“Calculating OBV”؛ لا يوجد موضع يعرّف CVD أو taker. المعادلة توقّع حجم الفترة بحسب مقارنة الإغلاق فقط.",
+          "support_verdict": "UNSUPPORTED_SUSPEND"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "OBV يقيس شراء taker أو تدفقاً موقعاً على مستوى الصفقة أو يساوي CVD.",
+        "claim_type": "FACT",
+        "editorial_action": "تعليق هذه المساواة/الدلالة؛ يُذكر فقط أن استنتاجها لا ينتج من متغيرات معادلة OBV.",
+        "evidence_type": "TECHNICAL_OR_MATHEMATICAL_DERIVATION",
+        "locator": "“Calculating OBV”؛ لا يوجد موضع يعرّف CVD أو taker. المعادلة توقّع حجم الفترة بحسب مقارنة الإغلاق فقط.",
+        "source_id": "S-P4-06",
+        "support_verdict": "UNSUPPORTED_SUSPEND"
+      }
+    },
+    {
+      "claim_id": "K-P4-004-C05",
+      "text": "قيمة OBV ليست مستوى سعرياً، ودعم/مقاومة خط OBV ـ إن استُخدم ـ يخص المؤشر لا سعر الأصل.",
+      "claim_type": "INTERPRETATION",
+      "evidence_type": "TECHNICAL_OR_MATHEMATICAL_DERIVATION",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: PARTIAL_SUPPORT_NARROW. إجراء التحرير: الإبقاء بصيغة تمييز مقياسي واستنتاج رياضي، لا اقتباس مباشر من المصدر.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "NARROW",
+      "reviewer_support_verdict": "PARTIAL_SUPPORT_NARROW",
+      "source_refs": [
+        {
+          "source_id": "S-P4-06",
+          "title": "On-Balance Volume",
+          "provider_or_author": "StockCharts ChartSchool",
+          "uri": "https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-indicators/on-balance-volume-obv",
+          "source_type": "technical_reference",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "OBV calculation and chart interpretation sections",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "“Calculating OBV” لوحدة الحجم التراكمية و“Interpreting OBV” لخصائص خط OBV؛ لا يوجد نص حرفي يقرر قاعدة عن دعم السعر.",
+          "support_verdict": "PARTIAL_SUPPORT_NARROW"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "قيمة OBV ليست مستوى سعرياً، ودعم/مقاومة خط OBV ـ إن استُخدم ـ يخص المؤشر لا سعر الأصل.",
+        "claim_type": "INTERPRETATION",
+        "editorial_action": "الإبقاء بصيغة تمييز مقياسي واستنتاج رياضي، لا اقتباس مباشر من المصدر.",
+        "evidence_type": "TECHNICAL_OR_MATHEMATICAL_DERIVATION",
+        "locator": "“Calculating OBV” لوحدة الحجم التراكمية و“Interpreting OBV” لخصائص خط OBV؛ لا يوجد نص حرفي يقرر قاعدة عن دعم السعر.",
+        "source_id": "S-P4-06",
+        "support_verdict": "PARTIAL_SUPPORT_NARROW"
+      }
+    },
+    {
+      "claim_id": "K-P4-004-C06",
+      "text": "اشتراط منصة/سوق/إطار ومصدر ووحدة حجم وبداية ثابتة، ومحاور معرفة ومتزامنة، وإغلاق مكتمل، هو بروتوكول مقترح لقابلية التكرار.",
+      "claim_type": "PROCEDURE",
+      "evidence_type": "PROPOSED_PROCEDURE",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: PARTIAL_SUPPORT_NARROW. إجراء التحرير: الإبقاء كضوابط تحريرية معلّمة بأنها مقترحة، لا نسبتها إلى StockCharts كمتطلبات منشورة.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "NARROW",
+      "reviewer_support_verdict": "PARTIAL_SUPPORT_NARROW",
+      "source_refs": [
+        {
+          "source_id": "S-P4-06",
+          "title": "On-Balance Volume",
+          "provider_or_author": "StockCharts ChartSchool",
+          "uri": "https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-indicators/on-balance-volume-obv",
+          "source_type": "technical_reference",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "OBV calculation and chart interpretation sections",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "“Calculating OBV” يسند الحاجة إلى الإغلاق والحجم والفترة؛ لا يحدد المصدر اشتراطات المنصة والوحدة أو المحاور والتزامن أو حالة اكتمال الشمعة.",
+          "support_verdict": "PARTIAL_SUPPORT_NARROW"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "اشتراط منصة/سوق/إطار ومصدر ووحدة حجم وبداية ثابتة، ومحاور معرفة ومتزامنة، وإغلاق مكتمل، هو بروتوكول مقترح لقابلية التكرار.",
+        "claim_type": "PROCEDURE",
+        "editorial_action": "الإبقاء كضوابط تحريرية معلّمة بأنها مقترحة، لا نسبتها إلى StockCharts كمتطلبات منشورة.",
+        "evidence_type": "PROPOSED_PROCEDURE",
+        "locator": "“Calculating OBV” يسند الحاجة إلى الإغلاق والحجم والفترة؛ لا يحدد المصدر اشتراطات المنصة والوحدة أو المحاور والتزامن أو حالة اكتمال الشمعة.",
+        "source_id": "S-P4-06",
+        "support_verdict": "PARTIAL_SUPPORT_NARROW"
+      }
+    },
+    {
+      "claim_id": "K-P4-004-C07",
+      "text": "إخفاق OBV في تجاوز قمة سابقة مع قمتين سعريتين متقاربتين هو بذاته تباعد هابط وفق المصدر.",
+      "claim_type": "INTERPRETATION",
+      "evidence_type": "INTERPRETIVE_GUIDANCE",
+      "evidence_strength": "INSUFFICIENT",
+      "evidence_rationale": "مراجعة المصدر: UNSUPPORTED_SUSPEND. إجراء التحرير: حذف التصنيف الآلي لهذا المثال؛ اعتباره غير محسوم ما لم تُعلن قاعدة pivots والسماحية، أو استبداله بحالة تطابق التعريف المنشور.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "SUSPEND",
+      "reviewer_support_verdict": "UNSUPPORTED_SUSPEND",
+      "source_refs": [
+        {
+          "source_id": "S-P4-06",
+          "title": "On-Balance Volume",
+          "provider_or_author": "StockCharts ChartSchool",
+          "uri": "https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-indicators/on-balance-volume-obv",
+          "source_type": "technical_reference",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "OBV calculation and chart interpretation sections",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "“Divergences” يصف التباعد الهابط بارتفاع السعر/قمة أعلى مقابل ضعف OBV؛ لا يحدد معيار قمتين متقاربتين أو خوارزمية محاور.",
+          "support_verdict": "UNSUPPORTED_SUSPEND"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "إخفاق OBV في تجاوز قمة سابقة مع قمتين سعريتين متقاربتين هو بذاته تباعد هابط وفق المصدر.",
+        "claim_type": "INTERPRETATION",
+        "editorial_action": "حذف التصنيف الآلي لهذا المثال؛ اعتباره غير محسوم ما لم تُعلن قاعدة pivots والسماحية، أو استبداله بحالة تطابق التعريف المنشور.",
+        "evidence_type": "INTERPRETIVE_GUIDANCE",
+        "locator": "“Divergences” يصف التباعد الهابط بارتفاع السعر/قمة أعلى مقابل ضعف OBV؛ لا يحدد معيار قمتين متقاربتين أو خوارزمية محاور.",
+        "source_id": "S-P4-06",
+        "support_verdict": "UNSUPPORTED_SUSPEND"
+      }
+    },
+    {
+      "claim_id": "K-P4-004-C08",
+      "text": "تفسير OBV والتباعد ينتقل إلى Spot أو Perpetual في الكريبتو أو إلى كل منصة/مزود حجم.",
+      "claim_type": "HYPOTHESIS",
+      "evidence_type": "EMPIRICAL_RESULT",
+      "evidence_strength": "INSUFFICIENT",
+      "evidence_rationale": "مراجعة المصدر: UNSUPPORTED_SUSPEND. إجراء التحرير: تعليق التعميم؛ وصف الحساب بأنه قابل للتطبيق جبرياً عند توافر حقوله، مع فصل ذلك عن صحة التفسير السوقي.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "SUSPEND",
+      "reviewer_support_verdict": "UNSUPPORTED_SUSPEND",
+      "source_refs": [
+        {
+          "source_id": "S-P4-06",
+          "title": "On-Balance Volume",
+          "provider_or_author": "StockCharts ChartSchool",
+          "uri": "https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-indicators/on-balance-volume-obv",
+          "source_type": "technical_reference",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "OBV calculation and chart interpretation sections",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "الأقسام “Calculating OBV”، “Interpreting OBV”، “Divergences”؛ لا يوجد موضع يختبر كريبتو أو يثبت انتقال النتائج للمنصات والمنتجات المختلفة.",
+          "support_verdict": "UNSUPPORTED_SUSPEND"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "تفسير OBV والتباعد ينتقل إلى Spot أو Perpetual في الكريبتو أو إلى كل منصة/مزود حجم.",
+        "claim_type": "HYPOTHESIS",
+        "editorial_action": "تعليق التعميم؛ وصف الحساب بأنه قابل للتطبيق جبرياً عند توافر حقوله، مع فصل ذلك عن صحة التفسير السوقي.",
+        "evidence_type": "EMPIRICAL_RESULT",
+        "locator": "الأقسام “Calculating OBV”، “Interpreting OBV”، “Divergences”؛ لا يوجد موضع يختبر كريبتو أو يثبت انتقال النتائج للمنصات والمنتجات المختلفة.",
+        "source_id": "S-P4-06",
+        "support_verdict": "UNSUPPORTED_SUSPEND"
+      }
+    },
+    {
+      "claim_id": "K-P4-004-C09",
+      "text": "للتباعد دقة تنبؤية عامة أو عائد/ربحية أو صلاحية كإشارة تنفيذ منفردة.",
+      "claim_type": "HYPOTHESIS",
+      "evidence_type": "EMPIRICAL_RESULT",
+      "evidence_strength": "INSUFFICIENT",
+      "evidence_rationale": "مراجعة المصدر: UNSUPPORTED_SUSPEND. إجراء التحرير: تعليق كل ادعاء أداء أو توصية؛ لا تُعرض أمثلة المصدر كدليل تجريبي.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "SUSPEND",
+      "reviewer_support_verdict": "UNSUPPORTED_SUSPEND",
+      "source_refs": [
+        {
+          "source_id": "S-P4-06",
+          "title": "On-Balance Volume",
+          "provider_or_author": "StockCharts ChartSchool",
+          "uri": "https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-indicators/on-balance-volume-obv",
+          "source_type": "technical_reference",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "OBV calculation and chart interpretation sections",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "“Divergences” يعرض تنبيهاً لاحتمال انعكاس وأمثلة تفسيرية؛ لا يوجد اختبار مستقل أو تقدير دقة/عائد أو قاعدة تنفيذ.",
+          "support_verdict": "UNSUPPORTED_SUSPEND"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "للتباعد دقة تنبؤية عامة أو عائد/ربحية أو صلاحية كإشارة تنفيذ منفردة.",
+        "claim_type": "HYPOTHESIS",
+        "editorial_action": "تعليق كل ادعاء أداء أو توصية؛ لا تُعرض أمثلة المصدر كدليل تجريبي.",
+        "evidence_type": "EMPIRICAL_RESULT",
+        "locator": "“Divergences” يعرض تنبيهاً لاحتمال انعكاس وأمثلة تفسيرية؛ لا يوجد اختبار مستقل أو تقدير دقة/عائد أو قاعدة تنفيذ.",
+        "source_id": "S-P4-06",
+        "support_verdict": "UNSUPPORTED_SUSPEND"
+      }
+    }
+  ],
+  "knowledge_state": "DRAFT",
+  "approval_state": "PENDING",
+  "knowledge_layer": "ORGANIZED_KNOWLEDGE",
+  "classification": {
+    "school": "cross_school",
+    "concept_tags": [
+      "volume",
+      "obv",
+      "divergence"
+    ],
+    "asset_classes": []
+  },
+  "scope": {
+    "asset_or_domain": "all_assets",
+    "market": "single_venue_single_market",
+    "venues": [],
+    "timeframe": "source_defined",
+    "data_fields": [],
+    "units": [],
+    "scope_origin": "PR8 record-level scope fields; exact raw values retained in legacy payload; blank venues/data_fields/units mean unspecified, not universal."
+  },
+  "applicability_conditions": [
+    "يُحسب OBV على سلسلة فترات تملك إغلاقاً وحجماً للفترة الحالية وإغلاق الفترة السابقة، وباستخدام اصطلاح بدء معلوم.",
+    "عند مقارنة الخط بالسعر، تستخدم سلسلة داخلية متسقة وتُعلن قواعد المحاور وربطها زمنياً؛ هذه ضوابط مقترحة لا مواصفات يفرضها المصدر.",
+    "لا يوصف نمط بأنه التباعد الصاعد/الهابط المنشور إلا إذا استوفى وصف الاتجاه/القمة أو القاع الوارد في “Divergences”، مع التنبيه إلى أن المصدر لا يحدد خوارزمية استخراج المحاور."
+  ],
+  "exclusion_conditions": [
+    "لا تقارن القيمة المطلقة لـOBV بين أصلين أو مزودين أو سلسلتين باختلاف التهيئة أو الوحدات على أنها مقياس موحد.",
+    "لا تستخدم OBV كبديل عن تدفق صفقي موقّع أو CVD أو دلالة شراء taker أو هوية المشاركين.",
+    "لا تنقل تفسير الأسهم في المصدر إلى كريبتو Spot/Perpetual أو بين المنصات دون تحقق مستقل وتعريف واضح للحجم.",
+    "لا تصنف القمم المتقاربة أو فشل تجاوز قمة وحدهما كتباعد مصدرّي ما لم تتحدد قاعدة المحاور والسماحية؛ ولا تستنتج إشارة دخول أو ربحية."
+  ],
+  "invalidation_conditions": [],
+  "record_sources": [
+    {
+      "source_id": "S-P4-03",
+      "title": "Spot REST Market API",
+      "provider_or_author": "Binance",
+      "uri": "https://developers.binance.com/en/docs/catalog/core-trading-spot-trading/api/rest-api/market",
+      "source_type": "official_api_docs",
+      "published_at_utc": "",
+      "retrieved_at_utc": "2026-12-09",
+      "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volumes; bar-level delta formula and limitations",
+      "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+      "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; candle-aggregate delta is source-specific, claims remain DRAFT.",
+      "registry_status": "DRAFT",
+      "claim_locator": "RECORD_LEVEL_ONLY: PR8 source_ids; not assigned to an individual claim",
+      "support_verdict": "UNASSIGNED_RECORD_LEVEL_SOURCE"
+    },
+    {
+      "source_id": "S-P4-06",
+      "title": "On-Balance Volume",
+      "provider_or_author": "StockCharts ChartSchool",
+      "uri": "https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-indicators/on-balance-volume-obv",
+      "source_type": "technical_reference",
+      "published_at_utc": "",
+      "retrieved_at_utc": "2026-12-09",
+      "registry_claim_scope": "OBV calculation and chart interpretation sections",
+      "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+      "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+      "registry_status": "DRAFT",
+      "claim_locator": "RECORD_LEVEL_ONLY: PR8 source_ids; not assigned to an individual claim",
+      "support_verdict": "UNASSIGNED_RECORD_LEVEL_SOURCE"
+    }
+  ],
+  "relationships": [
+    {
+      "relation_type": "RELATED_TO",
+      "target_id": "K-P4-003",
+      "rationale": "أُخذت العلاقة من PR #8 related_ids؛ لم يسجل صف الفهرس تعليل العلاقة.",
+      "rationale_origin": "MIGRATION_NOTE",
+      "status": "OPEN"
+    },
+    {
+      "relation_type": "RELATED_TO",
+      "target_id": "K-P4-005",
+      "rationale": "أُخذت العلاقة من PR #8 related_ids؛ لم يسجل صف الفهرس تعليل العلاقة.",
+      "rationale_origin": "MIGRATION_NOTE",
+      "status": "OPEN"
+    }
+  ],
+  "related_cases": [],
+  "related_experiments": [],
+  "content_tests": [
+    {
+      "test_id": "K-P4-004-PT",
+      "kind": "POSITIVE",
+      "setup": "في سجل واحد، القيمة السابقة لـOBV معلومة، وإغلاق الفترة الحالية أعلى من الإغلاق السابق، وحجم الفترة الحالية متاح ومتوافق مع السجل.",
+      "expected": "APPLIES",
+      "rationale": "شرط المقارنة الأعلى يوجب إضافة حجم الفترة الحالية إلى OBV السابق وفق المعادلة المنشورة. الاختبار حسابي لا تداولي.",
+      "evidence_anchor": "S-P4-06، “Calculating OBV”، حالة close greater than previous close.",
+      "independent_validity": "PASS"
+    },
+    {
+      "test_id": "K-P4-004-CX",
+      "kind": "COUNTEREXAMPLE",
+      "setup": "سعر الأصل يسجل قمتين متساويتين تقريباً لا قمة أعلى، وOBV لا يتجاوز قمته السابقة؛ لا توجد قاعدة معلنة لتعريف القمة أو التقارب.",
+      "expected": "DOES_NOT_APPLY",
+      "rationale": "لا يطابق المثال بذاته تعريف التباعد الهابط الموصوف في المصدر الذي يتطلب ارتفاع السعر/تسجيل قمة أعلى مقابل ضعف OBV؛ وشرط القمم المتقاربة غير معرف فيه.",
+      "evidence_anchor": "S-P4-06، “Divergences”، وصف التباعد الهابط؛ قسم “Interpreting OBV” لا يقدم خوارزمية pivots.",
+      "independent_validity": "PASS"
+    }
+  ],
+  "review_history": [
+    {
+      "event_id": "K-P4-004-IR-778ab5ad9989",
+      "event_type": "INDEPENDENT_REVIEW",
+      "actor": "independent validation job 778ab5ad9989",
+      "timestamp_utc": "2026-12-13T08:11:37.080Z",
+      "reference": "phase4.2/provenance/reviewer/independent_validation.json#K-P4-004",
+      "commit_sha": "bc535e5423c62adb9fef80670efe436cbbcee426",
+      "outcome": "REVISE",
+      "rationale": "معادلة OBV الأساسية وتفسير الاتجاه/التباعد منسجمان مع S-P4-06 كما لخصته ملاحظات الأدلة. أما تهيئة القيمة الأولى «بحجم الفترة الأولى بإشارته» فلا تسندها الملاحظات أو سجل المصدر، وقد توحي خطأً بإشارة التغير المعتادة التي تتطلب إغلاقًا سابقًا. Test review: الاختبار الحسابي الموجب سليم. المثال المضاد سليم لأنه لا يحقق وصف قمة أعلى ولا يحدد قاعدة التقارب/المحاور."
+    }
+  ],
+  "retrieval": {
+    "search_fields": [
+      {
+        "field": "search_title",
+        "value": "OBV مسار تراكمي مبني على إشارة الإغلاق",
+        "origin": "PR8 knowledge_index.csv::search_title",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_tags",
+        "value": "volume; obv; divergence; on-balance volume; OBV divergence; حجم التوازن; تباعد OBV",
+        "origin": "PR8 knowledge_index.csv::search_tags",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_definition",
+        "value": "إذا كان إغلاق الشمعة الحالية أعلى من السابقة، أضف حجم الحالية إلى OBV السابق؛ إذا كان أدنى، اطرح الحجم؛ وإذا تساوى الإغلاقان، أبق القيمة كما هي. يتغير المستوى المطلق وفق نقطة بدء السلسلة وبيانات الحجم، لذلك تقرأ البنية والقمم والقيعان ضمن سلسلة متجانسة لا كحد سعري.",
+        "origin": "PR8 knowledge_index.csv::search_definition",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_application_conditions",
+        "value": "استخدم OHLCV من أصل/زوج ومنصة وسوق وإطار واحد، واذكر مصدر الحجم ووحدته وتاريخ بدء السلسلة والإغلاق الأخير المكتمل والمعادلة وأي متوسط. التباعد يحتاج محورين واضحين ومتماثلين زمنيًا. التاريخ القصير أو المفقود يضعف المقارنة.",
+        "origin": "PR8 knowledge_index.csv::search_application_conditions",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_limitations",
+        "value": "لا يساوي OBV قيمة CVD، ولا يثبت شراء taker، أو تراكم حيتان، أو حجم مؤسسي، ولا يصلح مستوى OBV دعمًا سعريًا. التباعد وحده ليس إشارة دخول.",
+        "origin": "PR8 knowledge_index.csv::search_limitations",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_examples",
+        "value": "مثال صالح: السعر يصنع قمتين متقاربتين بعد تثبيت محاور 4H بينما OBV يفشل في تجاوز قمته السابقة على السلسلة نفسها؛ يسجل ذلك كتباعد محتمل لا كإشارة مؤكدة. مثال مضاد: مقارنة القيمة المطلقة لـOBV بين أصلين أو مزودين.",
+        "origin": "PR8 knowledge_index.csv::search_examples",
+        "weight": null,
+        "scope_gate": null
+      }
+    ],
+    "search_terms": [
+      "volume",
+      "obv",
+      "divergence",
+      "on-balance volume",
+      "OBV divergence",
+      "حجم التوازن",
+      "تباعد OBV"
+    ],
+    "field_metadata": [
+      {
+        "field": "search_title",
+        "value": "OBV مسار تراكمي مبني على إشارة الإغلاق",
+        "origin": "PR8 knowledge_index.csv::search_title",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_tags",
+        "value": "volume; obv; divergence; on-balance volume; OBV divergence; حجم التوازن; تباعد OBV",
+        "origin": "PR8 knowledge_index.csv::search_tags",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_definition",
+        "value": "إذا كان إغلاق الشمعة الحالية أعلى من السابقة، أضف حجم الحالية إلى OBV السابق؛ إذا كان أدنى، اطرح الحجم؛ وإذا تساوى الإغلاقان، أبق القيمة كما هي. يتغير المستوى المطلق وفق نقطة بدء السلسلة وبيانات الحجم، لذلك تقرأ البنية والقمم والقيعان ضمن سلسلة متجانسة لا كحد سعري.",
+        "origin": "PR8 knowledge_index.csv::search_definition",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_application_conditions",
+        "value": "استخدم OHLCV من أصل/زوج ومنصة وسوق وإطار واحد، واذكر مصدر الحجم ووحدته وتاريخ بدء السلسلة والإغلاق الأخير المكتمل والمعادلة وأي متوسط. التباعد يحتاج محورين واضحين ومتماثلين زمنيًا. التاريخ القصير أو المفقود يضعف المقارنة.",
+        "origin": "PR8 knowledge_index.csv::search_application_conditions",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_limitations",
+        "value": "لا يساوي OBV قيمة CVD، ولا يثبت شراء taker، أو تراكم حيتان، أو حجم مؤسسي، ولا يصلح مستوى OBV دعمًا سعريًا. التباعد وحده ليس إشارة دخول.",
+        "origin": "PR8 knowledge_index.csv::search_limitations",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_examples",
+        "value": "مثال صالح: السعر يصنع قمتين متقاربتين بعد تثبيت محاور 4H بينما OBV يفشل في تجاوز قمته السابقة على السلسلة نفسها؛ يسجل ذلك كتباعد محتمل لا كإشارة مؤكدة. مثال مضاد: مقارنة القيمة المطلقة لـOBV بين أصلين أو مزودين.",
+        "origin": "PR8 knowledge_index.csv::search_examples",
+        "weight": null,
+        "scope_gate": null
+      }
+    ]
+  },
+  "legacy_record_metadata": {
+    "created_at_utc_raw": "2026-12-09",
+    "last_reviewed_at_utc_raw": "2026-12-09",
+    "notes_raw": "record_version=0.1.0; reviewer=Manus; owner_approval=not_received; قوي للمعادلة؛ ضعيف للتفسير التنبؤي العام.",
+    "claim_type_raw": "PROCEDURE",
+    "evidence_grade_raw": "strong",
+    "verification_status_raw": "DRAFT",
+    "record_path_raw": "01_KNOWLEDGE/core_principles/phase4_knowledge_core_drafts.md"
+  },
+  "legacy_payloads": [
+    {
+      "source_schema": "PR8 knowledge_index.csv (26 columns)",
+      "source_pr": 8,
+      "source_head_sha": "bc535e5423c62adb9fef80670efe436cbbcee426",
+      "source_path": "phase4.2/migration/fixtures/pr8_index.csv",
+      "field_order": [
+        "knowledge_id",
+        "title",
+        "claim_type",
+        "knowledge_layer",
+        "school",
+        "concept_tags",
+        "asset_or_domain",
+        "market_scope",
+        "timeframe_scope",
+        "verification_status",
+        "evidence_grade",
+        "source_ids",
+        "related_ids",
+        "contradiction_ids",
+        "case_ids",
+        "experiment_ids",
+        "record_path",
+        "created_at_utc",
+        "last_reviewed_at_utc",
+        "notes",
+        "search_title",
+        "search_tags",
+        "search_definition",
+        "search_application_conditions",
+        "search_limitations",
+        "search_examples"
+      ],
+      "fields": {
+        "knowledge_id": "K-P4-004",
+        "title": "OBV مسار تراكمي مبني على إشارة الإغلاق",
+        "claim_type": "PROCEDURE",
+        "knowledge_layer": "ORGANIZED_KNOWLEDGE",
+        "school": "cross_school",
+        "concept_tags": "volume;obv;divergence",
+        "asset_or_domain": "all_assets",
+        "market_scope": "single_venue_single_market",
+        "timeframe_scope": "source_defined",
+        "verification_status": "DRAFT",
+        "evidence_grade": "strong",
+        "source_ids": "S-P4-03;S-P4-06",
+        "related_ids": "K-P4-003;K-P4-005",
+        "contradiction_ids": "",
+        "case_ids": "",
+        "experiment_ids": "",
+        "record_path": "01_KNOWLEDGE/core_principles/phase4_knowledge_core_drafts.md",
+        "created_at_utc": "2026-12-09",
+        "last_reviewed_at_utc": "2026-12-09",
+        "notes": "record_version=0.1.0; reviewer=Manus; owner_approval=not_received; قوي للمعادلة؛ ضعيف للتفسير التنبؤي العام.",
+        "search_title": "OBV مسار تراكمي مبني على إشارة الإغلاق",
+        "search_tags": "volume; obv; divergence; on-balance volume; OBV divergence; حجم التوازن; تباعد OBV",
+        "search_definition": "إذا كان إغلاق الشمعة الحالية أعلى من السابقة، أضف حجم الحالية إلى OBV السابق؛ إذا كان أدنى، اطرح الحجم؛ وإذا تساوى الإغلاقان، أبق القيمة كما هي. يتغير المستوى المطلق وفق نقطة بدء السلسلة وبيانات الحجم، لذلك تقرأ البنية والقمم والقيعان ضمن سلسلة متجانسة لا كحد سعري.",
+        "search_application_conditions": "استخدم OHLCV من أصل/زوج ومنصة وسوق وإطار واحد، واذكر مصدر الحجم ووحدته وتاريخ بدء السلسلة والإغلاق الأخير المكتمل والمعادلة وأي متوسط. التباعد يحتاج محورين واضحين ومتماثلين زمنيًا. التاريخ القصير أو المفقود يضعف المقارنة.",
+        "search_limitations": "لا يساوي OBV قيمة CVD، ولا يثبت شراء taker، أو تراكم حيتان، أو حجم مؤسسي، ولا يصلح مستوى OBV دعمًا سعريًا. التباعد وحده ليس إشارة دخول.",
+        "search_examples": "مثال صالح: السعر يصنع قمتين متقاربتين بعد تثبيت محاور 4H بينما OBV يفشل في تجاوز قمته السابقة على السلسلة نفسها؛ يسجل ذلك كتباعد محتمل لا كإشارة مؤكدة. مثال مضاد: مقارنة القيمة المطلقة لـOBV بين أصلين أو مزودين."
+      },
+      "source_registry_rows": [
+        {
+          "source_id": "S-P4-03",
+          "title": "Spot REST Market API",
+          "author_or_provider": "Binance",
+          "url": "https://developers.binance.com/en/docs/catalog/core-trading-spot-trading/api/rest-api/market",
+          "source_type": "official_api_docs",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "claim_scope": "Klines schema and documented aggregate taker-buy base/quote volumes; bar-level delta formula and limitations",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; candle-aggregate delta is source-specific, claims remain DRAFT.",
+          "status": "DRAFT"
+        },
+        {
+          "source_id": "S-P4-06",
+          "title": "On-Balance Volume",
+          "author_or_provider": "StockCharts ChartSchool",
+          "url": "https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-indicators/on-balance-volume-obv",
+          "source_type": "technical_reference",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "claim_scope": "OBV calculation and chart interpretation sections",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "status": "DRAFT"
+        }
+      ]
+    }
+  ],
+  "migration_state": "MAPPED",
+  "migration_warnings": [
+    "Evidence strength is NOT_ASSESSED per atomic claim; PR8 evidence_grade is preserved raw and is not silently equated to that scale.",
+    "Record-level source_ids are not assigned to claims; only reviewer claim-level source references are linked to claims.",
+    "Approval state PENDING is a project-policy mapping; no owner approval exists and knowledge_state remains DRAFT.",
+    "Candidate ranking is qualitative review only and does not approve or activate the record."
+  ],
+  "candidate_assessment": {
+    "shortlist_rank": null,
+    "scores_0_to_2": {
+      "source_strength": 2,
+      "technical_accuracy": 2,
+      "applicability_clarity": 2,
+      "testability": 1,
+      "crypto_usefulness": 1,
+      "distinctness": 1
+    },
+    "rationale": "لم يرد ضمن الخمسة الأعلى في ترتيب المراجع المستقل؛ هذا ليس رفضاً للمفهوم.",
+    "remaining_limit": "الدرجة 2 للمصدر والمعادلة لأن تعريف OBV مسند مباشرة ومحدد؛ والدقة ووضوح الشروط قويان بعد فصل المشتق عن التأويل والإجراء. قابلية الاختبار 1 لأن الاختبار الحسابي المفاهيمي ممكن لكن لا توجد نتيجة تحقق تجريبية. فائدة الكريبتو والتميّز 1 لكل منهما: قد يفيد وصف مؤشر الحجم، لكن نقل التفسير إلى الكريبتو غير مثبت، كما أن حدود التداخل مع K-P4-003/K-P4-005 تستلزم تمييزاً ولا تجعل المفهوم فريداً. هذه درجات وصفية 0–2 وليست احتمالات أو توصية اعتماد.",
+    "not_an_approval": true
+  }
+}

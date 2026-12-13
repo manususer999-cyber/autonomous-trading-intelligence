@@ -1,0 +1,137 @@
+{
+  "applicability_conditions": [
+    "الادعاء التقني عن تغير بيانات HTF وlookahead ينطبق عند استخدام Pine Script والوظائف/الآليات التي توثقها S-P4-10.",
+    "إجراء offset مثل high[1] مع lookahead_on مقصور على النمط الموثق عندما يكون المطلوب قيمة HTF سابقة مؤكدة؛ يلزم تقييم التنفيذ المحدد.",
+    "يقتصر وصف حقول Kline على Binance Spot REST `/api/v3/klines` ومخطط الاستجابة الموثق.",
+    "أي تصنيف لحدث لحظي بوصفه غير مؤكد يجب أن يكون تعريفًا مسبقًا في بروتوكول الاختبار، لا استنتاجًا عن نجاحه التنبؤي."
+  ],
+  "candidate_scores": {
+    "applicability_clarity": 2,
+    "crypto_usefulness": 1,
+    "distinctness": 1,
+    "rationale": "الدرجة 0–2 لكل معيار وليست احتمالًا. المصدر قوي ومحدد للنواة المقيدة في Pine، والتصحيح التقني والشروط والاختبار المفاهيمي واضحة. الفائدة للكريبتو محدودة لأن ما يثبت مباشرة يخص Pine ومخطط Binance Spot ولا يثبت نتائج سوقية؛ والتميّز متوسط/منخفض نسبيًا بسبب تداخل موضوع الزمن والمحاذاة مع البطاقات المرتبطة. هذه الدرجات وصف للمرشح ولا تمثل توصية اعتماد.",
+    "source_strength": 2,
+    "technical_accuracy": 2,
+    "testability": 2
+  },
+  "counterexample_test": {
+    "evidence_anchor": "S-P4-03، Kline/Candlestick data → GET /api/v3/klines → Responses، الحقل [6] Close time؛ حدود الادعاء مثبتة في مراجعة PR #9 عند الفقرات 18–20 و52.",
+    "expected": "INSUFFICIENT_DATA",
+    "rationale": "توثيق حقل وقت الإغلاق لا يثبت حالة نهائية السجل عند الاستلام، كما أن المصدر لا يقرر تغير الشمعة المفتوحة في الموضع المحدد.",
+    "setup": "سجل Kline من Binance Spot REST يتضمن Close time، لكن لا توجد مواصفة إضافية أو قرينة استلام تحدد ما إذا كانت القيمة نهائية عند وصول هذا السجل."
+  },
+  "exclusion_conditions": [
+    "لا تعمم سلوك Pine على Bybit أو Binance أو منصة/مزود آخر أو منتج Futures/Perpetual دون توثيق مستقل.",
+    "لا تعمم المثال على كل حقل OHLCV أو كل إعدادات Pine؛ المثال المحدد يشرح high وسياق HTF.",
+    "لا تعتبر Close time في Binance دليلًا منفردًا على أن سجل Kline كان نهائيًا عند استلامه.",
+    "لا تصف لمس مستوى أو تغيرًا داخل شمعة مفتوحة بأنه تأكيد إغلاق إلا وفق قاعدة اكتمال المصدر المحددة.",
+    "لا تستخدم البطاقة لإثبات جودة إنذار، أداء تنبؤي، أو ربحية."
+  ],
+  "id": "K-P4-008",
+  "knowledge_layer": "ORGANIZED_KNOWLEDGE",
+  "knowledge_status": "DRAFT",
+  "open_gaps": [
+    "لا يثبت المصدران قواعد تغير جميع حقول OHLCV لمزود بعينه أو عبر منصات ومنتجات أخرى.",
+    "S-P4-03 لا يحدد في الموضع المسموح سياسة تحديث Kline المفتوحة أو شرطًا موثوقًا لاكتمالها عند استلامها.",
+    "لا توجد نتائج تجريبية عن دقة الإنذار أو التأخر أو الإنذارات الكاذبة أو العوائد.",
+    "المواضع مسجلة بعناوين أقسام وأمثلة، لا بأرقام أسطر/صفحات ثابتة؛ لا يُدّعى موضع أدق مما توفره الملفات."
+  ],
+  "positive_test": {
+    "evidence_anchor": "S-P4-10، Other timeframes and data → lookahead (high[1] مع barmerge.lookahead_on) وAvoiding repainting — Higher-timeframe data.",
+    "expected": "APPLIES",
+    "rationale": "ينطبق تحذير البطاقة وإجراء offset ضمن Pine وفق مثال المصدر؛ ولا يستنتج الاختبار أي جودة تنبؤية أو ربحية.",
+    "setup": "في Pine يُستخدم نمط HTF موثق للحصول على قيمة سابقة مؤكدة، مثل إزاحة التعبير high[1] مع lookahead_on، ويُقارن بقيمة HTF غير مؤكدة على شريط realtime."
+  },
+  "revised_card_markdown": "# K-P4-008 — بيانات HTF غير المؤكدة ومخاطر lookahead في Pine\n\n**الحالة:** `DRAFT` · **الطبقة:** `ORGANIZED_KNOWLEDGE` · **مراجعة المالك:** `PENDING`\n\n## النواة المدعومة\nفي سياق **Pine Script**، قد تحتوي أشرطة الزمن الحقيقي معلومات غير مؤكدة من شمعة إطار أعلى (HTF) ما تزال قيد التطور؛ وتوثق الصفحة مثالًا على `high` غير المؤكد وإعادة كتابة النتائج بعد إعادة تحميل السكربت. كذلك تحذر من أن `request.security()` مع `barmerge.lookahead_on` ودون إزاحة تاريخية ملائمة قد يعرض قيمة `high` النهائية لشمعة HTF على أشرطة تاريخية قبل أن تكون متاحة حينها. المثال الموثق لتفادي هذا التسرب يزيح التعبير، مثل `high[1]` مع `lookahead_on`، للحصول على قيمة HTF سابقة مؤكدة وفق نمط Pine المذكور. لا يعني ذلك حظر `lookahead_on` في كل استعمال.\n\n**المصدر والموضع:** S-P4-10، TradingView Pine Script v6، “Other timeframes and data”: “Higher timeframes”؛ “Avoiding repainting — Higher-timeframe data”؛ و“lookahead” (شرح المثال وصيغتا `high` و`high[1]`). المصدر المسجل: https://www.tradingview.com/pine-script-docs/concepts/other-timeframes-and-data/ . رُبطت هذه البطاقة بصف PR #8 المثبت عند `bc535e5423c62adb9fef80670efe436cbbcee426`. تدقيق Phase 4.1 مرجع حدود ومراجعة، لا بديل عن هذا المصدر.\n\n## التفسير والإجراء المقترح\nاعتبار القيمة اللحظية غير المؤكدة «ملاحظة قبل الإغلاق» لا «تأكيد إغلاق» هو **تعريف تشغيلي مقترح** للاختبار، وليس مصطلحًا أو قاعدة قرار يفرضها المصدر. وإذا استُخدمت بيانات مباشرة، فاقتراحٌ منهجي هو إعلان قاعدة اكتمال المصدر وتوقيت الاستلام وتسجيل لقطة البيانات عند القرار؛ لا يقدم المصدران المذكوران ضمانًا بأن هذه الخطوات تثبت نهائية سجل بعينه. لا توجد نتيجة تجريبية هنا عن دقة الإنذار أو الربحية.\n\n## النطاق والحدود\n- الدليل السلوكي المذكور خاص بتنفيذ Pine وبيانات HTF في نطاق توثيقه؛ لا يعمم على كل مزود أو منصة أو منتج سوقي.\n- S-P4-03 يوثق مخطط Kline الخاص بـ**Binance Spot REST**: وقت الفتح، وحقول Open/High/Low/Close/Volume، ووقت الإغلاق. موضعه: “Kline/Candlestick data” → `GET /api/v3/klines` → `Responses`، مع ملاحظات `timeZone`. وجود حقل Close time وحده لا يثبت أن السجل كان نهائيًا عند استلامه، ولا يثبت تغير قيم الشمعة المفتوحة. المصدر: https://developers.binance.com/en/docs/catalog/core-trading-spot-trading/api/rest-api/market .\n- لا يثبت الدليل تعميم تغير جميع حقول OHLCV لكل سوق، ولا سياسة اكتمال عامة لـBinance أو لغيرها، ولا فاعليةً تنبؤية أو أفضلية تداول. أُعلّق هذه الادعاءات إلى أن يتوفر سند ضمن النطاق المسموح.\n\n## اختباران مفاهيميان\n- **حالة موجبة:** في Pine، تُقرأ قيمة HTF السابقة المؤكدة بواسطة تعبير مزاح مثل `high[1]` مع `lookahead_on` وفق نمط الوثيقة. **المتوقع:** تنطبق البطاقة على تحذير التوقيت واستخدام الإزاحة الموثقين؛ لا تستنتج من ذلك أداءً سوقيًا.\n- **مثال مضاد:** يصل سجل Binance Spot Kline يحوي `[6] Close time`، لكن لا توجد قاعدة مستقلة موثقة تحدد اكتماله عند الاستلام. **المتوقع:** `INSUFFICIENT_DATA` للحكم على نهائيته؛ لا تكفي خانة وقت الإغلاق وحدها.\n\n## العلاقات\nيرتبط بـK-P4-001 وK-P4-007 وK-P4-011 وK-P4-012؛ وجود العلاقة لا يعني تطابق الادعاءات أو اعتمادها.",
+  "shortlist_recommendation": false,
+  "source_claims": [
+    {
+      "claim": "في Pine، قد تحتوي أشرطة الزمن الحقيقي معلومات HTF غير مؤكدة من شموع قيد التطور، ويوثق المثال قيمة high غير المؤكدة وإعادة كتابة النتائج بعد إعادة التحميل.",
+      "claim_type": "FACT",
+      "editorial_action": "أُبقي الادعاء مقيدًا بـPine وبيانات HTF؛ لا أعممه على كل الحقول أو المزودين.",
+      "evidence_type": "DIRECT_SOURCE_STATEMENT",
+      "locator": "Other timeframes and data → Avoiding repainting — Higher-timeframe data؛ كذلك شرح المثال في lookahead عن HTF unconfirmed high وإعادة الكتابة بعد reload.",
+      "source_id": "S-P4-10",
+      "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+    },
+    {
+      "claim": "في Pine، يمكن لـrequest.security مع lookahead_on دون offset تاريخي مناسب أن يعرض high HTF النهائي على أشرطة تاريخية قبل توافره؛ وتعرض الوثيقة high[1] مع lookahead_on مثالًا للإزاحة.",
+      "claim_type": "FACT",
+      "editorial_action": "أُبقي التحذير والمثال ضمن Pine، مع التصريح أن الخطر يتعلق بغياب offset ملائم لا بالمعامل وحده في كل حالة.",
+      "evidence_type": "DIRECT_SOURCE_STATEMENT",
+      "locator": "Other timeframes and data → lookahead؛ فقرة التحذير من تسرب المستقبل ومثال high مقابل high[1] مع barmerge.lookahead_on.",
+      "source_id": "S-P4-10",
+      "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+    },
+    {
+      "claim": "في اختبار Pine الذي يتطلب قيمة HTF سابقة مؤكدة، اتّباع مثال الوثيقة بإزاحة التعبير مثل high[1] مع lookahead_on إجراء موثق لتجنب تسرب القيمة النهائية المستقبلية في النمط المعروض.",
+      "claim_type": "PROCEDURE",
+      "editorial_action": "أُبقي الإجراء بصيغة مشروطة وبنطاق Pine؛ لا أقدمه كوصفة عامة لكل منصة أو كتغطية لكل أشكال lookahead.",
+      "evidence_type": "DIRECT_SOURCE_STATEMENT",
+      "locator": "Other timeframes and data → lookahead؛ المثال ذو high[1] وشرح القيمة المؤكدة السابقة والسلوك المتسق تاريخيًا/لحظيًا.",
+      "source_id": "S-P4-10",
+      "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+    },
+    {
+      "claim": "يوثق Binance Spot REST Kline وقت الفتح وحقول OHLCV ووقت الإغلاق في مخطط الاستجابة.",
+      "claim_type": "FACT",
+      "editorial_action": "أُبقي وصف الحقول محصورًا في Binance Spot REST؛ لا أستنتج حالة اكتمال من وجود Close time.",
+      "evidence_type": "DIRECT_SOURCE_STATEMENT",
+      "locator": "Spot REST Market API → Kline/Candlestick data → GET /api/v3/klines → Responses؛ وقت الفتح [0] وحقول الأسعار/الحجم [1]–[5] ووقت الإغلاق [6].",
+      "source_id": "S-P4-03",
+      "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+    },
+    {
+      "claim": "اعتبار تحقق شرط داخل شمعة HTF مفتوحة ملاحظة غير مؤكدة لا تأكيد إغلاق، إذا نص بروتوكول الاختبار على ذلك.",
+      "claim_type": "INTERPRETATION",
+      "editorial_action": "أُبقيه تعريفًا تشغيليًا مقترحًا لا معيارًا يفرضه المصدر ولا دلالة تنبؤية لكلمة إنذار.",
+      "evidence_type": "INTERPRETIVE_GUIDANCE",
+      "locator": "Other timeframes and data → Higher timeframes وAvoiding repainting — Higher-timeframe data، فيما يخص الفرق بين المعلومات غير المؤكدة والقيمة المؤكدة.",
+      "source_id": "S-P4-10",
+      "support_verdict": "PARTIAL_SUPPORT_NARROW"
+    },
+    {
+      "claim": "مخطط Binance Spot Kline في الموضع المسجل يثبت أن شمعة مفتوحة تتغير أو أن سجل Kline نهائي عند استلامه لمجرد وجود Close time.",
+      "claim_type": "FACT",
+      "editorial_action": "علّقت الادعاء؛ لا أستنتج دلالة الإغلاق النهائي من تعريف الحقول وحده.",
+      "evidence_type": "DIRECT_SOURCE_STATEMENT",
+      "locator": "Kline/Candlestick data → GET /api/v3/klines → Responses؛ الموضع يوثق الحقول، لكنه لا يصف حالة تغير الشمعة المفتوحة أو إشارة نهائية عند الاستلام وفق مراجعة الموضع المحدد.",
+      "source_id": "S-P4-03",
+      "support_verdict": "UNSUPPORTED_SUSPEND"
+    },
+    {
+      "claim": "كل حقول OHLCV لدى جميع المزودين والأسواق تتغير أثناء تكوين شمعة HTF حتى انتهائها.",
+      "claim_type": "FACT",
+      "editorial_action": "حُذف التعميم؛ يقتصر ما يبقى على سلوك Pine HTF الموثق، مع بيان حدود Binance Spot.",
+      "evidence_type": "DIRECT_SOURCE_STATEMENT",
+      "locator": "S-P4-10: Higher timeframes وAvoiding repainting؛ S-P4-03: Kline/Candlestick data → GET /api/v3/klines → Responses. المواضع المسموحة لا تقدم قاعدة شاملة لكل الحقول والمزودين.",
+      "source_id": "S-P4-10;S-P4-03",
+      "support_verdict": "UNSUPPORTED_SUSPEND"
+    },
+    {
+      "claim": "انتظار إغلاق HTF أو استعمال الإنذار اللحظي يحسن الدقة التنبؤية أو الربحية.",
+      "claim_type": "HYPOTHESIS",
+      "editorial_action": "عُلّقت الفرضية؛ لا توجد نتائج تجريبية في هذه المصادر، ولا تقدم البطاقة نتائج تداول أو ربحية.",
+      "evidence_type": "EMPIRICAL_RESULT",
+      "locator": "لا تتضمن المواضع المسجلة اختبار دقة أو نتائج تداول: S-P4-10 في lookahead وHigher timeframes؛ وS-P4-03 في Kline/Candlestick data.",
+      "source_id": "S-P4-10;S-P4-03",
+      "support_verdict": "UNSUPPORTED_SUSPEND"
+    },
+    {
+      "claim": "اقتراح منهجي: تحديد معيار اكتمال المصدر وتوقيت الاستلام وتسجيل لقطة البيانات قبل تفسير إشارة مباشرة.",
+      "claim_type": "PROCEDURE",
+      "editorial_action": "يظهر كاقتراح تحوطي منفصل لا كحقيقة مصدرية أو إجراء مجرب؛ لا يدعي إثبات نهائية سجل السوق.",
+      "evidence_type": "PROPOSED_PROCEDURE",
+      "locator": "S-P4-03: حقول Kline ووقت الإغلاق؛ S-P4-10: الفرق بين HTF غير المؤكدة والبيانات التاريخية. لا تنص المواضع على وجوب حفظ snapshot أو آلية عامة لإثبات الاستلام.",
+      "source_id": "S-P4-03;S-P4-10",
+      "support_verdict": "PARTIAL_SUPPORT_NARROW"
+    }
+  ],
+  "title": "بيانات HTF غير المؤكدة ومخاطر lookahead في Pine",
+  "unsupported_or_suspended": [
+    "القول العام إن القمة والقاع والإغلاق والحجم لدى كل سوق ومزود تتغير حتمًا حتى نهاية الفترة؛ الدليل يثبت سلوكًا أضيق في Pine ومثال high.",
+    "القول إن Binance Spot REST Kline يوثق تغير الشمعة المفتوحة أو يؤكد نهائيتها عند الاستلام؛ موضع المصدر يسرد المخطط والحقول فقط.",
+    "القول إن انتظار الإغلاق أو الإنذار اللحظي يحسن الأداء أو الربحية؛ لا توجد نتيجة تجريبية في المصدرين.",
+    "إجراء عام لإثبات اكتمال كل مزود أو توصية منصة-مستقلة باستخدام offset؛ يتطلب توثيقًا خاصًا بكل مصدر/تنفيذ."
+  ]
+}
