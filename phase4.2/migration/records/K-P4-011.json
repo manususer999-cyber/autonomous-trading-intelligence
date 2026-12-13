@@ -1,0 +1,779 @@
+{
+  "schema_version": "ati.knowledge/1.0.0-proposal",
+  "knowledge_id": "K-P4-011",
+  "revision": "0.1.0-proposal",
+  "identity": {
+    "title": "زمن البيانات وآليات الفقد وتمثيل المنشأ — ضمن نطاق المصادر",
+    "definition": "ALFRED يؤرشف القيم مع فترات زمنية واقعية/نسخ الإصدار، ويعرض مثالاً لقيمة اقتصادية نُشرت ثم نُقحت؛ هذا مثال لبيانات اقتصادية محددة لا قاعدة لبيانات الأسواق.",
+    "aliases": []
+  },
+  "claims": [
+    {
+      "claim_id": "K-P4-011-C01",
+      "text": "ALFRED يؤرشف القيم مع فترات زمنية واقعية/نسخ الإصدار، ويعرض مثالاً لقيمة اقتصادية نُشرت ثم نُقحت؛ هذا مثال لبيانات اقتصادية محددة لا قاعدة لبيانات الأسواق.",
+      "claim_type": "FACT",
+      "evidence_type": "DIRECT_SOURCE_STATEMENT",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: DIRECT_SUPPORT_WITHIN_SCOPE. إجراء التحرير: الإبقاء بصياغة مقيدة بـALFRED والبيانات الاقتصادية؛ حذف أي تعميم على أسعار السوق أو الكريبتو.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "RETAIN_WITHIN_SCOPE",
+      "reviewer_support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE",
+      "source_refs": [
+        {
+          "source_id": "S-P4-14",
+          "title": "ALFRED API",
+          "provider_or_author": "Federal Reserve Bank of St. Louis",
+          "uri": "https://fred.stlouisfed.org/docs/api/fred/alfred.html",
+          "source_type": "official_data_docs",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Real-time periods and revised economic-data vintages",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "phase4_source_evidence.md، S-P4-14، السطور 85–89: وصف الأرشيف ومثال مراجعة قيمة يناير 1990؛ سجل المصدر: pr8_source_registry.csv، صف S-P4-14، claim_scope.",
+          "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "ALFRED يؤرشف القيم مع فترات زمنية واقعية/نسخ الإصدار، ويعرض مثالاً لقيمة اقتصادية نُشرت ثم نُقحت؛ هذا مثال لبيانات اقتصادية محددة لا قاعدة لبيانات الأسواق.",
+        "claim_type": "FACT",
+        "editorial_action": "الإبقاء بصياغة مقيدة بـALFRED والبيانات الاقتصادية؛ حذف أي تعميم على أسعار السوق أو الكريبتو.",
+        "evidence_type": "DIRECT_SOURCE_STATEMENT",
+        "locator": "phase4_source_evidence.md، S-P4-14، السطور 85–89: وصف الأرشيف ومثال مراجعة قيمة يناير 1990؛ سجل المصدر: pr8_source_registry.csv، صف S-P4-14، claim_scope.",
+        "source_id": "S-P4-14",
+        "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+      }
+    },
+    {
+      "claim_id": "K-P4-011-C02",
+      "text": "Databento يميز حقول ts_event وts_in_delta وts_recv، وتختلف دلالة/نقطة قياس وقت الحدث بحسب بنية السوق؛ ضمانات هذه الحقول تخص Databento ولا تعرّف وقت استلام العميل.",
+      "claim_type": "FACT",
+      "evidence_type": "DIRECT_SOURCE_STATEMENT",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: DIRECT_SUPPORT_WITHIN_SCOPE. إجراء التحرير: الإبقاء مع تسمية الموفر والحقول، وعدم مساواة ts_recv بوقت استلام المستخدم أو وقت تسجيل القرار.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "RETAIN_WITHIN_SCOPE",
+      "reviewer_support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE",
+      "source_refs": [
+        {
+          "source_id": "S-P4-15",
+          "title": "Common Fields, Enums and Types",
+          "provider_or_author": "Databento",
+          "uri": "https://databento.com/docs/conventions/common-fields-enums-types",
+          "source_type": "official_vendor_docs",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Event/send/receive timestamps and provider-specific guarantees",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "phase4_source_evidence.md، S-P4-15، السطور 91–95: “Timestamps” وحقول ts_event وts_in_delta وts_recv؛ تقرير Phase 4.1، السطور 39–40 يحدد مواضع الحقول دون أن يحل محل المرجع.",
+          "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "Databento يميز حقول ts_event وts_in_delta وts_recv، وتختلف دلالة/نقطة قياس وقت الحدث بحسب بنية السوق؛ ضمانات هذه الحقول تخص Databento ولا تعرّف وقت استلام العميل.",
+        "claim_type": "FACT",
+        "editorial_action": "الإبقاء مع تسمية الموفر والحقول، وعدم مساواة ts_recv بوقت استلام المستخدم أو وقت تسجيل القرار.",
+        "evidence_type": "DIRECT_SOURCE_STATEMENT",
+        "locator": "phase4_source_evidence.md، S-P4-15، السطور 91–95: “Timestamps” وحقول ts_event وts_in_delta وts_recv؛ تقرير Phase 4.1، السطور 39–40 يحدد مواضع الحقول دون أن يحل محل المرجع.",
+        "source_id": "S-P4-15",
+        "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+      }
+    },
+    {
+      "claim_id": "K-P4-011-C03",
+      "text": "MCAR وMAR وMNAR تصنيفات لآليات فقد معرفة بالنسبة إلى متغيرات محددة؛ لا تكفي اختبارات البيانات المرصودة وحدها لإثبات MAR.",
+      "claim_type": "FACT",
+      "evidence_type": "DIRECT_SOURCE_STATEMENT",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: DIRECT_SUPPORT_WITHIN_SCOPE. إجراء التحرير: الإبقاء مع ذكر أن التصنيف يعتمد على آلية الفقد والمتغيرات في النموذج، لا تطبيقه آلياً على فجوة تغذية سوق.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "RETAIN_WITHIN_SCOPE",
+      "reviewer_support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE",
+      "source_refs": [
+        {
+          "source_id": "S-P4-16",
+          "title": "Missing Data, a Statistical Framework for Practice",
+          "provider_or_author": "Carpenter & Smuk",
+          "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7615108/",
+          "source_type": "academic_review",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "MCAR/MAR/MNAR definitions and limits of observed-data diagnostics",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "phase4_source_evidence.md، S-P4-16، السطور 97–101: “Missing Data Mechanisms”، الجدول 1 والملحق A.1؛ تقرير Phase 4.1، السطور 40–41 يحدد الفقرة الخاصة بحدود التشخيص المرصود.",
+          "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "MCAR وMAR وMNAR تصنيفات لآليات فقد معرفة بالنسبة إلى متغيرات محددة؛ لا تكفي اختبارات البيانات المرصودة وحدها لإثبات MAR.",
+        "claim_type": "FACT",
+        "editorial_action": "الإبقاء مع ذكر أن التصنيف يعتمد على آلية الفقد والمتغيرات في النموذج، لا تطبيقه آلياً على فجوة تغذية سوق.",
+        "evidence_type": "DIRECT_SOURCE_STATEMENT",
+        "locator": "phase4_source_evidence.md، S-P4-16، السطور 97–101: “Missing Data Mechanisms”، الجدول 1 والملحق A.1؛ تقرير Phase 4.1، السطور 40–41 يحدد الفقرة الخاصة بحدود التشخيص المرصود.",
+        "source_id": "S-P4-16",
+        "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+      }
+    },
+    {
+      "claim_id": "K-P4-011-C04",
+      "text": "PROV-DM يتيح تمثيل الكيانات والأنشطة والوكلاء والاشتقاق/المسؤولية، ولا يجعل كل تفاصيل النشاط أو الاستخدام والتوليد إلزامية في أبسط تمثيل.",
+      "claim_type": "FACT",
+      "evidence_type": "DIRECT_SOURCE_STATEMENT",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: DIRECT_SUPPORT_WITHIN_SCOPE. إجراء التحرير: صياغة المنشأ بوصفه نموذجاً يسمح بالتمثيل، لا مخططاً مالياً إلزامياً أو ضماناً لاكتمال السجل وصحته.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "RETAIN_WITHIN_SCOPE",
+      "reviewer_support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE",
+      "source_refs": [
+        {
+          "source_id": "S-P4-17",
+          "title": "PROV-DM",
+          "provider_or_author": "W3C",
+          "uri": "https://www.w3.org/TR/prov-dm/",
+          "source_type": "technical_standard",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Entities, activities, agents and derivations in provenance",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "phase4_source_evidence.md، S-P4-17، السطور 103–107؛ الأقسام 5.1–5.2 من PROV-DM، و5.2.1 و5.3 كما حددها تقرير Phase 4.1، السطر 42.",
+          "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "PROV-DM يتيح تمثيل الكيانات والأنشطة والوكلاء والاشتقاق/المسؤولية، ولا يجعل كل تفاصيل النشاط أو الاستخدام والتوليد إلزامية في أبسط تمثيل.",
+        "claim_type": "FACT",
+        "editorial_action": "صياغة المنشأ بوصفه نموذجاً يسمح بالتمثيل، لا مخططاً مالياً إلزامياً أو ضماناً لاكتمال السجل وصحته.",
+        "evidence_type": "DIRECT_SOURCE_STATEMENT",
+        "locator": "phase4_source_evidence.md، S-P4-17، السطور 103–107؛ الأقسام 5.1–5.2 من PROV-DM، و5.2.1 و5.3 كما حددها تقرير Phase 4.1، السطر 42.",
+        "source_id": "S-P4-17",
+        "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+      }
+    },
+    {
+      "claim_id": "K-P4-011-C05",
+      "text": "حفظ نسخة/معرّف artifact عند القرار وتسجيل وقت الاستلام المحلي وطريقة الاشتقاق إجراء ضبط مقترح؛ لا تنص المراجع على وجوبه العام ولا تثبت وحدها أنه يضمن سلامة اختبار point-in-time.",
+      "claim_type": "PROCEDURE",
+      "evidence_type": "PROPOSED_PROCEDURE",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: PARTIAL_SUPPORT_NARROW. إجراء التحرير: الإبقاء بوصفه اقتراحاً تحريرياً مشروطاً، مع فصل كل حقل عن تعريف المصدر وعدم نسبته إلى نص إلزامي أو نتيجة تجريبية.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "NARROW",
+      "reviewer_support_verdict": "PARTIAL_SUPPORT_NARROW",
+      "source_refs": [
+        {
+          "source_id": "S-P4-14",
+          "title": "ALFRED API",
+          "provider_or_author": "Federal Reserve Bank of St. Louis",
+          "uri": "https://fred.stlouisfed.org/docs/api/fred/alfred.html",
+          "source_type": "official_data_docs",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Real-time periods and revised economic-data vintages",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "المواضع المحددة لكل مصدر أعلاه؛ phase4_source_evidence.md، السطور 121–123 يحدّ نطاق دعم المراجع ويمنع تحويل التوثيق إلى إثبات صلاحية سوقية.",
+          "support_verdict": "PARTIAL_SUPPORT_NARROW"
+        },
+        {
+          "source_id": "S-P4-15",
+          "title": "Common Fields, Enums and Types",
+          "provider_or_author": "Databento",
+          "uri": "https://databento.com/docs/conventions/common-fields-enums-types",
+          "source_type": "official_vendor_docs",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Event/send/receive timestamps and provider-specific guarantees",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "المواضع المحددة لكل مصدر أعلاه؛ phase4_source_evidence.md، السطور 121–123 يحدّ نطاق دعم المراجع ويمنع تحويل التوثيق إلى إثبات صلاحية سوقية.",
+          "support_verdict": "PARTIAL_SUPPORT_NARROW"
+        },
+        {
+          "source_id": "S-P4-16",
+          "title": "Missing Data, a Statistical Framework for Practice",
+          "provider_or_author": "Carpenter & Smuk",
+          "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7615108/",
+          "source_type": "academic_review",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "MCAR/MAR/MNAR definitions and limits of observed-data diagnostics",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "المواضع المحددة لكل مصدر أعلاه؛ phase4_source_evidence.md، السطور 121–123 يحدّ نطاق دعم المراجع ويمنع تحويل التوثيق إلى إثبات صلاحية سوقية.",
+          "support_verdict": "PARTIAL_SUPPORT_NARROW"
+        },
+        {
+          "source_id": "S-P4-17",
+          "title": "PROV-DM",
+          "provider_or_author": "W3C",
+          "uri": "https://www.w3.org/TR/prov-dm/",
+          "source_type": "technical_standard",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Entities, activities, agents and derivations in provenance",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "المواضع المحددة لكل مصدر أعلاه؛ phase4_source_evidence.md، السطور 121–123 يحدّ نطاق دعم المراجع ويمنع تحويل التوثيق إلى إثبات صلاحية سوقية.",
+          "support_verdict": "PARTIAL_SUPPORT_NARROW"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "حفظ نسخة/معرّف artifact عند القرار وتسجيل وقت الاستلام المحلي وطريقة الاشتقاق إجراء ضبط مقترح؛ لا تنص المراجع على وجوبه العام ولا تثبت وحدها أنه يضمن سلامة اختبار point-in-time.",
+        "claim_type": "PROCEDURE",
+        "editorial_action": "الإبقاء بوصفه اقتراحاً تحريرياً مشروطاً، مع فصل كل حقل عن تعريف المصدر وعدم نسبته إلى نص إلزامي أو نتيجة تجريبية.",
+        "evidence_type": "PROPOSED_PROCEDURE",
+        "locator": "المواضع المحددة لكل مصدر أعلاه؛ phase4_source_evidence.md، السطور 121–123 يحدّ نطاق دعم المراجع ويمنع تحويل التوثيق إلى إثبات صلاحية سوقية.",
+        "source_id": "S-P4-14;S-P4-15;S-P4-16;S-P4-17",
+        "support_verdict": "PARTIAL_SUPPORT_NARROW"
+      }
+    },
+    {
+      "claim_id": "K-P4-011-C06",
+      "text": "البصمة SHA-256 المدرجة في سجل PR #8 تخص مذكرة الأدلة المحلية، لا بايتات المصدر الخارجي.",
+      "claim_type": "FACT",
+      "evidence_type": "DIRECT_SOURCE_STATEMENT",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: DIRECT_SUPPORT_WITHIN_SCOPE. إجراء التحرير: ذكر نطاق البصمة كما هو في بيانات السجل فقط؛ عدم استخدامها لإثبات سلامة أو هوية الصفحة الخارجية.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "RETAIN_WITHIN_SCOPE",
+      "reviewer_support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE",
+      "source_refs": [
+        {
+          "source_id": "S-P4-14",
+          "title": "ALFRED API",
+          "provider_or_author": "Federal Reserve Bank of St. Louis",
+          "uri": "https://fred.stlouisfed.org/docs/api/fred/alfred.html",
+          "source_type": "official_data_docs",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Real-time periods and revised economic-data vintages",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "pr8_source_registry.csv، صف S-P4-14، حقلا archive_hash وquality_notes؛ ويكرر سجل الأدلة المحلي هذا التحذير في السطر 3.",
+          "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "البصمة SHA-256 المدرجة في سجل PR #8 تخص مذكرة الأدلة المحلية، لا بايتات المصدر الخارجي.",
+        "claim_type": "FACT",
+        "editorial_action": "ذكر نطاق البصمة كما هو في بيانات السجل فقط؛ عدم استخدامها لإثبات سلامة أو هوية الصفحة الخارجية.",
+        "evidence_type": "DIRECT_SOURCE_STATEMENT",
+        "locator": "pr8_source_registry.csv، صف S-P4-14، حقلا archive_hash وquality_notes؛ ويكرر سجل الأدلة المحلي هذا التحذير في السطر 3.",
+        "source_id": "S-P4-14",
+        "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+      }
+    },
+    {
+      "claim_id": "K-P4-011-C07",
+      "text": "المراجع الأربعة لا تقدم مخططاً موحداً لكل منصات السوق/الكريبتو ولا نتيجة تحقق تجريبية تثبت أثر هذه الممارسات على الأداء أو الربحية.",
+      "claim_type": "INTERPRETATION",
+      "evidence_type": "INTERPRETIVE_GUIDANCE",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: PARTIAL_SUPPORT_NARROW. إجراء التحرير: الإبقاء كحد لنطاق الأدلة المتاحة، لا كإثبات تجريبي لعدم وجود أثر في جميع الأسواق؛ تعليق أي دعوى تطبيق أو أداء كريبتو.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "NARROW",
+      "reviewer_support_verdict": "PARTIAL_SUPPORT_NARROW",
+      "source_refs": [
+        {
+          "source_id": "S-P4-14",
+          "title": "ALFRED API",
+          "provider_or_author": "Federal Reserve Bank of St. Louis",
+          "uri": "https://fred.stlouisfed.org/docs/api/fred/alfred.html",
+          "source_type": "official_data_docs",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Real-time periods and revised economic-data vintages",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "phase4_source_evidence.md، السطور 89، 95، 101، 107، والحدود العامة في السطر 123؛ أوصاف نطاق المصادر في pr8_source_registry.csv، الصفوف S-P4-14 إلى S-P4-17.",
+          "support_verdict": "PARTIAL_SUPPORT_NARROW"
+        },
+        {
+          "source_id": "S-P4-15",
+          "title": "Common Fields, Enums and Types",
+          "provider_or_author": "Databento",
+          "uri": "https://databento.com/docs/conventions/common-fields-enums-types",
+          "source_type": "official_vendor_docs",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Event/send/receive timestamps and provider-specific guarantees",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "phase4_source_evidence.md، السطور 89، 95، 101، 107، والحدود العامة في السطر 123؛ أوصاف نطاق المصادر في pr8_source_registry.csv، الصفوف S-P4-14 إلى S-P4-17.",
+          "support_verdict": "PARTIAL_SUPPORT_NARROW"
+        },
+        {
+          "source_id": "S-P4-16",
+          "title": "Missing Data, a Statistical Framework for Practice",
+          "provider_or_author": "Carpenter & Smuk",
+          "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7615108/",
+          "source_type": "academic_review",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "MCAR/MAR/MNAR definitions and limits of observed-data diagnostics",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "phase4_source_evidence.md، السطور 89، 95، 101، 107، والحدود العامة في السطر 123؛ أوصاف نطاق المصادر في pr8_source_registry.csv، الصفوف S-P4-14 إلى S-P4-17.",
+          "support_verdict": "PARTIAL_SUPPORT_NARROW"
+        },
+        {
+          "source_id": "S-P4-17",
+          "title": "PROV-DM",
+          "provider_or_author": "W3C",
+          "uri": "https://www.w3.org/TR/prov-dm/",
+          "source_type": "technical_standard",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Entities, activities, agents and derivations in provenance",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "phase4_source_evidence.md، السطور 89، 95، 101، 107، والحدود العامة في السطر 123؛ أوصاف نطاق المصادر في pr8_source_registry.csv، الصفوف S-P4-14 إلى S-P4-17.",
+          "support_verdict": "PARTIAL_SUPPORT_NARROW"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "المراجع الأربعة لا تقدم مخططاً موحداً لكل منصات السوق/الكريبتو ولا نتيجة تحقق تجريبية تثبت أثر هذه الممارسات على الأداء أو الربحية.",
+        "claim_type": "INTERPRETATION",
+        "editorial_action": "الإبقاء كحد لنطاق الأدلة المتاحة، لا كإثبات تجريبي لعدم وجود أثر في جميع الأسواق؛ تعليق أي دعوى تطبيق أو أداء كريبتو.",
+        "evidence_type": "INTERPRETIVE_GUIDANCE",
+        "locator": "phase4_source_evidence.md، السطور 89، 95، 101، 107، والحدود العامة في السطر 123؛ أوصاف نطاق المصادر في pr8_source_registry.csv، الصفوف S-P4-14 إلى S-P4-17.",
+        "source_id": "S-P4-14;S-P4-15;S-P4-16;S-P4-17",
+        "support_verdict": "PARTIAL_SUPPORT_NARROW"
+      }
+    }
+  ],
+  "knowledge_state": "DRAFT",
+  "approval_state": "PENDING",
+  "knowledge_layer": "ORGANIZED_KNOWLEDGE",
+  "classification": {
+    "school": "cross_school",
+    "concept_tags": [
+      "data_quality",
+      "missingness",
+      "provenance",
+      "point_in_time"
+    ],
+    "asset_classes": []
+  },
+  "scope": {
+    "asset_or_domain": "all_assets",
+    "market": "source_specific",
+    "venues": [],
+    "timeframe": "source_defined",
+    "data_fields": [],
+    "units": [],
+    "scope_origin": "PR8 record-level scope fields; exact raw values retained in legacy payload; blank venues/data_fields/units mean unspecified, not universal."
+  },
+  "applicability_conditions": [
+    "عند تفسير نسخ ALFRED، افصل الفترة المرجعية عن فترة/نسخة إتاحة القيمة أو تنقيحها؛ ولا تعمم المثال خارج بياناته الاقتصادية.",
+    "عند استعمال حقول Databento، احتفظ بمعنى كل timestamp كما توثقه المنصة وبتمييز وقت المزود من وقت استلام/تسجيل العميل.",
+    "عند استخدام MCAR/MAR/MNAR، عرّف متغيرات النموذج وآلية الفقد المفترضة؛ تعامل مع MAR كافتراض لا يثبته التشخيص المرصود وحده.",
+    "عند تمثيل المنشأ، استخدم PROV-DM كإطار وصفي اختياري، ولا تستنتج اكتمال البيانات أو صحة المسؤولية من وجود النموذج وحده.",
+    "قبل تطبيق أي احتياط point-in-time على منصة كريبتو، وثّق تعريفات حقولها وسياسة أرشفتها/تنقيحها وتغطية البيانات؛ إذا لم يوجد أرشيف موثوق فصرّح بنقصه."
+  ],
+  "exclusion_conditions": [
+    "لا تنقل معنى أو ضمانات timestamps الخاصة بـDatabento إلى مزود آخر دون توثيق مستقل.",
+    "لا تستخدم مثال تنقيح ALFRED كدليل على أن أسعار أو سجلات تداول الكريبتو تخضع للمراجعة نفسها.",
+    "لا تصنف فجوة سوقية تلقائياً MCAR أو MAR أو MNAR من شكلها أو من ارتباط مرصود فقط.",
+    "لا تصف إجراءات حفظ النسخ أو provenance على أنها متطلبات موحدة يفرضها المصدر أو ضمان لإزالة الانحياز.",
+    "لا تستنتج من هذه المراجع أداءً تنبؤياً أو نتيجة تداول أو ربحية."
+  ],
+  "invalidation_conditions": [],
+  "record_sources": [
+    {
+      "source_id": "S-P4-14",
+      "title": "ALFRED API",
+      "provider_or_author": "Federal Reserve Bank of St. Louis",
+      "uri": "https://fred.stlouisfed.org/docs/api/fred/alfred.html",
+      "source_type": "official_data_docs",
+      "published_at_utc": "",
+      "retrieved_at_utc": "2026-12-09",
+      "registry_claim_scope": "Real-time periods and revised economic-data vintages",
+      "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+      "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+      "registry_status": "DRAFT",
+      "claim_locator": "RECORD_LEVEL_ONLY: PR8 source_ids; not assigned to an individual claim",
+      "support_verdict": "UNASSIGNED_RECORD_LEVEL_SOURCE"
+    },
+    {
+      "source_id": "S-P4-15",
+      "title": "Common Fields, Enums and Types",
+      "provider_or_author": "Databento",
+      "uri": "https://databento.com/docs/conventions/common-fields-enums-types",
+      "source_type": "official_vendor_docs",
+      "published_at_utc": "",
+      "retrieved_at_utc": "2026-12-09",
+      "registry_claim_scope": "Event/send/receive timestamps and provider-specific guarantees",
+      "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+      "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+      "registry_status": "DRAFT",
+      "claim_locator": "RECORD_LEVEL_ONLY: PR8 source_ids; not assigned to an individual claim",
+      "support_verdict": "UNASSIGNED_RECORD_LEVEL_SOURCE"
+    },
+    {
+      "source_id": "S-P4-16",
+      "title": "Missing Data, a Statistical Framework for Practice",
+      "provider_or_author": "Carpenter & Smuk",
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7615108/",
+      "source_type": "academic_review",
+      "published_at_utc": "",
+      "retrieved_at_utc": "2026-12-09",
+      "registry_claim_scope": "MCAR/MAR/MNAR definitions and limits of observed-data diagnostics",
+      "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+      "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+      "registry_status": "DRAFT",
+      "claim_locator": "RECORD_LEVEL_ONLY: PR8 source_ids; not assigned to an individual claim",
+      "support_verdict": "UNASSIGNED_RECORD_LEVEL_SOURCE"
+    },
+    {
+      "source_id": "S-P4-17",
+      "title": "PROV-DM",
+      "provider_or_author": "W3C",
+      "uri": "https://www.w3.org/TR/prov-dm/",
+      "source_type": "technical_standard",
+      "published_at_utc": "",
+      "retrieved_at_utc": "2026-12-09",
+      "registry_claim_scope": "Entities, activities, agents and derivations in provenance",
+      "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+      "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+      "registry_status": "DRAFT",
+      "claim_locator": "RECORD_LEVEL_ONLY: PR8 source_ids; not assigned to an individual claim",
+      "support_verdict": "UNASSIGNED_RECORD_LEVEL_SOURCE"
+    }
+  ],
+  "relationships": [
+    {
+      "relation_type": "RELATED_TO",
+      "target_id": "K-P4-002",
+      "rationale": "أُخذت العلاقة من PR #8 related_ids؛ لم يسجل صف الفهرس تعليل العلاقة.",
+      "rationale_origin": "MIGRATION_NOTE",
+      "status": "OPEN"
+    },
+    {
+      "relation_type": "RELATED_TO",
+      "target_id": "K-P4-007",
+      "rationale": "أُخذت العلاقة من PR #8 related_ids؛ لم يسجل صف الفهرس تعليل العلاقة.",
+      "rationale_origin": "MIGRATION_NOTE",
+      "status": "OPEN"
+    },
+    {
+      "relation_type": "RELATED_TO",
+      "target_id": "K-P4-008",
+      "rationale": "أُخذت العلاقة من PR #8 related_ids؛ لم يسجل صف الفهرس تعليل العلاقة.",
+      "rationale_origin": "MIGRATION_NOTE",
+      "status": "OPEN"
+    },
+    {
+      "relation_type": "RELATED_TO",
+      "target_id": "K-P4-010",
+      "rationale": "أُخذت العلاقة من PR #8 related_ids؛ لم يسجل صف الفهرس تعليل العلاقة.",
+      "rationale_origin": "MIGRATION_NOTE",
+      "status": "OPEN"
+    }
+  ],
+  "related_cases": [],
+  "related_experiments": [],
+  "content_tests": [
+    {
+      "test_id": "K-P4-011-PT",
+      "kind": "POSITIVE",
+      "setup": "في تحليل مؤشر اقتصادي، يحتفظ الباحث بنسخة ALFRED المتاحة عند تاريخ القرار وبنسخة منقحة لاحقاً منفصلة، ويسجل الفترة المرجعية لكل منهما.",
+      "expected": "APPLIES",
+      "rationale": "هذا يطابق ما يوضحه ALFRED عن الفترات/النسخ الواقعية ومثال القيمة الاقتصادية التي نُشرت ثم نُقحت، دون تعميمه على أسعار السوق.",
+      "evidence_anchor": "S-P4-14، phase4_source_evidence.md، السطور 85–89: وصف أرشيف ALFRED ومثال مراجعة يناير 1990.",
+      "independent_validity": "PASS"
+    },
+    {
+      "test_id": "K-P4-011-CX",
+      "kind": "COUNTEREXAMPLE",
+      "setup": "سجل كريبتو متاح حالياً يحتوي OHLCV وطابع شمعة فقط، بلا نسخة مؤرشفة موثوقة ولا وقت استلام محلي، ويُراد الجزم بأنه يمثل البيانات المتاحة في تاريخ قرار قديم.",
+      "expected": "INSUFFICIENT_DATA",
+      "rationale": "المصدر الحالي لا يثبت النسخة التاريخية المتاحة عند القرار؛ مثال ALFRED اقتصادي ونطاق Databento خاص بموفره، ولا توفر الحقول المذكورة وحدها دليلاً على تاريخ استلام المستخدم أو أرشفة المنصة.",
+      "evidence_anchor": "حدود S-P4-14 وS-P4-15 في phase4_source_evidence.md، السطور 89 و95؛ وصف السجل وحدوده في pr8_source_registry.csv، الصفان S-P4-14 وS-P4-15.",
+      "independent_validity": "PASS"
+    }
+  ],
+  "review_history": [
+    {
+      "event_id": "K-P4-011-IR-778ab5ad9989",
+      "event_type": "INDEPENDENT_REVIEW",
+      "actor": "independent validation job 778ab5ad9989",
+      "timestamp_utc": "2026-12-13T08:11:37.080Z",
+      "reference": "phase4.2/provenance/reviewer/independent_validation.json#K-P4-011",
+      "commit_sha": "bc535e5423c62adb9fef80670efe436cbbcee426",
+      "outcome": "PASS",
+      "rationale": "الفصل بين ALFRED الاقتصادي، وحقول Databento الخاصة بالموفر، وآليات MCAR/MAR/MNAR، وPROV-DM كنموذج عام متسق مع S-P4-14–17. الإجراءات مقترحات معلّمة بوضوح، ولا تُنقل ضمانات Databento إلى الكريبتو. كما يميز النص بصمة الملاحظة المحلية عن المصدر الخارجي. Test review: الاختبار الموجب محصور بمثال ALFRED، والمضاد يرفض ادعاء نقطة زمنية تاريخية لبيانات كريبتو بلا أرشيف/وقت استلام؛ كلاهما صحيح."
+    }
+  ],
+  "retrieval": {
+    "search_fields": [
+      {
+        "field": "search_title",
+        "value": "جودة البيانات تشمل زمن المعرفة والمفقودات والمنشأ",
+        "origin": "PR8 knowledge_index.csv::search_title",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_tags",
+        "value": "data_quality; missingness; provenance; point_in_time; point-in-time data; data provenance; البيانات المتاحة وقت القرار; منشأ البيانات",
+        "origin": "PR8 knowledge_index.csv::search_tags",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_definition",
+        "value": "كل سجل يحتاج تمييز وقت الحدث عن وقت النشر أو الاستلام، ونسخة البيانات المتاحة عند القرار. البيانات الاقتصادية قد تنقح؛ كما يمكن تصنيف المفقودات MCAR/MAR/MNAR، ولا تثبت فحوص البيانات المرصودة وحدها أن الفقد MAR. نموذج provenance يربط الكيان بالنشاط والوكيل والاشتقاق. بصمة ملف ملاحظات محلية لا تساوي بصمة المصدر الخارجي.",
+        "origin": "PR8 knowledge_index.csv::search_definition",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_application_conditions",
+        "value": "لكل اختبار point-in-time، احفظ نسخة الملف أو معرف artifact، وtimestamp event/retrieval، المنطقة الزمنية، حالة المفقود، وطريقة الاشتقاق. عند غياب الأرشيف الأصلي سمِّ البصمة بصمة للملاحظات المحلية.",
+        "origin": "PR8 knowledge_index.csv::search_application_conditions",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_limitations",
+        "value": "لا تستخدم بيانات منقحة وكأنها كانت متاحة تاريخيًا، ولا تُملأ فجوات سوقية دون تسجيل طريقة الاستكمال، ولا تسمِّ hash لمذكرة بحثية بصمة للصفحة الأصلية.",
+        "origin": "PR8 knowledge_index.csv::search_limitations",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_examples",
+        "value": "مثال صالح: تقرير ماكرو يستخدم نسخة ALFRED المتاحة في يوم القرار، ويحتفظ بالقيم المنقحة منفصلة. مثال مضاد: اختبار تاريخي يعيد استخدام القيمة المنقحة المتاحة الآن دون تسجيلها.",
+        "origin": "PR8 knowledge_index.csv::search_examples",
+        "weight": null,
+        "scope_gate": null
+      }
+    ],
+    "search_terms": [
+      "data_quality",
+      "missingness",
+      "provenance",
+      "point_in_time",
+      "point-in-time data",
+      "data provenance",
+      "البيانات المتاحة وقت القرار",
+      "منشأ البيانات"
+    ],
+    "field_metadata": [
+      {
+        "field": "search_title",
+        "value": "جودة البيانات تشمل زمن المعرفة والمفقودات والمنشأ",
+        "origin": "PR8 knowledge_index.csv::search_title",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_tags",
+        "value": "data_quality; missingness; provenance; point_in_time; point-in-time data; data provenance; البيانات المتاحة وقت القرار; منشأ البيانات",
+        "origin": "PR8 knowledge_index.csv::search_tags",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_definition",
+        "value": "كل سجل يحتاج تمييز وقت الحدث عن وقت النشر أو الاستلام، ونسخة البيانات المتاحة عند القرار. البيانات الاقتصادية قد تنقح؛ كما يمكن تصنيف المفقودات MCAR/MAR/MNAR، ولا تثبت فحوص البيانات المرصودة وحدها أن الفقد MAR. نموذج provenance يربط الكيان بالنشاط والوكيل والاشتقاق. بصمة ملف ملاحظات محلية لا تساوي بصمة المصدر الخارجي.",
+        "origin": "PR8 knowledge_index.csv::search_definition",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_application_conditions",
+        "value": "لكل اختبار point-in-time، احفظ نسخة الملف أو معرف artifact، وtimestamp event/retrieval، المنطقة الزمنية، حالة المفقود، وطريقة الاشتقاق. عند غياب الأرشيف الأصلي سمِّ البصمة بصمة للملاحظات المحلية.",
+        "origin": "PR8 knowledge_index.csv::search_application_conditions",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_limitations",
+        "value": "لا تستخدم بيانات منقحة وكأنها كانت متاحة تاريخيًا، ولا تُملأ فجوات سوقية دون تسجيل طريقة الاستكمال، ولا تسمِّ hash لمذكرة بحثية بصمة للصفحة الأصلية.",
+        "origin": "PR8 knowledge_index.csv::search_limitations",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_examples",
+        "value": "مثال صالح: تقرير ماكرو يستخدم نسخة ALFRED المتاحة في يوم القرار، ويحتفظ بالقيم المنقحة منفصلة. مثال مضاد: اختبار تاريخي يعيد استخدام القيمة المنقحة المتاحة الآن دون تسجيلها.",
+        "origin": "PR8 knowledge_index.csv::search_examples",
+        "weight": null,
+        "scope_gate": null
+      }
+    ]
+  },
+  "legacy_record_metadata": {
+    "created_at_utc_raw": "2026-12-09",
+    "last_reviewed_at_utc_raw": "2026-12-09",
+    "notes_raw": "record_version=0.1.0; reviewer=Manus; owner_approval=not_received; قوي لتعريفات الأدوات والمراجع؛ آليات المفقودات تحتاج تحليل كل مصدر.",
+    "claim_type_raw": "PROCEDURE",
+    "evidence_grade_raw": "strong",
+    "verification_status_raw": "DRAFT",
+    "record_path_raw": "01_KNOWLEDGE/core_principles/phase4_knowledge_core_drafts.md"
+  },
+  "legacy_payloads": [
+    {
+      "source_schema": "PR8 knowledge_index.csv (26 columns)",
+      "source_pr": 8,
+      "source_head_sha": "bc535e5423c62adb9fef80670efe436cbbcee426",
+      "source_path": "phase4.2/migration/fixtures/pr8_index.csv",
+      "field_order": [
+        "knowledge_id",
+        "title",
+        "claim_type",
+        "knowledge_layer",
+        "school",
+        "concept_tags",
+        "asset_or_domain",
+        "market_scope",
+        "timeframe_scope",
+        "verification_status",
+        "evidence_grade",
+        "source_ids",
+        "related_ids",
+        "contradiction_ids",
+        "case_ids",
+        "experiment_ids",
+        "record_path",
+        "created_at_utc",
+        "last_reviewed_at_utc",
+        "notes",
+        "search_title",
+        "search_tags",
+        "search_definition",
+        "search_application_conditions",
+        "search_limitations",
+        "search_examples"
+      ],
+      "fields": {
+        "knowledge_id": "K-P4-011",
+        "title": "جودة البيانات تشمل زمن المعرفة والمفقودات والمنشأ",
+        "claim_type": "PROCEDURE",
+        "knowledge_layer": "ORGANIZED_KNOWLEDGE",
+        "school": "cross_school",
+        "concept_tags": "data_quality;missingness;provenance;point_in_time",
+        "asset_or_domain": "all_assets",
+        "market_scope": "source_specific",
+        "timeframe_scope": "source_defined",
+        "verification_status": "DRAFT",
+        "evidence_grade": "strong",
+        "source_ids": "S-P4-14;S-P4-15;S-P4-16;S-P4-17",
+        "related_ids": "K-P4-002;K-P4-007;K-P4-008;K-P4-010",
+        "contradiction_ids": "",
+        "case_ids": "",
+        "experiment_ids": "",
+        "record_path": "01_KNOWLEDGE/core_principles/phase4_knowledge_core_drafts.md",
+        "created_at_utc": "2026-12-09",
+        "last_reviewed_at_utc": "2026-12-09",
+        "notes": "record_version=0.1.0; reviewer=Manus; owner_approval=not_received; قوي لتعريفات الأدوات والمراجع؛ آليات المفقودات تحتاج تحليل كل مصدر.",
+        "search_title": "جودة البيانات تشمل زمن المعرفة والمفقودات والمنشأ",
+        "search_tags": "data_quality; missingness; provenance; point_in_time; point-in-time data; data provenance; البيانات المتاحة وقت القرار; منشأ البيانات",
+        "search_definition": "كل سجل يحتاج تمييز وقت الحدث عن وقت النشر أو الاستلام، ونسخة البيانات المتاحة عند القرار. البيانات الاقتصادية قد تنقح؛ كما يمكن تصنيف المفقودات MCAR/MAR/MNAR، ولا تثبت فحوص البيانات المرصودة وحدها أن الفقد MAR. نموذج provenance يربط الكيان بالنشاط والوكيل والاشتقاق. بصمة ملف ملاحظات محلية لا تساوي بصمة المصدر الخارجي.",
+        "search_application_conditions": "لكل اختبار point-in-time، احفظ نسخة الملف أو معرف artifact، وtimestamp event/retrieval، المنطقة الزمنية، حالة المفقود، وطريقة الاشتقاق. عند غياب الأرشيف الأصلي سمِّ البصمة بصمة للملاحظات المحلية.",
+        "search_limitations": "لا تستخدم بيانات منقحة وكأنها كانت متاحة تاريخيًا، ولا تُملأ فجوات سوقية دون تسجيل طريقة الاستكمال، ولا تسمِّ hash لمذكرة بحثية بصمة للصفحة الأصلية.",
+        "search_examples": "مثال صالح: تقرير ماكرو يستخدم نسخة ALFRED المتاحة في يوم القرار، ويحتفظ بالقيم المنقحة منفصلة. مثال مضاد: اختبار تاريخي يعيد استخدام القيمة المنقحة المتاحة الآن دون تسجيلها."
+      },
+      "source_registry_rows": [
+        {
+          "source_id": "S-P4-14",
+          "title": "ALFRED API",
+          "author_or_provider": "Federal Reserve Bank of St. Louis",
+          "url": "https://fred.stlouisfed.org/docs/api/fred/alfred.html",
+          "source_type": "official_data_docs",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "claim_scope": "Real-time periods and revised economic-data vintages",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "status": "DRAFT"
+        },
+        {
+          "source_id": "S-P4-15",
+          "title": "Common Fields, Enums and Types",
+          "author_or_provider": "Databento",
+          "url": "https://databento.com/docs/conventions/common-fields-enums-types",
+          "source_type": "official_vendor_docs",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "claim_scope": "Event/send/receive timestamps and provider-specific guarantees",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "status": "DRAFT"
+        },
+        {
+          "source_id": "S-P4-16",
+          "title": "Missing Data, a Statistical Framework for Practice",
+          "author_or_provider": "Carpenter & Smuk",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7615108/",
+          "source_type": "academic_review",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "claim_scope": "MCAR/MAR/MNAR definitions and limits of observed-data diagnostics",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "status": "DRAFT"
+        },
+        {
+          "source_id": "S-P4-17",
+          "title": "PROV-DM",
+          "author_or_provider": "W3C",
+          "url": "https://www.w3.org/TR/prov-dm/",
+          "source_type": "technical_standard",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "claim_scope": "Entities, activities, agents and derivations in provenance",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "status": "DRAFT"
+        }
+      ]
+    }
+  ],
+  "migration_state": "MAPPED",
+  "migration_warnings": [
+    "Evidence strength is NOT_ASSESSED per atomic claim; PR8 evidence_grade is preserved raw and is not silently equated to that scale.",
+    "Record-level source_ids are not assigned to claims; only reviewer claim-level source references are linked to claims.",
+    "Approval state PENDING is a project-policy mapping; no owner approval exists and knowledge_state remains DRAFT.",
+    "Candidate ranking is qualitative review only and does not approve or activate the record."
+  ],
+  "candidate_assessment": {
+    "shortlist_rank": 4,
+    "scores_0_to_2": {
+      "source_strength": 2,
+      "technical_accuracy": 2,
+      "applicability_clarity": 2,
+      "testability": 2,
+      "crypto_usefulness": 1,
+      "distinctness": 1
+    },
+    "rationale": "صياغة منضبطة تربط كل مفهوم بمصدره وتفصل الإجراء المقترح عن الحقيقة، مع اختبار صالح لقصور بيانات point-in-time.",
+    "remaining_limit": "الأمثلة الأساسية اقتصادية/خاصة بمزودين، ولا تثبت وجود أرشفة تاريخية موثوقة لمنصة كريبتو.",
+    "not_an_approval": true
+  }
+}

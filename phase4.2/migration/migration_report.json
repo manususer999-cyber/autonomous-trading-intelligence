@@ -1,0 +1,149 @@
+{
+  "result": "PASS_LOSSLESS_PAYLOAD_WITH_EXPLICIT_SEMANTIC_BOUNDARIES",
+  "main_sha_at_phase_start": "7cd2c09840a898d75aa5b3da7550eba292be50a7",
+  "source_heads": {
+    "PR2": "8003144cc75ac9579c86dae573ceb0c51bcdafe5",
+    "PR7": "b7ecace3bba9f14663bbfbfd5292349d29a2c593",
+    "PR8": "bc535e5423c62adb9fef80670efe436cbbcee426",
+    "PR9": "babc42d601702502622ad63ea916f563c289daed"
+  },
+  "old_schemas": {
+    "PR2": {
+      "columns": 20,
+      "rows": 0
+    },
+    "PR7": {
+      "columns": 35,
+      "rows": 0
+    },
+    "PR8": {
+      "columns": 26,
+      "rows": 13
+    },
+    "PR8_SOURCE_REGISTRY": {
+      "columns": 11,
+      "rows": 19
+    }
+  },
+  "mapped_field_counts": {
+    "PR2": 20,
+    "PR7": 35,
+    "PR8": 26,
+    "PR8_SOURCE_REGISTRY": 11
+  },
+  "canonical_records": 13,
+  "schema_validation": "PASS_DRAFT_2020_12_AND_FORMAT_CHECKER",
+  "legacy_pr8_row_exact_roundtrips": 13,
+  "source_registry_exact_roundtrip_rows": 19,
+  "source_reference_links_claim_level": 134,
+  "unresolved_claim_source_labels": 0,
+  "state_or_layer_silent_changes": 0,
+  "all_knowledge_states_remain_DRAFT": true,
+  "all_approval_states_pending": true,
+  "evidence_grade_rule": "PR8 evidence_grade retained raw; no silent mapping to atomic evidence_strength, which remains NOT_ASSESSED unless suspended.",
+  "approval_rule": "approval_state is separate and PENDING; no owner approval event or approved knowledge is created.",
+  "field_mapping_rows": 92,
+  "candidate_content_test_cases": 10,
+  "candidate_content_test_cases_independently_reviewed_valid": 10,
+  "post_correction_independent_review": false,
+  "card_reviews": {
+    "K-P4-001": {
+      "verdict": "REVISE",
+      "score_adjustment": -1,
+      "critical_issues": [
+        "احذف أو علّق تعريف d الدقيق ما لم يثبت موضعه من المصدر الأصلي؛ لا توسع ملخص S-P4-02 إلى تفاصيل غير ظاهرة في الملفات."
+      ]
+    },
+    "K-P4-002": {
+      "verdict": "REVISE",
+      "score_adjustment": -1,
+      "critical_issues": [
+        "احذف تفاصيل timeZone الدقيقة غير المتحققة من المرفقات أو أوردها فقط بعد إسناد قابل للفحص ضمن المواد المسموح بها."
+      ]
+    },
+    "K-P4-003": {
+      "verdict": "REVISE",
+      "score_adjustment": -1,
+      "critical_issues": [
+        "إعادة تصنيف/صياغة الاختبارين حتى يكون الاختبار الموجب يختبر ادعاءً منطبقًا بالفعل؛ لا تخلط صحة حد المصدر مع حالة انطباق التعريف."
+      ]
+    },
+    "K-P4-004": {
+      "verdict": "REVISE",
+      "score_adjustment": -1,
+      "critical_issues": [
+        "احذف ادعاء تهيئة أول OBV أو أعد صياغته من نص مصدر متحقق؛ لا تنسب قاعدة بدء غير موثقة إلى المصدر."
+      ]
+    },
+    "K-P4-005": {
+      "verdict": "REVISE",
+      "score_adjustment": -1,
+      "critical_issues": [
+        "قيد وصف العينة بما تؤكده المرفقات (بيانات الأسهم المدروسة) أو احذف تسمية NYSE TAQ غير القابلة للتحقق من الملفات المقدمة."
+      ]
+    },
+    "K-P4-006": {
+      "verdict": "PASS",
+      "score_adjustment": 0,
+      "critical_issues": []
+    },
+    "K-P4-007": {
+      "verdict": "REVISE",
+      "score_adjustment": -1,
+      "critical_issues": [
+        "احذف التفاصيل الدقيقة عن timeZone وstartTime/endTime غير المثبتة في الملفات أو ضيّقها إلى أن Binance يوثق معامل timeZone في Kline."
+      ]
+    },
+    "K-P4-008": {
+      "verdict": "REVISE",
+      "score_adjustment": -1,
+      "critical_issues": [
+        "استبدل high[1] بصياغة عامة عن offset موثق، أو لا تحتفظ بالمثال البرمجي الدقيق إلا إذا أمكن التحقق منه ضمن الملفات المسموح بها."
+      ]
+    },
+    "K-P4-009": {
+      "verdict": "PASS",
+      "score_adjustment": 0,
+      "critical_issues": []
+    },
+    "K-P4-010": {
+      "verdict": "REVISE",
+      "score_adjustment": -1,
+      "critical_issues": [
+        "ضيّق المثال المضاد إلى غياب المدخلات المناسبة لهذه التجربة، ولا تعمم عدم صلاحية المقاييس التصنيفية مطلقًا.",
+        "احذف شروط White الإضافية غير المتحققة في المرفقات أو اربطها بموضع صريح متاح ضمنها."
+      ]
+    },
+    "K-P4-011": {
+      "verdict": "PASS",
+      "score_adjustment": 0,
+      "critical_issues": []
+    },
+    "K-P4-012": {
+      "verdict": "PASS",
+      "score_adjustment": 0,
+      "critical_issues": []
+    },
+    "K-P4-013": {
+      "verdict": "PASS",
+      "score_adjustment": 0,
+      "critical_issues": []
+    }
+  },
+  "top_five_ranked_proposals_not_approvals": [
+    "K-P4-013",
+    "K-P4-006",
+    "K-P4-009",
+    "K-P4-011",
+    "K-P4-012"
+  ],
+  "limitations": [
+    "PR #2 and PR #7 snapshots are header-only; their field maps are explicit but no row values can be tested.",
+    "The original source registry contains 19 records; content hashes cover local evidence notes, not upstream source bytes.",
+    "Reviewers did not assign claim-level evidence strength; it is explicitly NOT_ASSESSED rather than inferred from record grades.",
+    "No external sources were added, and no market experiment or predictive/return test was run.",
+    "The eight corrected cards were not independently reviewed a second time after edits; the five shortlisted cards were not among those eight corrections.",
+    "Candidate content tests are conceptual cases; the 10 cases were judged valid by the independent reviewer, but no market outcome or model-performance test was run.",
+    "Knowledge schema, cards and shortlist remain proposed; successful code checks do not approve content."
+  ]
+}

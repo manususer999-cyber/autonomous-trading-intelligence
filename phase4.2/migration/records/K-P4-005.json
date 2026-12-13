@@ -1,0 +1,740 @@
+{
+  "schema_version": "ati.knowledge/1.0.0-proposal",
+  "knowledge_id": "K-P4-005",
+  "revision": "0.1.0-proposal",
+  "identity": {
+    "title": "CVD وOFI: تعريفات مشروطة ببيانات التنفيذ أو أفضل الأسعار والطوابير",
+    "definition": "Binance يوثق في Trade Streams وAggregate Trade Streams حقول السعر p والكمية q والوقت T والعلم m الموصوف بأنه هل المشتري صانع السوق.",
+    "aliases": []
+  },
+  "claims": [
+    {
+      "claim_id": "K-P4-005-C01",
+      "text": "Binance يوثق في Trade Streams وAggregate Trade Streams حقول السعر p والكمية q والوقت T والعلم m الموصوف بأنه هل المشتري صانع السوق.",
+      "claim_type": "FACT",
+      "evidence_type": "DIRECT_SOURCE_STATEMENT",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: DIRECT_SUPPORT_WITHIN_SCOPE. إجراء التحرير: الإبقاء بوصفه توثيقاً لحقول Binance Spot؛ لا إعادة تسمية m كحقل aggressor مباشر.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "RETAIN_WITHIN_SCOPE",
+      "reviewer_support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE",
+      "source_refs": [
+        {
+          "source_id": "S-P4-07",
+          "title": "Spot WebSocket Market Streams",
+          "provider_or_author": "Binance",
+          "uri": "https://developers.binance.com/en/docs/catalog/core-trading-spot-trading/api/ws-streams/~",
+          "source_type": "official_api_docs",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Trade/aggregate trade fields and buyer-is-market-maker flag; trade-level flow versus Kline aggregate distinction",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "Spot WebSocket Market Streams: القسمان Trade Streams وAggregate Trade Streams؛ الحقول p,q,T,m ووصف m في تعريف الحدث.",
+          "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "Binance يوثق في Trade Streams وAggregate Trade Streams حقول السعر p والكمية q والوقت T والعلم m الموصوف بأنه هل المشتري صانع السوق.",
+        "claim_type": "FACT",
+        "editorial_action": "الإبقاء بوصفه توثيقاً لحقول Binance Spot؛ لا إعادة تسمية m كحقل aggressor مباشر.",
+        "evidence_type": "DIRECT_SOURCE_STATEMENT",
+        "locator": "Spot WebSocket Market Streams: القسمان Trade Streams وAggregate Trade Streams؛ الحقول p,q,T,m ووصف m في تعريف الحدث.",
+        "source_id": "S-P4-07",
+        "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+      }
+    },
+    {
+      "claim_id": "K-P4-005-C02",
+      "text": "Aggregate Trade Stream يجمع معلومات تداول لأمر taker واحد، ولا يساوي سجل كل صفقة خام فردية.",
+      "claim_type": "FACT",
+      "evidence_type": "DIRECT_SOURCE_STATEMENT",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: DIRECT_SUPPORT_WITHIN_SCOPE. إجراء التحرير: الإبقاء والتفريق صراحة بين Trade وAggregate Trade.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "RETAIN_WITHIN_SCOPE",
+      "reviewer_support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE",
+      "source_refs": [
+        {
+          "source_id": "S-P4-07",
+          "title": "Spot WebSocket Market Streams",
+          "provider_or_author": "Binance",
+          "uri": "https://developers.binance.com/en/docs/catalog/core-trading-spot-trading/api/ws-streams/~",
+          "source_type": "official_api_docs",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Trade/aggregate trade fields and buyer-is-market-maker flag; trade-level flow versus Kline aggregate distinction",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "Spot WebSocket Market Streams: قسم Aggregate Trade Streams، تعريف التجميع؛ مقابلة قسم Trade Streams.",
+          "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "Aggregate Trade Stream يجمع معلومات تداول لأمر taker واحد، ولا يساوي سجل كل صفقة خام فردية.",
+        "claim_type": "FACT",
+        "editorial_action": "الإبقاء والتفريق صراحة بين Trade وAggregate Trade.",
+        "evidence_type": "DIRECT_SOURCE_STATEMENT",
+        "locator": "Spot WebSocket Market Streams: قسم Aggregate Trade Streams، تعريف التجميع؛ مقابلة قسم Trade Streams.",
+        "source_id": "S-P4-07",
+        "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+      }
+    },
+    {
+      "claim_id": "K-P4-005-C03",
+      "text": "يمكن تعريف تدفق موقّع بجمع كمية شراء taker وطرح كمية بيع taker إذا ثُبتت قاعدة تحويل m إلى جهة taker وتحققت، مع وحدة ورمز ونافذة متطابقة.",
+      "claim_type": "INTERPRETATION",
+      "evidence_type": "TECHNICAL_OR_MATHEMATICAL_DERIVATION",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: PARTIAL_SUPPORT_NARROW. إجراء التحرير: الإبقاء فقط كاشتقاق/تعريف تشغيلي مشروط، والتنبيه أن صيغة CVD غير منشورة في المصدر وأن التحويل يلزمه تحقق.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "NARROW",
+      "reviewer_support_verdict": "PARTIAL_SUPPORT_NARROW",
+      "source_refs": [
+        {
+          "source_id": "S-P4-07",
+          "title": "Spot WebSocket Market Streams",
+          "provider_or_author": "Binance",
+          "uri": "https://developers.binance.com/en/docs/catalog/core-trading-spot-trading/api/ws-streams/~",
+          "source_type": "official_api_docs",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Trade/aggregate trade fields and buyer-is-market-maker flag; trade-level flow versus Kline aggregate distinction",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "Spot WebSocket Market Streams: قسم Trade Streams، وصف m بأنه هل المشتري market maker؛ المصدر لا يعطي تحويلاً صريحاً إلى taker buy/sell ولا صيغة CVD.",
+          "support_verdict": "PARTIAL_SUPPORT_NARROW"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "يمكن تعريف تدفق موقّع بجمع كمية شراء taker وطرح كمية بيع taker إذا ثُبتت قاعدة تحويل m إلى جهة taker وتحققت، مع وحدة ورمز ونافذة متطابقة.",
+        "claim_type": "INTERPRETATION",
+        "editorial_action": "الإبقاء فقط كاشتقاق/تعريف تشغيلي مشروط، والتنبيه أن صيغة CVD غير منشورة في المصدر وأن التحويل يلزمه تحقق.",
+        "evidence_type": "TECHNICAL_OR_MATHEMATICAL_DERIVATION",
+        "locator": "Spot WebSocket Market Streams: قسم Trade Streams، وصف m بأنه هل المشتري market maker؛ المصدر لا يعطي تحويلاً صريحاً إلى taker buy/sell ولا صيغة CVD.",
+        "source_id": "S-P4-07",
+        "support_verdict": "PARTIAL_SUPPORT_NARROW"
+      }
+    },
+    {
+      "claim_id": "K-P4-005-C04",
+      "text": "OFI في دراسة Cont يجمع مساهمات أحداث تغير أفضل bid/ask وكميات طوابيرهما ضمن فترة.",
+      "claim_type": "FACT",
+      "evidence_type": "DIRECT_SOURCE_STATEMENT",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: DIRECT_SUPPORT_WITHIN_SCOPE. إجراء التحرير: الإبقاء مع نسبة التعريف إلى الدراسة وعدم تعميمه على أي مؤشر تجاري آخر يسمى OFI.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "RETAIN_WITHIN_SCOPE",
+      "reviewer_support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE",
+      "source_refs": [
+        {
+          "source_id": "S-P4-08",
+          "title": "The Price Impact of Order Book Events",
+          "provider_or_author": "Cont, Kukanov & Stoikov",
+          "uri": "https://arxiv.org/abs/1011.6402",
+          "source_type": "academic_paper",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Sections 2.1-2.3 and 5; OFI definition, sample-specific result and caveat",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "The Price Impact of Order Book Events، القسم 2.1: تعريف مساهمة الحدث e_n وتجميعها لتكوين OFI.",
+          "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "OFI في دراسة Cont يجمع مساهمات أحداث تغير أفضل bid/ask وكميات طوابيرهما ضمن فترة.",
+        "claim_type": "FACT",
+        "editorial_action": "الإبقاء مع نسبة التعريف إلى الدراسة وعدم تعميمه على أي مؤشر تجاري آخر يسمى OFI.",
+        "evidence_type": "DIRECT_SOURCE_STATEMENT",
+        "locator": "The Price Impact of Order Book Events، القسم 2.1: تعريف مساهمة الحدث e_n وتجميعها لتكوين OFI.",
+        "source_id": "S-P4-08",
+        "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+      }
+    },
+    {
+      "claim_id": "K-P4-005-C05",
+      "text": "تجد الدراسة علاقة إحصائية قصيرة الأجل بين OFI وتغير السعر وعلاقة عكسية مع العمق ضمن عينة الأسهم والفترة التي درستها، مع تحذير الحاشية 3 بشأن دخول أحداث مغيرة للسعر في OFI.",
+      "claim_type": "FACT",
+      "evidence_type": "EMPIRICAL_RESULT",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: DIRECT_SUPPORT_WITHIN_SCOPE. إجراء التحرير: قُيد وصف العينة بما تثبته الملاحظات المحلية؛ حذفت تسمية NYSE TAQ وتفاصيلها غير المثبتة هنا.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "RETAIN_WITHIN_SCOPE",
+      "reviewer_support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE",
+      "source_refs": [
+        {
+          "source_id": "S-P4-08",
+          "title": "The Price Impact of Order Book Events",
+          "provider_or_author": "Cont, Kukanov & Stoikov",
+          "uri": "https://arxiv.org/abs/1011.6402",
+          "source_type": "academic_paper",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Sections 2.1-2.3 and 5; OFI definition, sample-specific result and caveat",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "الملخص؛ الأقسام 2.2–2.3 والمعادلات (1)–(3)؛ القسم 5 والخاتمة؛ الحاشية 3.",
+          "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "تجد الدراسة علاقة إحصائية قصيرة الأجل بين OFI وتغير السعر وعلاقة عكسية مع العمق ضمن بيانات NYSE TAQ وعينة الأسهم والفترة المدروستين، مع تحذير الحاشية 3 بشأن دخول أحداث مغيرة للسعر في OFI.",
+        "claim_type": "FACT",
+        "editorial_action": "الإبقاء كملخص نتيجة تجريبية محدودة بالسوق والعينة والبيانات؛ منع تفسيرها كقانون سببي أو نتيجة كريبتو.",
+        "evidence_type": "EMPIRICAL_RESULT",
+        "locator": "الملخص؛ الأقسام 2.2–2.3 والمعادلات (1)–(3)؛ القسم 5 والخاتمة؛ الحاشية 3.",
+        "source_id": "S-P4-08",
+        "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+      }
+    },
+    {
+      "claim_id": "K-P4-005-C06",
+      "text": "نتيجة OFI لا تثبت بذاتها انتقالاً إلى الكريبتو أو منصة أخرى أو ربحية استراتيجية.",
+      "claim_type": "INTERPRETATION",
+      "evidence_type": "INTERPRETIVE_GUIDANCE",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: DIRECT_SUPPORT_WITHIN_SCOPE. إجراء التحرير: الإبقاء كحد للاستدلال المستفاد من نطاق الدراسة؛ لا صياغته كنتيجة اختبار تداول جديدة.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "RETAIN_WITHIN_SCOPE",
+      "reviewer_support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE",
+      "source_refs": [
+        {
+          "source_id": "S-P4-08",
+          "title": "The Price Impact of Order Book Events",
+          "provider_or_author": "Cont, Kukanov & Stoikov",
+          "uri": "https://arxiv.org/abs/1011.6402",
+          "source_type": "academic_paper",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Sections 2.1-2.3 and 5; OFI definition, sample-specific result and caveat",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "القسم 5 وخاتمة الدراسة يقيّدان النتائج بالعينة/البيانات؛ الحاشية 3 تناقش التداخل في انحدار الأثر. لا يوجد موضع يقدم نتيجة كريبتو أو ربحية.",
+          "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "نتيجة OFI لا تثبت بذاتها انتقالاً إلى الكريبتو أو منصة أخرى أو ربحية استراتيجية.",
+        "claim_type": "INTERPRETATION",
+        "editorial_action": "الإبقاء كحد للاستدلال المستفاد من نطاق الدراسة؛ لا صياغته كنتيجة اختبار تداول جديدة.",
+        "evidence_type": "INTERPRETIVE_GUIDANCE",
+        "locator": "القسم 5 وخاتمة الدراسة يقيّدان النتائج بالعينة/البيانات؛ الحاشية 3 تناقش التداخل في انحدار الأثر. لا يوجد موضع يقدم نتيجة كريبتو أو ربحية.",
+        "source_id": "S-P4-08",
+        "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+      }
+    },
+    {
+      "claim_id": "K-P4-005-C07",
+      "text": "تسمح حقول taker-buy في Kline بتقدير دلتا شمعة وفق معادلة معينة.",
+      "claim_type": "FACT",
+      "evidence_type": "TECHNICAL_OR_MATHEMATICAL_DERIVATION",
+      "evidence_strength": "INSUFFICIENT",
+      "evidence_rationale": "مراجعة المصدر: UNSUPPORTED_SUSPEND. إجراء التحرير: تعليق الادعاء والصيغة من البطاقة إلى حين مراجعة المصدر المسجل نفسه؛ عدم نقل دليل S-P4-07 إلى Kline.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "SUSPEND",
+      "reviewer_support_verdict": "UNSUPPORTED_SUSPEND",
+      "source_refs": [
+        {
+          "source_id": "S-P4-03",
+          "title": "Spot REST Market API",
+          "provider_or_author": "Binance",
+          "uri": "https://developers.binance.com/en/docs/catalog/core-trading-spot-trading/api/rest-api/market",
+          "source_type": "official_api_docs",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volumes; bar-level delta formula and limitations",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; candle-aggregate delta is source-specific, claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "السجل يحدد GET /api/v3/klines والاستجابة [0]–[11]، لكن محتوى المصدر الأولي/الرد الكامل الذي يثبت الحقول والمعادلة غير متاح ضمن مواضع المصدر التي اعتمدتها هذه المراجعة؛ لا أستطيع تأكيد هذا الموضع هنا.",
+          "support_verdict": "UNSUPPORTED_SUSPEND"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "تسمح حقول taker-buy في Kline بتقدير دلتا شمعة وفق معادلة معينة.",
+        "claim_type": "FACT",
+        "editorial_action": "تعليق الادعاء والصيغة من البطاقة إلى حين مراجعة المصدر المسجل نفسه؛ عدم نقل دليل S-P4-07 إلى Kline.",
+        "evidence_type": "TECHNICAL_OR_MATHEMATICAL_DERIVATION",
+        "locator": "السجل يحدد GET /api/v3/klines والاستجابة [0]–[11]، لكن محتوى المصدر الأولي/الرد الكامل الذي يثبت الحقول والمعادلة غير متاح ضمن مواضع المصدر التي اعتمدتها هذه المراجعة؛ لا أستطيع تأكيد هذا الموضع هنا.",
+        "source_id": "S-P4-03",
+        "support_verdict": "UNSUPPORTED_SUSPEND"
+      }
+    },
+    {
+      "claim_id": "K-P4-005-C08",
+      "text": "شموع OHLCV القياسية أو OBV لا تستعيد علامة كل صفقة ولا تعادل CVD/OFI.",
+      "claim_type": "INTERPRETATION",
+      "evidence_type": "TECHNICAL_OR_MATHEMATICAL_DERIVATION",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: PARTIAL_SUPPORT_NARROW. إجراء التحرير: تضييقها إلى شرط بيانات التعريف: دون اتجاهات التنفيذ لا يحسب التدفق الموقّع، ودون أحداث الطوابير لا يحسب OFI وفق تعريف الدراسة؛ تعليق المقارنة الخاصة بـOBV وعدم نسبتها للمصدر.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "NARROW",
+      "reviewer_support_verdict": "PARTIAL_SUPPORT_NARROW",
+      "source_refs": [
+        {
+          "source_id": "S-P4-07",
+          "title": "Spot WebSocket Market Streams",
+          "provider_or_author": "Binance",
+          "uri": "https://developers.binance.com/en/docs/catalog/core-trading-spot-trading/api/ws-streams/~",
+          "source_type": "official_api_docs",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Trade/aggregate trade fields and buyer-is-market-maker flag; trade-level flow versus Kline aggregate distinction",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "S-P4-07 يوثق streams وحقولها لكنه لا يقدم مقارنة مباشرة مع OHLCV أو OBV؛ لا يوجد موضع محدد في S-P4-07 أو S-P4-08 يثبت دعوى OBV.",
+          "support_verdict": "PARTIAL_SUPPORT_NARROW"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "شموع OHLCV القياسية أو OBV لا تستعيد علامة كل صفقة ولا تعادل CVD/OFI.",
+        "claim_type": "INTERPRETATION",
+        "editorial_action": "تضييقها إلى شرط بيانات التعريف: دون اتجاهات التنفيذ لا يحسب التدفق الموقّع، ودون أحداث الطوابير لا يحسب OFI وفق تعريف الدراسة؛ تعليق المقارنة الخاصة بـOBV وعدم نسبتها للمصدر.",
+        "evidence_type": "TECHNICAL_OR_MATHEMATICAL_DERIVATION",
+        "locator": "S-P4-07 يوثق streams وحقولها لكنه لا يقدم مقارنة مباشرة مع OHLCV أو OBV؛ لا يوجد موضع محدد في S-P4-07 أو S-P4-08 يثبت دعوى OBV.",
+        "source_id": "S-P4-07",
+        "support_verdict": "PARTIAL_SUPPORT_NARROW"
+      }
+    },
+    {
+      "claim_id": "K-P4-005-C09",
+      "text": "توثيق المنصة والسوق والزوج وقاعدة الإشارة والوحدة والنافذة والتغطية والانقطاعات إجراء مقترح لضبط قابلية إعادة الحساب.",
+      "claim_type": "PROCEDURE",
+      "evidence_type": "PROPOSED_PROCEDURE",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: PARTIAL_SUPPORT_NARROW. إجراء التحرير: عرضه صراحة كتوصية توثيقية تحريرية لا كمتطلب يقرره المصدر.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "NARROW",
+      "reviewer_support_verdict": "PARTIAL_SUPPORT_NARROW",
+      "source_refs": [
+        {
+          "source_id": "S-P4-07",
+          "title": "Spot WebSocket Market Streams",
+          "provider_or_author": "Binance",
+          "uri": "https://developers.binance.com/en/docs/catalog/core-trading-spot-trading/api/ws-streams/~",
+          "source_type": "official_api_docs",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Trade/aggregate trade fields and buyer-is-market-maker flag; trade-level flow versus Kline aggregate distinction",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "Trade Streams/Aggregate Trade Streams توثق الحقول؛ لا يفرض المصدر إجراء التسجيل الكامل الوارد في الادعاء.",
+          "support_verdict": "PARTIAL_SUPPORT_NARROW"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "توثيق المنصة والسوق والزوج وقاعدة الإشارة والوحدة والنافذة والتغطية والانقطاعات إجراء مقترح لضبط قابلية إعادة الحساب.",
+        "claim_type": "PROCEDURE",
+        "editorial_action": "عرضه صراحة كتوصية توثيقية تحريرية لا كمتطلب يقرره المصدر.",
+        "evidence_type": "PROPOSED_PROCEDURE",
+        "locator": "Trade Streams/Aggregate Trade Streams توثق الحقول؛ لا يفرض المصدر إجراء التسجيل الكامل الوارد في الادعاء.",
+        "source_id": "S-P4-07",
+        "support_verdict": "PARTIAL_SUPPORT_NARROW"
+      }
+    }
+  ],
+  "knowledge_state": "DRAFT",
+  "approval_state": "PENDING",
+  "knowledge_layer": "ORGANIZED_KNOWLEDGE",
+  "classification": {
+    "school": "cross_school",
+    "concept_tags": [
+      "cvd",
+      "ofi",
+      "order_flow"
+    ],
+    "asset_classes": []
+  },
+  "scope": {
+    "asset_or_domain": "all_assets",
+    "market": "venue_specific_spot_or_derivative",
+    "venues": [],
+    "timeframe": "source_defined",
+    "data_fields": [],
+    "units": [],
+    "scope_origin": "PR8 record-level scope fields; exact raw values retained in legacy payload; blank venues/data_fields/units mean unspecified, not universal."
+  },
+  "applicability_conditions": [
+    "CVD التشغيلي: وجود بيانات تنفيذ بكمية وعلامة يمكن تفسيرها، وتوثيق/تحقق قاعدة تحويل maker إلى جهة taker؛ وتطابق الأصل/الزوج والوحدة والفترة والتغطية.",
+    "Aggregate Trade Stream مقبول فقط عند تسمية الناتج تدفقاً مجمعاً لأمر taker، لا سجل صفقات خام فردية.",
+    "OFI وفق دراسة Cont يتطلب تحديثات أفضل bid/ask وكميات طوابيرهما وتطبيق تعريف الدراسة ضمن فترة محددة.",
+    "تُحصر Binance fields في Spot WebSocket streams المسجلة؛ وأي سوق أو منصة أو منتج آخر يحتاج وثائق موثقة مستقلة."
+  ],
+  "exclusion_conditions": [
+    "لا تحسب CVD صفقيّاً من OHLCV غير الموقع أو من لون الشمعة أو حجم غير موقّع وحده.",
+    "لا تحسب OFI وفق تعريف الدراسة من الصفقات/الشموع وحدها إذا غابت أحداث أفضل bid/ask والطوابير.",
+    "لا تسمِّ Aggregate Trade Stream سجلاً كاملاً لكل تنفيذ فردي، ولا تخلط Spot مع Futures أو Perpetual أو تعمم منصة واحدة.",
+    "لا تنقل نتيجة عينة أسهم NYSE في S-P4-08 إلى الكريبتو كحقيقة مثبتة، ولا تحولها إلى سببية أو توصية تداول."
+  ],
+  "invalidation_conditions": [],
+  "record_sources": [
+    {
+      "source_id": "S-P4-07",
+      "title": "Spot WebSocket Market Streams",
+      "provider_or_author": "Binance",
+      "uri": "https://developers.binance.com/en/docs/catalog/core-trading-spot-trading/api/ws-streams/~",
+      "source_type": "official_api_docs",
+      "published_at_utc": "",
+      "retrieved_at_utc": "2026-12-09",
+      "registry_claim_scope": "Trade/aggregate trade fields and buyer-is-market-maker flag; trade-level flow versus Kline aggregate distinction",
+      "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+      "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+      "registry_status": "DRAFT",
+      "claim_locator": "RECORD_LEVEL_ONLY: PR8 source_ids; not assigned to an individual claim",
+      "support_verdict": "UNASSIGNED_RECORD_LEVEL_SOURCE"
+    },
+    {
+      "source_id": "S-P4-08",
+      "title": "The Price Impact of Order Book Events",
+      "provider_or_author": "Cont, Kukanov & Stoikov",
+      "uri": "https://arxiv.org/abs/1011.6402",
+      "source_type": "academic_paper",
+      "published_at_utc": "",
+      "retrieved_at_utc": "2026-12-09",
+      "registry_claim_scope": "Sections 2.1-2.3 and 5; OFI definition, sample-specific result and caveat",
+      "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+      "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+      "registry_status": "DRAFT",
+      "claim_locator": "RECORD_LEVEL_ONLY: PR8 source_ids; not assigned to an individual claim",
+      "support_verdict": "UNASSIGNED_RECORD_LEVEL_SOURCE"
+    },
+    {
+      "source_id": "S-P4-03",
+      "title": "Spot REST Market API",
+      "provider_or_author": "Binance",
+      "uri": "https://developers.binance.com/en/docs/catalog/core-trading-spot-trading/api/rest-api/market",
+      "source_type": "official_api_docs",
+      "published_at_utc": "",
+      "retrieved_at_utc": "2026-12-09",
+      "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volumes; bar-level delta formula and limitations",
+      "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+      "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; candle-aggregate delta is source-specific, claims remain DRAFT.",
+      "registry_status": "DRAFT",
+      "claim_locator": "RECORD_LEVEL_ONLY: PR8 source_ids; not assigned to an individual claim",
+      "support_verdict": "UNASSIGNED_RECORD_LEVEL_SOURCE"
+    }
+  ],
+  "relationships": [
+    {
+      "relation_type": "RELATED_TO",
+      "target_id": "K-P4-002",
+      "rationale": "أُخذت العلاقة من PR #8 related_ids؛ لم يسجل صف الفهرس تعليل العلاقة.",
+      "rationale_origin": "MIGRATION_NOTE",
+      "status": "OPEN"
+    },
+    {
+      "relation_type": "RELATED_TO",
+      "target_id": "K-P4-003",
+      "rationale": "أُخذت العلاقة من PR #8 related_ids؛ لم يسجل صف الفهرس تعليل العلاقة.",
+      "rationale_origin": "MIGRATION_NOTE",
+      "status": "OPEN"
+    },
+    {
+      "relation_type": "RELATED_TO",
+      "target_id": "K-P4-004",
+      "rationale": "أُخذت العلاقة من PR #8 related_ids؛ لم يسجل صف الفهرس تعليل العلاقة.",
+      "rationale_origin": "MIGRATION_NOTE",
+      "status": "OPEN"
+    },
+    {
+      "relation_type": "RELATED_TO",
+      "target_id": "K-P4-006",
+      "rationale": "أُخذت العلاقة من PR #8 related_ids؛ لم يسجل صف الفهرس تعليل العلاقة.",
+      "rationale_origin": "MIGRATION_NOTE",
+      "status": "OPEN"
+    },
+    {
+      "relation_type": "RELATED_TO",
+      "target_id": "K-P4-013",
+      "rationale": "أُخذت العلاقة من PR #8 related_ids؛ لم يسجل صف الفهرس تعليل العلاقة.",
+      "rationale_origin": "MIGRATION_NOTE",
+      "status": "OPEN"
+    }
+  ],
+  "related_cases": [],
+  "related_experiments": [],
+  "content_tests": [
+    {
+      "test_id": "K-P4-005-PT",
+      "kind": "POSITIVE",
+      "setup": "تغذية Binance Spot Trade Stream لنافذة ورمز محددين، تشمل q وm، بعد توثيق قاعدة التحويل من buyer-is-maker إلى جهة taker والتحقق منها، مع فحص اكتمال التغطية وتوحيد الوحدة.",
+      "expected": "APPLIES",
+      "rationale": "تنطبق فقط تسمية تدفق موقّع تشغيلياً على بيانات تلك النافذة؛ أما صيغة CVD فهي اشتقاق مشروط ولا تنتج نتيجة تنبؤية.",
+      "evidence_anchor": "S-P4-07، Trade Streams، الحقول p,q,T,m ووصف m؛ تحويل الإشارة والتجميع اشتقاق مشروط لا نص المصدر.",
+      "independent_validity": "PASS"
+    },
+    {
+      "test_id": "K-P4-005-CX",
+      "kind": "COUNTEREXAMPLE",
+      "setup": "لا تتوفر إلا شمعة OHLCV غير موقعة، من دون علامات اتجاه تنفيذ أو تحديثات أفضل bid/ask والطوابير.",
+      "expected": "DOES_NOT_APPLY",
+      "rationale": "لا توجد مدخلات كافية لتعريف تدفق CVD الموقّع أو حساب OFI وفق تعريف الدراسة؛ لا يُستبدل بها لون الشمعة أو حجمها.",
+      "evidence_anchor": "S-P4-07، Trade Streams وحقول التدفق؛ S-P4-08، القسم 2.1 وتعريف OFI من أحداث أفضل الأسعار والطوابير. هذه ليست إحالة داعمة لمقارنة OBV.",
+      "independent_validity": "PASS"
+    }
+  ],
+  "review_history": [
+    {
+      "event_id": "K-P4-005-IR-778ab5ad9989",
+      "event_type": "INDEPENDENT_REVIEW",
+      "actor": "independent validation job 778ab5ad9989",
+      "timestamp_utc": "2026-12-13T08:11:37.080Z",
+      "reference": "phase4.2/provenance/reviewer/independent_validation.json#K-P4-005",
+      "commit_sha": "bc535e5423c62adb9fef80670efe436cbbcee426",
+      "outcome": "REVISE",
+      "rationale": "حقول Trade/Aggregate Trade ومعنى m والتمييز عن OFI متسقة مع S-P4-07/08. لكن النسخة تسمي عينة الدراسة NYSE TAQ وتفاصيلها، بينما المرفقات المتاحة تلخصها بأنها بيانات/عينة أسهم مدروسة ولا تثبت هذه الخصوصية هنا. صياغة تحويل m بقيت مشروطة ولم تُعرض كحقيقة مباشرة، وهذا سليم. Test review: الاختباران صالحان؛ الأول يفرض توثيق تحويل الإشارة والتغطية، والثاني يميز مدخلات التنفيذ/الدفتر عن شمعة OHLCV غير الموقعة."
+    }
+  ],
+  "retrieval": {
+    "search_fields": [
+      {
+        "field": "search_title",
+        "value": "CVD وOFI يحتاجان بيانات تنفيذ أو دفتر موثقة",
+        "origin": "PR8 knowledge_index.csv::search_title",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_tags",
+        "value": "cvd; ofi; order_flow; cumulative volume delta; order flow imbalance; تدفق دلتا الحجم التراكمي; جهة المبادرة",
+        "origin": "PR8 knowledge_index.csv::search_tags",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_definition",
+        "value": "CVD الصفقي تجمع كميات الصفقات المنفذة وفق جهة المبادرة المشتقة من علامة aggressor موثقة؛ صيغتها الأساسية عبر نافذة معلنة هي مجموع كمية شراء taker ناقص مجموع كمية بيع taker، مع تحديد الوحدة. ويمكن لحقول حجم taker-buy المجمعة والموثقة أن تدعم تقدير دلتا على مستوى الشمعة؛ ويجب تسميتها دلتا تجميعية لا سجلًا لترتيب الصفقات. OFI في دراسة Cont وآخرين يُشتق من تغيرات أفضل bid/ask والطوابير مع الإضافات والتنفيذ والإلغاء وفق تعريف الدراسة. هذه مقاييس مختلفة ولا تكفي لها شموع OHLCV القياسية غير الموقعة.",
+        "origin": "PR8 knowledge_index.csv::search_definition",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_application_conditions",
+        "value": "سجل الحقول، قاعدة تحويل علم الجهة، السوق والزوج، وحدة الحجم، المنطقة الزمنية، نافذة التجميع، التغطية والانقطاعات. تحقق من دلالة علم المزود قبل تحويله.",
+        "origin": "PR8 knowledge_index.csv::search_application_conditions",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_limitations",
+        "value": "لا يحسب CVD صفقيًا من OBV أو لون الشمعة أو حجم غير موقع، ولا يخلط Spot مع Perpetual، ولا يعمم venue واحدًا على السوق كله. الدلتا التجميعية للشمعة لا تكشف ترتيب الصفقات أو مسارها داخل الفترة. OFI في الدراسة ليس CVD وليس دليلًا سببيًا عامًا أو استراتيجية مربحة.",
+        "origin": "PR8 knowledge_index.csv::search_limitations",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_examples",
+        "value": "مثال صالح: Binance Spot trades مع سعر/كمية/وقت وعلم موثق لبناء CVD صفقي لنافذة مكتملة؛ أو Kline موثق لحساب دلتا تجميعية منفصلة. مثال مضاد: أخذ حجم الشمعة الخضراء كصافي شراء، أو تسمية delta Kline مسار CVD داخل الشمعة.",
+        "origin": "PR8 knowledge_index.csv::search_examples",
+        "weight": null,
+        "scope_gate": null
+      }
+    ],
+    "search_terms": [
+      "cvd",
+      "ofi",
+      "order_flow",
+      "cumulative volume delta",
+      "order flow imbalance",
+      "تدفق دلتا الحجم التراكمي",
+      "جهة المبادرة"
+    ],
+    "field_metadata": [
+      {
+        "field": "search_title",
+        "value": "CVD وOFI يحتاجان بيانات تنفيذ أو دفتر موثقة",
+        "origin": "PR8 knowledge_index.csv::search_title",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_tags",
+        "value": "cvd; ofi; order_flow; cumulative volume delta; order flow imbalance; تدفق دلتا الحجم التراكمي; جهة المبادرة",
+        "origin": "PR8 knowledge_index.csv::search_tags",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_definition",
+        "value": "CVD الصفقي تجمع كميات الصفقات المنفذة وفق جهة المبادرة المشتقة من علامة aggressor موثقة؛ صيغتها الأساسية عبر نافذة معلنة هي مجموع كمية شراء taker ناقص مجموع كمية بيع taker، مع تحديد الوحدة. ويمكن لحقول حجم taker-buy المجمعة والموثقة أن تدعم تقدير دلتا على مستوى الشمعة؛ ويجب تسميتها دلتا تجميعية لا سجلًا لترتيب الصفقات. OFI في دراسة Cont وآخرين يُشتق من تغيرات أفضل bid/ask والطوابير مع الإضافات والتنفيذ والإلغاء وفق تعريف الدراسة. هذه مقاييس مختلفة ولا تكفي لها شموع OHLCV القياسية غير الموقعة.",
+        "origin": "PR8 knowledge_index.csv::search_definition",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_application_conditions",
+        "value": "سجل الحقول، قاعدة تحويل علم الجهة، السوق والزوج، وحدة الحجم، المنطقة الزمنية، نافذة التجميع، التغطية والانقطاعات. تحقق من دلالة علم المزود قبل تحويله.",
+        "origin": "PR8 knowledge_index.csv::search_application_conditions",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_limitations",
+        "value": "لا يحسب CVD صفقيًا من OBV أو لون الشمعة أو حجم غير موقع، ولا يخلط Spot مع Perpetual، ولا يعمم venue واحدًا على السوق كله. الدلتا التجميعية للشمعة لا تكشف ترتيب الصفقات أو مسارها داخل الفترة. OFI في الدراسة ليس CVD وليس دليلًا سببيًا عامًا أو استراتيجية مربحة.",
+        "origin": "PR8 knowledge_index.csv::search_limitations",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_examples",
+        "value": "مثال صالح: Binance Spot trades مع سعر/كمية/وقت وعلم موثق لبناء CVD صفقي لنافذة مكتملة؛ أو Kline موثق لحساب دلتا تجميعية منفصلة. مثال مضاد: أخذ حجم الشمعة الخضراء كصافي شراء، أو تسمية delta Kline مسار CVD داخل الشمعة.",
+        "origin": "PR8 knowledge_index.csv::search_examples",
+        "weight": null,
+        "scope_gate": null
+      }
+    ]
+  },
+  "legacy_record_metadata": {
+    "created_at_utc_raw": "2026-12-09",
+    "last_reviewed_at_utc_raw": "2026-12-10",
+    "notes_raw": "record_version=0.2.0; reviewer=Manus; owner_approval=not_received; تعريفات موثقة؛ نتيجة OFI تجريبية محددة بالسوق والعينة. Distinguishes trade-level CVD from bar-aggregated taker delta.",
+    "claim_type_raw": "FACT",
+    "evidence_grade_raw": "moderate",
+    "verification_status_raw": "DRAFT",
+    "record_path_raw": "01_KNOWLEDGE/core_principles/phase4_knowledge_core_drafts.md"
+  },
+  "legacy_payloads": [
+    {
+      "source_schema": "PR8 knowledge_index.csv (26 columns)",
+      "source_pr": 8,
+      "source_head_sha": "bc535e5423c62adb9fef80670efe436cbbcee426",
+      "source_path": "phase4.2/migration/fixtures/pr8_index.csv",
+      "field_order": [
+        "knowledge_id",
+        "title",
+        "claim_type",
+        "knowledge_layer",
+        "school",
+        "concept_tags",
+        "asset_or_domain",
+        "market_scope",
+        "timeframe_scope",
+        "verification_status",
+        "evidence_grade",
+        "source_ids",
+        "related_ids",
+        "contradiction_ids",
+        "case_ids",
+        "experiment_ids",
+        "record_path",
+        "created_at_utc",
+        "last_reviewed_at_utc",
+        "notes",
+        "search_title",
+        "search_tags",
+        "search_definition",
+        "search_application_conditions",
+        "search_limitations",
+        "search_examples"
+      ],
+      "fields": {
+        "knowledge_id": "K-P4-005",
+        "title": "CVD وOFI يحتاجان بيانات تنفيذ أو دفتر موثقة",
+        "claim_type": "FACT",
+        "knowledge_layer": "ORGANIZED_KNOWLEDGE",
+        "school": "cross_school",
+        "concept_tags": "cvd;ofi;order_flow",
+        "asset_or_domain": "all_assets",
+        "market_scope": "venue_specific_spot_or_derivative",
+        "timeframe_scope": "source_defined",
+        "verification_status": "DRAFT",
+        "evidence_grade": "moderate",
+        "source_ids": "S-P4-07;S-P4-08;S-P4-03",
+        "related_ids": "K-P4-002;K-P4-003;K-P4-004;K-P4-006;K-P4-013",
+        "contradiction_ids": "",
+        "case_ids": "",
+        "experiment_ids": "",
+        "record_path": "01_KNOWLEDGE/core_principles/phase4_knowledge_core_drafts.md",
+        "created_at_utc": "2026-12-09",
+        "last_reviewed_at_utc": "2026-12-10",
+        "notes": "record_version=0.2.0; reviewer=Manus; owner_approval=not_received; تعريفات موثقة؛ نتيجة OFI تجريبية محددة بالسوق والعينة. Distinguishes trade-level CVD from bar-aggregated taker delta.",
+        "search_title": "CVD وOFI يحتاجان بيانات تنفيذ أو دفتر موثقة",
+        "search_tags": "cvd; ofi; order_flow; cumulative volume delta; order flow imbalance; تدفق دلتا الحجم التراكمي; جهة المبادرة",
+        "search_definition": "CVD الصفقي تجمع كميات الصفقات المنفذة وفق جهة المبادرة المشتقة من علامة aggressor موثقة؛ صيغتها الأساسية عبر نافذة معلنة هي مجموع كمية شراء taker ناقص مجموع كمية بيع taker، مع تحديد الوحدة. ويمكن لحقول حجم taker-buy المجمعة والموثقة أن تدعم تقدير دلتا على مستوى الشمعة؛ ويجب تسميتها دلتا تجميعية لا سجلًا لترتيب الصفقات. OFI في دراسة Cont وآخرين يُشتق من تغيرات أفضل bid/ask والطوابير مع الإضافات والتنفيذ والإلغاء وفق تعريف الدراسة. هذه مقاييس مختلفة ولا تكفي لها شموع OHLCV القياسية غير الموقعة.",
+        "search_application_conditions": "سجل الحقول، قاعدة تحويل علم الجهة، السوق والزوج، وحدة الحجم، المنطقة الزمنية، نافذة التجميع، التغطية والانقطاعات. تحقق من دلالة علم المزود قبل تحويله.",
+        "search_limitations": "لا يحسب CVD صفقيًا من OBV أو لون الشمعة أو حجم غير موقع، ولا يخلط Spot مع Perpetual، ولا يعمم venue واحدًا على السوق كله. الدلتا التجميعية للشمعة لا تكشف ترتيب الصفقات أو مسارها داخل الفترة. OFI في الدراسة ليس CVD وليس دليلًا سببيًا عامًا أو استراتيجية مربحة.",
+        "search_examples": "مثال صالح: Binance Spot trades مع سعر/كمية/وقت وعلم موثق لبناء CVD صفقي لنافذة مكتملة؛ أو Kline موثق لحساب دلتا تجميعية منفصلة. مثال مضاد: أخذ حجم الشمعة الخضراء كصافي شراء، أو تسمية delta Kline مسار CVD داخل الشمعة."
+      },
+      "source_registry_rows": [
+        {
+          "source_id": "S-P4-07",
+          "title": "Spot WebSocket Market Streams",
+          "author_or_provider": "Binance",
+          "url": "https://developers.binance.com/en/docs/catalog/core-trading-spot-trading/api/ws-streams/~",
+          "source_type": "official_api_docs",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "claim_scope": "Trade/aggregate trade fields and buyer-is-market-maker flag; trade-level flow versus Kline aggregate distinction",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "status": "DRAFT"
+        },
+        {
+          "source_id": "S-P4-08",
+          "title": "The Price Impact of Order Book Events",
+          "author_or_provider": "Cont, Kukanov & Stoikov",
+          "url": "https://arxiv.org/abs/1011.6402",
+          "source_type": "academic_paper",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "claim_scope": "Sections 2.1-2.3 and 5; OFI definition, sample-specific result and caveat",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "status": "DRAFT"
+        },
+        {
+          "source_id": "S-P4-03",
+          "title": "Spot REST Market API",
+          "author_or_provider": "Binance",
+          "url": "https://developers.binance.com/en/docs/catalog/core-trading-spot-trading/api/rest-api/market",
+          "source_type": "official_api_docs",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "claim_scope": "Klines schema and documented aggregate taker-buy base/quote volumes; bar-level delta formula and limitations",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; candle-aggregate delta is source-specific, claims remain DRAFT.",
+          "status": "DRAFT"
+        }
+      ]
+    }
+  ],
+  "migration_state": "MAPPED",
+  "migration_warnings": [
+    "Evidence strength is NOT_ASSESSED per atomic claim; PR8 evidence_grade is preserved raw and is not silently equated to that scale.",
+    "Record-level source_ids are not assigned to claims; only reviewer claim-level source references are linked to claims.",
+    "Approval state PENDING is a project-policy mapping; no owner approval exists and knowledge_state remains DRAFT.",
+    "Candidate ranking is qualitative review only and does not approve or activate the record."
+  ],
+  "candidate_assessment": {
+    "shortlist_rank": null,
+    "scores_0_to_2": {
+      "source_strength": 2,
+      "technical_accuracy": 2,
+      "applicability_clarity": 2,
+      "testability": 2,
+      "crypto_usefulness": 1,
+      "distinctness": 1
+    },
+    "rationale": "لم يرد ضمن الخمسة الأعلى في ترتيب المراجع المستقل؛ هذا ليس رفضاً للمفهوم.",
+    "remaining_limit": "الدرجة 0–2 لكل معيار وليست احتمالاً: نواة تعريف الحقول وOFI ذات مواضع مسجلة محددة، مع تضييق الاشتقاقات غير النصية. شروط الانطباق والاختبار المفاهيمي واضحان. الفائدة للكريبتو محدودة لغياب تحقق كريبتو في المصدر التجريبي، والتميّز متوسط بسبب التداخل مع K-P4-013 ومفاهيم الحجم/الدفتر. التقييم لا يوصي بالاعتماد.",
+    "not_an_approval": true
+  }
+}

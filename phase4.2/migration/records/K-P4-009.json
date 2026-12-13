@@ -1,0 +1,583 @@
+{
+  "schema_version": "ati.knowledge/1.0.0-proposal",
+  "knowledge_id": "K-P4-009",
+  "revision": "0.1.0-proposal",
+  "identity": {
+    "title": "الاستقلال الإحصائي لا يُستنتج من الارتباط الصفري",
+    "definition": "استقلال متغيرين عشوائيين يستلزم ارتباطاً صفرياً، بشرط وجود العزوم المناسبة وأن يكون الارتباط معرّفاً (انحرافان معياريان محدودان وغير صفريين).",
+    "aliases": []
+  },
+  "claims": [
+    {
+      "claim_id": "K-P4-009-C01",
+      "text": "استقلال متغيرين عشوائيين يستلزم ارتباطاً صفرياً، بشرط وجود العزوم المناسبة وأن يكون الارتباط معرّفاً (انحرافان معياريان محدودان وغير صفريين).",
+      "claim_type": "FACT",
+      "evidence_type": "DIRECT_SOURCE_STATEMENT",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: DIRECT_SUPPORT_WITHIN_SCOPE. إجراء التحرير: الإبقاء عليه كنواة البطاقة مع التصريح بشروط تعريف الارتباط، وعدم تعميمه كاختبار سوقي.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "RETAIN_WITHIN_SCOPE",
+      "reviewer_support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE",
+      "source_refs": [
+        {
+          "source_id": "S-P4-11",
+          "title": "The Correlation Coefficient",
+          "provider_or_author": "Penn State STAT 414",
+          "uri": "https://online.stat.psu.edu/stat414/Lesson18.html",
+          "source_type": "university_course",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Independence versus zero correlation, lesson 18.3-18.5",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "الدرس 18.3، النظرية والأمثلة 18.4–18.5؛ شروط تعريف الارتباط قيد رياضي لازم لتطبيق العبارة.",
+          "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "استقلال متغيرين عشوائيين يستلزم ارتباطاً صفرياً، بشرط وجود العزوم المناسبة وأن يكون الارتباط معرّفاً (انحرافان معياريان محدودان وغير صفريين).",
+        "claim_type": "FACT",
+        "editorial_action": "الإبقاء عليه كنواة البطاقة مع التصريح بشروط تعريف الارتباط، وعدم تعميمه كاختبار سوقي.",
+        "evidence_type": "DIRECT_SOURCE_STATEMENT",
+        "locator": "الدرس 18.3، النظرية والأمثلة 18.4–18.5؛ شروط تعريف الارتباط قيد رياضي لازم لتطبيق العبارة.",
+        "source_id": "S-P4-11",
+        "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+      }
+    },
+    {
+      "claim_id": "K-P4-009-C02",
+      "text": "الارتباط الصفري لا يستلزم الاستقلال؛ يعرض Example 18.5 شاهداً مضاداً.",
+      "claim_type": "FACT",
+      "evidence_type": "DIRECT_SOURCE_STATEMENT",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: DIRECT_SUPPORT_WITHIN_SCOPE. إجراء التحرير: الإبقاء عليه، واستخدام المثال اختباراً مفاهيمياً لا نتيجة سوقية.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "RETAIN_WITHIN_SCOPE",
+      "reviewer_support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE",
+      "source_refs": [
+        {
+          "source_id": "S-P4-11",
+          "title": "The Correlation Coefficient",
+          "provider_or_author": "Penn State STAT 414",
+          "uri": "https://online.stat.psu.edu/stat414/Lesson18.html",
+          "source_type": "university_course",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Independence versus zero correlation, lesson 18.3-18.5",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "Example 18.5 ضمن الدرس 18؛ المذكرة المسجلة تحدد المثال بوصفه شاهداً على فشل الاستلزام العكسي.",
+          "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "الارتباط الصفري لا يستلزم الاستقلال؛ يعرض Example 18.5 شاهداً مضاداً.",
+        "claim_type": "FACT",
+        "editorial_action": "الإبقاء عليه، واستخدام المثال اختباراً مفاهيمياً لا نتيجة سوقية.",
+        "evidence_type": "DIRECT_SOURCE_STATEMENT",
+        "locator": "Example 18.5 ضمن الدرس 18؛ المذكرة المسجلة تحدد المثال بوصفه شاهداً على فشل الاستلزام العكسي.",
+        "source_id": "S-P4-11",
+        "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+      }
+    },
+    {
+      "claim_id": "K-P4-009-C03",
+      "text": "معامل بيرسون العيني القريب من الصفر لا يثبت أن متغيرات السوق مستقلة في المجتمع.",
+      "claim_type": "INTERPRETATION",
+      "evidence_type": "TECHNICAL_OR_MATHEMATICAL_DERIVATION",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: PARTIAL_SUPPORT_NARROW. إجراء التحرير: الإبقاء كتنبيه استدلالي عام مع وسمه تفسيراً؛ لا تنسب للمصدر اختباراً إحصائياً لعينة أو تقديراً لعدم اليقين.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "NARROW",
+      "reviewer_support_verdict": "PARTIAL_SUPPORT_NARROW",
+      "source_refs": [
+        {
+          "source_id": "S-P4-11",
+          "title": "The Correlation Coefficient",
+          "provider_or_author": "Penn State STAT 414",
+          "uri": "https://online.stat.psu.edu/stat414/Lesson18.html",
+          "source_type": "university_course",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Independence versus zero correlation, lesson 18.3-18.5",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "الدرس 18.3 وExample 18.5؛ المصدر يعرض تمييزاً على مستوى التوزيع/المجتمع، لا إجراء استدلال لعينة سوقية.",
+          "support_verdict": "PARTIAL_SUPPORT_NARROW"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "معامل بيرسون العيني القريب من الصفر لا يثبت أن متغيرات السوق مستقلة في المجتمع.",
+        "claim_type": "INTERPRETATION",
+        "editorial_action": "الإبقاء كتنبيه استدلالي عام مع وسمه تفسيراً؛ لا تنسب للمصدر اختباراً إحصائياً لعينة أو تقديراً لعدم اليقين.",
+        "evidence_type": "TECHNICAL_OR_MATHEMATICAL_DERIVATION",
+        "locator": "الدرس 18.3 وExample 18.5؛ المصدر يعرض تمييزاً على مستوى التوزيع/المجتمع، لا إجراء استدلال لعينة سوقية.",
+        "source_id": "S-P4-11",
+        "support_verdict": "PARTIAL_SUPPORT_NARROW"
+      }
+    },
+    {
+      "claim_id": "K-P4-009-C04",
+      "text": "اشتراك RSI وOBV أو أطر 4H واليومي في OHLCV قد يجعل مخرجاتها معتمدة أو مكررة معلوماتياً.",
+      "claim_type": "HYPOTHESIS",
+      "evidence_type": "INTERPRETIVE_GUIDANCE",
+      "evidence_strength": "INSUFFICIENT",
+      "evidence_rationale": "مراجعة المصدر: UNSUPPORTED_SUSPEND. إجراء التحرير: تعليق الادعاء كحقيقة؛ لا يثبت الاشتراك في المدخلات اعتماد المخرجات، ولا توجد نتيجة تجريبية لهذه المؤشرات.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "SUSPEND",
+      "reviewer_support_verdict": "UNSUPPORTED_SUSPEND",
+      "source_refs": [
+        {
+          "source_id": "S-P4-11",
+          "title": "The Correlation Coefficient",
+          "provider_or_author": "Penn State STAT 414",
+          "uri": "https://online.stat.psu.edu/stat414/Lesson18.html",
+          "source_type": "university_course",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Independence versus zero correlation, lesson 18.3-18.5",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "الدرس 18.3 والأمثلة 18.4–18.5 تشرح العلاقة العامة بين الارتباط والاستقلال ولا تختبر مؤشرات أو أطر سوقية.",
+          "support_verdict": "UNSUPPORTED_SUSPEND"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "اشتراك RSI وOBV أو أطر 4H واليومي في OHLCV قد يجعل مخرجاتها معتمدة أو مكررة معلوماتياً.",
+        "claim_type": "HYPOTHESIS",
+        "editorial_action": "تعليق الادعاء كحقيقة؛ لا يثبت الاشتراك في المدخلات اعتماد المخرجات، ولا توجد نتيجة تجريبية لهذه المؤشرات.",
+        "evidence_type": "INTERPRETIVE_GUIDANCE",
+        "locator": "الدرس 18.3 والأمثلة 18.4–18.5 تشرح العلاقة العامة بين الارتباط والاستقلال ولا تختبر مؤشرات أو أطر سوقية.",
+        "source_id": "S-P4-11",
+        "support_verdict": "UNSUPPORTED_SUSPEND"
+      }
+    },
+    {
+      "claim_id": "K-P4-009-C05",
+      "text": "لا تُعدّ المؤشرات المختلفة أدلة إحصائية مستقلة لمجرد اختلاف أسمائها؛ يلزم تعريف المتغيرات والبيانات قبل تقييم علاقتها.",
+      "claim_type": "PROCEDURE",
+      "evidence_type": "PROPOSED_PROCEDURE",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: PARTIAL_SUPPORT_NARROW. إجراء التحرير: عرضه كاحتياط تحريري مقترح مشتق من الحد الرياضي، لا كنص أو طريقة اختبار يقررها المصدر.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "NARROW",
+      "reviewer_support_verdict": "PARTIAL_SUPPORT_NARROW",
+      "source_refs": [
+        {
+          "source_id": "S-P4-11",
+          "title": "The Correlation Coefficient",
+          "provider_or_author": "Penn State STAT 414",
+          "uri": "https://online.stat.psu.edu/stat414/Lesson18.html",
+          "source_type": "university_course",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Independence versus zero correlation, lesson 18.3-18.5",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "الدرس 18.3 وExample 18.5 يحددان أن الارتباط الصفري لا يكفي لإثبات الاستقلال؛ المصدر لا يصف إجراءً خاصاً بالمؤشرات.",
+          "support_verdict": "PARTIAL_SUPPORT_NARROW"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "لا تُعدّ المؤشرات المختلفة أدلة إحصائية مستقلة لمجرد اختلاف أسمائها؛ يلزم تعريف المتغيرات والبيانات قبل تقييم علاقتها.",
+        "claim_type": "PROCEDURE",
+        "editorial_action": "عرضه كاحتياط تحريري مقترح مشتق من الحد الرياضي، لا كنص أو طريقة اختبار يقررها المصدر.",
+        "evidence_type": "PROPOSED_PROCEDURE",
+        "locator": "الدرس 18.3 وExample 18.5 يحددان أن الارتباط الصفري لا يكفي لإثبات الاستقلال؛ المصدر لا يصف إجراءً خاصاً بالمؤشرات.",
+        "source_id": "S-P4-11",
+        "support_verdict": "PARTIAL_SUPPORT_NARROW"
+      }
+    },
+    {
+      "claim_id": "K-P4-009-C06",
+      "text": "S-P4-02 يتناول تعريف الأنماط الهندسية وكشفها، ولا يقدم دليلاً على استقلال أو اعتماد مخرجات مؤشرات متعددة.",
+      "claim_type": "FACT",
+      "evidence_type": "DIRECT_SOURCE_STATEMENT",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: PARTIAL_SUPPORT_NARROW. إجراء التحرير: قصر الاستشهاد به على التعريف والكشف وحدود المنهج؛ عدم نسب نتائج استقلال أو اعتماد المؤشرات إليه.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "NARROW",
+      "reviewer_support_verdict": "PARTIAL_SUPPORT_NARROW",
+      "source_refs": [
+        {
+          "source_id": "S-P4-02",
+          "title": "Foundations of Technical Analysis",
+          "provider_or_author": "Lo, Mamaysky & Wang",
+          "uri": "https://www.nber.org/system/files/working_papers/w7613/w7613.pdf",
+          "source_type": "academic_working_paper",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Section II; automated geometric pattern definitions and detection limits",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "القسم II، “Automating Technical Analysis” وفقرة الخطوات الثلاث؛ القسم II.B لطول النافذة والتنعيم وتأخر اكتمال النمط.",
+          "support_verdict": "PARTIAL_SUPPORT_NARROW"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "S-P4-02 يتناول تعريف الأنماط الهندسية وكشفها، ولا يقدم دليلاً على استقلال أو اعتماد مخرجات مؤشرات متعددة.",
+        "claim_type": "FACT",
+        "editorial_action": "قصر الاستشهاد به على التعريف والكشف وحدود المنهج؛ عدم نسب نتائج استقلال أو اعتماد المؤشرات إليه.",
+        "evidence_type": "DIRECT_SOURCE_STATEMENT",
+        "locator": "القسم II، “Automating Technical Analysis” وفقرة الخطوات الثلاث؛ القسم II.B لطول النافذة والتنعيم وتأخر اكتمال النمط.",
+        "source_id": "S-P4-02",
+        "support_verdict": "PARTIAL_SUPPORT_NARROW"
+      }
+    }
+  ],
+  "knowledge_state": "DRAFT",
+  "approval_state": "PENDING",
+  "knowledge_layer": "ORGANIZED_KNOWLEDGE",
+  "classification": {
+    "school": "cross_school",
+    "concept_tags": [
+      "evidence_independence",
+      "confluence",
+      "correlation"
+    ],
+    "asset_classes": []
+  },
+  "scope": {
+    "asset_or_domain": "all_assets",
+    "market": "research_methodology",
+    "venues": [],
+    "timeframe": "not_applicable",
+    "data_fields": [],
+    "units": [],
+    "scope_origin": "PR8 record-level scope fields; exact raw values retained in legacy payload; blank venues/data_fields/units mean unspecified, not universal."
+  },
+  "applicability_conditions": [
+    "تُستخدم النواة الرياضية لمتغيرات عشوائية إذا توفرت العزوم المناسبة وكان لكل متغير انحراف معياري محدود وغير صفري.",
+    "عند مناقشة معامل عيني، يحدد نوع المعامل والعينة والفترة والمتغيرات؛ ويُفهم قرب معامل بيرسون من الصفر كقيمة عينية لا كإثبات لاستقلال المجتمع.",
+    "أي تطبيق على كريبتو أو منصة أو إطار زمني بعينه يتطلب بيانات وتعريفات واختباراً خاصاً بذلك النطاق، ولا تستنتج له نتيجة من المثال الرياضي وحده."
+  ],
+  "exclusion_conditions": [
+    "لا تستنتج الاستقلال من ارتباط صفري أو قريب من الصفر وحده.",
+    "لا تستنتج اعتماد المخرجات إحصائياً من مجرد اشتراك المؤشرات في OHLCV أو من تداخل الأطر الزمنية.",
+    "لا تصف مؤشرات بأسماء مختلفة بأنها شواهد مستقلة دون تحديد المقصود بالاستقلال ومصدر البيانات والمتغيرات.",
+    "لا تعمم مادة S-P4-02 أو نتائجها خارج نطاق منهجها وبيانات الأسهم التاريخية، ولا تنسب إليها دعوى استقلال مؤشرات."
+  ],
+  "invalidation_conditions": [],
+  "record_sources": [
+    {
+      "source_id": "S-P4-02",
+      "title": "Foundations of Technical Analysis",
+      "provider_or_author": "Lo, Mamaysky & Wang",
+      "uri": "https://www.nber.org/system/files/working_papers/w7613/w7613.pdf",
+      "source_type": "academic_working_paper",
+      "published_at_utc": "",
+      "retrieved_at_utc": "2026-12-09",
+      "registry_claim_scope": "Section II; automated geometric pattern definitions and detection limits",
+      "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+      "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+      "registry_status": "DRAFT",
+      "claim_locator": "RECORD_LEVEL_ONLY: PR8 source_ids; not assigned to an individual claim",
+      "support_verdict": "UNASSIGNED_RECORD_LEVEL_SOURCE"
+    },
+    {
+      "source_id": "S-P4-11",
+      "title": "The Correlation Coefficient",
+      "provider_or_author": "Penn State STAT 414",
+      "uri": "https://online.stat.psu.edu/stat414/Lesson18.html",
+      "source_type": "university_course",
+      "published_at_utc": "",
+      "retrieved_at_utc": "2026-12-09",
+      "registry_claim_scope": "Independence versus zero correlation, lesson 18.3-18.5",
+      "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+      "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+      "registry_status": "DRAFT",
+      "claim_locator": "RECORD_LEVEL_ONLY: PR8 source_ids; not assigned to an individual claim",
+      "support_verdict": "UNASSIGNED_RECORD_LEVEL_SOURCE"
+    }
+  ],
+  "relationships": [
+    {
+      "relation_type": "RELATED_TO",
+      "target_id": "K-P4-007",
+      "rationale": "أُخذت العلاقة من PR #8 related_ids؛ لم يسجل صف الفهرس تعليل العلاقة.",
+      "rationale_origin": "MIGRATION_NOTE",
+      "status": "OPEN"
+    },
+    {
+      "relation_type": "RELATED_TO",
+      "target_id": "K-P4-010",
+      "rationale": "أُخذت العلاقة من PR #8 related_ids؛ لم يسجل صف الفهرس تعليل العلاقة.",
+      "rationale_origin": "MIGRATION_NOTE",
+      "status": "OPEN"
+    },
+    {
+      "relation_type": "RELATED_TO",
+      "target_id": "K-P4-011",
+      "rationale": "أُخذت العلاقة من PR #8 related_ids؛ لم يسجل صف الفهرس تعليل العلاقة.",
+      "rationale_origin": "MIGRATION_NOTE",
+      "status": "OPEN"
+    }
+  ],
+  "related_cases": [],
+  "related_experiments": [],
+  "content_tests": [
+    {
+      "test_id": "K-P4-009-PT",
+      "kind": "POSITIVE",
+      "setup": "افترض متغيرين عشوائيين مستقلين، وعزومهما اللازمة موجودة وانحرافهما المعياري محدود وغير صفري؛ اختبر استلزام الارتباط الصفري.",
+      "expected": "APPLIES",
+      "rationale": "هذا هو اتجاه الاستلزام الذي يقرره المصدر ضمن شروط تعريف الارتباط؛ لا يعني ذلك أن الارتباط الصفري يثبت الاستقلال.",
+      "evidence_anchor": "S-P4-11، الدرس 18.3، النظرية.",
+      "independent_validity": "PASS"
+    },
+    {
+      "test_id": "K-P4-009-CX",
+      "kind": "COUNTEREXAMPLE",
+      "setup": "طبّق قاعدة «الارتباط الصفري يثبت الاستقلال» على المتغيرين في مثال Penn State رقم 18.5، حيث لا يتفكك التوزيع المشترك إلى حاصل ضرب الهامشيين.",
+      "expected": "DOES_NOT_APPLY",
+      "rationale": "المثال المضاد يبين أن الارتباط الصفري لا يستلزم الاستقلال، ولذلك يجب رفض القاعدة العكسية.",
+      "evidence_anchor": "S-P4-11، Example 18.5.",
+      "independent_validity": "PASS"
+    }
+  ],
+  "review_history": [
+    {
+      "event_id": "K-P4-009-IR-778ab5ad9989",
+      "event_type": "INDEPENDENT_REVIEW",
+      "actor": "independent validation job 778ab5ad9989",
+      "timestamp_utc": "2026-12-13T08:11:37.080Z",
+      "reference": "phase4.2/provenance/reviewer/independent_validation.json#K-P4-009",
+      "commit_sha": "bc535e5423c62adb9fef80670efe436cbbcee426",
+      "outcome": "PASS",
+      "rationale": "الاستلزام من الاستقلال إلى ارتباط صفري والعكس غير اللازم مدعومان مباشرةً بـS-P4-11. البطاقة تفصل بوضوح بين النظرية الرياضية والفرضية السوقية والإجراء المقترح، ولا تنسب اختبار اعتماد RSI/OBV أو الأطر إلى المصدر. Test review: الاختبار الموجب يختبر الاتجاه الصحيح للاستلزام بشروطه، والمثال المضاد يختبر فشل العكس باستخدام Example 18.5؛ كلاهما ملائم ومصنف بشكل صحيح."
+    }
+  ],
+  "retrieval": {
+    "search_fields": [
+      {
+        "field": "search_title",
+        "value": "توافق مؤشرات مشتقة من نفس البيانات ليس استقلالاً",
+        "origin": "PR8 knowledge_index.csv::search_title",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_tags",
+        "value": "evidence_independence; confluence; correlation; statistical independence; correlated evidence; الاستقلال الإحصائي; ترابط الأدلة",
+        "origin": "PR8 knowledge_index.csv::search_tags",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_definition",
+        "value": "الاستقلال الإحصائي مفهوم أقوى من عدم الارتباط. في شروط العزوم المعتادة، الاستقلال يستلزم ارتباطًا صفريًا، لكن الارتباط الصفري لا يستلزم الاستقلال. مؤشرات متعددة محسوبة من نفس OHLCV أو أطر متداخلة قد تحمل معلومات متكررة؛ عدد المؤشرات لا يساوي عدد مصادر أدلة مستقلة.",
+        "origin": "PR8 knowledge_index.csv::search_definition",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_application_conditions",
+        "value": "عيّن العينة والمتغيرات والنافذة، وشروط حساب معامل الارتباط. الاستدلال على الاستقلال يحتاج توصيفًا أوسع من معامل واحد.",
+        "origin": "PR8 knowledge_index.csv::search_application_conditions",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_limitations",
+        "value": "لا يجوز استنتاج استقلال لأن معامل ارتباط تجريبي قريب من الصفر، أو عدّ إشارات RSI/OBV/موجة 4H/يومي أدلة مستقلة بلا اختبار.",
+        "origin": "PR8 knowledge_index.csv::search_limitations",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_examples",
+        "value": "مثال صالح: ثلاثة مؤشرات سعرية من نفس شموع Bybit توصف كتعبيرات مختلفة عن نفس المصدر. مثال مضاد: اعتبارها ثلاثة مصادر متوافقة لمجرد أن مخرجاتها متقاربة.",
+        "origin": "PR8 knowledge_index.csv::search_examples",
+        "weight": null,
+        "scope_gate": null
+      }
+    ],
+    "search_terms": [
+      "evidence_independence",
+      "confluence",
+      "correlation",
+      "statistical independence",
+      "correlated evidence",
+      "الاستقلال الإحصائي",
+      "ترابط الأدلة"
+    ],
+    "field_metadata": [
+      {
+        "field": "search_title",
+        "value": "توافق مؤشرات مشتقة من نفس البيانات ليس استقلالاً",
+        "origin": "PR8 knowledge_index.csv::search_title",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_tags",
+        "value": "evidence_independence; confluence; correlation; statistical independence; correlated evidence; الاستقلال الإحصائي; ترابط الأدلة",
+        "origin": "PR8 knowledge_index.csv::search_tags",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_definition",
+        "value": "الاستقلال الإحصائي مفهوم أقوى من عدم الارتباط. في شروط العزوم المعتادة، الاستقلال يستلزم ارتباطًا صفريًا، لكن الارتباط الصفري لا يستلزم الاستقلال. مؤشرات متعددة محسوبة من نفس OHLCV أو أطر متداخلة قد تحمل معلومات متكررة؛ عدد المؤشرات لا يساوي عدد مصادر أدلة مستقلة.",
+        "origin": "PR8 knowledge_index.csv::search_definition",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_application_conditions",
+        "value": "عيّن العينة والمتغيرات والنافذة، وشروط حساب معامل الارتباط. الاستدلال على الاستقلال يحتاج توصيفًا أوسع من معامل واحد.",
+        "origin": "PR8 knowledge_index.csv::search_application_conditions",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_limitations",
+        "value": "لا يجوز استنتاج استقلال لأن معامل ارتباط تجريبي قريب من الصفر، أو عدّ إشارات RSI/OBV/موجة 4H/يومي أدلة مستقلة بلا اختبار.",
+        "origin": "PR8 knowledge_index.csv::search_limitations",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_examples",
+        "value": "مثال صالح: ثلاثة مؤشرات سعرية من نفس شموع Bybit توصف كتعبيرات مختلفة عن نفس المصدر. مثال مضاد: اعتبارها ثلاثة مصادر متوافقة لمجرد أن مخرجاتها متقاربة.",
+        "origin": "PR8 knowledge_index.csv::search_examples",
+        "weight": null,
+        "scope_gate": null
+      }
+    ]
+  },
+  "legacy_record_metadata": {
+    "created_at_utc_raw": "2026-12-09",
+    "last_reviewed_at_utc_raw": "2026-12-09",
+    "notes_raw": "record_version=0.1.0; reviewer=Manus; owner_approval=not_received; التمييز الرياضي قوي؛ لا يقيس اعتماد مؤشرات سوق بعينها.",
+    "claim_type_raw": "FACT",
+    "evidence_grade_raw": "strong",
+    "verification_status_raw": "DRAFT",
+    "record_path_raw": "01_KNOWLEDGE/core_principles/phase4_knowledge_core_drafts.md"
+  },
+  "legacy_payloads": [
+    {
+      "source_schema": "PR8 knowledge_index.csv (26 columns)",
+      "source_pr": 8,
+      "source_head_sha": "bc535e5423c62adb9fef80670efe436cbbcee426",
+      "source_path": "phase4.2/migration/fixtures/pr8_index.csv",
+      "field_order": [
+        "knowledge_id",
+        "title",
+        "claim_type",
+        "knowledge_layer",
+        "school",
+        "concept_tags",
+        "asset_or_domain",
+        "market_scope",
+        "timeframe_scope",
+        "verification_status",
+        "evidence_grade",
+        "source_ids",
+        "related_ids",
+        "contradiction_ids",
+        "case_ids",
+        "experiment_ids",
+        "record_path",
+        "created_at_utc",
+        "last_reviewed_at_utc",
+        "notes",
+        "search_title",
+        "search_tags",
+        "search_definition",
+        "search_application_conditions",
+        "search_limitations",
+        "search_examples"
+      ],
+      "fields": {
+        "knowledge_id": "K-P4-009",
+        "title": "توافق مؤشرات مشتقة من نفس البيانات ليس استقلالاً",
+        "claim_type": "FACT",
+        "knowledge_layer": "ORGANIZED_KNOWLEDGE",
+        "school": "cross_school",
+        "concept_tags": "evidence_independence;confluence;correlation",
+        "asset_or_domain": "all_assets",
+        "market_scope": "research_methodology",
+        "timeframe_scope": "not_applicable",
+        "verification_status": "DRAFT",
+        "evidence_grade": "strong",
+        "source_ids": "S-P4-02;S-P4-11",
+        "related_ids": "K-P4-007;K-P4-010;K-P4-011",
+        "contradiction_ids": "",
+        "case_ids": "",
+        "experiment_ids": "",
+        "record_path": "01_KNOWLEDGE/core_principles/phase4_knowledge_core_drafts.md",
+        "created_at_utc": "2026-12-09",
+        "last_reviewed_at_utc": "2026-12-09",
+        "notes": "record_version=0.1.0; reviewer=Manus; owner_approval=not_received; التمييز الرياضي قوي؛ لا يقيس اعتماد مؤشرات سوق بعينها.",
+        "search_title": "توافق مؤشرات مشتقة من نفس البيانات ليس استقلالاً",
+        "search_tags": "evidence_independence; confluence; correlation; statistical independence; correlated evidence; الاستقلال الإحصائي; ترابط الأدلة",
+        "search_definition": "الاستقلال الإحصائي مفهوم أقوى من عدم الارتباط. في شروط العزوم المعتادة، الاستقلال يستلزم ارتباطًا صفريًا، لكن الارتباط الصفري لا يستلزم الاستقلال. مؤشرات متعددة محسوبة من نفس OHLCV أو أطر متداخلة قد تحمل معلومات متكررة؛ عدد المؤشرات لا يساوي عدد مصادر أدلة مستقلة.",
+        "search_application_conditions": "عيّن العينة والمتغيرات والنافذة، وشروط حساب معامل الارتباط. الاستدلال على الاستقلال يحتاج توصيفًا أوسع من معامل واحد.",
+        "search_limitations": "لا يجوز استنتاج استقلال لأن معامل ارتباط تجريبي قريب من الصفر، أو عدّ إشارات RSI/OBV/موجة 4H/يومي أدلة مستقلة بلا اختبار.",
+        "search_examples": "مثال صالح: ثلاثة مؤشرات سعرية من نفس شموع Bybit توصف كتعبيرات مختلفة عن نفس المصدر. مثال مضاد: اعتبارها ثلاثة مصادر متوافقة لمجرد أن مخرجاتها متقاربة."
+      },
+      "source_registry_rows": [
+        {
+          "source_id": "S-P4-02",
+          "title": "Foundations of Technical Analysis",
+          "author_or_provider": "Lo, Mamaysky & Wang",
+          "url": "https://www.nber.org/system/files/working_papers/w7613/w7613.pdf",
+          "source_type": "academic_working_paper",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "claim_scope": "Section II; automated geometric pattern definitions and detection limits",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "status": "DRAFT"
+        },
+        {
+          "source_id": "S-P4-11",
+          "title": "The Correlation Coefficient",
+          "author_or_provider": "Penn State STAT 414",
+          "url": "https://online.stat.psu.edu/stat414/Lesson18.html",
+          "source_type": "university_course",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "claim_scope": "Independence versus zero correlation, lesson 18.3-18.5",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "status": "DRAFT"
+        }
+      ]
+    }
+  ],
+  "migration_state": "MAPPED",
+  "migration_warnings": [
+    "Evidence strength is NOT_ASSESSED per atomic claim; PR8 evidence_grade is preserved raw and is not silently equated to that scale.",
+    "Record-level source_ids are not assigned to claims; only reviewer claim-level source references are linked to claims.",
+    "Approval state PENDING is a project-policy mapping; no owner approval exists and knowledge_state remains DRAFT.",
+    "Candidate ranking is qualitative review only and does not approve or activate the record."
+  ],
+  "candidate_assessment": {
+    "shortlist_rank": 3,
+    "scores_0_to_2": {
+      "source_strength": 2,
+      "technical_accuracy": 2,
+      "applicability_clarity": 2,
+      "testability": 2,
+      "crypto_usefulness": 1,
+      "distinctness": 1
+    },
+    "rationale": "نواة رياضية قوية بمرجع واضح واختبارين صحيحين؛ يضع حدًا مفاهيميًا مفيدًا دون ادعاء اعتماد مؤشرات بعينها.",
+    "remaining_limit": "لا توجد تجربة على مؤشرات أو أطر أو أصول كريبتو، لذا فائدته منهجية وليست نتيجة سوقية.",
+    "not_an_approval": true
+  }
+}

@@ -1,0 +1,690 @@
+{
+  "schema_version": "ati.knowledge/1.0.0-proposal",
+  "knowledge_id": "K-P4-010",
+  "revision": "0.1.0-proposal",
+  "identity": {
+    "title": "انتقاء أفضل نتيجة بعد بحث المواصفات: حدود Reality Check وPBO/CSCV",
+    "definition": "يعرف White data snooping بأنه إعادة استخدام مجموعة بيانات للاستدلال أو اختيار النموذج؛ ويبحث أثر ذلك على تفوق أفضل نموذج من بحث مواصفات.",
+    "aliases": []
+  },
+  "claims": [
+    {
+      "claim_id": "K-P4-010-C01",
+      "text": "يعرف White data snooping بأنه إعادة استخدام مجموعة بيانات للاستدلال أو اختيار النموذج؛ ويبحث أثر ذلك على تفوق أفضل نموذج من بحث مواصفات.",
+      "claim_type": "FACT",
+      "evidence_type": "DIRECT_SOURCE_STATEMENT",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: DIRECT_SUPPORT_WITHIN_SCOPE. إجراء التحرير: الإبقاء بصياغة خطر/مشكلة اختيار ضمن بحث المواصفات، لا كحتمية أو مقدار عام لفرط المواءمة.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "RETAIN_WITHIN_SCOPE",
+      "reviewer_support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE",
+      "source_refs": [
+        {
+          "source_id": "S-P4-12",
+          "title": "A Reality Check for Data Snooping",
+          "provider_or_author": "Halbert White",
+          "uri": "https://www.ssc.wisc.edu/~bhansen/718/White2000.pdf",
+          "source_type": "academic_paper",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Specification search adjustment and scope assumptions",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "الملخص و§1، ص 1097 وما يليها بحسب موضع المصدر المسجل في مذكرة تدقيق Phase 4.1.",
+          "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "يعرف White data snooping بأنه إعادة استخدام مجموعة بيانات للاستدلال أو اختيار النموذج؛ ويبحث أثر ذلك على تفوق أفضل نموذج من بحث مواصفات.",
+        "claim_type": "FACT",
+        "editorial_action": "الإبقاء بصياغة خطر/مشكلة اختيار ضمن بحث المواصفات، لا كحتمية أو مقدار عام لفرط المواءمة.",
+        "evidence_type": "DIRECT_SOURCE_STATEMENT",
+        "locator": "الملخص و§1، ص 1097 وما يليها بحسب موضع المصدر المسجل في مذكرة تدقيق Phase 4.1.",
+        "source_id": "S-P4-12",
+        "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+      }
+    },
+    {
+      "claim_id": "K-P4-010-C02",
+      "text": "تختبر White’s Reality Check فرضية أن أفضل نموذج من بحث المواصفات لا يتفوق تنبؤياً على benchmark محدد، باستخدام إحصاء أعظم وإجراء bootstrap.",
+      "claim_type": "FACT",
+      "evidence_type": "DIRECT_SOURCE_STATEMENT",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: DIRECT_SUPPORT_WITHIN_SCOPE. إجراء التحرير: الإبقاء مع تسمية benchmark ومجموعة المرشحين وشروط الاختبار؛ حذف أي إيحاء بأن الاختبار يثبت الربحية المستقبلية.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "RETAIN_WITHIN_SCOPE",
+      "reviewer_support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE",
+      "source_refs": [
+        {
+          "source_id": "S-P4-12",
+          "title": "A Reality Check for Data Snooping",
+          "provider_or_author": "Halbert White",
+          "uri": "https://www.ssc.wisc.edu/~bhansen/718/White2000.pdf",
+          "source_type": "academic_paper",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Specification search adjustment and scope assumptions",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "§2.a، ص 1100–1101، للـbenchmark والفرضية والمقارنة؛ §2.b لإجراء bootstrap، وفق تحديد مذكرة التدقيق.",
+          "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "تختبر White’s Reality Check فرضية أن أفضل نموذج من بحث المواصفات لا يتفوق تنبؤياً على benchmark محدد، باستخدام إحصاء أعظم وإجراء bootstrap.",
+        "claim_type": "FACT",
+        "editorial_action": "الإبقاء مع تسمية benchmark ومجموعة المرشحين وشروط الاختبار؛ حذف أي إيحاء بأن الاختبار يثبت الربحية المستقبلية.",
+        "evidence_type": "DIRECT_SOURCE_STATEMENT",
+        "locator": "§2.a، ص 1100–1101، للـbenchmark والفرضية والمقارنة؛ §2.b لإجراء bootstrap، وفق تحديد مذكرة التدقيق.",
+        "source_id": "S-P4-12",
+        "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+      }
+    },
+    {
+      "claim_id": "K-P4-010-C03",
+      "text": "يعرف Bailey وآخرون PBO بالنسبة إلى اختيار أمثل IS وترتيبه مقارنة بوسيط الترتيب OOS، ويقدر CSCV ذلك عبر تقسيمات متكاملة.",
+      "claim_type": "FACT",
+      "evidence_type": "DIRECT_SOURCE_STATEMENT",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: DIRECT_SUPPORT_WITHIN_SCOPE. إجراء التحرير: الإبقاء على التعريف المقيد بمجموعة التجارب ومقياس الترتيب والتقسيمات؛ لا تعميمه إلى احتمال فشل مطلق لاستراتيجية حية.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "RETAIN_WITHIN_SCOPE",
+      "reviewer_support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE",
+      "source_refs": [
+        {
+          "source_id": "S-P4-13",
+          "title": "The Probability of Backtest Overfitting",
+          "provider_or_author": "Bailey et al.",
+          "uri": "https://www.davidhbailey.com/dhbpapers/backtest-prob.pdf",
+          "source_type": "academic_paper",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "PBO definitions and CSCV procedure",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "التعريفان 2.1–2.2، ص 9–10؛ §3.1، ص 13.",
+          "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "يعرف Bailey وآخرون PBO بالنسبة إلى اختيار أمثل IS وترتيبه مقارنة بوسيط الترتيب OOS، ويقدر CSCV ذلك عبر تقسيمات متكاملة.",
+        "claim_type": "FACT",
+        "editorial_action": "الإبقاء على التعريف المقيد بمجموعة التجارب ومقياس الترتيب والتقسيمات؛ لا تعميمه إلى احتمال فشل مطلق لاستراتيجية حية.",
+        "evidence_type": "DIRECT_SOURCE_STATEMENT",
+        "locator": "التعريفان 2.1–2.2، ص 9–10؛ §3.1، ص 13.",
+        "source_id": "S-P4-13",
+        "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+      }
+    },
+    {
+      "claim_id": "K-P4-010-C04",
+      "text": "تتطلب خوارزمية CSCV مصفوفة أداء T×N ذات صفوف مشتركة زمنياً، وتقسيم S زوجي من كتل متساوية إلى S/2 كتل IS ومتممها OOS.",
+      "claim_type": "FACT",
+      "evidence_type": "DIRECT_SOURCE_STATEMENT",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: DIRECT_SUPPORT_WITHIN_SCOPE. إجراء التحرير: الإبقاء كشرط بيانات وإجراء؛ التنبيه إلى أن سجل تجارب نصي أو عدد المحاولات وحده لا يوفر المدخل المطلوب.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "RETAIN_WITHIN_SCOPE",
+      "reviewer_support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE",
+      "source_refs": [
+        {
+          "source_id": "S-P4-13",
+          "title": "The Probability of Backtest Overfitting",
+          "provider_or_author": "Bailey et al.",
+          "uri": "https://www.davidhbailey.com/dhbpapers/backtest-prob.pdf",
+          "source_type": "academic_paper",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "PBO definitions and CSCV procedure",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "الخوارزمية 2.3، ص 10–12.",
+          "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "تتطلب خوارزمية CSCV مصفوفة أداء T×N ذات صفوف مشتركة زمنياً، وتقسيم S زوجي من كتل متساوية إلى S/2 كتل IS ومتممها OOS.",
+        "claim_type": "FACT",
+        "editorial_action": "الإبقاء كشرط بيانات وإجراء؛ التنبيه إلى أن سجل تجارب نصي أو عدد المحاولات وحده لا يوفر المدخل المطلوب.",
+        "evidence_type": "DIRECT_SOURCE_STATEMENT",
+        "locator": "الخوارزمية 2.3، ص 10–12.",
+        "source_id": "S-P4-13",
+        "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+      }
+    },
+    {
+      "claim_id": "K-P4-010-C05",
+      "text": "التكاليف حقول إلزامية في White Reality Check وCSCV.",
+      "claim_type": "PROCEDURE",
+      "evidence_type": "PROPOSED_PROCEDURE",
+      "evidence_strength": "INSUFFICIENT",
+      "evidence_rationale": "مراجعة المصدر: UNSUPPORTED_SUSPEND. إجراء التحرير: تعليق نسبة الإلزام للمصدرين؛ يمكن إدراج التكاليف ضمن تعريف سلسلة الأداء فقط إذا كان السؤال يقيس الأداء بعد التكلفة، مع وسم ذلك قراراً منهجياً.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "SUSPEND",
+      "reviewer_support_verdict": "UNSUPPORTED_SUSPEND",
+      "source_refs": [
+        {
+          "source_id": "S-P4-12",
+          "title": "A Reality Check for Data Snooping",
+          "provider_or_author": "Halbert White",
+          "uri": "https://www.ssc.wisc.edu/~bhansen/718/White2000.pdf",
+          "source_type": "academic_paper",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Specification search adjustment and scope assumptions",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "لا يحدد المصدران نموذج تكلفة أو حقول سجل إلزامية؛ S-P4-12 §2 وS-P4-13 الخوارزمية 2.3 هي مواضع الطرق، ولا تسند هذا الإلزام.",
+          "support_verdict": "UNSUPPORTED_SUSPEND"
+        },
+        {
+          "source_id": "S-P4-13",
+          "title": "The Probability of Backtest Overfitting",
+          "provider_or_author": "Bailey et al.",
+          "uri": "https://www.davidhbailey.com/dhbpapers/backtest-prob.pdf",
+          "source_type": "academic_paper",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "PBO definitions and CSCV procedure",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "لا يحدد المصدران نموذج تكلفة أو حقول سجل إلزامية؛ S-P4-12 §2 وS-P4-13 الخوارزمية 2.3 هي مواضع الطرق، ولا تسند هذا الإلزام.",
+          "support_verdict": "UNSUPPORTED_SUSPEND"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "التكاليف حقول إلزامية في White Reality Check وCSCV.",
+        "claim_type": "PROCEDURE",
+        "editorial_action": "تعليق نسبة الإلزام للمصدرين؛ يمكن إدراج التكاليف ضمن تعريف سلسلة الأداء فقط إذا كان السؤال يقيس الأداء بعد التكلفة، مع وسم ذلك قراراً منهجياً.",
+        "evidence_type": "PROPOSED_PROCEDURE",
+        "locator": "لا يحدد المصدران نموذج تكلفة أو حقول سجل إلزامية؛ S-P4-12 §2 وS-P4-13 الخوارزمية 2.3 هي مواضع الطرق، ولا تسند هذا الإلزام.",
+        "source_id": "S-P4-12;S-P4-13",
+        "support_verdict": "UNSUPPORTED_SUSPEND"
+      }
+    },
+    {
+      "claim_id": "K-P4-010-C06",
+      "text": "عدد 200 استراتيجية يصلح كحد كفاية أو توصية تطبيقية عامة.",
+      "claim_type": "HYPOTHESIS",
+      "evidence_type": "INTERPRETIVE_GUIDANCE",
+      "evidence_strength": "INSUFFICIENT",
+      "evidence_rationale": "مراجعة المصدر: UNSUPPORTED_SUSPEND. إجراء التحرير: حذف 200 كحد أو توصية؛ لا يُبقى إلا مثال افتراضي موسوم بوضوح إن دعت حاجة تعليمية.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "SUSPEND",
+      "reviewer_support_verdict": "UNSUPPORTED_SUSPEND",
+      "source_refs": [
+        {
+          "source_id": "S-P4-13",
+          "title": "The Probability of Backtest Overfitting",
+          "provider_or_author": "Bailey et al.",
+          "uri": "https://www.davidhbailey.com/dhbpapers/backtest-prob.pdf",
+          "source_type": "academic_paper",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "PBO definitions and CSCV procedure",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "لا يوجد موضع يقرر 200 حداً؛ §6، ص 25، يورد مثالاً آخر ولا يثبت عتبة كفاية عامة.",
+          "support_verdict": "UNSUPPORTED_SUSPEND"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "عدد 200 استراتيجية يصلح كحد كفاية أو توصية تطبيقية عامة.",
+        "claim_type": "HYPOTHESIS",
+        "editorial_action": "حذف 200 كحد أو توصية؛ لا يُبقى إلا مثال افتراضي موسوم بوضوح إن دعت حاجة تعليمية.",
+        "evidence_type": "INTERPRETIVE_GUIDANCE",
+        "locator": "لا يوجد موضع يقرر 200 حداً؛ §6، ص 25، يورد مثالاً آخر ولا يثبت عتبة كفاية عامة.",
+        "source_id": "S-P4-13",
+        "support_verdict": "UNSUPPORTED_SUSPEND"
+      }
+    },
+    {
+      "claim_id": "K-P4-010-C07",
+      "text": "استخدام بيانات اصطناعية لا يمنع CSCV بذاته إذا توفرت مصفوفة مناسبة، لكن الناتج يخص الإعداد الاصطناعي.",
+      "claim_type": "INTERPRETATION",
+      "evidence_type": "INTERPRETIVE_GUIDANCE",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: PARTIAL_SUPPORT_NARROW. إجراء التحرير: الإبقاء مع الفصل بين ورود المثال في المصدر وبين تفسير ما يصلح تعميمه؛ لا يُستنتج منه تحقق صلاحية سوق حقيقي.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "NARROW",
+      "reviewer_support_verdict": "PARTIAL_SUPPORT_NARROW",
+      "source_refs": [
+        {
+          "source_id": "S-P4-13",
+          "title": "The Probability of Backtest Overfitting",
+          "provider_or_author": "Bailey et al.",
+          "uri": "https://www.davidhbailey.com/dhbpapers/backtest-prob.pdf",
+          "source_type": "academic_paper",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "PBO definitions and CSCV procedure",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "§6، ص 25، تطبيق على سلسلة أسعار مولّدة عشوائياً؛ قصر نطاق النتيجة على المثال هو تفسير حدود التطبيق.",
+          "support_verdict": "PARTIAL_SUPPORT_NARROW"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "استخدام بيانات اصطناعية لا يمنع CSCV بذاته إذا توفرت مصفوفة مناسبة، لكن الناتج يخص الإعداد الاصطناعي.",
+        "claim_type": "INTERPRETATION",
+        "editorial_action": "الإبقاء مع الفصل بين ورود المثال في المصدر وبين تفسير ما يصلح تعميمه؛ لا يُستنتج منه تحقق صلاحية سوق حقيقي.",
+        "evidence_type": "INTERPRETIVE_GUIDANCE",
+        "locator": "§6، ص 25، تطبيق على سلسلة أسعار مولّدة عشوائياً؛ قصر نطاق النتيجة على المثال هو تفسير حدود التطبيق.",
+        "source_id": "S-P4-13",
+        "support_verdict": "PARTIAL_SUPPORT_NARROW"
+      }
+    },
+    {
+      "claim_id": "K-P4-010-C08",
+      "text": "تثبت المصادر صلاحية PBO أو Reality Check لسوق الكريبتو أو منصة بعينها.",
+      "claim_type": "HYPOTHESIS",
+      "evidence_type": "INTERPRETIVE_GUIDANCE",
+      "evidence_strength": "INSUFFICIENT",
+      "evidence_rationale": "مراجعة المصدر: UNSUPPORTED_SUSPEND. إجراء التحرير: تعليق ادعاء الصلاحية السوقية؛ لا توجد في الملفات تجربة كريبتو أو نتائج تداول لهذه البطاقة.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "SUSPEND",
+      "reviewer_support_verdict": "UNSUPPORTED_SUSPEND",
+      "source_refs": [
+        {
+          "source_id": "S-P4-12",
+          "title": "A Reality Check for Data Snooping",
+          "provider_or_author": "Halbert White",
+          "uri": "https://www.ssc.wisc.edu/~bhansen/718/White2000.pdf",
+          "source_type": "academic_paper",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Specification search adjustment and scope assumptions",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "لا يوجد موضع محدد في المصدرين يثبت صلاحية سوق/منصة كريبتو؛ النطاق المسجل في المصدرين هو طريقة إحصائية/مصفوفة تجارب لا تحقق كريبتو خاص.",
+          "support_verdict": "UNSUPPORTED_SUSPEND"
+        },
+        {
+          "source_id": "S-P4-13",
+          "title": "The Probability of Backtest Overfitting",
+          "provider_or_author": "Bailey et al.",
+          "uri": "https://www.davidhbailey.com/dhbpapers/backtest-prob.pdf",
+          "source_type": "academic_paper",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "PBO definitions and CSCV procedure",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "لا يوجد موضع محدد في المصدرين يثبت صلاحية سوق/منصة كريبتو؛ النطاق المسجل في المصدرين هو طريقة إحصائية/مصفوفة تجارب لا تحقق كريبتو خاص.",
+          "support_verdict": "UNSUPPORTED_SUSPEND"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "تثبت المصادر صلاحية PBO أو Reality Check لسوق الكريبتو أو منصة بعينها.",
+        "claim_type": "HYPOTHESIS",
+        "editorial_action": "تعليق ادعاء الصلاحية السوقية؛ لا توجد في الملفات تجربة كريبتو أو نتائج تداول لهذه البطاقة.",
+        "evidence_type": "INTERPRETIVE_GUIDANCE",
+        "locator": "لا يوجد موضع محدد في المصدرين يثبت صلاحية سوق/منصة كريبتو؛ النطاق المسجل في المصدرين هو طريقة إحصائية/مصفوفة تجارب لا تحقق كريبتو خاص.",
+        "source_id": "S-P4-12;S-P4-13",
+        "support_verdict": "UNSUPPORTED_SUSPEND"
+      }
+    }
+  ],
+  "knowledge_state": "DRAFT",
+  "approval_state": "PENDING",
+  "knowledge_layer": "ORGANIZED_KNOWLEDGE",
+  "classification": {
+    "school": "cross_school",
+    "concept_tags": [
+      "multiple_testing",
+      "backtest_overfitting"
+    ],
+    "asset_classes": []
+  },
+  "scope": {
+    "asset_or_domain": "all_assets",
+    "market": "research_methodology",
+    "venues": [],
+    "timeframe": "strategy_specific",
+    "data_fields": [],
+    "units": [],
+    "scope_origin": "PR8 record-level scope fields; exact raw values retained in legacy payload; blank venues/data_fields/units mean unspecified, not universal."
+  },
+  "applicability_conditions": [
+    "يُحدد السؤال المراد اختباره ومجموعة النماذج/الاستراتيجيات التي دخلت البحث ومقياس الأداء قبل تفسير النتيجة.",
+    "لـWhite Reality Check: يجب تحديد benchmark ومقارنة الأداء النسبي، مع مراعاة إحصاء الاختبار وbootstrap وافتراضات الورقة.",
+    "لـCSCV/PBO: مصفوفة T×N لسلاسل الأداء، صفوف متزامنة، ومقياس يمكن حسابه على الأجزاء؛ وتطبيق تقسيمات الخوارزمية 2.3.",
+    "إذا كانت السلاسل اصطناعية، يقتصر تفسير الناتج على مجموعة البيانات والآلية المولّدة المستخدمة."
+  ],
+  "exclusion_conditions": [
+    "لا تطبق الحسابات على درجات تصنيف/استرجاع أو عدد أمثلة مجردة من دون مصفوفة أداء/عوائد مناسبة.",
+    "لا تساوِ Reality Check بـCSCV/PBO: للأول benchmark واختبار فرضية التفوق؛ والثاني تقدير رتبي عبر تقسيمات IS/OOS.",
+    "لا تفسر PBO كاحتمال عام لفشل استراتيجية حية أو كضمان/تنبؤ للنجاح المستقبلي.",
+    "لا تعمم على كريبتو أو منصة أو إطار زمني بعينه دون بيانات واختبار يحقق شروط التطبيق."
+  ],
+  "invalidation_conditions": [],
+  "record_sources": [
+    {
+      "source_id": "S-P4-12",
+      "title": "A Reality Check for Data Snooping",
+      "provider_or_author": "Halbert White",
+      "uri": "https://www.ssc.wisc.edu/~bhansen/718/White2000.pdf",
+      "source_type": "academic_paper",
+      "published_at_utc": "",
+      "retrieved_at_utc": "2026-12-09",
+      "registry_claim_scope": "Specification search adjustment and scope assumptions",
+      "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+      "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+      "registry_status": "DRAFT",
+      "claim_locator": "RECORD_LEVEL_ONLY: PR8 source_ids; not assigned to an individual claim",
+      "support_verdict": "UNASSIGNED_RECORD_LEVEL_SOURCE"
+    },
+    {
+      "source_id": "S-P4-13",
+      "title": "The Probability of Backtest Overfitting",
+      "provider_or_author": "Bailey et al.",
+      "uri": "https://www.davidhbailey.com/dhbpapers/backtest-prob.pdf",
+      "source_type": "academic_paper",
+      "published_at_utc": "",
+      "retrieved_at_utc": "2026-12-09",
+      "registry_claim_scope": "PBO definitions and CSCV procedure",
+      "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+      "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+      "registry_status": "DRAFT",
+      "claim_locator": "RECORD_LEVEL_ONLY: PR8 source_ids; not assigned to an individual claim",
+      "support_verdict": "UNASSIGNED_RECORD_LEVEL_SOURCE"
+    }
+  ],
+  "relationships": [
+    {
+      "relation_type": "RELATED_TO",
+      "target_id": "K-P4-009",
+      "rationale": "أُخذت العلاقة من PR #8 related_ids؛ لم يسجل صف الفهرس تعليل العلاقة.",
+      "rationale_origin": "MIGRATION_NOTE",
+      "status": "OPEN"
+    },
+    {
+      "relation_type": "RELATED_TO",
+      "target_id": "K-P4-012",
+      "rationale": "أُخذت العلاقة من PR #8 related_ids؛ لم يسجل صف الفهرس تعليل العلاقة.",
+      "rationale_origin": "MIGRATION_NOTE",
+      "status": "OPEN"
+    }
+  ],
+  "related_cases": [],
+  "related_experiments": [],
+  "content_tests": [
+    {
+      "test_id": "K-P4-010-PT-WHITE",
+      "kind": "POSITIVE",
+      "setup": "توجد مجموعة محددة من النماذج/الاستراتيجيات القابلة للمقارنة، ومقياس أداء وbenchmark معرفان.",
+      "expected": "APPLIES",
+      "rationale": "يختبر تطبيق White Reality Check على سؤال التفوق المقارن المحدد ووفق إعداد الورقة.",
+      "evidence_anchor": "S-P4-12، وصف benchmark والفرضية والإحصاء وإجراء bootstrap.",
+      "independent_validity": "REVISED_AFTER_REVIEW"
+    },
+    {
+      "test_id": "K-P4-010-PT-CSCV",
+      "kind": "POSITIVE",
+      "setup": "توجد مصفوفة أداء متزامنة T×N لكل تجربة ويمكن تقسيمها بالطريقة المعرّفة في المصدر.",
+      "expected": "APPLIES",
+      "rationale": "يختبر CSCV/PBO منفصلاً عن White وعلى مجموعة التجارب ومقياس الترتيب المحددين.",
+      "evidence_anchor": "S-P4-13، التعريفان 2.1–2.2 والخوارزمية 2.3.",
+      "independent_validity": "REVISED_AFTER_REVIEW"
+    },
+    {
+      "test_id": "K-P4-010-CX",
+      "kind": "COUNTEREXAMPLE",
+      "setup": "لا تتوفر طريقة مقارنة متوافقة مع White أو مدخلات أداء صالحة للتقسيم وفق CSCV/PBO؛ توجد أرقام تصنيف/استرجاع فقط من دون تعريف تجربة ومقياس ومصفوفة مناسبة.",
+      "expected": "INSUFFICIENT_DATA",
+      "rationale": "نوع الأرقام وحده لا يجعل الاختبارين صالحين أو غير صالحين؛ الحكم يتوقف على بنية المدخلات المحددة لكل طريقة.",
+      "evidence_anchor": "S-P4-12 وS-P4-13 ضمن نطاق المنهجيتين كما لخصته ملاحظات PR #9.",
+      "independent_validity": "REVISED_AFTER_REVIEW"
+    }
+  ],
+  "review_history": [
+    {
+      "event_id": "K-P4-010-IR-778ab5ad9989",
+      "event_type": "INDEPENDENT_REVIEW",
+      "actor": "independent validation job 778ab5ad9989",
+      "timestamp_utc": "2026-12-13T08:11:37.080Z",
+      "reference": "phase4.2/provenance/reviewer/independent_validation.json#K-P4-010",
+      "commit_sha": "bc535e5423c62adb9fef80670efe436cbbcee426",
+      "outcome": "REVISE",
+      "rationale": "الفصل بين White Reality Check وPBO/CSCV جيد، ومصفوفة الأداء وتقسيم CSCV متسقان مع نطاق S-P4-12/13 كما يلخصه التقرير. لكن الوصف يضيّق الاختبارين إلى عوائد/تطبيق مالي على نحو قد يوحي أن مقاييس الأداء غير العائدية لا يمكن أن تكون مدخلًا مطلقًا، كما أن شروط stationarity/regularity المحددة لا يمكن التحقق منها من ملخصات الملفات وحدها. Test review: المثال المضاد صالح فقط إذا كان المقصود غياب مصفوفة أداء متزامنة ومجموعة تجارب/benchmark ملائمة؛ لا تصنف درجات التصنيف والاسترجاع كنوع بيانات غير صالح مبدئيًا إذا أمكن تعريف مقياس أداء ومصفوفة مناسبة. الاختبار الموجب يفرق الطرق إجمالًا لكنه يحتاج تحديد مدخلات كل طريقة على حدة."
+    }
+  ],
+  "retrieval": {
+    "search_fields": [
+      {
+        "field": "search_title",
+        "value": "البحث على خيارات متعددة يرفع خطر فرط المواءمة",
+        "origin": "PR8 knowledge_index.csv::search_title",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_tags",
+        "value": "multiple_testing; backtest_overfitting; multiple testing; backtest overfitting; فرط المواءمة; تعدد الاختبارات",
+        "origin": "PR8 knowledge_index.csv::search_tags",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_definition",
+        "value": "اختبار عدد كبير من قواعد أو إعدادات ثم اختيار الأفضل على العينة نفسها يخلق تحيز اختيار/تنقيب. White’s Reality Check يختبر أفضل أداء نسبيًا لمعيار ضمن مواصفات البحث وعينة محددة. Bailey وآخرون يصفون CSCV لقياس احتمال فرط المواءمة ضمن نتائج تجارب مجمعة. يلزم حفظ كامل سجل التجارب وخط الأساس.",
+        "origin": "PR8 knowledge_index.csv::search_definition",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_application_conditions",
+        "value": "سجّل كل محاولة، الأصول والفترات وتكاليف التداول وطريقة اختيار الاستراتيجية، ثم استخدم إجراءً ملائمًا لتجارب مترابطة وحجم العينة.",
+        "origin": "PR8 knowledge_index.csv::search_application_conditions",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_limitations",
+        "value": "لا يمكن حساب PBO/Reality Check من اختبار تصنيف retrieval أو من عدد أمثلة اصطناعية فقط. لا يضمن مقياس تاريخي النجاح المستقبلي.",
+        "origin": "PR8 knowledge_index.csv::search_limitations",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_examples",
+        "value": "مثال صالح: 200 استراتيجية على عوائد يومية مع سجل كامل وخط أساس، ثم إجراء مصحح مع نطاق صلاحية. مثال مضاد: اختيار قاعدة فائزة بعد عشرات المحاولات ثم عرض أفضل نتيجة فقط.",
+        "origin": "PR8 knowledge_index.csv::search_examples",
+        "weight": null,
+        "scope_gate": null
+      }
+    ],
+    "search_terms": [
+      "multiple_testing",
+      "backtest_overfitting",
+      "multiple testing",
+      "backtest overfitting",
+      "فرط المواءمة",
+      "تعدد الاختبارات"
+    ],
+    "field_metadata": [
+      {
+        "field": "search_title",
+        "value": "البحث على خيارات متعددة يرفع خطر فرط المواءمة",
+        "origin": "PR8 knowledge_index.csv::search_title",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_tags",
+        "value": "multiple_testing; backtest_overfitting; multiple testing; backtest overfitting; فرط المواءمة; تعدد الاختبارات",
+        "origin": "PR8 knowledge_index.csv::search_tags",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_definition",
+        "value": "اختبار عدد كبير من قواعد أو إعدادات ثم اختيار الأفضل على العينة نفسها يخلق تحيز اختيار/تنقيب. White’s Reality Check يختبر أفضل أداء نسبيًا لمعيار ضمن مواصفات البحث وعينة محددة. Bailey وآخرون يصفون CSCV لقياس احتمال فرط المواءمة ضمن نتائج تجارب مجمعة. يلزم حفظ كامل سجل التجارب وخط الأساس.",
+        "origin": "PR8 knowledge_index.csv::search_definition",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_application_conditions",
+        "value": "سجّل كل محاولة، الأصول والفترات وتكاليف التداول وطريقة اختيار الاستراتيجية، ثم استخدم إجراءً ملائمًا لتجارب مترابطة وحجم العينة.",
+        "origin": "PR8 knowledge_index.csv::search_application_conditions",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_limitations",
+        "value": "لا يمكن حساب PBO/Reality Check من اختبار تصنيف retrieval أو من عدد أمثلة اصطناعية فقط. لا يضمن مقياس تاريخي النجاح المستقبلي.",
+        "origin": "PR8 knowledge_index.csv::search_limitations",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_examples",
+        "value": "مثال صالح: 200 استراتيجية على عوائد يومية مع سجل كامل وخط أساس، ثم إجراء مصحح مع نطاق صلاحية. مثال مضاد: اختيار قاعدة فائزة بعد عشرات المحاولات ثم عرض أفضل نتيجة فقط.",
+        "origin": "PR8 knowledge_index.csv::search_examples",
+        "weight": null,
+        "scope_gate": null
+      }
+    ]
+  },
+  "legacy_record_metadata": {
+    "created_at_utc_raw": "2026-12-09",
+    "last_reviewed_at_utc_raw": "2026-12-09",
+    "notes_raw": "record_version=0.1.0; reviewer=Manus; owner_approval=not_received; الأساليب تصحح نطاقًا محددًا من التحيز ولا تعالج كل فشل نمذجي.",
+    "claim_type_raw": "INTERPRETATION",
+    "evidence_grade_raw": "moderate",
+    "verification_status_raw": "DRAFT",
+    "record_path_raw": "01_KNOWLEDGE/core_principles/phase4_knowledge_core_drafts.md"
+  },
+  "legacy_payloads": [
+    {
+      "source_schema": "PR8 knowledge_index.csv (26 columns)",
+      "source_pr": 8,
+      "source_head_sha": "bc535e5423c62adb9fef80670efe436cbbcee426",
+      "source_path": "phase4.2/migration/fixtures/pr8_index.csv",
+      "field_order": [
+        "knowledge_id",
+        "title",
+        "claim_type",
+        "knowledge_layer",
+        "school",
+        "concept_tags",
+        "asset_or_domain",
+        "market_scope",
+        "timeframe_scope",
+        "verification_status",
+        "evidence_grade",
+        "source_ids",
+        "related_ids",
+        "contradiction_ids",
+        "case_ids",
+        "experiment_ids",
+        "record_path",
+        "created_at_utc",
+        "last_reviewed_at_utc",
+        "notes",
+        "search_title",
+        "search_tags",
+        "search_definition",
+        "search_application_conditions",
+        "search_limitations",
+        "search_examples"
+      ],
+      "fields": {
+        "knowledge_id": "K-P4-010",
+        "title": "البحث على خيارات متعددة يرفع خطر فرط المواءمة",
+        "claim_type": "INTERPRETATION",
+        "knowledge_layer": "ORGANIZED_KNOWLEDGE",
+        "school": "cross_school",
+        "concept_tags": "multiple_testing;backtest_overfitting",
+        "asset_or_domain": "all_assets",
+        "market_scope": "research_methodology",
+        "timeframe_scope": "strategy_specific",
+        "verification_status": "DRAFT",
+        "evidence_grade": "moderate",
+        "source_ids": "S-P4-12;S-P4-13",
+        "related_ids": "K-P4-009;K-P4-012",
+        "contradiction_ids": "",
+        "case_ids": "",
+        "experiment_ids": "",
+        "record_path": "01_KNOWLEDGE/core_principles/phase4_knowledge_core_drafts.md",
+        "created_at_utc": "2026-12-09",
+        "last_reviewed_at_utc": "2026-12-09",
+        "notes": "record_version=0.1.0; reviewer=Manus; owner_approval=not_received; الأساليب تصحح نطاقًا محددًا من التحيز ولا تعالج كل فشل نمذجي.",
+        "search_title": "البحث على خيارات متعددة يرفع خطر فرط المواءمة",
+        "search_tags": "multiple_testing; backtest_overfitting; multiple testing; backtest overfitting; فرط المواءمة; تعدد الاختبارات",
+        "search_definition": "اختبار عدد كبير من قواعد أو إعدادات ثم اختيار الأفضل على العينة نفسها يخلق تحيز اختيار/تنقيب. White’s Reality Check يختبر أفضل أداء نسبيًا لمعيار ضمن مواصفات البحث وعينة محددة. Bailey وآخرون يصفون CSCV لقياس احتمال فرط المواءمة ضمن نتائج تجارب مجمعة. يلزم حفظ كامل سجل التجارب وخط الأساس.",
+        "search_application_conditions": "سجّل كل محاولة، الأصول والفترات وتكاليف التداول وطريقة اختيار الاستراتيجية، ثم استخدم إجراءً ملائمًا لتجارب مترابطة وحجم العينة.",
+        "search_limitations": "لا يمكن حساب PBO/Reality Check من اختبار تصنيف retrieval أو من عدد أمثلة اصطناعية فقط. لا يضمن مقياس تاريخي النجاح المستقبلي.",
+        "search_examples": "مثال صالح: 200 استراتيجية على عوائد يومية مع سجل كامل وخط أساس، ثم إجراء مصحح مع نطاق صلاحية. مثال مضاد: اختيار قاعدة فائزة بعد عشرات المحاولات ثم عرض أفضل نتيجة فقط."
+      },
+      "source_registry_rows": [
+        {
+          "source_id": "S-P4-12",
+          "title": "A Reality Check for Data Snooping",
+          "author_or_provider": "Halbert White",
+          "url": "https://www.ssc.wisc.edu/~bhansen/718/White2000.pdf",
+          "source_type": "academic_paper",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "claim_scope": "Specification search adjustment and scope assumptions",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "status": "DRAFT"
+        },
+        {
+          "source_id": "S-P4-13",
+          "title": "The Probability of Backtest Overfitting",
+          "author_or_provider": "Bailey et al.",
+          "url": "https://www.davidhbailey.com/dhbpapers/backtest-prob.pdf",
+          "source_type": "academic_paper",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "claim_scope": "PBO definitions and CSCV procedure",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "status": "DRAFT"
+        }
+      ]
+    }
+  ],
+  "migration_state": "MAPPED",
+  "migration_warnings": [
+    "Evidence strength is NOT_ASSESSED per atomic claim; PR8 evidence_grade is preserved raw and is not silently equated to that scale.",
+    "Record-level source_ids are not assigned to claims; only reviewer claim-level source references are linked to claims.",
+    "Approval state PENDING is a project-policy mapping; no owner approval exists and knowledge_state remains DRAFT.",
+    "Candidate ranking is qualitative review only and does not approve or activate the record."
+  ],
+  "candidate_assessment": {
+    "shortlist_rank": null,
+    "scores_0_to_2": {
+      "source_strength": 2,
+      "technical_accuracy": 2,
+      "applicability_clarity": 2,
+      "testability": 2,
+      "crypto_usefulness": 1,
+      "distinctness": 1
+    },
+    "rationale": "لم يرد ضمن الخمسة الأعلى في ترتيب المراجع المستقل؛ هذا ليس رفضاً للمفهوم.",
+    "remaining_limit": "المصدران يقدمان تعريفات وخوارزمية قابلة للتحديد، لذا قوة المصدر والدقة والاختبار مرتفعة ضمن النطاق. الشروط صيغت بوضوح. الفائدة للكريبتو منهجية عامة فقط ولا توجد تجربة كريبتو؛ والتميّز يستحق درجة متوسطة لأن الفهرس يربطها ببطاقتين دون توثيق تفصيلي للتداخل.",
+    "not_an_approval": true
+  }
+}
