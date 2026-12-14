@@ -48,7 +48,7 @@
     },
     {
       "claim_id": "K-P4-004-C02",
-      "text": "المصدر يصف OBV بأنه مجموع تراكمي، ويذكر أن القيمة المطلقة ليست موضع التركيز في تفسيره.",
+      "text": "المصدر يصف OBV بأنه مجموع تراكمي، ويذكر أن القيمة المطلقة ليست موضع التركيز في تفسيره؛ وفي مثال الحساب تكون أول قيمة 8200 مساوية لحجم الفترة الأولى الموقّع في المثال، كما يحذر من أن طفرات الحجم قد تسبب حركة حادة تتطلب فترة استقرار.",
       "claim_type": "FACT",
       "evidence_type": "DIRECT_SOURCE_STATEMENT",
       "evidence_strength": "NOT_ASSESSED",
@@ -68,7 +68,7 @@
           "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
-          "claim_locator": "“Calculating OBV” لعبارة running total وinitial value؛ “Interpreting OBV” لعبارة absolute value is not important.",
+          "claim_locator": "“Calculating OBV”: first value (8200) in the worked example equals first period positive/negative volume; “Interpreting OBV”: absolute OBV scale is not relevant, and volume spikes can cause a sharp move requiring a settling period. The page gives no universal initialization rule or fixed settling duration.",
           "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
         }
       ],

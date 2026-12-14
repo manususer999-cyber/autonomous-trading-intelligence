@@ -3,7 +3,7 @@
   "knowledge_id": "K-P4-003",
   "revision": "0.1.0-proposal",
   "identity": {
-    "title": "الحجم وحدوده: لا يستنتج وحده جهة الشراء أو البيع",
+    "title": "حدود استدلال الحجم في CME Futures وحقول Binance Spot Kline",
     "definition": "في نطاق عقود CME الآجلة، يُحسب الحجم بعدّ العقود المتداولة خلال فترة.",
     "aliases": []
   },
@@ -203,7 +203,7 @@
       ],
       "unresolved_source_labels": [],
       "internal_refs": [
-        "../provenance/pr9_phase4_1_report.md"
+        "phase4.2/provenance/pr9_phase4_1_report.md"
       ],
       "source_claim_payload": {
         "claim": "توحيد السوق والمنصة ووحدة الحجم والفترة وخط الأساس شرط منهجي مقترح لجعل المقارنة أوضح، وليس استنتاجًا مباشرًا للمصدرين.",
@@ -349,7 +349,7 @@
       ],
       "unresolved_source_labels": [],
       "internal_refs": [
-        "../provenance/pr9_phase4_1_report.md"
+        "phase4.2/provenance/pr9_phase4_1_report.md"
       ],
       "source_claim_payload": {
         "claim": "لم تُعرض في المرجعين نتيجة تجريبية عن RVOL أو تنبؤ الاختراق أو أداء إشارة في الكريبتو/Bybit.",
