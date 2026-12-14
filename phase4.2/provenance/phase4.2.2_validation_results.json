@@ -1,0 +1,154 @@
+{
+  "phase": "4.2.2",
+  "repository": "manususer999-cyber/autonomous-trading-intelligence",
+  "branch": "phase4.2.2/remediation-final-verification-20261214",
+  "base_commit": "6845a43182fe28d7691f207c9919ed24fbcaf851",
+  "main_commit_observed": "7cd2c09840a898d75aa5b3da7550eba292be50a7",
+  "pr10_head_observed": "6845a43182fe28d7691f207c9919ed24fbcaf851",
+  "pr11_head_observed": "d445fe96d9b9145d807aa0d03b3ec22f401fa4a1",
+  "results": {
+    "schema_validation": {
+      "validation_layer": "JSON Schema only",
+      "schema_draft": "2020-12",
+      "schema_file_valid": true,
+      "records_checked": 13,
+      "status": "PASS",
+      "errors": [],
+      "not_tested_here": [
+        "cross-record or source-registry semantics",
+        "migration round-trip or losslessness",
+        "claim correctness or source support",
+        "conceptual test validity",
+        "market-data or trading performance"
+      ]
+    },
+    "migration_validation": {
+      "result": "PASS_MIGRATION_ROUNDTRIP_AND_CANONICAL_CONSISTENCY",
+      "snapshots": {
+        "PR2": {
+          "columns": 20,
+          "rows": 0
+        },
+        "PR7": {
+          "columns": 35,
+          "rows": 0
+        },
+        "PR8": {
+          "columns": 26,
+          "rows": 13
+        },
+        "PR8_SOURCE_REGISTRY": {
+          "columns": 11,
+          "rows": 19
+        }
+      },
+      "canonical_records_schema_validated": 13,
+      "PR8_exact_row_roundtrips": 13,
+      "source_registry_exact_rows": 19,
+      "claim_level_source_links_resolved": 134,
+      "field_mapping_entries_covered_and_ordered": 92,
+      "PR2_PR7_rows_tested": 0,
+      "all_DRAFT": true,
+      "all_approval_PENDING": true,
+      "schema_validation_also_run": true,
+      "limitations": [
+        "PR2 and PR7 have zero records, so only headers and mapping coverage were checked.",
+        "This migration validator does not grade conceptual tests or independent content-review outcomes; those are reported separately."
+      ]
+    },
+    "semantic_validation": {
+      "validator": "Phase 4.2 independent semantic integrity validator",
+      "status": "PASS",
+      "live_owner_approval_events_present": 0,
+      "live_owner_approval_authenticity_checked": false,
+      "actual_knowledge_state_counts": {
+        "DRAFT": 13
+      },
+      "actual_approval_state_counts": {
+        "PENDING": 13
+      },
+      "semantic_checks": {
+        "unique_record_claim_and_event_ids": "PASS",
+        "claim_record_relationship_links": "PASS",
+        "source_registry_attribution": "PASS",
+        "nonempty_claim_locators_and_attribution": "PASS",
+        "lifecycle_and_approval_state_consistency": "PASS",
+        "internal_reference_resolution": "PASS",
+        "canonical_jsonl_matches_per_record_files": "PASS"
+      },
+      "negative_and_protocol_tests": {
+        "total": 9,
+        "passed": 9,
+        "failed": 0,
+        "cases": [
+          {
+            "name": "duplicate_knowledge_id",
+            "result": "PASS_REJECTED",
+            "matching_error": "duplicate knowledge IDs"
+          },
+          {
+            "name": "dangling_relationship_target",
+            "result": "PASS_REJECTED",
+            "matching_error": "K-P4-001: unresolved relationship target K-P4-999"
+          },
+          {
+            "name": "source_registry_attribution_mismatch",
+            "result": "PASS_REJECTED",
+            "matching_error": "K-P4-001/K-P4-001-C01 source_refs/S-P4-01: attribution mismatch for title against registry title"
+          },
+          {
+            "name": "empty_claim_locator",
+            "result": "PASS_REJECTED",
+            "matching_error": "K-P4-001/K-P4-001-C01: empty attribution field claim_locator for S-P4-01"
+          },
+          {
+            "name": "approval_without_owner_event",
+            "result": "PASS_REJECTED",
+            "matching_error": "K-P4-001: APPROVED status requires exactly one OWNER_APPROVAL event"
+          },
+          {
+            "name": "unauthorized_owner_actor",
+            "result": "PASS_REJECTED",
+            "matching_error": "K-P4-001: approval event actor does not match the verified owner identity"
+          },
+          {
+            "name": "approval_without_live_github_evidence",
+            "result": "PASS_REJECTED",
+            "matching_error": "K-P4-001: approval authenticity cannot be verified without live GitHub evidence"
+          },
+          {
+            "name": "approval_comment_for_different_record",
+            "result": "PASS_REJECTED",
+            "matching_error": "K-P4-001: approval comment does not authorize this exact ID and revision"
+          },
+          {
+            "name": "synthetic_valid_owner_approval_protocol",
+            "result": "PASS_ACCEPTED",
+            "matching_error": ""
+          }
+        ]
+      },
+      "errors": [],
+      "limitations": [
+        "Actual records contain no OWNER_APPROVAL events; therefore no real owner approval was authenticated or claimed.",
+        "Approval authenticity is checked live against the repository owner's GitHub identity and exact PR comment only when an approval event exists; offline runs reject such events.",
+        "The approval comment protocol used by synthetic unit tests is not an approval and is never persisted as project data.",
+        "Schema validation and migration validation are separate test layers and are not run or inferred by this script."
+      ]
+    }
+  },
+  "separate_test_classes": {
+    "independent_content_review": "See provenance/reviewer/phase4.2.2_second_review_full.json and phase4.2.2_targeted_followup_reviews.json; initial 13 results preserved, four targeted outcomes appended separately.",
+    "conceptual_tests": "Only reviewer checks of the existing candidate cases; no market-data or trading-performance test.",
+    "retrieval_validation": "Not run.",
+    "market_data_validation": "Not run.",
+    "out_of_sample_or_backtest": "Not run."
+  },
+  "state_invariant": "All 13 knowledge records remain DRAFT and PENDING; no approval event was created.",
+  "code_checks": {
+    "py_compile": "PASS for build_phase4_2_records.py and all three validators",
+    "git_diff_check": "PASS",
+    "record_state_invariant": "PASS: 13 DRAFT; 13 PENDING",
+    "record_builder": "NOT RUN; no record regeneration was performed"
+  }
+}
