@@ -359,3 +359,7 @@ C08 ما زال ادعاءً نشطاً من نوع FACT/E​MPIRICAL_RESULT و�
 ## المراجع
 
 [PR #10](https://github.com/manususer999-cyber/autonomous-trading-intelligence/pull/10) هو فرع الأساس المستهدف. [PR #12](https://github.com/manususer999-cyber/autonomous-trading-intelligence/pull/12) ظل مفتوحاً وبلا تعديل. راجع ملف مواصفات Phase 4.2.3 في مسار الرفع `Pasted_content_18.txt` وسجل الأدلة المحلي `phase4.2/provenance/pr8_source_evidence_notes.md`.
+
+## Pull request
+
+[PR #13](https://github.com/manususer999-cyber/autonomous-trading-intelligence/pull/13) is the separate Phase 4.2.3 review proposal. It targets PR #10’s head branch `phase4.2/knowledge-schema-unification-20261213`. PR #12 remains open and unmodified.
