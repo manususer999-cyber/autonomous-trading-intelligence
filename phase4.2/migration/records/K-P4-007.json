@@ -162,11 +162,11 @@
     },
     {
       "claim_id": "K-P4-007-C05",
-      "text": "يسجل مرجع Binance Spot Kline الحقول [0] وقت الفتح و[6] وقت الإغلاق، ويذكر وجود معامل timeZone؛ لا تُسند هنا دلالات تفصيلية غير مثبتة في الملاحظات المحلية.",
+      "text": "Binance Spot Kline documents a timeZone parameter and response fields [0] Open time and [6] Close time; this claim does not specify consumer receipt time or guarantee finality.",
       "claim_type": "FACT",
       "evidence_type": "DIRECT_SOURCE_STATEMENT",
       "evidence_strength": "NOT_ASSESSED",
-      "evidence_rationale": "مراجعة المصدر: PARTIAL_SUPPORT_NARROW. إجراء التحرير: تضييق الادعاء إلى أسماء الحقول ووجود المعامل؛ حذف تفسير default وUTC وstartTime/endTime غير المتحقق.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "evidence_rationale": "Narrowed to the documented parameter and field names only. The cited endpoint page does not establish a client-side completion or receipt guarantee.",
       "review_disposition": "NARROW",
       "reviewer_support_verdict": "PARTIAL_SUPPORT_NARROW",
       "source_refs": [
@@ -182,7 +182,7 @@
           "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; candle-aggregate delta is source-specific, claims remain DRAFT.",
           "registry_status": "DRAFT",
-          "claim_locator": "`GET /api/v3/klines`، ملاحظة `timeZone` وحقول الاستجابة [0] و[6].",
+          "claim_locator": "S-P4-03, Kline/Candlestick data, GET /api/v3/klines, timeZone note and response fields [0]/[6].",
           "support_verdict": "PARTIAL_SUPPORT_NARROW"
         }
       ],
@@ -447,13 +447,21 @@
     "asset_classes": []
   },
   "scope": {
-    "asset_or_domain": "all_assets",
-    "market": "source_specific_market",
-    "venues": [],
-    "timeframe": "source_defined",
-    "data_fields": [],
-    "units": [],
-    "scope_origin": "PR8 record-level scope fields; exact raw values retained in legacy payload; blank venues/data_fields/units mean unspecified, not universal."
+    "asset_or_domain": "pandas DataFrame.resample semantics; Binance Spot Kline/timeZone schema only for the separate comparison",
+    "market": "Software resampling documentation; Binance Spot REST Kline only",
+    "venues": [
+      "pandas documentation",
+      "Binance Spot REST"
+    ],
+    "timeframe": "Resampling rules in pandas; Binance-documented Kline interval",
+    "data_fields": [
+      "closed, label, origin, offset; OHLC aggregation membership",
+      "Binance Kline [0] Open time, [6] Close time and timeZone parameter"
+    ],
+    "units": [
+      "Timestamp/frequency semantics as documented by each source"
+    ],
+    "scope_origin": "Phase 4.2.3 source-limited alignment; prior PR8 scope preserved in legacy payload and before snapshot."
   },
   "applicability_conditions": [
     "عند استعمال pandas `DataFrame.resample`، وثّق معامل `closed` ومعامل `label` كلّاً على حدة، وسجّل `origin` و`offset` عند انطباقهما.",
@@ -564,105 +572,65 @@
       "commit_sha": "bc535e5423c62adb9fef80670efe436cbbcee426",
       "outcome": "REVISE",
       "rationale": "تصحيح الفرق بين closed وlabel وقيد origin/offset معقول ومتسق مع S-P4-04، ومعلومة Binance محصورة بـSpot. لكن الدلالات الدقيقة لـtimeZone وUTC لـstartTime/endTime تتجاوز التفاصيل المسجلة في ملاحظات S-P4-03 المرفقة. Test review: اختبارا closed وlabel صالحان ومتمايزان؛ لا يدعيان أن تغيير label وحده يغير عضوية أو OHLC."
+    },
+    {
+      "event_id": "K-P4-007-P423-ALIGN-20261214",
+      "event_type": "CONTENT_REVIEW",
+      "actor": "Phase 4.2.3 remediation agent",
+      "timestamp_utc": "2026-12-14T08:25:00Z",
+      "reference": "phase4.2/provenance/phase4.2.3/change_log.json#K-P4-007",
+      "commit_sha": "0e75e01172294d82e1527e6851cba1bfb4a59871",
+      "outcome": "RETRIEVAL_SCOPE_ALIGNED; ORIGINAL_STATUS_PRESERVED",
+      "rationale": "Applied source-scoped corrections from the independent initial review. Original card/record snapshots and field-level before/after values are retained."
     }
   ],
   "retrieval": {
     "search_fields": [
       {
         "field": "search_title",
-        "value": "تجميع الأطر الزمنية يتطلب توحيد حدود الحاوية",
-        "origin": "PR8 knowledge_index.csv::search_title",
+        "value": "pandas resample boundaries and Binance Spot Kline comparison",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Sources S-P4-04/S-P4-03 only: pandas resample semantics and Binance Spot Kline fields/timeZone. Cross-source matching and multi-frame dependence are not empirically established."
       },
       {
         "field": "search_tags",
-        "value": "multi_timeframe; resampling; time_alignment; time bucket alignment; محاذاة الأطر الزمنية; إعادة أخذ العينات",
-        "origin": "PR8 knowledge_index.csv::search_tags",
+        "value": "pandas resample; closed; label; origin; offset; bin membership; Binance Spot Kline; timeZone",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Sources S-P4-04/S-P4-03 only: pandas resample semantics and Binance Spot Kline fields/timeZone. Cross-source matching and multi-frame dependence are not empirically established."
       },
       {
         "field": "search_definition",
-        "value": "تحويل سلسلة زمنية إلى شموع أعلى يعتمد على حدود الفترات، والمنطقة الزمنية، و`closed`/`label`/`origin`/`offset` في أدوات التجميع. طريقتان بتسميات أو أطراف إغلاق مختلفة قد تنتجان قيم OHLC مختلفة من البيانات الأساسية نفسها. الأطر العليا المتداخلة تشترك في بياناتها، فلا تعد دليلًا مستقلًا تلقائيًا.",
-        "origin": "PR8 knowledge_index.csv::search_definition",
+        "value": "In pandas, closed selects the closed interval endpoint, while label names the output bin and does not alone change membership. For fixed tick frequencies, origin and offset can affect alignment and membership; OHLC may differ if the included observations differ. Derived frames from one source with compatible overlapping boundaries can share observations; that alone proves neither statistical dependence nor independence, and does not establish how exchange-native bars were built.",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Sources S-P4-04/S-P4-03 only: pandas resample semantics and Binance Spot Kline fields/timeZone. Cross-source matching and multi-frame dependence are not empirically established."
       },
       {
         "field": "search_application_conditions",
-        "value": "سجل المنطقة الزمنية، start/end، طريقة إغلاق الشمعة، كيفية التعامل مع شمعة غير مكتملة والبيانات الناقصة. راجع توقيت جلسات الأدوات ذات ساعات تداول محددة.",
-        "origin": "PR8 knowledge_index.csv::search_application_conditions",
+        "value": "When using pandas, record closed and label separately and origin/offset when relevant. Any comparison with Binance Spot Kline is a proposed source-specific test: state product, interval, timezone, boundary settings, and sample. Completion and missing-data handling are analyst checks, not source-established universal rules.",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Sources S-P4-04/S-P4-03 only: pandas resample semantics and Binance Spot Kline fields/timeZone. Cross-source matching and multi-frame dependence are not empirically established."
       },
       {
         "field": "search_limitations",
-        "value": "لا يجوز اعتبار تكرار إشارة 1H في 4H تأكيدًا إحصائيًا مستقلًا؛ ولا افتراض أن شموع المنصة تساوي resample محليًا دون مطابقة الحدود.",
-        "origin": "PR8 knowledge_index.csv::search_limitations",
+        "value": "Repeated observations across overlapping frames do not automatically constitute independent observations, but the cited sources do not measure statistical dependence. Do not assume exchange-native bars equal local resampling without a specific comparison.",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Sources S-P4-04/S-P4-03 only: pandas resample semantics and Binance Spot Kline fields/timeZone. Cross-source matching and multi-frame dependence are not empirically established."
       },
       {
         "field": "search_examples",
-        "value": "مثال صالح: بناء 4H من ticks مع UTC وright-closed boundaries ومطابقة عينة المنصة. مثال مضاد: عدّ نفس موجة السعر التي ظهرت على 1H و4H كدليلين مستقلين.",
-        "origin": "PR8 knowledge_index.csv::search_examples",
+        "value": "Hypothetical pandas example: change closed while holding other settings fixed and inspect boundary membership. Counterexample: changing label alone changes the output label, not membership in the documented example. No tick-to-4H or exchange-matching procedure is source-validated here.",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Sources S-P4-04/S-P4-03 only: pandas resample semantics and Binance Spot Kline fields/timeZone. Cross-source matching and multi-frame dependence are not empirically established."
       }
     ],
-    "search_terms": [
-      "multi_timeframe",
-      "resampling",
-      "time_alignment",
-      "time bucket alignment",
-      "محاذاة الأطر الزمنية",
-      "إعادة أخذ العينات"
-    ],
-    "field_metadata": [
-      {
-        "field": "search_title",
-        "value": "تجميع الأطر الزمنية يتطلب توحيد حدود الحاوية",
-        "origin": "PR8 knowledge_index.csv::search_title",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_tags",
-        "value": "multi_timeframe; resampling; time_alignment; time bucket alignment; محاذاة الأطر الزمنية; إعادة أخذ العينات",
-        "origin": "PR8 knowledge_index.csv::search_tags",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_definition",
-        "value": "تحويل سلسلة زمنية إلى شموع أعلى يعتمد على حدود الفترات، والمنطقة الزمنية، و`closed`/`label`/`origin`/`offset` في أدوات التجميع. طريقتان بتسميات أو أطراف إغلاق مختلفة قد تنتجان قيم OHLC مختلفة من البيانات الأساسية نفسها. الأطر العليا المتداخلة تشترك في بياناتها، فلا تعد دليلًا مستقلًا تلقائيًا.",
-        "origin": "PR8 knowledge_index.csv::search_definition",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_application_conditions",
-        "value": "سجل المنطقة الزمنية، start/end، طريقة إغلاق الشمعة، كيفية التعامل مع شمعة غير مكتملة والبيانات الناقصة. راجع توقيت جلسات الأدوات ذات ساعات تداول محددة.",
-        "origin": "PR8 knowledge_index.csv::search_application_conditions",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_limitations",
-        "value": "لا يجوز اعتبار تكرار إشارة 1H في 4H تأكيدًا إحصائيًا مستقلًا؛ ولا افتراض أن شموع المنصة تساوي resample محليًا دون مطابقة الحدود.",
-        "origin": "PR8 knowledge_index.csv::search_limitations",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_examples",
-        "value": "مثال صالح: بناء 4H من ticks مع UTC وright-closed boundaries ومطابقة عينة المنصة. مثال مضاد: عدّ نفس موجة السعر التي ظهرت على 1H و4H كدليلين مستقلين.",
-        "origin": "PR8 knowledge_index.csv::search_examples",
-        "weight": null,
-        "scope_gate": null
-      }
-    ]
+    "search_terms": [],
+    "field_metadata": []
   },
   "legacy_record_metadata": {
     "created_at_utc_raw": "2026-12-09",

@@ -162,11 +162,11 @@
     },
     {
       "claim_id": "K-P4-005-C05",
-      "text": "تجد الدراسة علاقة إحصائية قصيرة الأجل بين OFI وتغير السعر وعلاقة عكسية مع العمق ضمن عينة الأسهم والفترة التي درستها، مع تحذير الحاشية 3 بشأن دخول أحداث مغيرة للسعر في OFI.",
+      "text": "In the study, OFI is related to short-horizon price changes with impact inversely related to depth in NYSE TAQ data for 50 U.S. stocks during April 2010; this is sample-specific and not a general causal or crypto result.",
       "claim_type": "FACT",
       "evidence_type": "EMPIRICAL_RESULT",
       "evidence_strength": "NOT_ASSESSED",
-      "evidence_rationale": "مراجعة المصدر: DIRECT_SUPPORT_WITHIN_SCOPE. إجراء التحرير: قُيد وصف العينة بما تثبته الملاحظات المحلية؛ حذفت تسمية NYSE TAQ وتفاصيلها غير المثبتة هنا.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "evidence_rationale": "S-P4-08 abstract and §3.1 support the described sample and result. Footnote 3 notes possible mechanical overlap because price-changing events enter OFI; retain that limitation.",
       "review_disposition": "RETAIN_WITHIN_SCOPE",
       "reviewer_support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE",
       "source_refs": [
@@ -182,7 +182,7 @@
           "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
-          "claim_locator": "الملخص؛ الأقسام 2.2–2.3 والمعادلات (1)–(3)؛ القسم 5 والخاتمة؛ الحاشية 3.",
+          "claim_locator": "S-P4-08, abstract; §§2.2–2.3 and 3.1; §5 and footnote 3.",
           "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
         }
       ],
@@ -242,7 +242,7 @@
       "claim_type": "FACT",
       "evidence_type": "TECHNICAL_OR_MATHEMATICAL_DERIVATION",
       "evidence_strength": "INSUFFICIENT",
-      "evidence_rationale": "مراجعة المصدر: UNSUPPORTED_SUSPEND. إجراء التحرير: تعليق الادعاء والصيغة من البطاقة إلى حين مراجعة المصدر المسجل نفسه؛ عدم نقل دليل S-P4-07 إلى Kline.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "evidence_rationale": "Keep suspended. S-P4-03 documents Kline volume/taker-buy fields but does not publish the proposed delta formula; the card does not adopt that claim. Do not activate until a separately aligned and reviewed derivation exists.",
       "review_disposition": "SUSPEND",
       "reviewer_support_verdict": "UNSUPPORTED_SUSPEND",
       "source_refs": [
@@ -276,11 +276,11 @@
     },
     {
       "claim_id": "K-P4-005-C08",
-      "text": "شموع OHLCV القياسية أو OBV لا تستعيد علامة كل صفقة ولا تعادل CVD/OFI.",
+      "text": "Unsigned OHLCV alone does not contain the execution-side labels required for the stated signed-flow construction or best-price/queue events required for OFI under Cont et al. StockCharts OBV signs period volume by close-to-close comparison; this is a difference in inputs and definition, not a source claim that OBV equals or measures CVD/OFI.",
       "claim_type": "INTERPRETATION",
       "evidence_type": "TECHNICAL_OR_MATHEMATICAL_DERIVATION",
       "evidence_strength": "NOT_ASSESSED",
-      "evidence_rationale": "مراجعة المصدر: PARTIAL_SUPPORT_NARROW. إجراء التحرير: تضييقها إلى شرط بيانات التعريف: دون اتجاهات التنفيذ لا يحسب التدفق الموقّع، ودون أحداث الطوابير لا يحسب OFI وفق تعريف الدراسة؛ تعليق المقارنة الخاصة بـOBV وعدم نسبتها للمصدر.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "evidence_rationale": "Narrow comparison of required inputs and definitions across the registered sources; it does not claim empirical equivalence, non-equivalence, or predictive performance.",
       "review_disposition": "NARROW",
       "reviewer_support_verdict": "PARTIAL_SUPPORT_NARROW",
       "source_refs": [
@@ -364,13 +364,21 @@
     "asset_classes": []
   },
   "scope": {
-    "asset_or_domain": "all_assets",
-    "market": "venue_specific_spot_or_derivative",
-    "venues": [],
-    "timeframe": "source_defined",
-    "data_fields": [],
-    "units": [],
-    "scope_origin": "PR8 record-level scope fields; exact raw values retained in legacy payload; blank venues/data_fields/units mean unspecified, not universal."
+    "asset_or_domain": "Binance Spot WebSocket trade-stream fields; Cont et al. OFI definition and studied NYSE TAQ sample only",
+    "market": "Binance Spot streams for fields p/q/T/m; OFI source-specific academic definition and sample; no crypto/perpetual validation",
+    "venues": [
+      "Binance Spot WebSocket",
+      "NYSE TAQ (study sample only)"
+    ],
+    "timeframe": "Trade-stream event window as consumer-defined; OFI period and sample as specified by the study",
+    "data_fields": [
+      "Binance p, q, T, m",
+      "Best bid/ask prices and queue quantities in the OFI definition"
+    ],
+    "units": [
+      "Trade quantity or queue quantity as documented for each source; no cross-source unit equivalence"
+    ],
+    "scope_origin": "Phase 4.2.3 source-limited alignment; prior PR8 scope preserved in legacy payload and before snapshot."
   },
   "applicability_conditions": [
     "CVD التشغيلي: وجود بيانات تنفيذ بكمية وعلامة يمكن تفسيرها، وتوثيق/تحقق قاعدة تحويل maker إلى جهة taker؛ وتطابق الأصل/الزوج والوحدة والفترة والتغطية.",
@@ -501,106 +509,65 @@
       "commit_sha": "bc535e5423c62adb9fef80670efe436cbbcee426",
       "outcome": "REVISE",
       "rationale": "حقول Trade/Aggregate Trade ومعنى m والتمييز عن OFI متسقة مع S-P4-07/08. لكن النسخة تسمي عينة الدراسة NYSE TAQ وتفاصيلها، بينما المرفقات المتاحة تلخصها بأنها بيانات/عينة أسهم مدروسة ولا تثبت هذه الخصوصية هنا. صياغة تحويل m بقيت مشروطة ولم تُعرض كحقيقة مباشرة، وهذا سليم. Test review: الاختباران صالحان؛ الأول يفرض توثيق تحويل الإشارة والتغطية، والثاني يميز مدخلات التنفيذ/الدفتر عن شمعة OHLCV غير الموقعة."
+    },
+    {
+      "event_id": "K-P4-005-P423-ALIGN-20261214",
+      "event_type": "CONTENT_REVIEW",
+      "actor": "Phase 4.2.3 remediation agent",
+      "timestamp_utc": "2026-12-14T08:25:00Z",
+      "reference": "phase4.2/provenance/phase4.2.3/change_log.json#K-P4-005",
+      "commit_sha": "0e75e01172294d82e1527e6851cba1bfb4a59871",
+      "outcome": "RETRIEVAL_SCOPE_ALIGNED; ORIGINAL_STATUS_PRESERVED",
+      "rationale": "Applied source-scoped corrections from the independent initial review. Original card/record snapshots and field-level before/after values are retained."
     }
   ],
   "retrieval": {
     "search_fields": [
       {
         "field": "search_title",
-        "value": "CVD وOFI يحتاجان بيانات تنفيذ أو دفتر موثقة",
-        "origin": "PR8 knowledge_index.csv::search_title",
+        "value": "Binance Spot trade-stream fields and study-specific OFI",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Sources S-P4-07/S-P4-08 only: Binance Spot WebSocket field semantics and Cont et al. OFI definition/studied sample. m-to-taker conversion is conditional; no active Kline delta or crypto/perpetual generalization."
       },
       {
         "field": "search_tags",
-        "value": "cvd; ofi; order_flow; cumulative volume delta; order flow imbalance; تدفق دلتا الحجم التراكمي; جهة المبادرة",
-        "origin": "PR8 knowledge_index.csv::search_tags",
+        "value": "Binance Spot Trade Streams; Aggregate Trade Streams; buyer-is-market-maker; conditional signed flow; OFI; best bid ask queues",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Sources S-P4-07/S-P4-08 only: Binance Spot WebSocket field semantics and Cont et al. OFI definition/studied sample. m-to-taker conversion is conditional; no active Kline delta or crypto/perpetual generalization."
       },
       {
         "field": "search_definition",
-        "value": "CVD الصفقي تجمع كميات الصفقات المنفذة وفق جهة المبادرة المشتقة من علامة aggressor موثقة؛ صيغتها الأساسية عبر نافذة معلنة هي مجموع كمية شراء taker ناقص مجموع كمية بيع taker، مع تحديد الوحدة. ويمكن لحقول حجم taker-buy المجمعة والموثقة أن تدعم تقدير دلتا على مستوى الشمعة؛ ويجب تسميتها دلتا تجميعية لا سجلًا لترتيب الصفقات. OFI في دراسة Cont وآخرين يُشتق من تغيرات أفضل bid/ask والطوابير مع الإضافات والتنفيذ والإلغاء وفق تعريف الدراسة. هذه مقاييس مختلفة ولا تكفي لها شموع OHLCV القياسية غير الموقعة.",
-        "origin": "PR8 knowledge_index.csv::search_definition",
+        "value": "Binance Spot Trade and Aggregate Trade Streams document p, q, T, and m; m states whether the buyer is the market maker. A signed-flow measure can be defined only after a consumer declares and validates how m maps to taker side and fixes symbol, unit, interval, and coverage; Binance does not name m an aggressor field or publish a CVD formula. Cont et al. define OFI from changes in best bid/ask prices and queue quantities; the definition does not uniquely identify the cause of every queue change. Their reported price relation is limited to their studied sample.",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Sources S-P4-07/S-P4-08 only: Binance Spot WebSocket field semantics and Cont et al. OFI definition/studied sample. m-to-taker conversion is conditional; no active Kline delta or crypto/perpetual generalization."
       },
       {
         "field": "search_application_conditions",
-        "value": "سجل الحقول، قاعدة تحويل علم الجهة، السوق والزوج، وحدة الحجم، المنطقة الزمنية، نافذة التجميع، التغطية والانقطاعات. تحقق من دلالة علم المزود قبل تحويله.",
-        "origin": "PR8 knowledge_index.csv::search_application_conditions",
+        "value": "For the conditional Binance flow definition, disclose the m-to-side mapping and coverage. For OFI as in Cont et al., use the specified best bid/ask event and queue data. These are source-specific requirements, not universal venue instructions.",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Sources S-P4-07/S-P4-08 only: Binance Spot WebSocket field semantics and Cont et al. OFI definition/studied sample. m-to-taker conversion is conditional; no active Kline delta or crypto/perpetual generalization."
       },
       {
         "field": "search_limitations",
-        "value": "لا يحسب CVD صفقيًا من OBV أو لون الشمعة أو حجم غير موقع، ولا يخلط Spot مع Perpetual، ولا يعمم venue واحدًا على السوق كله. الدلتا التجميعية للشمعة لا تكشف ترتيب الصفقات أو مسارها داخل الفترة. OFI في الدراسة ليس CVD وليس دليلًا سببيًا عامًا أو استراتيجية مربحة.",
-        "origin": "PR8 knowledge_index.csv::search_limitations",
+        "value": "Unsigned OHLCV alone lacks execution-side labels for the stated signed-flow construction and lacks best-bid/ask queue events for OFI as defined by Cont et al. Do not present OBV or Kline delta as equivalent to CVD/OFI. No crypto/perpetual or trading-profit result is established.",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Sources S-P4-07/S-P4-08 only: Binance Spot WebSocket field semantics and Cont et al. OFI definition/studied sample. m-to-taker conversion is conditional; no active Kline delta or crypto/perpetual generalization."
       },
       {
         "field": "search_examples",
-        "value": "مثال صالح: Binance Spot trades مع سعر/كمية/وقت وعلم موثق لبناء CVD صفقي لنافذة مكتملة؛ أو Kline موثق لحساب دلتا تجميعية منفصلة. مثال مضاد: أخذ حجم الشمعة الخضراء كصافي شراء، أو تسمية delta Kline مسار CVD داخل الشمعة.",
-        "origin": "PR8 knowledge_index.csv::search_examples",
+        "value": "Hypothetical conditional example: Binance Spot messages with p, q, T, m and a declared, validated mapping can support a consumer-defined signed measure for that covered window. Counterexample: unsigned OHLCV alone does not provide the stated trade-side or best-queue inputs. No Kline delta example is active while C07 is suspended.",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Sources S-P4-07/S-P4-08 only: Binance Spot WebSocket field semantics and Cont et al. OFI definition/studied sample. m-to-taker conversion is conditional; no active Kline delta or crypto/perpetual generalization."
       }
     ],
-    "search_terms": [
-      "cvd",
-      "ofi",
-      "order_flow",
-      "cumulative volume delta",
-      "order flow imbalance",
-      "تدفق دلتا الحجم التراكمي",
-      "جهة المبادرة"
-    ],
-    "field_metadata": [
-      {
-        "field": "search_title",
-        "value": "CVD وOFI يحتاجان بيانات تنفيذ أو دفتر موثقة",
-        "origin": "PR8 knowledge_index.csv::search_title",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_tags",
-        "value": "cvd; ofi; order_flow; cumulative volume delta; order flow imbalance; تدفق دلتا الحجم التراكمي; جهة المبادرة",
-        "origin": "PR8 knowledge_index.csv::search_tags",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_definition",
-        "value": "CVD الصفقي تجمع كميات الصفقات المنفذة وفق جهة المبادرة المشتقة من علامة aggressor موثقة؛ صيغتها الأساسية عبر نافذة معلنة هي مجموع كمية شراء taker ناقص مجموع كمية بيع taker، مع تحديد الوحدة. ويمكن لحقول حجم taker-buy المجمعة والموثقة أن تدعم تقدير دلتا على مستوى الشمعة؛ ويجب تسميتها دلتا تجميعية لا سجلًا لترتيب الصفقات. OFI في دراسة Cont وآخرين يُشتق من تغيرات أفضل bid/ask والطوابير مع الإضافات والتنفيذ والإلغاء وفق تعريف الدراسة. هذه مقاييس مختلفة ولا تكفي لها شموع OHLCV القياسية غير الموقعة.",
-        "origin": "PR8 knowledge_index.csv::search_definition",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_application_conditions",
-        "value": "سجل الحقول، قاعدة تحويل علم الجهة، السوق والزوج، وحدة الحجم، المنطقة الزمنية، نافذة التجميع، التغطية والانقطاعات. تحقق من دلالة علم المزود قبل تحويله.",
-        "origin": "PR8 knowledge_index.csv::search_application_conditions",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_limitations",
-        "value": "لا يحسب CVD صفقيًا من OBV أو لون الشمعة أو حجم غير موقع، ولا يخلط Spot مع Perpetual، ولا يعمم venue واحدًا على السوق كله. الدلتا التجميعية للشمعة لا تكشف ترتيب الصفقات أو مسارها داخل الفترة. OFI في الدراسة ليس CVD وليس دليلًا سببيًا عامًا أو استراتيجية مربحة.",
-        "origin": "PR8 knowledge_index.csv::search_limitations",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_examples",
-        "value": "مثال صالح: Binance Spot trades مع سعر/كمية/وقت وعلم موثق لبناء CVD صفقي لنافذة مكتملة؛ أو Kline موثق لحساب دلتا تجميعية منفصلة. مثال مضاد: أخذ حجم الشمعة الخضراء كصافي شراء، أو تسمية delta Kline مسار CVD داخل الشمعة.",
-        "origin": "PR8 knowledge_index.csv::search_examples",
-        "weight": null,
-        "scope_gate": null
-      }
-    ]
+    "search_terms": [],
+    "field_metadata": []
   },
   "legacy_record_metadata": {
     "created_at_utc_raw": "2026-12-09",

@@ -1,0 +1,789 @@
+{
+  "schema_version": "ati.knowledge/1.0.0-proposal",
+  "knowledge_id": "K-P4-007",
+  "revision": "0.1.0-proposal",
+  "identity": {
+    "title": "إعدادات عضوية ومحاذاة الحاويات عند إعادة أخذ العينات الزمنية",
+    "definition": "توثيق pandas يحدد `closed` طرف الحاوية المغلق، وتُظهر الأمثلة أن تغيير الإعداد قد يغير العناصر الداخلة في التجميع؛ ويحدد `label` الطرف المستخدم لوسم الناتج ولا يغير عضوية الحاوية وحده.",
+    "aliases": []
+  },
+  "claims": [
+    {
+      "claim_id": "K-P4-007-C01",
+      "text": "توثيق pandas يحدد `closed` طرف الحاوية المغلق، وتُظهر الأمثلة أن تغيير الإعداد قد يغير العناصر الداخلة في التجميع؛ ويحدد `label` الطرف المستخدم لوسم الناتج ولا يغير عضوية الحاوية وحده.",
+      "claim_type": "FACT",
+      "evidence_type": "DIRECT_SOURCE_STATEMENT",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: DIRECT_SUPPORT_WITHIN_SCOPE. إجراء التحرير: الإبقاء مع الفصل الصريح بين عضوية الحاوية (`closed`) ووسم الناتج (`label`); حذف القول إن اختلاف `label` وحده يغير OHLC.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "RETAIN_WITHIN_SCOPE",
+      "reviewer_support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE",
+      "source_refs": [
+        {
+          "source_id": "S-P4-04",
+          "title": "DataFrame.resample",
+          "provider_or_author": "pandas",
+          "uri": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.resample.html",
+          "source_type": "official_software_docs",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "closed/label/origin/offset resampling semantics",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "DataFrame.resample API: معاملات `closed` و`label`؛ الشرح والأمثلة الموسومة `label=\"right\"` و`closed=\"right\"` التي تميز عضوية الطرف عن تسمية الحاوية.",
+          "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "توثيق pandas يحدد `closed` طرف الحاوية المغلق، وتُظهر الأمثلة أن تغيير الإعداد قد يغير العناصر الداخلة في التجميع؛ ويحدد `label` الطرف المستخدم لوسم الناتج ولا يغير عضوية الحاوية وحده.",
+        "claim_type": "FACT",
+        "editorial_action": "الإبقاء مع الفصل الصريح بين عضوية الحاوية (`closed`) ووسم الناتج (`label`); حذف القول إن اختلاف `label` وحده يغير OHLC.",
+        "evidence_type": "DIRECT_SOURCE_STATEMENT",
+        "locator": "DataFrame.resample API: معاملات `closed` و`label`؛ الشرح والأمثلة الموسومة `label=\"right\"` و`closed=\"right\"` التي تميز عضوية الطرف عن تسمية الحاوية.",
+        "source_id": "S-P4-04",
+        "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+      }
+    },
+    {
+      "claim_id": "K-P4-007-C02",
+      "text": "في ترددات Tick الثابتة، قد تغير `origin` و`offset` محاذاة الحاويات وتعيين المشاهدات؛ لا يصح تعميم ذلك على جميع الترددات.",
+      "claim_type": "FACT",
+      "evidence_type": "DIRECT_SOURCE_STATEMENT",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: DIRECT_SUPPORT_WITHIN_SCOPE. إجراء التحرير: الإبقاء مع قيد Tick الثابت وإحالة موضعية؛ عدم عرض أثر الإعدادات على أنه موحد لكل نوع فاصل.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "RETAIN_WITHIN_SCOPE",
+      "reviewer_support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE",
+      "source_refs": [
+        {
+          "source_id": "S-P4-04",
+          "title": "DataFrame.resample",
+          "provider_or_author": "pandas",
+          "uri": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.resample.html",
+          "source_type": "official_software_docs",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "closed/label/origin/offset resampling semantics",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "قسم `origin` وقيد الترددات الثابتة من نوع Tick؛ أمثلة `ts.resample(\"17min\")` مع تغييرات `origin` و`offset`.",
+          "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "في ترددات Tick الثابتة، قد تغير `origin` و`offset` محاذاة الحاويات وتعيين المشاهدات؛ لا يصح تعميم ذلك على جميع الترددات.",
+        "claim_type": "FACT",
+        "editorial_action": "الإبقاء مع قيد Tick الثابت وإحالة موضعية؛ عدم عرض أثر الإعدادات على أنه موحد لكل نوع فاصل.",
+        "evidence_type": "DIRECT_SOURCE_STATEMENT",
+        "locator": "قسم `origin` وقيد الترددات الثابتة من نوع Tick؛ أمثلة `ts.resample(\"17min\")` مع تغييرات `origin` و`offset`.",
+        "source_id": "S-P4-04",
+        "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+      }
+    },
+    {
+      "claim_id": "K-P4-007-C03",
+      "text": "إذا أدى تغيير العضوية إلى إدخال/استبعاد قيم مختلفة، فقد تتغير قيمة OHLC الناتجة عندما تتأثر بها إحدى القيم القصوى أو الافتتاح/الإغلاق.",
+      "claim_type": "INTERPRETATION",
+      "evidence_type": "TECHNICAL_OR_MATHEMATICAL_DERIVATION",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: PARTIAL_SUPPORT_NARROW. إجراء التحرير: الإبقاء كاشتقاق رياضي مشروط لا كنص من المصدر أو نتيجة تجريبية؛ ربط التغير بتأثر قيم OHLC بالعضوية.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "NARROW",
+      "reviewer_support_verdict": "PARTIAL_SUPPORT_NARROW",
+      "source_refs": [
+        {
+          "source_id": "S-P4-04",
+          "title": "DataFrame.resample",
+          "provider_or_author": "pandas",
+          "uri": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.resample.html",
+          "source_type": "official_software_docs",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "closed/label/origin/offset resampling semantics",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "اشتقاق مشروط من تعريف `closed` وأمثلة تغيّر عضوية/تجميع النقاط؛ لا يوجد في الموضع اختبار سوقي مباشر لشموع OHLC.",
+          "support_verdict": "PARTIAL_SUPPORT_NARROW"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "إذا أدى تغيير العضوية إلى إدخال/استبعاد قيم مختلفة، فقد تتغير قيمة OHLC الناتجة عندما تتأثر بها إحدى القيم القصوى أو الافتتاح/الإغلاق.",
+        "claim_type": "INTERPRETATION",
+        "editorial_action": "الإبقاء كاشتقاق رياضي مشروط لا كنص من المصدر أو نتيجة تجريبية؛ ربط التغير بتأثر قيم OHLC بالعضوية.",
+        "evidence_type": "TECHNICAL_OR_MATHEMATICAL_DERIVATION",
+        "locator": "اشتقاق مشروط من تعريف `closed` وأمثلة تغيّر عضوية/تجميع النقاط؛ لا يوجد في الموضع اختبار سوقي مباشر لشموع OHLC.",
+        "source_id": "S-P4-04",
+        "support_verdict": "PARTIAL_SUPPORT_NARROW"
+      }
+    },
+    {
+      "claim_id": "K-P4-007-C04",
+      "text": "تتطلب pandas تطابق المنطقة الزمنية لـ`origin` ذي الطابع الزمني مع المنطقة الزمنية للفهرس.",
+      "claim_type": "FACT",
+      "evidence_type": "DIRECT_SOURCE_STATEMENT",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: DIRECT_SUPPORT_WITHIN_SCOPE. إجراء التحرير: الإبقاء بصياغة خاصة بشرط `origin` والفهرس في pandas؛ عدم وصف ذلك كمعامل timezone عام في الدالة.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "RETAIN_WITHIN_SCOPE",
+      "reviewer_support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE",
+      "source_refs": [
+        {
+          "source_id": "S-P4-04",
+          "title": "DataFrame.resample",
+          "provider_or_author": "pandas",
+          "uri": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.resample.html",
+          "source_type": "official_software_docs",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "closed/label/origin/offset resampling semantics",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "شرح معامل `origin` في مرجع `DataFrame.resample`؛ شرط توافق timezone لـ`origin` ذي الطابع الزمني مع فهرس البيانات.",
+          "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "تتطلب pandas تطابق المنطقة الزمنية لـ`origin` ذي الطابع الزمني مع المنطقة الزمنية للفهرس.",
+        "claim_type": "FACT",
+        "editorial_action": "الإبقاء بصياغة خاصة بشرط `origin` والفهرس في pandas؛ عدم وصف ذلك كمعامل timezone عام في الدالة.",
+        "evidence_type": "DIRECT_SOURCE_STATEMENT",
+        "locator": "شرح معامل `origin` في مرجع `DataFrame.resample`؛ شرط توافق timezone لـ`origin` ذي الطابع الزمني مع فهرس البيانات.",
+        "source_id": "S-P4-04",
+        "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+      }
+    },
+    {
+      "claim_id": "K-P4-007-C05",
+      "text": "يسجل مرجع Binance Spot Kline الحقول [0] وقت الفتح و[6] وقت الإغلاق، ويذكر وجود معامل timeZone؛ لا تُسند هنا دلالات تفصيلية غير مثبتة في الملاحظات المحلية.",
+      "claim_type": "FACT",
+      "evidence_type": "DIRECT_SOURCE_STATEMENT",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: PARTIAL_SUPPORT_NARROW. إجراء التحرير: تضييق الادعاء إلى أسماء الحقول ووجود المعامل؛ حذف تفسير default وUTC وstartTime/endTime غير المتحقق.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "NARROW",
+      "reviewer_support_verdict": "PARTIAL_SUPPORT_NARROW",
+      "source_refs": [
+        {
+          "source_id": "S-P4-03",
+          "title": "Spot REST Market API",
+          "provider_or_author": "Binance",
+          "uri": "https://developers.binance.com/en/docs/catalog/core-trading-spot-trading/api/rest-api/market",
+          "source_type": "official_api_docs",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volumes; bar-level delta formula and limitations",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; candle-aggregate delta is source-specific, claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "`GET /api/v3/klines`، ملاحظة `timeZone` وحقول الاستجابة [0] و[6].",
+          "support_verdict": "PARTIAL_SUPPORT_NARROW"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "في Binance Spot، يؤثر `timeZone` الموثق في تفسير فواصل Kline؛ وتبقى `startTime` و`endTime` مفسرتين بتوقيت UTC، والاستجابة تسمي [0] وقت الفتح و[6] وقت الإغلاق.",
+        "claim_type": "FACT",
+        "editorial_action": "الإبقاء مع تقييد صريح بـBinance Spot وKline endpoint؛ لا تعميم على منصات أو منتجات أخرى.",
+        "evidence_type": "DIRECT_SOURCE_STATEMENT",
+        "locator": "`GET /api/v3/klines`، ملاحظة `timeZone` وحقول الاستجابة [0] و[6].",
+        "source_id": "S-P4-03",
+        "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+      }
+    },
+    {
+      "claim_id": "K-P4-007-C06",
+      "text": "قد لا تتطابق شموع مزود مع إعادة تجميع محلية إذا اختلفت قواعد الحدود أو المنطقة الزمنية أو المحاذاة؛ المطابقة الفعلية تحتاج اختباراً على المصدر والمنتج المحددين.",
+      "claim_type": "INTERPRETATION",
+      "evidence_type": "TECHNICAL_OR_MATHEMATICAL_DERIVATION",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: PARTIAL_SUPPORT_NARROW. إجراء التحرير: الإبقاء كتحذير استدلالي وإجراء مطابقة، لا كاختلاف مثبت أو اختبار تجريبي؛ تقييد بيان Binance بـSpot.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "NARROW",
+      "reviewer_support_verdict": "PARTIAL_SUPPORT_NARROW",
+      "source_refs": [
+        {
+          "source_id": "S-P4-04",
+          "title": "DataFrame.resample",
+          "provider_or_author": "pandas",
+          "uri": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.resample.html",
+          "source_type": "official_software_docs",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "closed/label/origin/offset resampling semantics",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "S-P4-04: معاملات عضوية/محاذاة resample؛ S-P4-03: ملاحظة `timeZone` ومخطط Kline. لا يقدم أي موضع اختبار مقارنة بين Binance وpandas.",
+          "support_verdict": "PARTIAL_SUPPORT_NARROW"
+        },
+        {
+          "source_id": "S-P4-03",
+          "title": "Spot REST Market API",
+          "provider_or_author": "Binance",
+          "uri": "https://developers.binance.com/en/docs/catalog/core-trading-spot-trading/api/rest-api/market",
+          "source_type": "official_api_docs",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volumes; bar-level delta formula and limitations",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; candle-aggregate delta is source-specific, claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "S-P4-04: معاملات عضوية/محاذاة resample؛ S-P4-03: ملاحظة `timeZone` ومخطط Kline. لا يقدم أي موضع اختبار مقارنة بين Binance وpandas.",
+          "support_verdict": "PARTIAL_SUPPORT_NARROW"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "قد لا تتطابق شموع مزود مع إعادة تجميع محلية إذا اختلفت قواعد الحدود أو المنطقة الزمنية أو المحاذاة؛ المطابقة الفعلية تحتاج اختباراً على المصدر والمنتج المحددين.",
+        "claim_type": "INTERPRETATION",
+        "editorial_action": "الإبقاء كتحذير استدلالي وإجراء مطابقة، لا كاختلاف مثبت أو اختبار تجريبي؛ تقييد بيان Binance بـSpot.",
+        "evidence_type": "TECHNICAL_OR_MATHEMATICAL_DERIVATION",
+        "locator": "S-P4-04: معاملات عضوية/محاذاة resample؛ S-P4-03: ملاحظة `timeZone` ومخطط Kline. لا يقدم أي موضع اختبار مقارنة بين Binance وpandas.",
+        "source_id": "S-P4-04; S-P4-03",
+        "support_verdict": "PARTIAL_SUPPORT_NARROW"
+      }
+    },
+    {
+      "claim_id": "K-P4-007-C07",
+      "text": "إذا اشتُقت أطر زمنية متعددة من السلسلة الأساسية نفسها وبحدود متداخلة، فقد تشترك في مشاهدات؛ فتكرار قراءة لا ينشئ تلقائياً ملاحظة مستقلة.",
+      "claim_type": "INTERPRETATION",
+      "evidence_type": "TECHNICAL_OR_MATHEMATICAL_DERIVATION",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: PARTIAL_SUPPORT_NARROW. إجراء التحرير: الإبقاء فقط كاشتقاق/تحذير مشروط عند منشأ مشترك وحدود متداخلة؛ حذف أي ادعاء بأنه حكم استقلال إحصائي مثبت أو أن شموع منصة الإطار الأعلى مشتقة من الأدنى.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "NARROW",
+      "reviewer_support_verdict": "PARTIAL_SUPPORT_NARROW",
+      "source_refs": [
+        {
+          "source_id": "S-P4-04",
+          "title": "DataFrame.resample",
+          "provider_or_author": "pandas",
+          "uri": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.resample.html",
+          "source_type": "official_software_docs",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "closed/label/origin/offset resampling semantics",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "تعريف إعادة التعيين إلى حاويات في `DataFrame.resample`؛ المصدر لا يناقش استقلال إشارات 1H/4H أو الارتباط الإحصائي بينها.",
+          "support_verdict": "PARTIAL_SUPPORT_NARROW"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "إذا اشتُقت أطر زمنية متعددة من السلسلة الأساسية نفسها وبحدود متداخلة، فقد تشترك في مشاهدات؛ فتكرار قراءة لا ينشئ تلقائياً ملاحظة مستقلة.",
+        "claim_type": "INTERPRETATION",
+        "editorial_action": "الإبقاء فقط كاشتقاق/تحذير مشروط عند منشأ مشترك وحدود متداخلة؛ حذف أي ادعاء بأنه حكم استقلال إحصائي مثبت أو أن شموع منصة الإطار الأعلى مشتقة من الأدنى.",
+        "evidence_type": "TECHNICAL_OR_MATHEMATICAL_DERIVATION",
+        "locator": "تعريف إعادة التعيين إلى حاويات في `DataFrame.resample`؛ المصدر لا يناقش استقلال إشارات 1H/4H أو الارتباط الإحصائي بينها.",
+        "source_id": "S-P4-04",
+        "support_verdict": "PARTIAL_SUPPORT_NARROW"
+      }
+    },
+    {
+      "claim_id": "K-P4-007-C08",
+      "text": "سجل إعدادات المصدر والمنطقة الزمنية والحدود والعضوية والوسم والمحاذاة واكتمال البيانات قبل المقارنة، ثم تحقق من المطابقة على عينة محددة.",
+      "claim_type": "PROCEDURE",
+      "evidence_type": "PROPOSED_PROCEDURE",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: PARTIAL_SUPPORT_NARROW. إجراء التحرير: وسمه بوضوح كمقترح توثيق/تحقق، لا كقاعدة مصدرية أو إجراء ثبتت فاعليته.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "NARROW",
+      "reviewer_support_verdict": "PARTIAL_SUPPORT_NARROW",
+      "source_refs": [
+        {
+          "source_id": "S-P4-04",
+          "title": "DataFrame.resample",
+          "provider_or_author": "pandas",
+          "uri": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.resample.html",
+          "source_type": "official_software_docs",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "closed/label/origin/offset resampling semantics",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "إجراء تحريري مستنبط من معاملات pandas الموثقة ومن حقول وملاحظة Kline في Binance؛ ليس إجراءً منصوصاً عليه كاملاً في المصدرين.",
+          "support_verdict": "PARTIAL_SUPPORT_NARROW"
+        },
+        {
+          "source_id": "S-P4-03",
+          "title": "Spot REST Market API",
+          "provider_or_author": "Binance",
+          "uri": "https://developers.binance.com/en/docs/catalog/core-trading-spot-trading/api/rest-api/market",
+          "source_type": "official_api_docs",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volumes; bar-level delta formula and limitations",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; candle-aggregate delta is source-specific, claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "إجراء تحريري مستنبط من معاملات pandas الموثقة ومن حقول وملاحظة Kline في Binance؛ ليس إجراءً منصوصاً عليه كاملاً في المصدرين.",
+          "support_verdict": "PARTIAL_SUPPORT_NARROW"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "سجل إعدادات المصدر والمنطقة الزمنية والحدود والعضوية والوسم والمحاذاة واكتمال البيانات قبل المقارنة، ثم تحقق من المطابقة على عينة محددة.",
+        "claim_type": "PROCEDURE",
+        "editorial_action": "وسمه بوضوح كمقترح توثيق/تحقق، لا كقاعدة مصدرية أو إجراء ثبتت فاعليته.",
+        "evidence_type": "PROPOSED_PROCEDURE",
+        "locator": "إجراء تحريري مستنبط من معاملات pandas الموثقة ومن حقول وملاحظة Kline في Binance؛ ليس إجراءً منصوصاً عليه كاملاً في المصدرين.",
+        "source_id": "S-P4-04; S-P4-03",
+        "support_verdict": "PARTIAL_SUPPORT_NARROW"
+      }
+    },
+    {
+      "claim_id": "K-P4-007-C09",
+      "text": "بناء شموع 4H من ticks بتوقيت UTC و`right-closed` سيطابق شموع المنصة عند تطبيق المثال.",
+      "claim_type": "PROCEDURE",
+      "evidence_type": "PROPOSED_PROCEDURE",
+      "evidence_strength": "INSUFFICIENT",
+      "evidence_rationale": "مراجعة المصدر: UNSUPPORTED_SUSPEND. إجراء التحرير: تعليق الوصفة والنتيجة المضمونة؛ يمكن الاحتفاظ بمقارنة محددة فقط كاختبار مقترح يتطلب بيانات ونتيجة مسجلة.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "SUSPEND",
+      "reviewer_support_verdict": "UNSUPPORTED_SUSPEND",
+      "source_refs": [
+        {
+          "source_id": "S-P4-04",
+          "title": "DataFrame.resample",
+          "provider_or_author": "pandas",
+          "uri": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.resample.html",
+          "source_type": "official_software_docs",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "closed/label/origin/offset resampling semantics",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "لا يوجد موضع مصدري يحدد هذه الوصفة أو يختبر مطابقتها؛ أقرب ما يوجد S-P4-04 تعريف `closed` وS-P4-03 مخطط Kline و`timeZone`.",
+          "support_verdict": "UNSUPPORTED_SUSPEND"
+        },
+        {
+          "source_id": "S-P4-03",
+          "title": "Spot REST Market API",
+          "provider_or_author": "Binance",
+          "uri": "https://developers.binance.com/en/docs/catalog/core-trading-spot-trading/api/rest-api/market",
+          "source_type": "official_api_docs",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volumes; bar-level delta formula and limitations",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; candle-aggregate delta is source-specific, claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "لا يوجد موضع مصدري يحدد هذه الوصفة أو يختبر مطابقتها؛ أقرب ما يوجد S-P4-04 تعريف `closed` وS-P4-03 مخطط Kline و`timeZone`.",
+          "support_verdict": "UNSUPPORTED_SUSPEND"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "بناء شموع 4H من ticks بتوقيت UTC و`right-closed` سيطابق شموع المنصة عند تطبيق المثال.",
+        "claim_type": "PROCEDURE",
+        "editorial_action": "تعليق الوصفة والنتيجة المضمونة؛ يمكن الاحتفاظ بمقارنة محددة فقط كاختبار مقترح يتطلب بيانات ونتيجة مسجلة.",
+        "evidence_type": "PROPOSED_PROCEDURE",
+        "locator": "لا يوجد موضع مصدري يحدد هذه الوصفة أو يختبر مطابقتها؛ أقرب ما يوجد S-P4-04 تعريف `closed` وS-P4-03 مخطط Kline و`timeZone`.",
+        "source_id": "S-P4-04; S-P4-03",
+        "support_verdict": "UNSUPPORTED_SUSPEND"
+      }
+    },
+    {
+      "claim_id": "K-P4-007-C10",
+      "text": "الأطر 1H و4H تتشارك البيانات دائماً، وإشاراتها معتمدة إحصائياً ولا تعد مستقلة في كل الأسواق والمنصات.",
+      "claim_type": "HYPOTHESIS",
+      "evidence_type": "INTERPRETIVE_GUIDANCE",
+      "evidence_strength": "INSUFFICIENT",
+      "evidence_rationale": "مراجعة المصدر: UNSUPPORTED_SUSPEND. إجراء التحرير: تعليق التعميم؛ لا تستنتج ارتباطاً أو اعتماداً إحصائياً من تداخل البيانات وحده.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "SUSPEND",
+      "reviewer_support_verdict": "UNSUPPORTED_SUSPEND",
+      "source_refs": [
+        {
+          "source_id": "S-P4-04",
+          "title": "DataFrame.resample",
+          "provider_or_author": "pandas",
+          "uri": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.resample.html",
+          "source_type": "official_software_docs",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "closed/label/origin/offset resampling semantics",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "لا يدعم المرجع ادعاءً إحصائياً؛ توثيقه يخص آلية إعادة التعيين إلى الحاويات ولا يختبر أطر سوقية أو إشاراتها.",
+          "support_verdict": "UNSUPPORTED_SUSPEND"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "الأطر 1H و4H تتشارك البيانات دائماً، وإشاراتها معتمدة إحصائياً ولا تعد مستقلة في كل الأسواق والمنصات.",
+        "claim_type": "HYPOTHESIS",
+        "editorial_action": "تعليق التعميم؛ لا تستنتج ارتباطاً أو اعتماداً إحصائياً من تداخل البيانات وحده.",
+        "evidence_type": "INTERPRETIVE_GUIDANCE",
+        "locator": "لا يدعم المرجع ادعاءً إحصائياً؛ توثيقه يخص آلية إعادة التعيين إلى الحاويات ولا يختبر أطر سوقية أو إشاراتها.",
+        "source_id": "S-P4-04",
+        "support_verdict": "UNSUPPORTED_SUSPEND"
+      }
+    }
+  ],
+  "knowledge_state": "DRAFT",
+  "approval_state": "PENDING",
+  "knowledge_layer": "ORGANIZED_KNOWLEDGE",
+  "classification": {
+    "school": "cross_school",
+    "concept_tags": [
+      "multi_timeframe",
+      "resampling",
+      "time_alignment"
+    ],
+    "asset_classes": []
+  },
+  "scope": {
+    "asset_or_domain": "all_assets",
+    "market": "source_specific_market",
+    "venues": [],
+    "timeframe": "source_defined",
+    "data_fields": [],
+    "units": [],
+    "scope_origin": "PR8 record-level scope fields; exact raw values retained in legacy payload; blank venues/data_fields/units mean unspecified, not universal."
+  },
+  "applicability_conditions": [
+    "عند استعمال pandas `DataFrame.resample`، وثّق معامل `closed` ومعامل `label` كلّاً على حدة، وسجّل `origin` و`offset` عند انطباقهما.",
+    "عند استخدام `origin` ذي الطابع الزمني في pandas، يجب توافق منطقته الزمنية مع منطقة الفهرس وفق التوثيق.",
+    "قيد أثر `origin` و`offset` المذكور هنا بالترددات الثابتة من نوع Tick.",
+    "أي مقارنة مع Kline يجب أن تحدد السوق والمنتج والمزود والفاصل والمنطقة الزمنية والحدود، وأن تختبر المطابقة فعلياً؛ معلومة `timeZone` هنا تخص Binance Spot endpoint المذكور فقط.",
+    "تحذير مشاركة المشاهدات بين الأطر ينطبق فقط عند اشتقاقها من السلسلة الأساسية نفسها وبحدود متداخلة؛ لا يقرر استقلالها أو اعتمادها إحصائياً."
+  ],
+  "exclusion_conditions": [
+    "لا تنقل سلوك `pandas.resample` إلى قواعد تكوين شموع منصة سوقية دون مواصفة أو تحقق مستقل.",
+    "لا تعمم ملاحظة `timeZone` في Binance Spot على Binance Futures أو منصات ومزودين آخرين.",
+    "لا تعتبر تغيير `label` وحده تغييراً في عضوية الحاوية أو دليلاً على تغير قيم OHLC.",
+    "لا تعمم أثر `origin` و`offset` على الترددات غير الثابتة من نوع Tick.",
+    "لا تعد تكرار إشارة عبر أطر زمنية دليلاً إحصائياً مستقلاً أو دليلاً على الاعتماد المقاس."
+  ],
+  "invalidation_conditions": [],
+  "record_sources": [
+    {
+      "source_id": "S-P4-03",
+      "title": "Spot REST Market API",
+      "provider_or_author": "Binance",
+      "uri": "https://developers.binance.com/en/docs/catalog/core-trading-spot-trading/api/rest-api/market",
+      "source_type": "official_api_docs",
+      "published_at_utc": "",
+      "retrieved_at_utc": "2026-12-09",
+      "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volumes; bar-level delta formula and limitations",
+      "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+      "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; candle-aggregate delta is source-specific, claims remain DRAFT.",
+      "registry_status": "DRAFT",
+      "claim_locator": "RECORD_LEVEL_ONLY: PR8 source_ids; not assigned to an individual claim",
+      "support_verdict": "UNASSIGNED_RECORD_LEVEL_SOURCE"
+    },
+    {
+      "source_id": "S-P4-04",
+      "title": "DataFrame.resample",
+      "provider_or_author": "pandas",
+      "uri": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.resample.html",
+      "source_type": "official_software_docs",
+      "published_at_utc": "",
+      "retrieved_at_utc": "2026-12-09",
+      "registry_claim_scope": "closed/label/origin/offset resampling semantics",
+      "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+      "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+      "registry_status": "DRAFT",
+      "claim_locator": "RECORD_LEVEL_ONLY: PR8 source_ids; not assigned to an individual claim",
+      "support_verdict": "UNASSIGNED_RECORD_LEVEL_SOURCE"
+    }
+  ],
+  "relationships": [
+    {
+      "relation_type": "RELATED_TO",
+      "target_id": "K-P4-001",
+      "rationale": "أُخذت العلاقة من PR #8 related_ids؛ لم يسجل صف الفهرس تعليل العلاقة.",
+      "rationale_origin": "MIGRATION_NOTE",
+      "status": "OPEN"
+    },
+    {
+      "relation_type": "RELATED_TO",
+      "target_id": "K-P4-008",
+      "rationale": "أُخذت العلاقة من PR #8 related_ids؛ لم يسجل صف الفهرس تعليل العلاقة.",
+      "rationale_origin": "MIGRATION_NOTE",
+      "status": "OPEN"
+    },
+    {
+      "relation_type": "RELATED_TO",
+      "target_id": "K-P4-009",
+      "rationale": "أُخذت العلاقة من PR #8 related_ids؛ لم يسجل صف الفهرس تعليل العلاقة.",
+      "rationale_origin": "MIGRATION_NOTE",
+      "status": "OPEN"
+    },
+    {
+      "relation_type": "RELATED_TO",
+      "target_id": "K-P4-011",
+      "rationale": "أُخذت العلاقة من PR #8 related_ids؛ لم يسجل صف الفهرس تعليل العلاقة.",
+      "rationale_origin": "MIGRATION_NOTE",
+      "status": "OPEN"
+    }
+  ],
+  "related_cases": [],
+  "related_experiments": [],
+  "content_tests": [
+    {
+      "test_id": "K-P4-007-PT",
+      "kind": "POSITIVE",
+      "setup": "سلسلة زمنية في pandas ذات مشاهدة عند طرف حاوية؛ نفّذ تجميعاً ثابت الفاصل مع إعدادين مختلفين لـ`closed` مع إبقاء بقية الإعدادات والبيانات ثابتة، وافحص عضوية مشاهدة الحد ثم OHLC الناتج.",
+      "expected": "APPLIES",
+      "rationale": "المصدر يوثق أن `closed` يحدد الطرف المغلق ويعرض مثالاً تتغير فيه عضوية/نتيجة التجميع؛ تغير OHLC متوقع فقط إذا غيرت المشاهدة الداخلة إحدى قيم OHLC.",
+      "evidence_anchor": "S-P4-04 — معاملات `closed` وأمثلة `label=\"right\"` مقابل `closed=\"right\"` في مرجع DataFrame.resample.",
+      "independent_validity": "PASS"
+    },
+    {
+      "test_id": "K-P4-007-CX",
+      "kind": "COUNTEREXAMPLE",
+      "setup": "استخدم البيانات والفاصل و`closed` و`origin` و`offset` نفسها، وبدل `label` وحده بين `left` و`right`؛ قارن مجموعة المشاهدات الداخلة وقيم OHLC والطابع/الوسم الناتج.",
+      "expected": "DOES_NOT_APPLY",
+      "rationale": "لا يُتوقع أن يغير `label` وحده عضوية الحاوية أو OHLC، وإن كان وسم الحاوية الناتجة يتغير؛ هذا اختبار مضاد للخلط بين التسمية والإغلاق.",
+      "evidence_anchor": "S-P4-04 — شرح `label` وأمثلة الوسم مقابل `closed` في مرجع DataFrame.resample.",
+      "independent_validity": "PASS"
+    }
+  ],
+  "review_history": [
+    {
+      "event_id": "K-P4-007-IR-778ab5ad9989",
+      "event_type": "INDEPENDENT_REVIEW",
+      "actor": "independent validation job 778ab5ad9989",
+      "timestamp_utc": "2026-12-13T08:11:37.080Z",
+      "reference": "phase4.2/provenance/reviewer/independent_validation.json#K-P4-007",
+      "commit_sha": "bc535e5423c62adb9fef80670efe436cbbcee426",
+      "outcome": "REVISE",
+      "rationale": "تصحيح الفرق بين closed وlabel وقيد origin/offset معقول ومتسق مع S-P4-04، ومعلومة Binance محصورة بـSpot. لكن الدلالات الدقيقة لـtimeZone وUTC لـstartTime/endTime تتجاوز التفاصيل المسجلة في ملاحظات S-P4-03 المرفقة. Test review: اختبارا closed وlabel صالحان ومتمايزان؛ لا يدعيان أن تغيير label وحده يغير عضوية أو OHLC."
+    }
+  ],
+  "retrieval": {
+    "search_fields": [
+      {
+        "field": "search_title",
+        "value": "تجميع الأطر الزمنية يتطلب توحيد حدود الحاوية",
+        "origin": "PR8 knowledge_index.csv::search_title",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_tags",
+        "value": "multi_timeframe; resampling; time_alignment; time bucket alignment; محاذاة الأطر الزمنية; إعادة أخذ العينات",
+        "origin": "PR8 knowledge_index.csv::search_tags",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_definition",
+        "value": "تحويل سلسلة زمنية إلى شموع أعلى يعتمد على حدود الفترات، والمنطقة الزمنية، و`closed`/`label`/`origin`/`offset` في أدوات التجميع. طريقتان بتسميات أو أطراف إغلاق مختلفة قد تنتجان قيم OHLC مختلفة من البيانات الأساسية نفسها. الأطر العليا المتداخلة تشترك في بياناتها، فلا تعد دليلًا مستقلًا تلقائيًا.",
+        "origin": "PR8 knowledge_index.csv::search_definition",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_application_conditions",
+        "value": "سجل المنطقة الزمنية، start/end، طريقة إغلاق الشمعة، كيفية التعامل مع شمعة غير مكتملة والبيانات الناقصة. راجع توقيت جلسات الأدوات ذات ساعات تداول محددة.",
+        "origin": "PR8 knowledge_index.csv::search_application_conditions",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_limitations",
+        "value": "لا يجوز اعتبار تكرار إشارة 1H في 4H تأكيدًا إحصائيًا مستقلًا؛ ولا افتراض أن شموع المنصة تساوي resample محليًا دون مطابقة الحدود.",
+        "origin": "PR8 knowledge_index.csv::search_limitations",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_examples",
+        "value": "مثال صالح: بناء 4H من ticks مع UTC وright-closed boundaries ومطابقة عينة المنصة. مثال مضاد: عدّ نفس موجة السعر التي ظهرت على 1H و4H كدليلين مستقلين.",
+        "origin": "PR8 knowledge_index.csv::search_examples",
+        "weight": null,
+        "scope_gate": null
+      }
+    ],
+    "search_terms": [
+      "multi_timeframe",
+      "resampling",
+      "time_alignment",
+      "time bucket alignment",
+      "محاذاة الأطر الزمنية",
+      "إعادة أخذ العينات"
+    ],
+    "field_metadata": [
+      {
+        "field": "search_title",
+        "value": "تجميع الأطر الزمنية يتطلب توحيد حدود الحاوية",
+        "origin": "PR8 knowledge_index.csv::search_title",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_tags",
+        "value": "multi_timeframe; resampling; time_alignment; time bucket alignment; محاذاة الأطر الزمنية; إعادة أخذ العينات",
+        "origin": "PR8 knowledge_index.csv::search_tags",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_definition",
+        "value": "تحويل سلسلة زمنية إلى شموع أعلى يعتمد على حدود الفترات، والمنطقة الزمنية، و`closed`/`label`/`origin`/`offset` في أدوات التجميع. طريقتان بتسميات أو أطراف إغلاق مختلفة قد تنتجان قيم OHLC مختلفة من البيانات الأساسية نفسها. الأطر العليا المتداخلة تشترك في بياناتها، فلا تعد دليلًا مستقلًا تلقائيًا.",
+        "origin": "PR8 knowledge_index.csv::search_definition",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_application_conditions",
+        "value": "سجل المنطقة الزمنية، start/end، طريقة إغلاق الشمعة، كيفية التعامل مع شمعة غير مكتملة والبيانات الناقصة. راجع توقيت جلسات الأدوات ذات ساعات تداول محددة.",
+        "origin": "PR8 knowledge_index.csv::search_application_conditions",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_limitations",
+        "value": "لا يجوز اعتبار تكرار إشارة 1H في 4H تأكيدًا إحصائيًا مستقلًا؛ ولا افتراض أن شموع المنصة تساوي resample محليًا دون مطابقة الحدود.",
+        "origin": "PR8 knowledge_index.csv::search_limitations",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_examples",
+        "value": "مثال صالح: بناء 4H من ticks مع UTC وright-closed boundaries ومطابقة عينة المنصة. مثال مضاد: عدّ نفس موجة السعر التي ظهرت على 1H و4H كدليلين مستقلين.",
+        "origin": "PR8 knowledge_index.csv::search_examples",
+        "weight": null,
+        "scope_gate": null
+      }
+    ]
+  },
+  "legacy_record_metadata": {
+    "created_at_utc_raw": "2026-12-09",
+    "last_reviewed_at_utc_raw": "2026-12-09",
+    "notes_raw": "record_version=0.1.0; reviewer=Manus; owner_approval=not_received; قوي لإعدادات resampling الموثقة؛ يلزم مطابقة مصدر السوق.",
+    "claim_type_raw": "PROCEDURE",
+    "evidence_grade_raw": "strong",
+    "verification_status_raw": "DRAFT",
+    "record_path_raw": "01_KNOWLEDGE/core_principles/phase4_knowledge_core_drafts.md"
+  },
+  "legacy_payloads": [
+    {
+      "source_schema": "PR8 knowledge_index.csv (26 columns)",
+      "source_pr": 8,
+      "source_head_sha": "bc535e5423c62adb9fef80670efe436cbbcee426",
+      "source_path": "phase4.2/migration/fixtures/pr8_index.csv",
+      "field_order": [
+        "knowledge_id",
+        "title",
+        "claim_type",
+        "knowledge_layer",
+        "school",
+        "concept_tags",
+        "asset_or_domain",
+        "market_scope",
+        "timeframe_scope",
+        "verification_status",
+        "evidence_grade",
+        "source_ids",
+        "related_ids",
+        "contradiction_ids",
+        "case_ids",
+        "experiment_ids",
+        "record_path",
+        "created_at_utc",
+        "last_reviewed_at_utc",
+        "notes",
+        "search_title",
+        "search_tags",
+        "search_definition",
+        "search_application_conditions",
+        "search_limitations",
+        "search_examples"
+      ],
+      "fields": {
+        "knowledge_id": "K-P4-007",
+        "title": "تجميع الأطر الزمنية يتطلب توحيد حدود الحاوية",
+        "claim_type": "PROCEDURE",
+        "knowledge_layer": "ORGANIZED_KNOWLEDGE",
+        "school": "cross_school",
+        "concept_tags": "multi_timeframe;resampling;time_alignment",
+        "asset_or_domain": "all_assets",
+        "market_scope": "source_specific_market",
+        "timeframe_scope": "source_defined",
+        "verification_status": "DRAFT",
+        "evidence_grade": "strong",
+        "source_ids": "S-P4-03;S-P4-04",
+        "related_ids": "K-P4-001;K-P4-008;K-P4-009;K-P4-011",
+        "contradiction_ids": "",
+        "case_ids": "",
+        "experiment_ids": "",
+        "record_path": "01_KNOWLEDGE/core_principles/phase4_knowledge_core_drafts.md",
+        "created_at_utc": "2026-12-09",
+        "last_reviewed_at_utc": "2026-12-09",
+        "notes": "record_version=0.1.0; reviewer=Manus; owner_approval=not_received; قوي لإعدادات resampling الموثقة؛ يلزم مطابقة مصدر السوق.",
+        "search_title": "تجميع الأطر الزمنية يتطلب توحيد حدود الحاوية",
+        "search_tags": "multi_timeframe; resampling; time_alignment; time bucket alignment; محاذاة الأطر الزمنية; إعادة أخذ العينات",
+        "search_definition": "تحويل سلسلة زمنية إلى شموع أعلى يعتمد على حدود الفترات، والمنطقة الزمنية، و`closed`/`label`/`origin`/`offset` في أدوات التجميع. طريقتان بتسميات أو أطراف إغلاق مختلفة قد تنتجان قيم OHLC مختلفة من البيانات الأساسية نفسها. الأطر العليا المتداخلة تشترك في بياناتها، فلا تعد دليلًا مستقلًا تلقائيًا.",
+        "search_application_conditions": "سجل المنطقة الزمنية، start/end، طريقة إغلاق الشمعة، كيفية التعامل مع شمعة غير مكتملة والبيانات الناقصة. راجع توقيت جلسات الأدوات ذات ساعات تداول محددة.",
+        "search_limitations": "لا يجوز اعتبار تكرار إشارة 1H في 4H تأكيدًا إحصائيًا مستقلًا؛ ولا افتراض أن شموع المنصة تساوي resample محليًا دون مطابقة الحدود.",
+        "search_examples": "مثال صالح: بناء 4H من ticks مع UTC وright-closed boundaries ومطابقة عينة المنصة. مثال مضاد: عدّ نفس موجة السعر التي ظهرت على 1H و4H كدليلين مستقلين."
+      },
+      "source_registry_rows": [
+        {
+          "source_id": "S-P4-03",
+          "title": "Spot REST Market API",
+          "author_or_provider": "Binance",
+          "url": "https://developers.binance.com/en/docs/catalog/core-trading-spot-trading/api/rest-api/market",
+          "source_type": "official_api_docs",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "claim_scope": "Klines schema and documented aggregate taker-buy base/quote volumes; bar-level delta formula and limitations",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; candle-aggregate delta is source-specific, claims remain DRAFT.",
+          "status": "DRAFT"
+        },
+        {
+          "source_id": "S-P4-04",
+          "title": "DataFrame.resample",
+          "author_or_provider": "pandas",
+          "url": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.resample.html",
+          "source_type": "official_software_docs",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "claim_scope": "closed/label/origin/offset resampling semantics",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "status": "DRAFT"
+        }
+      ]
+    }
+  ],
+  "migration_state": "MAPPED",
+  "migration_warnings": [
+    "Evidence strength is NOT_ASSESSED per atomic claim; PR8 evidence_grade is preserved raw and is not silently equated to that scale.",
+    "Record-level source_ids are not assigned to claims; only reviewer claim-level source references are linked to claims.",
+    "Approval state PENDING is a project-policy mapping; no owner approval exists and knowledge_state remains DRAFT.",
+    "Candidate ranking is qualitative review only and does not approve or activate the record."
+  ],
+  "candidate_assessment": {
+    "shortlist_rank": null,
+    "scores_0_to_2": {
+      "source_strength": 2,
+      "technical_accuracy": 2,
+      "applicability_clarity": 2,
+      "testability": 2,
+      "crypto_usefulness": 1,
+      "distinctness": 1
+    },
+    "rationale": "لم يرد ضمن الخمسة الأعلى في ترتيب المراجع المستقل؛ هذا ليس رفضاً للمفهوم.",
+    "remaining_limit": "النواة مرتبطة مباشرة بتوثيق pandas، مع معلومة Kline محددة من Binance Spot؛ القيود والتعريفات تتيح اختبارات مفاهيمية قابلة للتكرار. الفائدة للكريبتو عامة كضبط بيانات وليست دليلاً تداولياً، والتميّز متوسط بسبب التداخل مع بطاقات محاذاة/اكتمال الأطر والاعتماد. الدرجات تقييم نوعي من 0 إلى 2 وليست احتمالات.",
+    "not_an_approval": true
+  }
+}

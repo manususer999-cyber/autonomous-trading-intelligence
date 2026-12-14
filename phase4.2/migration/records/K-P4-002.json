@@ -64,7 +64,7 @@
           "source_type": "official_api_docs",
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
-          "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volumes; bar-level delta formula and limitations",
+          "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volume fields; any bar-level delta formula/limitations are reviewer derivations, not source statements.",
           "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; candle-aggregate delta is source-specific, claims remain DRAFT.",
           "registry_status": "DRAFT",
@@ -117,7 +117,7 @@
           "source_type": "official_api_docs",
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
-          "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volumes; bar-level delta formula and limitations",
+          "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volume fields; any bar-level delta formula/limitations are reviewer derivations, not source statements.",
           "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; candle-aggregate delta is source-specific, claims remain DRAFT.",
           "registry_status": "DRAFT",
@@ -139,11 +139,11 @@
     },
     {
       "claim_id": "K-P4-002-C04",
-      "text": "يمكن اشتقاق 2B−V بوحدة الأصل أو 2Bq−Vq بوحدة التسعير كدلتا مجمعة للشمعة في Binance Spot، مع تطابق النطاق والفترة والوحدة وافتراض التقسيم المذكور.",
+      "text": "A bar-level delta can be derived as 2B−V only if B is [9] Taker buy base asset volume, V is [5] Volume, the fields are verified to share unit/symbol/interval/coverage, and the consumer assumes V=B+S. Binance documents the fields, not this formula or its assumptions.",
       "claim_type": "INTERPRETATION",
       "evidence_type": "TECHNICAL_OR_MATHEMATICAL_DERIVATION",
       "evidence_strength": "NOT_ASSESSED",
-      "evidence_rationale": "مراجعة المصدر: PARTIAL_SUPPORT_NARROW. إجراء التحرير: السماح بعرضها كاشتقاق حسابي مشروط فقط، مع تسمية الوحدات والفرضية وعدم نسبتها نصًا إلى Binance.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "evidence_rationale": "Conditional derivation from documented field labels only. The Binance response table labels [5] “Volume”; it does not publish 2B−V or establish V=B+S or unit equivalence. Apply only after consumer verification.",
       "review_disposition": "NARROW",
       "reviewer_support_verdict": "PARTIAL_SUPPORT_NARROW",
       "source_refs": [
@@ -155,11 +155,11 @@
           "source_type": "official_api_docs",
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
-          "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volumes; bar-level delta formula and limitations",
+          "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volume fields; any bar-level delta formula/limitations are reviewer derivations, not source statements.",
           "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; candle-aggregate delta is source-specific, claims remain DRAFT.",
           "registry_status": "DRAFT",
-          "claim_locator": "Kline “Responses” [5], [7], [9], [10] تسرد الكميات ذات الصلة؛ لا توجد في موضع المصدر معادلة منشورة أو إثبات تجريبي لافتراض التقسيم.",
+          "claim_locator": "S-P4-03, GET /api/v3/klines, response fields [5], [7], [9], [10].",
           "support_verdict": "PARTIAL_SUPPORT_NARROW"
         }
       ],
@@ -193,7 +193,7 @@
           "source_type": "official_api_docs",
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
-          "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volumes; bar-level delta formula and limitations",
+          "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volume fields; any bar-level delta formula/limitations are reviewer derivations, not source statements.",
           "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; candle-aggregate delta is source-specific, claims remain DRAFT.",
           "registry_status": "DRAFT",
@@ -231,7 +231,7 @@
           "source_type": "official_api_docs",
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
-          "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volumes; bar-level delta formula and limitations",
+          "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volume fields; any bar-level delta formula/limitations are reviewer derivations, not source statements.",
           "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; candle-aggregate delta is source-specific, claims remain DRAFT.",
           "registry_status": "DRAFT",
@@ -269,7 +269,7 @@
           "source_type": "official_api_docs",
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
-          "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volumes; bar-level delta formula and limitations",
+          "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volume fields; any bar-level delta formula/limitations are reviewer derivations, not source statements.",
           "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; candle-aggregate delta is source-specific, claims remain DRAFT.",
           "registry_status": "DRAFT",
@@ -302,13 +302,21 @@
     "asset_classes": []
   },
   "scope": {
-    "asset_or_domain": "all_assets",
-    "market": "source_specific_market",
-    "venues": [],
-    "timeframe": "source_defined",
-    "data_fields": [],
-    "units": [],
-    "scope_origin": "PR8 record-level scope fields; exact raw values retained in legacy payload; blank venues/data_fields/units mean unspecified, not universal."
+    "asset_or_domain": "CME chart-description context and Binance Spot Kline symbols only",
+    "market": "CME educational OHLC/bar description; Binance Spot REST GET /api/v3/klines schema and conditional field derivation",
+    "venues": [
+      "CME Group documentation",
+      "Binance Spot REST"
+    ],
+    "timeframe": "source-defined bar period or Binance Kline interval",
+    "data_fields": [
+      "CME OHLC bar fields",
+      "Binance Kline [5] Volume, [7] Quote asset volume, [9] Taker buy base asset volume, [10] Taker buy quote asset volume"
+    ],
+    "units": [
+      "As named/documented by the applicable source; verify compatibility before deriving a delta"
+    ],
+    "scope_origin": "Phase 4.2.3 source-limited alignment; prior PR8 scope preserved in legacy payload and before snapshot."
   },
   "applicability_conditions": [
     "وصف حقول OHLC محصور في مخطط OHLC الذي يشرحه CME ضمن مواضع المصدر المحددة.",
@@ -319,8 +327,7 @@
   "exclusion_conditions": [
     "لا تعمم تعريف أو حقول Binance Spot على Binance Futures أو سوق/منصة/مزود آخر دون مصدر مخطط مسجل خاص به.",
     "لا تطبق صيغة الدلتا عند غياب الحقول أو عدم تطابق الزوج أو الفترة أو الوحدة أو النطاق، أو على شمعة غير مكتملة دون وسمها كذلك.",
-    "لا تستنتج تسلسل الصفقات أو أوقاتها أو جهة taker لكل تنفيذ من حقول الشمعة؛ لا تسمِّ المجموعات CVD صفقيًا.",
-    "لا تسند لهذه البطاقة ادعاءات خاصة بـOBV أو معيار OHLCV عالمي أو فاعلية تداولية."
+    "لا تستنتج تسلسل الصفقات أو أوقاتها أو جهة taker لكل تنفيذ من حقول الشمعة؛ لا تسمِّ المجموعات CVD صفقيًا."
   ],
   "invalidation_conditions": [],
   "record_sources": [
@@ -347,7 +354,7 @@
       "source_type": "official_api_docs",
       "published_at_utc": "",
       "retrieved_at_utc": "2026-12-09",
-      "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volumes; bar-level delta formula and limitations",
+      "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volume fields; any bar-level delta formula/limitations are reviewer derivations, not source statements.",
       "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
       "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; candle-aggregate delta is source-specific, claims remain DRAFT.",
       "registry_status": "DRAFT",
@@ -417,105 +424,65 @@
       "commit_sha": "bc535e5423c62adb9fef80670efe436cbbcee426",
       "outcome": "REVISE",
       "rationale": "حقول Binance Spot [5]/[7]/[9]/[10] وحدود التجميع متسقة إجمالًا مع S-P4-03. غير أن النص يضيف أن timeZone الافتراضي 0 UTC وأن startTime/endTime يبقيان UTC؛ المرفقات تذكر ملاحظة timeZone ولا تسجل هذين التفصيلين بما يكفي للتحقق منهما. Test review: الاختباران صالحان ومقيدان: الأول يشترط حقولًا متطابقة ويفصل الدلتا المجمعة عن سجل التنفيذ، والثاني يرفض استنتاجات غير موجودة في OHLCV العام."
+    },
+    {
+      "event_id": "K-P4-002-P423-ALIGN-20261214",
+      "event_type": "CONTENT_REVIEW",
+      "actor": "Phase 4.2.3 remediation agent",
+      "timestamp_utc": "2026-12-14T08:25:00Z",
+      "reference": "phase4.2/provenance/phase4.2.3/change_log.json#K-P4-002",
+      "commit_sha": "0e75e01172294d82e1527e6851cba1bfb4a59871",
+      "outcome": "RETRIEVAL_SCOPE_ALIGNED; ORIGINAL_STATUS_PRESERVED",
+      "rationale": "Applied source-scoped corrections from the independent initial review. Original card/record snapshots and field-level before/after values are retained."
     }
   ],
   "retrieval": {
     "search_fields": [
       {
         "field": "search_title",
-        "value": "OHLCV تجميع فاقد للتفاصيل داخل الفترة",
-        "origin": "PR8 knowledge_index.csv::search_title",
+        "value": "CME OHLC bars and Binance Spot Kline aggregate fields",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Sources S-P4-01/S-P4-03 only: CME chart description and Binance Spot REST GET /api/v3/klines. No universal OHLCV/OBV claim; delta is a consumer derivation with explicit matching assumptions."
       },
       {
         "field": "search_tags",
-        "value": "ohlcv; data_limits; OHLCV bar; intrabar sequence; تجميع الشموع; ترتيب الصفقات داخل الشمعة",
-        "origin": "PR8 knowledge_index.csv::search_tags",
+        "value": "CME OHLC; bar boundaries; Binance Spot Kline; aggregate volume fields; taker-buy fields; intrabar execution sequence",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Sources S-P4-01/S-P4-03 only: CME chart description and Binance Spot REST GET /api/v3/klines. No universal OHLCV/OBV claim; delta is a consumer derivation with explicit matching assumptions."
       },
       {
         "field": "search_definition",
-        "value": "سجل OHLCV الأساسي للفترة يختزل مسار التداول إلى أسعار افتتاح/أعلى/أدنى/إغلاق وحجم وفق تعريف المزود. لا يحدد ترتيب المسار بين الأعلى والأدنى، ولا يحدد وحده جهة المبادرة. وقد تضم استجابة بعينها حقولًا تجميعية إضافية؛ Binance Spot klines مثلًا توثق حجم شراء taker منفصلًا، ما يسمح بحساب دلتا للشمعة على مستوى التجميع فقط، لا بإعادة بناء ترتيب الصفقات داخلها.",
-        "origin": "PR8 knowledge_index.csv::search_definition",
+        "value": "CME describes OHLC fields per bar and time- or trade-count-based boundaries. Binance Spot GET /api/v3/klines documents response fields including [5] Volume and the taker-buy fields [9] and [10]. These aggregates are not an ordered execution list; any bar-delta formula is a conditional derivation, not a formula published by Binance.",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Sources S-P4-01/S-P4-03 only: CME chart description and Binance Spot REST GET /api/v3/klines. No universal OHLCV/OBV claim; delta is a consumer derivation with explicit matching assumptions."
       },
       {
         "field": "search_application_conditions",
-        "value": "احتفظ باسم endpoint، الزوج والسوق، الوحدة، توقيت الفتح والإغلاق، المنطقة الزمنية، وسياسة الشمعة الجارية. تحقّق من توثيق المصدر؛ قد تكون حقول الإضافات في مزود غير موجودة في آخر.",
-        "origin": "PR8 knowledge_index.csv::search_application_conditions",
+        "value": "Proposed documentation checklist only: for a Binance Spot derivation, identify endpoint, symbol, interval, field pair, units, time settings, coverage, and the consumer's completion rule. This is not a source-imposed requirement. Keep the CME description separate from Binance endpoint semantics.",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Sources S-P4-01/S-P4-03 only: CME chart description and Binance Spot REST GET /api/v3/klines. No universal OHLCV/OBV claim; delta is a consumer derivation with explicit matching assumptions."
       },
       {
         "field": "search_limitations",
-        "value": "لا يجوز استنتاج CVD على مستوى الصفقات أو توقيتها داخل الشمعة من OHLCV القياسي أو OBV. ولا يجوز افتراض وجود حقل taker-buy في مخطط لا يوثقه، أو تعميم دلالة Binance Spot على مزود أو سوق آخر.",
-        "origin": "PR8 knowledge_index.csv::search_limitations",
+        "value": "Do not treat Binance Spot Kline aggregates as ordered executions or as reconstructing each trade's direction or timing. This record does not support a general OHLCV standard, an OBV claim, or transfer to other schemas/products.",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Sources S-P4-01/S-P4-03 only: CME chart description and Binance Spot REST GET /api/v3/klines. No universal OHLCV/OBV claim; delta is a consumer derivation with explicit matching assumptions."
       },
       {
         "field": "search_examples",
-        "value": "مثال صالح: استخدام taker-buy base وtotal base الموثقين في Binance Spot Kline مكتملين لحساب دلتا شمعة منفصلة مع ذكر وحدة الأصل. مثال مضاد: استنتاج جهة المبادرة من لون شمعة أو إجمالي حجم فقط، أو تسمية دلتا الشمعة CVD صفقيًا.",
-        "origin": "PR8 knowledge_index.csv::search_examples",
+        "value": "Hypothetical conditional example: use [5] Volume and [9] Taker buy base asset volume only if units, symbol, interval, coverage, and V=B+S assumptions are verified; do not call the result per-trade CVD. Counterexample: candle color does not identify each execution's taker side or timing.",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Sources S-P4-01/S-P4-03 only: CME chart description and Binance Spot REST GET /api/v3/klines. No universal OHLCV/OBV claim; delta is a consumer derivation with explicit matching assumptions."
       }
     ],
-    "search_terms": [
-      "ohlcv",
-      "data_limits",
-      "OHLCV bar",
-      "intrabar sequence",
-      "تجميع الشموع",
-      "ترتيب الصفقات داخل الشمعة"
-    ],
-    "field_metadata": [
-      {
-        "field": "search_title",
-        "value": "OHLCV تجميع فاقد للتفاصيل داخل الفترة",
-        "origin": "PR8 knowledge_index.csv::search_title",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_tags",
-        "value": "ohlcv; data_limits; OHLCV bar; intrabar sequence; تجميع الشموع; ترتيب الصفقات داخل الشمعة",
-        "origin": "PR8 knowledge_index.csv::search_tags",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_definition",
-        "value": "سجل OHLCV الأساسي للفترة يختزل مسار التداول إلى أسعار افتتاح/أعلى/أدنى/إغلاق وحجم وفق تعريف المزود. لا يحدد ترتيب المسار بين الأعلى والأدنى، ولا يحدد وحده جهة المبادرة. وقد تضم استجابة بعينها حقولًا تجميعية إضافية؛ Binance Spot klines مثلًا توثق حجم شراء taker منفصلًا، ما يسمح بحساب دلتا للشمعة على مستوى التجميع فقط، لا بإعادة بناء ترتيب الصفقات داخلها.",
-        "origin": "PR8 knowledge_index.csv::search_definition",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_application_conditions",
-        "value": "احتفظ باسم endpoint، الزوج والسوق، الوحدة، توقيت الفتح والإغلاق، المنطقة الزمنية، وسياسة الشمعة الجارية. تحقّق من توثيق المصدر؛ قد تكون حقول الإضافات في مزود غير موجودة في آخر.",
-        "origin": "PR8 knowledge_index.csv::search_application_conditions",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_limitations",
-        "value": "لا يجوز استنتاج CVD على مستوى الصفقات أو توقيتها داخل الشمعة من OHLCV القياسي أو OBV. ولا يجوز افتراض وجود حقل taker-buy في مخطط لا يوثقه، أو تعميم دلالة Binance Spot على مزود أو سوق آخر.",
-        "origin": "PR8 knowledge_index.csv::search_limitations",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_examples",
-        "value": "مثال صالح: استخدام taker-buy base وtotal base الموثقين في Binance Spot Kline مكتملين لحساب دلتا شمعة منفصلة مع ذكر وحدة الأصل. مثال مضاد: استنتاج جهة المبادرة من لون شمعة أو إجمالي حجم فقط، أو تسمية دلتا الشمعة CVD صفقيًا.",
-        "origin": "PR8 knowledge_index.csv::search_examples",
-        "weight": null,
-        "scope_gate": null
-      }
-    ]
+    "search_terms": [],
+    "field_metadata": []
   },
   "legacy_record_metadata": {
     "created_at_utc_raw": "2026-12-09",
