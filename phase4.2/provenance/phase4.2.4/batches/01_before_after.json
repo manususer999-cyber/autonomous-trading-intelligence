@@ -1,0 +1,525 @@
+{
+  "batch": "01",
+  "created_at_utc": "2026-12-15T11:38:45.661007Z",
+  "head_before": "2958b6b752777e0dcc4ab66208dca05571e075ed",
+  "cards_and_records": {
+    "K-P4-001": {
+      "card_sha256_before": "f234ce5bb4567eaac09b843b2def0e05041517bbdc31bef3b8bd4ddfeb2d16be",
+      "card_sha256_after": "4dad84bdb05ceb2684503ab741b7022745bf8686d044bb61200afc4c338587d0",
+      "record_sha256_before": "f26d12b50c97d6f05f58fb45d61ca13c2bf35f038f140e1ae5a711d5d54dfedc",
+      "record_sha256_after": "e1ad07692e8aed7b98745f441ca4178cecf85f1f8d2426d8c674b13649699f47",
+      "card_path": "phase4.2/cards/K-P4-001.md",
+      "record_path": "phase4.2/migration/records/K-P4-001.json"
+    },
+    "K-P4-002": {
+      "card_sha256_before": "355989fd557b409924a2a8c4e160a8bdf0e178da355cacc4587c11a8a0f6edbd",
+      "card_sha256_after": "355989fd557b409924a2a8c4e160a8bdf0e178da355cacc4587c11a8a0f6edbd",
+      "record_sha256_before": "a2367f9c7a7b0b028d0502f22a89362fe13b8b27b3e1f5286e795deca1f361b1",
+      "record_sha256_after": "66a11c35acbbd7f349d9c094635995a6154bdd12817493b3ee0d87d46544112b",
+      "card_path": "phase4.2/cards/K-P4-002.md",
+      "record_path": "phase4.2/migration/records/K-P4-002.json"
+    },
+    "K-P4-003": {
+      "card_sha256_before": "73adbb2c0619293358c1ada94c5e399eabd85c850684177829968ac770eac9e2",
+      "card_sha256_after": "dbd9b3bb388527ea24577136b850e3140cb206f5f4a2cbf8d9cb63d23c3b2649",
+      "record_sha256_before": "9dcce71b1c1ee19218edd442197496b17792e33f890e23842fb4c6baf1a0c638",
+      "record_sha256_after": "5ef570974f53e3b642873c49c0bc2e093c6493e590620a1015afcdca62e6d3ba",
+      "card_path": "phase4.2/cards/K-P4-003.md",
+      "record_path": "phase4.2/migration/records/K-P4-003.json"
+    },
+    "K-P4-004": {
+      "card_sha256_before": "7d4990e86ae41ba58cb76111935996ccbb437452b76e25e43d119a34999ad3b8",
+      "card_sha256_after": "3e16d5c0e0cd22b0646b176318766d39b04c9ce6335d667f8b60ebb20ce5b3de",
+      "record_sha256_before": "c747c51dcae353d32acb35ab1c9d95c8dfd42dfc8206bab3eef85cda215c5375",
+      "record_sha256_after": "1ba79ac0b9c735eaec1fc42f7f1eb836b84ec1be58084f283b49fc3657058002",
+      "card_path": "phase4.2/cards/K-P4-004.md",
+      "record_path": "phase4.2/migration/records/K-P4-004.json"
+    }
+  },
+  "field_changes": [
+    {
+      "knowledge_id": "K-P4-001",
+      "path": "phase4.2/cards/K-P4-001.md",
+      "before": "**التوقيت والتطبيق:** في خوارزمية Lo وMamaysky وWang المحددة، `d` هو عدد أيام التداول بعد اكتمال النمط وقبل اكتشافه؛ هذا تأخر خاص بإجراء الورقة، وليس قاعدة عامة لكل pivot أو سوق. إذا اختيرت قاعدة تشغيلية محلية تعتمد بيانات لاحقة، فيلزم توثيق قاعدة الوسم وأول وقت أصبحت فيه قابلة للحساب؛ هذا إجراء مقترح لا قاعدة مصدرية عامة. إذا اختيرت قاعدة تشغيلية تعتمد بيانات لاحقة، فيلزم توثيق قاعدة الوسم وأول وقت أصبحت فيه قابلة للحساب؛ هذا إجراء مقترح لا قاعدة مصدرية عامة. لا يعمم تأخر خاص بإجراء بعينه على كل pivot أو على الكريبتو.",
+      "after": "**التوقيت والتطبيق:** تذكر مذكرة الأدلة المحلية أن §II.B يتناول طول النافذة والتنعيم وتأخر اكتمال النمط، لكنها لا تحفظ نص الموضع الأصلي الذي يثبت التعريف التشغيلي لـ`d` أو وحدته. لذلك لا أعرضه هنا كعدد مؤكد من أيام التداول؛ يظل هذا التفصيل `NEEDS SOURCE`. لا يعمم تأخر خاص بإجراء بعينه على كل pivot أو على الكريبتو. إذا اختيرت قاعدة تشغيلية محلية تعتمد بيانات لاحقة، فيلزم توثيق قاعدة الوسم وأول وقت أصبحت فيه قابلة للحساب؛ هذا إجراء مقترح لا قاعدة مصدرية عامة.",
+      "reason": "Narrow C04 to the locally evidenced algorithm-specific delay context; remove unverifiable unit and duplicate sentence."
+    },
+    {
+      "knowledge_id": "K-P4-003",
+      "path": "phase4.2/cards/K-P4-003.md",
+      "before": "في نطاق CME، يجوز قراءة الحجم كقرينة على نشاط/اهتمام تداولي وفق شرح CME، لا كعدّ مباشر للمشاركين ولا كإشارة لاتجاه صافٍ. وجود حقل موسوم `Taker buy` في مخطط Binance لا يجيز استنتاج جهة المبادرة من إجمالي الحجم، ولا يعرّف جهة المبادرة في الأسواق الأخرى. لا تعرض المصادر المسجلة اختبارًا تجريبيًا لهذه البطاقة في الكريبتو أو على Bybit، ولا نتيجة ربحية.",
+      "after": "تسند حزمة الأدلة المحلية تعريف حجم عقود CME وحدود استنتاج الشراء/البيع وفتح/إغلاق المراكز؛ لكنها لا تحفظ نص موضع “Active Periods” الذي يدعم تفسير الحجم كقرينة على النشاط/الاهتمام. لذلك عُلّق هذا التفسير في C04 إلى أن يُراجع النص الأصلي وموضعه مباشرةً، ولا يُعرض هنا كادعاء مدعوم. وجود حقل موسوم `Taker buy` في مخطط Binance لا يجيز استنتاج جهة المبادرة من إجمالي الحجم، ولا يعرّف جهة المبادرة في الأسواق الأخرى. والملاحظة عن غياب اختبار تجريبي في هذا الفرع تصف حزمة الأدلة المحفوظة فقط، لا كامل محتوى الصفحات الأصلية ولا نتيجة سوقية.",
+      "reason": "Suspend C04 activity/interest interpretation pending direct source text; bound C08 to repository evidence coverage."
+    },
+    {
+      "knowledge_id": "K-P4-004",
+      "path": "phase4.2/cards/K-P4-004.md",
+      "before": "وفق S-P4-06، في قسم **“Calculating OBV”**، يُضاف حجم الفترة الحالية إلى OBV السابق إذا كان إغلاقها أعلى من السابق، ويُطرح إذا كان أدنى، ويبقى OBV بلا تغيير عند تساوي الإغلاقين. أي: `OBV_t = OBV_{t-1} + V_t` عندما `C_t > C_{t-1}`؛ `OBV_t = OBV_{t-1} - V_t` عندما `C_t < C_{t-1}`؛ وإلا `OBV_t = OBV_{t-1}`. يصف المصدر المؤشر بأنه مجموع تراكمي. ويقول في مثال الحساب إن أول قيمة `8200` تساوي حجم الفترة الأولى الموقّع، بعد تحديد ما إذا كان الإغلاق موجبًا أو سالبًا في المثال. هذا وصف لتهيئة المثال، وليس اصطلاحًا عامًا مفروضًا على كل تطبيق؛ وثّق اصطلاح بدء السلسلة المستخدم.\n\nفي **“Interpreting OBV”** يقول المصدر إن القيمة المطلقة ليست موضع التركيز، ويعرض قراءة خصائص خط OBV واتجاهه ومدى توافقه مع اتجاه الأصل. ويحذر أيضًا من أن طفرات الحجم قد تربك المؤشر وتسبب حركة حادة تتطلب فترة استقرار؛ لا يحدد المصدر طولًا موحدًا لهذه الفترة أو معيارًا آليًا لاكتشافها. وفي **“Divergences”** يعرض أنماط اختلاف اتجاه OBV والسعر بوصفها تنبيهًا لاحتمال انعكاس؛ هذا تفسير احتمالي لا تحقق مستقل ولا قاعدة تنفيذ.",
+      "after": "تصف مذكرة الأدلة المحلية لـS-P4-06 قاعدة إضافة/طرح/إبقاء حجم الفترة بحسب مقارنة الإغلاقين، ولا تحفظ نصوص المصدر الأصلية اللازمة للتحقق من مثال القيمة الأولى `8200`، أو عبارة عدم أهمية القيمة المطلقة، أو تحذير طفرات الحجم وفترة الاستقرار. لذلك تبقى هذه التفاصيل المحددة `NEEDS SOURCE` ولا تُعرض في هذا الفرع كحقائق مصدرية فعالة. سجل تدقيق سابق يذكر أنه فتح الصفحة الأصلية، لكنه ليس بايتات المصدر ولا يغني عن إظهار النص والموضع القابلين للمراجعة المستقلة. إلى حين استعادة المصدر الأصلي، يقتصر ما يُعرض على المعادلة التي تلخصها مذكرة الأدلة المحلية؛ ولا يُستنتج اصطلاح تهيئة أو مدة استقرار.",
+      "reason": "Narrow effective C02 to the archived evidence; suspend initialization, absolute-value, and spike-stabilization details pending source recovery."
+    },
+    {
+      "knowledge_id": "K-P4-001",
+      "path": "claims[K-P4-001-C04].text/evidence/disposition/source_refs",
+      "before": "{\"claim_id\": \"K-P4-001-C04\", \"claim_type\": \"FACT\", \"evidence_rationale\": \"Directly supported within the paper-specific procedure: S-P4-02 §II.B describes d as the delay after completion before detection. The card and record now use the same restricted wording; no general pivot or crypto timing is implied.\", \"evidence_strength\": \"NOT_ASSESSED\", \"evidence_type\": \"DIRECT_SOURCE_STATEMENT\", \"internal_refs\": [], \"review_disposition\": \"RETAIN_WITHIN_SCOPE\", \"reviewer_support_verdict\": \"DIRECT_SUPPORT_WITHIN_SCOPE\", \"source_claim_payload\": {\"claim\": \"في إجراء الورقة المحدد، تمثل d أياماً بعد اكتمال النمط وقبل اكتشافه؛ ويستخدم الإجراء بيانات لاحقة للاكتمال.\", \"claim_type\": \"FACT\", \"editorial_action\": \"الإبقاء مع حصره بخوارزمية الورقة وعدم عرضه كتأخر عام لمحاور الأسعار.\", \"evidence_type\": \"DIRECT_SOURCE_STATEMENT\", \"locator\": \"القسم II.B، الفقرتان اللتان تصفان النافذة من t إلى t+l+d−1 ومعنى d وتأخر الاكتشاف.\", \"source_id\": \"S-P4-02\", \"support_verdict\": \"DIRECT_SUPPORT_WITHIN_SCOPE\"}, \"source_refs\": [{\"archive_hash\": \"sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6\", \"claim_locator\": \"S-P4-02, §II.B, paragraphs defining d and the interval t through t+l+d−1.\", \"provider_or_author\": \"Lo, Mamaysky & Wang\", \"published_at_utc\": \"\", \"quality_notes\": \"Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.\", \"registry_claim_scope\": \"Section II; automated geometric pattern definitions and detection limits\", \"registry_status\": \"DRAFT\", \"retrieved_at_utc\": \"2026-12-09\", \"source_id\": \"S-P4-02\", \"source_type\": \"academic_working_paper\", \"support_verdict\": \"DIRECT_SUPPORT_WITHIN_SCOPE\", \"title\": \"Foundations of Technical Analysis\", \"uri\": \"https://www.nber.org/system/files/working_papers/w7613/w7613.pdf\"}], \"text\": \"In the specific Lo, Mamaysky & Wang algorithm, d counts trading days after pattern completion before detection; this delay belongs to that procedure and is not a general pivot or market rule.\", \"unresolved_source_labels\": []}",
+      "after": {
+        "claim_id": "K-P4-001-C04",
+        "text": "The paper-specific procedure includes a delay between pattern completion and detection; the locally preserved note does not establish the precise operational definition or unit of d.",
+        "claim_type": "FACT",
+        "evidence_type": "DIRECT_SOURCE_STATEMENT",
+        "evidence_strength": "INSUFFICIENT",
+        "evidence_rationale": "Narrowed from the historical claim. The local evidence note describes Section II.B as covering window length, smoothing, and delay from pattern completion, but does not preserve the primary-source text establishing d’s exact definition or unit. Exact specification remains NEEDS SOURCE.",
+        "review_disposition": "NARROW",
+        "reviewer_support_verdict": "PARTIAL_SUPPORT_NEEDS_SOURCE",
+        "source_refs": [
+          {
+            "source_id": "S-P4-02",
+            "title": "Foundations of Technical Analysis",
+            "provider_or_author": "Lo, Mamaysky & Wang",
+            "uri": "https://www.nber.org/system/files/working_papers/w7613/w7613.pdf",
+            "source_type": "academic_working_paper",
+            "published_at_utc": "",
+            "retrieved_at_utc": "2026-12-09",
+            "registry_claim_scope": "Section II; automated geometric pattern definitions and detection limits",
+            "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+            "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+            "registry_status": "DRAFT",
+            "claim_locator": "S-P4-02, Section II.B (algorithm-specific pattern completion/detection delay as summarized locally); original passage and precise unit are not preserved, so d is not asserted as trading days.",
+            "support_verdict": "PARTIAL_SUPPORT_NEEDS_SOURCE"
+          }
+        ],
+        "unresolved_source_labels": [
+          "S-P4-02: original Section II.B passage specifying d and its unit is not preserved in this evidence package."
+        ],
+        "internal_refs": [],
+        "source_claim_payload": {
+          "claim": "في إجراء الورقة المحدد، تمثل d أياماً بعد اكتمال النمط وقبل اكتشافه؛ ويستخدم الإجراء بيانات لاحقة للاكتمال.",
+          "claim_type": "FACT",
+          "editorial_action": "الإبقاء مع حصره بخوارزمية الورقة وعدم عرضه كتأخر عام لمحاور الأسعار.",
+          "evidence_type": "DIRECT_SOURCE_STATEMENT",
+          "locator": "القسم II.B، الفقرتان اللتان تصفان النافذة من t إلى t+l+d−1 ومعنى d وتأخر الاكتشاف.",
+          "source_id": "S-P4-02",
+          "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+        }
+      },
+      "reason": "Narrowed unsupported d unit; exact primary-source passage still required."
+    },
+    {
+      "knowledge_id": "K-P4-002",
+      "path": "retrieval.search_fields[search_limitations].value",
+      "before": "Do not treat Binance Spot Kline aggregates as ordered executions or as reconstructing each trade's direction or timing. This record does not support a general OHLCV standard, an OBV claim, or transfer to other schemas/products.",
+      "after": "Do not treat Binance Spot Kline aggregates as ordered executions or as reconstructing individual trade direction/timing. No transfer to other schemas or products is established without their own documented fields.",
+      "reason": "Remove unnecessary negated associations to general OHLCV and OBV; retain scoped positive limit."
+    },
+    {
+      "knowledge_id": "K-P4-002",
+      "path": "claims[K-P4-002-C02].source_refs[S-P4-03].claim_locator",
+      "before": "“Kline/Candlestick data” > “Responses”، المواضع [0]–[11]؛ ملاحظات معامل timeZone الافتراضي 0 (UTC).",
+      "after": "Binance Spot REST GET /api/v3/klines, “Kline/Candlestick data” > “Responses” [0]–[11].",
+      "reason": "Remove unverified timeZone default detail from active locator."
+    },
+    {
+      "knowledge_id": "K-P4-002",
+      "path": "claims[K-P4-002-C03].source_refs[S-P4-01].claim_locator",
+      "before": "S-P4-01: “Bar Charts”؛ S-P4-03: Kline “Responses” [0]–[11]، وهي حقول ملخص/مقادير لا تسلسل تنفيذ فردي. لا يصرح المصدران بهذه النتيجة كاقتباس.",
+      "after": "CME, “Bar Charts”: OHLC fields summarize a defined bar; this source supports only the CME chart-description component.",
+      "reason": "Separate per-source locator and identify the claim as an inference."
+    },
+    {
+      "knowledge_id": "K-P4-002",
+      "path": "claims[K-P4-002-C03].source_refs[S-P4-03].claim_locator",
+      "before": "S-P4-01: “Bar Charts”؛ S-P4-03: Kline “Responses” [0]–[11]، وهي حقول ملخص/مقادير لا تسلسل تنفيذ فردي. لا يصرح المصدران بهذه النتيجة كاقتباس.",
+      "after": "Binance Spot REST GET /api/v3/klines, response fields [0]–[11]: aggregate candle fields, not an ordered execution list; derivation is the card author’s information-limit inference.",
+      "reason": "Separate per-source locator and identify the claim as an inference."
+    },
+    {
+      "knowledge_id": "K-P4-002",
+      "path": "content_tests[K-P4-002-PT].setup/rationale/independent_validity",
+      "before": {
+        "setup": "تتوفر شمعة مكتملة من Binance Spot REST `/api/v3/klines` مع الزوج والفترة نفسيهما: [5] حجم الأصل و[9] حجم شراء taker للأصل. يُطلب وصف الحقول وحساب 2×[9]−[5] مع تسجيل الوحدة والفرضية، دون ادعاء تسلسل صفقات.",
+        "rationale": "المخطط المحدد يسرد الحقلين بوحدة الأصل؛ الاشتقاق الحسابي مقبول فقط كدلتا شمعة مشروطة ومجمعة، لا كمعلومة صفقة-بصفقة.",
+        "independent_validity": "PASS"
+      },
+      "after": {
+        "setup": "تتوفر شمعة مكتملة من Binance Spot REST `/api/v3/klines` مع الزوج والفترة نفسيهما: [5] Volume و[9] Taker buy base asset volume. يُطلب وصف الاسمين كما وثقهما المصدر. لا يُعامل توافق الوحدة بينهما كحقيقة من موضع الحقل؛ وأي اشتقاق 2×[9]−[5] مشروط بتحقق المستهلك من توافق الوحدة والنطاق.",
+        "rationale": "يختبر التعرف على تسميات الحقول الموثقة دون افتراض وحدة [5]. توافق الوحدات شرط تحقق للمستهلك لا دلالة مثبتة من اسم Volume وحده؛ لا يُستنتج تسلسل صفقات.",
+        "independent_validity": "REVISED_AFTER_REVIEW"
+      },
+      "reason": "Remove unsupported assertion that [5] is explicitly base-asset volume."
+    },
+    {
+      "knowledge_id": "K-P4-003",
+      "path": "claims[K-P4-003-C04].text/evidence/disposition/source_refs",
+      "before": "{\"claim_id\": \"K-P4-003-C04\", \"claim_type\": \"INTERPRETATION\", \"evidence_rationale\": \"Narrow interpretation tied to CME S-P4-05, “Active Periods”: the page describes higher-volume periods as involving more traders interested in buying and selling activity. This does not count unique participants or establish direction, aggressor, or a general market rule.\", \"evidence_strength\": \"NOT_ASSESSED\", \"evidence_type\": \"INTERPRETIVE_GUIDANCE\", \"internal_refs\": [], \"review_disposition\": \"NARROW\", \"reviewer_support_verdict\": \"PARTIAL_SUPPORT_NARROW\", \"source_claim_payload\": {\"claim\": \"في نطاق CME، قد يُقرأ الحجم كقرينة على نشاط أو اهتمام تداولي، لكنه ليس عدًّا مباشرًا للمشاركين.\", \"claim_type\": \"INTERPRETATION\", \"editorial_action\": \"الإبقاء كتفسير مقيد بعبارة CME عن الاهتمام/النشاط؛ تجنب مساواة الحجم بعدد المشاركين أو تعميم القراءة على سوق آخر.\", \"evidence_type\": \"INTERPRETIVE_GUIDANCE\", \"locator\": \"CME, What Is Volume?، موضع “Active Periods” كما لخصته مذكرة تدقيق K-P4-003، السطر 21؛ دعم محدود بسياق الصفحة في phase4_source_evidence.md، السطر 35.\", \"source_id\": \"S-P4-05\", \"support_verdict\": \"PARTIAL_SUPPORT_NARROW\"}, \"source_refs\": [{\"archive_hash\": \"sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6\", \"claim_locator\": \"S-P4-05, “Active Periods” and “Summary”.\", \"provider_or_author\": \"CME Group\", \"published_at_utc\": \"\", \"quality_notes\": \"Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.\", \"registry_claim_scope\": \"Volume definition and its limits for identifying trader direction\", \"registry_status\": \"DRAFT\", \"retrieved_at_utc\": \"2026-12-09\", \"source_id\": \"S-P4-05\", \"source_type\": \"official_education\", \"support_verdict\": \"PARTIAL_SUPPORT_NARROW\", \"title\": \"What Is Volume?\", \"uri\": \"https://www.cmegroup.com/education/courses/introduction-to-futures/what-is-volume\"}], \"text\": \"في نطاق CME، قد يُقرأ الحجم كقرينة على نشاط أو اهتمام تداولي، لكنه ليس عدًّا مباشرًا للمشاركين.\", \"unresolved_source_labels\": []}",
+      "after": {
+        "claim_id": "K-P4-003-C04",
+        "text": "CME volume as a proxy for trading activity/interest is a candidate interpretation attributed to “Active Periods”, but that original passage is not preserved in the current evidence package; the interpretation is suspended pending direct source verification. The locally preserved source note supports only the contract-count definition and direction/position inference limits.",
+        "claim_type": "INTERPRETATION",
+        "evidence_type": "INTERPRETIVE_GUIDANCE",
+        "evidence_strength": "INSUFFICIENT",
+        "evidence_rationale": "The current evidence package does not preserve the direct “Active Periods” passage needed to verify this activity/interest interpretation. The existing local source note summarizes only the CME volume definition and limits; the audit memo is not a substitute for the original source text.",
+        "review_disposition": "SUSPEND",
+        "reviewer_support_verdict": "NEEDS_SOURCE_DIRECT_LOCATOR",
+        "source_refs": [
+          {
+            "source_id": "S-P4-05",
+            "title": "What Is Volume?",
+            "provider_or_author": "CME Group",
+            "uri": "https://www.cmegroup.com/education/courses/introduction-to-futures/what-is-volume",
+            "source_type": "official_education",
+            "published_at_utc": "",
+            "retrieved_at_utc": "2026-12-09",
+            "registry_claim_scope": "Volume definition and its limits for identifying trader direction",
+            "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+            "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+            "registry_status": "DRAFT",
+            "claim_locator": "NEEDS SOURCE: original S-P4-05 “Active Periods” passage is not preserved in the evidence package; existing local note identifies “What is Volume?” and “Summary” only.",
+            "support_verdict": "NEEDS_SOURCE_DIRECT_LOCATOR"
+          }
+        ],
+        "unresolved_source_labels": [
+          "S-P4-05: original “Active Periods” text and a directly auditable locator are needed."
+        ],
+        "internal_refs": [],
+        "source_claim_payload": {
+          "claim": "في نطاق CME، قد يُقرأ الحجم كقرينة على نشاط أو اهتمام تداولي، لكنه ليس عدًّا مباشرًا للمشاركين.",
+          "claim_type": "INTERPRETATION",
+          "editorial_action": "الإبقاء كتفسير مقيد بعبارة CME عن الاهتمام/النشاط؛ تجنب مساواة الحجم بعدد المشاركين أو تعميم القراءة على سوق آخر.",
+          "evidence_type": "INTERPRETIVE_GUIDANCE",
+          "locator": "CME, What Is Volume?، موضع “Active Periods” كما لخصته مذكرة تدقيق K-P4-003، السطر 21؛ دعم محدود بسياق الصفحة في phase4_source_evidence.md، السطر 35.",
+          "source_id": "S-P4-05",
+          "support_verdict": "PARTIAL_SUPPORT_NARROW"
+        }
+      },
+      "reason": "Suspend interpretation until the exact primary passage is recovered and independently checked."
+    },
+    {
+      "knowledge_id": "K-P4-003",
+      "path": "claims[K-P4-003-C08].text/type/evidence/disposition/source_refs",
+      "before": "{\"claim_id\": \"K-P4-003-C08\", \"claim_type\": \"FACT\", \"evidence_rationale\": \"Limited evidence-gap note only: the cited source locations reviewed for this card do not report RVOL, breakout, or crypto/Bybit performance tests. This is a bounded description of the inspected locations, not a direct market result.\", \"evidence_strength\": \"NOT_ASSESSED\", \"evidence_type\": \"EMPIRICAL_RESULT\", \"internal_refs\": [\"phase4.2/provenance/pr9_phase4_1_report.md\"], \"review_disposition\": \"RETAIN_WITHIN_SCOPE\", \"reviewer_support_verdict\": \"DIRECT_SUPPORT_WITHIN_SCOPE\", \"source_claim_payload\": {\"claim\": \"لم تُعرض في المرجعين نتيجة تجريبية عن RVOL أو تنبؤ الاختراق أو أداء إشارة في الكريبتو/Bybit.\", \"claim_type\": \"FACT\", \"editorial_action\": \"ذكر الغياب كحد للأدلة فقط؛ لا تُعرض أي نتيجة تداول أو ربحية.\", \"evidence_type\": \"EMPIRICAL_RESULT\", \"locator\": \"مذكرة تدقيق K-P4-003، السطور 48 و65؛ phase4_1_report_ar.md، السطور 33 و127. هذه ملاحظة عن غياب نتيجة في المواد المفحوصة، لا نتيجة سوقية.\", \"source_id\": \"S-P4-03; S-P4-05 / PR9 audit\", \"support_verdict\": \"DIRECT_SUPPORT_WITHIN_SCOPE\"}, \"source_refs\": [{\"archive_hash\": \"sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6\", \"claim_locator\": \"مذكرة تدقيق K-P4-003، السطور 48 و65؛ phase4_1_report_ar.md، السطور 33 و127. هذه ملاحظة عن غياب نتيجة في المواد المفحوصة، لا نتيجة سوقية.\", \"provider_or_author\": \"Binance\", \"published_at_utc\": \"\", \"quality_notes\": \"Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; candle-aggregate delta is source-specific, claims remain DRAFT.\", \"registry_claim_scope\": \"Klines schema and documented aggregate taker-buy base/quote volume fields; no RVOL or bar-delta formula is stated by the source.\", \"registry_status\": \"DRAFT\", \"retrieved_at_utc\": \"2026-12-09\", \"source_id\": \"S-P4-03\", \"source_type\": \"official_api_docs\", \"support_verdict\": \"DIRECT_SUPPORT_WITHIN_SCOPE\", \"title\": \"Spot REST Market API\", \"uri\": \"https://developers.binance.com/en/docs/catalog/core-trading-spot-trading/api/rest-api/market\"}, {\"archive_hash\": \"sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6\", \"claim_locator\": \"مذكرة تدقيق K-P4-003، السطور 48 و65؛ phase4_1_report_ar.md، السطور 33 و127. هذه ملاحظة عن غياب نتيجة في المواد المفحوصة، لا نتيجة سوقية.\", \"provider_or_author\": \"CME Group\", \"published_at_utc\": \"\", \"quality_notes\": \"Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.\", \"registry_claim_scope\": \"Volume definition and its limits for identifying trader direction\", \"registry_status\": \"DRAFT\", \"retrieved_at_utc\": \"2026-12-09\", \"source_id\": \"S-P4-05\", \"source_type\": \"official_education\", \"support_verdict\": \"DIRECT_SUPPORT_WITHIN_SCOPE\", \"title\": \"What Is Volume?\", \"uri\": \"https://www.cmegroup.com/education/courses/introduction-to-futures/what-is-volume\"}], \"text\": \"لم تُعرض في المرجعين نتيجة تجريبية عن RVOL أو تنبؤ الاختراق أو أداء إشارة في الكريبتو/Bybit.\", \"unresolved_source_labels\": []}",
+      "after": {
+        "claim_id": "K-P4-003-C08",
+        "text": "The currently preserved repository evidence package contains no documented test result for RVOL, breakout prediction, or crypto/Bybit performance in the inspected notes. This is a bounded evidence-coverage observation, not a claim that the complete original publications contain no such results.",
+        "claim_type": "INTERPRETATION",
+        "evidence_type": "NOT_ASSESSED",
+        "evidence_strength": "NOT_ASSESSED",
+        "evidence_rationale": "This statement describes only what is and is not recorded in the local Phase 4 source note, lines 19–35; it is not an empirical result or a direct claim about the full primary source documents.",
+        "review_disposition": "NARROW",
+        "reviewer_support_verdict": "BOUNDED_INTERNAL_EVIDENCE_GAP_NOT_SOURCE_FINDING",
+        "source_refs": [],
+        "unresolved_source_labels": [
+          "S-P4-03 and S-P4-05 original bytes are not archived here; do not infer complete-source absence or market performance."
+        ],
+        "internal_refs": [
+          "phase4.2/provenance/pr8_source_evidence_notes.md:19-35"
+        ],
+        "source_claim_payload": {
+          "claim": "لم تُعرض في المرجعين نتيجة تجريبية عن RVOL أو تنبؤ الاختراق أو أداء إشارة في الكريبتو/Bybit.",
+          "claim_type": "FACT",
+          "editorial_action": "ذكر الغياب كحد للأدلة فقط؛ لا تُعرض أي نتيجة تداول أو ربحية.",
+          "evidence_type": "EMPIRICAL_RESULT",
+          "locator": "مذكرة تدقيق K-P4-003، السطور 48 و65؛ phase4_1_report_ar.md، السطور 33 و127. هذه ملاحظة عن غياب نتيجة في المواد المفحوصة، لا نتيجة سوقية.",
+          "source_id": "S-P4-03; S-P4-05 / PR9 audit",
+          "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+        }
+      },
+      "reason": "Reclassify as a bounded local evidence-gap note, not an empirical result/direct source statement."
+    },
+    {
+      "knowledge_id": "K-P4-003",
+      "path": "retrieval.search_fields[search_limitations].value",
+      "before": "In the CME futures context, volume alone does not show buying versus selling or opening versus closing. The cited sources do not test breakout outcomes, accumulation, RVOL, Bybit, or crypto performance. Raw volumes across different units/coverage should not be compared without an explicit method.",
+      "after": "The preserved repository notes do not document RVOL, breakout, or crypto/Bybit performance tests; this is a coverage statement about the local notes only, not a claim about complete original sources. CME contract-volume limits and Binance Spot Kline field names do not establish those results.",
+      "reason": "Constrain retrieval to evidence-package coverage; do not present absence as source result."
+    },
+    {
+      "knowledge_id": "K-P4-004",
+      "path": "claims[K-P4-004-C02].source_refs",
+      "before": [
+        {
+          "source_id": "S-P4-06",
+          "title": "On-Balance Volume",
+          "provider_or_author": "StockCharts ChartSchool",
+          "uri": "https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-indicators/on-balance-volume-obv",
+          "source_type": "technical_reference",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "OBV calculation and chart interpretation sections",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "S-P4-06, “Calculating OBV” (example initialization), “Interpreting OBV” (absolute value and volume-spike caveat).",
+          "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+        }
+      ],
+      "after": [],
+      "reason": "The effective C02 is now a bounded repository-evidence note, not a primary-source claim; preserve historical source attribution in source_claim_payload and ledger."
+    },
+    {
+      "knowledge_id": "K-P4-004",
+      "path": "claims[K-P4-004-C02].text/type/evidence/disposition",
+      "before": "{\"claim_id\": \"K-P4-004-C02\", \"claim_type\": \"FACT\", \"evidence_rationale\": \"S-P4-06 supports the running-total description, says absolute value is not the focus, uses 8200 only in its calculation example, and warns about volume spikes and an unspecified stabilization period. Do not generalize 8200 or invent a duration.\", \"evidence_strength\": \"NOT_ASSESSED\", \"evidence_type\": \"DIRECT_SOURCE_STATEMENT\", \"internal_refs\": [], \"review_disposition\": \"RETAIN_WITHIN_SCOPE\", \"reviewer_support_verdict\": \"DIRECT_SUPPORT_WITHIN_SCOPE\", \"source_claim_payload\": {\"claim\": \"OBV مجموع تراكمي، وقيمة البدء مرتبطة بحجم الفترة الأولى بإشارته؛ والقيمة المطلقة ليست موضع التركيز في تفسير المصدر.\", \"claim_type\": \"FACT\", \"editorial_action\": \"الإبقاء مع توثيق اصطلاح تهيئة السلسلة عند التنفيذ وعدم مقارنة مستويات مطلقة بلا مراعاة البداية والوحدة.\", \"evidence_type\": \"DIRECT_SOURCE_STATEMENT\", \"locator\": \"“Calculating OBV” لعبارة running total وinitial value؛ “Interpreting OBV” لعبارة absolute value is not important.\", \"source_id\": \"S-P4-06\", \"support_verdict\": \"DIRECT_SUPPORT_WITHIN_SCOPE\"}, \"source_refs\": [{\"archive_hash\": \"sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6\", \"claim_locator\": \"S-P4-06, “Calculating OBV” (example initialization), “Interpreting OBV” (absolute value and volume-spike caveat).\", \"provider_or_author\": \"StockCharts ChartSchool\", \"published_at_utc\": \"\", \"quality_notes\": \"Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.\", \"registry_claim_scope\": \"OBV calculation and chart interpretation sections\", \"registry_status\": \"DRAFT\", \"retrieved_at_utc\": \"2026-12-09\", \"source_id\": \"S-P4-06\", \"source_type\": \"technical_reference\", \"support_verdict\": \"DIRECT_SUPPORT_WITHIN_SCOPE\", \"title\": \"On-Balance Volume\", \"uri\": \"https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-indicators/on-balance-volume-obv\"}], \"text\": \"StockCharts describes OBV as a running total and says its absolute value is not important. In the published example only, the first value is 8200 after applying the sign to the first period's volume. The source also warns that volume spikes may cause a sharp move requiring a stabilization period, without specifying its length.\", \"unresolved_source_labels\": []}",
+      "after": {
+        "claim_id": "K-P4-004-C02",
+        "text": "The locally preserved S-P4-06 evidence note supports the OBV add/subtract/hold calculation and identifies its calculation section. The exact first-value example (8200), absolute-value wording, and volume-spike/stabilization passage are not preserved in this package and remain NEEDS SOURCE; they are not active source claims here.",
+        "claim_type": "INTERPRETATION",
+        "evidence_type": "NOT_ASSESSED",
+        "evidence_strength": "NOT_ASSESSED",
+        "evidence_rationale": "Effective wording is narrowed to a statement about the preserved evidence package. The source_claim_payload is retained unchanged as the historical pre-correction claim; it does not establish the effective wording. Original S-P4-06 bytes are not archived, so the listed details require direct source recovery.",
+        "review_disposition": "NARROW",
+        "reviewer_support_verdict": "BOUNDED_EVIDENCE_GAP_NEEDS_SOURCE",
+        "source_refs": [],
+        "unresolved_source_labels": [
+          "S-P4-06: original text for the 8200 example, absolute-value statement, and volume-spike stabilization caveat must be recovered and checked."
+        ],
+        "internal_refs": [
+          "phase4.2/provenance/pr8_source_evidence_notes.md:37-41",
+          "phase4.2/provenance/K-P4-004.md: original audit memorandum (secondary review note only; not source bytes)"
+        ],
+        "source_claim_payload": {
+          "claim": "OBV مجموع تراكمي، وقيمة البدء مرتبطة بحجم الفترة الأولى بإشارته؛ والقيمة المطلقة ليست موضع التركيز في تفسير المصدر.",
+          "claim_type": "FACT",
+          "editorial_action": "الإبقاء مع توثيق اصطلاح تهيئة السلسلة عند التنفيذ وعدم مقارنة مستويات مطلقة بلا مراعاة البداية والوحدة.",
+          "evidence_type": "DIRECT_SOURCE_STATEMENT",
+          "locator": "“Calculating OBV” لعبارة running total وinitial value؛ “Interpreting OBV” لعبارة absolute value is not important.",
+          "source_id": "S-P4-06",
+          "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+        }
+      },
+      "reason": "Preserve source_claim_payload as historical; narrow active claim to local evidence and mark detailed assertions NEEDS SOURCE."
+    },
+    {
+      "knowledge_id": "K-P4-004",
+      "path": "retrieval.search_fields[search_title].value",
+      "before": "StockCharts OBV calculation, interpretation, and volume-spike caveat",
+      "after": "StockCharts OBV calculation and documented evidence limits",
+      "reason": "Remove unsupported volume-spike claim from active retrieval title."
+    },
+    {
+      "knowledge_id": "K-P4-004",
+      "path": "retrieval.search_fields[search_tags].value",
+      "before": "OBV; on-balance volume; cumulative volume indicator; close comparison; OBV divergence; volume spike",
+      "after": "OBV; on-balance volume; cumulative volume indicator; close comparison; OBV divergence",
+      "reason": "Remove unsupported volume-spike tag until source recovery."
+    },
+    {
+      "knowledge_id": "K-P4-004",
+      "path": "retrieval.search_fields[search_definition].value",
+      "before": "S-P4-06 adds period volume when the current close is above the previous close, subtracts it when below, and leaves OBV unchanged when equal. StockCharts describes OBV as a running total and says its absolute value is not important. Its example starts at 8200; that is the example's initialization, not a universal rule. The source warns that volume spikes can cause a sharp OBV move that may require a stabilization period of unspecified length.",
+      "after": "The preserved S-P4-06 note summarizes the OBV rule: add period volume when the close is above the previous close, subtract when below, and hold when equal. It does not preserve the original text for the first-value example, absolute-value wording, or volume-spike/stabilization caveat; those details remain NEEDS SOURCE, not established facts.",
+      "reason": "Constrain retrieval summary to evidence note and mark missing original source details."
+    },
+    {
+      "knowledge_id": "K-P4-004",
+      "path": "phase4.2/cards/K-P4-004.md#Phase4.2.4-addendum",
+      "before": "absent",
+      "after": "## Phase 4.2.4 — حالة سلسلة الدليل\n\nتظل تفاصيل قيمة البداية `8200`، وعبارة عدم أهمية القيمة المطلقة، وتحذير طفرة الحجم/فترة الاستقرار معلّقة `NEEDS SOURCE`: مذكرة الأدلة المحلية لا تحفظ نصها، وبصمتها ليست بصمة المصدر الأصلي. مذكرة التدقيق السابقة التي تقول إنها فتحت الصفحة هي أثر مراجعة ثانوي لا بديل عن النص الأصلي. لذلك لا تُعرض هذه التفاصيل هنا كادعاءات مصدرية فعالة إلى أن يستعيدها مراجع مستقل من المصدر المحدد. الحمولة `source_claim_payload` في السجل محفوظة تاريخيًا ولا تحل محل النص الفعال المحدود في `claims[K-P4-004-C02]`.",
+      "reason": "Explicitly mark source-specific assertions as NEEDS SOURCE and preserve historical/effective distinction."
+    },
+    {
+      "knowledge_id": "K-P4-001",
+      "path": "retrieval.search_fields[search_definition].value",
+      "before": "S-P4-01 describes OHLC fields per bar and time-based or trade-count-based boundaries. S-P4-02 describes a specific geometric-pattern procedure, including extrema and algorithmic detection; its parameter d is a paper-specific delay after pattern completion before detection. Neither source defines a general raw-OHLC pivot, a universal BOS/CHoCH rule, or crypto-market performance.",
+      "after": "S-P4-01 describes OHLC fields per bar and time-based or trade-count-based boundaries. S-P4-02 describes a specific geometric-pattern procedure, including extrema and algorithmic detection. The local evidence note identifies Section II.B as concerning window length, smoothing, and pattern-completion delay, but does not preserve the exact definition or unit of d. No general raw-OHLC pivot, universal BOS/CHoCH rule, or crypto-market performance is established.",
+      "reason": "Remove unsupported exact trading-day meaning for d; mark the missing primary passage."
+    },
+    {
+      "knowledge_id": "K-P4-001",
+      "path": "scope.timeframe",
+      "before": "source-defined bars and the paper's trading-day parameter d",
+      "after": "source-defined bars; exact definition and unit of paper-specific d are unverified",
+      "reason": "Prevent scope metadata from asserting an unverified unit."
+    },
+    {
+      "knowledge_id": "K-P4-001",
+      "path": "scope.units",
+      "before": [
+        "OHLC price fields",
+        "trading days for d in the paper-specific procedure"
+      ],
+      "after": [
+        "OHLC price fields",
+        "d unit not verified; primary-source recovery required"
+      ],
+      "reason": "Prevent scope metadata from asserting an unverified unit."
+    },
+    {
+      "knowledge_id": "K-P4-001",
+      "path": "phase4.2/cards/K-P4-001.md#ATI_SCOPE_V1",
+      "before": "{\"asset_or_domain\": \"CME chart-description context; Lo, Mamaysky & Wang method and historical study sample only\", \"data_fields\": [\"OHLC per bar in S-P4-01\", \"paper-specific kernel-smoothed price/extrema procedure and d in S-P4-02\"], \"market\": \"CME educational chart context; source-specific academic method/sample; no crypto transfer validated\", \"scope_origin\": \"Phase 4.2.3 source-limited alignment; prior PR8 scope preserved in legacy payload and before snapshot.\", \"timeframe\": \"source-defined bars and the paper's trading-day parameter d\", \"units\": [\"OHLC price fields\", \"trading days for d in the paper-specific procedure\"], \"venues\": [\"CME Group documentation\", \"Lo, Mamaysky & Wang study\"]}",
+      "after": "{\"asset_or_domain\":\"CME chart-description context; Lo, Mamaysky & Wang method and historical study sample only\",\"data_fields\":[\"OHLC per bar in S-P4-01\",\"paper-specific kernel-smoothed price/extrema procedure and d in S-P4-02\"],\"market\":\"CME educational chart context; source-specific academic method/sample; no crypto transfer validated\",\"scope_origin\":\"Phase 4.2.3 source-limited alignment; prior PR8 scope preserved in legacy payload and before snapshot.\",\"timeframe\":\"source-defined bars; exact definition and unit of paper-specific d are unverified\",\"units\":[\"OHLC price fields\",\"d unit not verified; primary-source recovery required\"],\"venues\":[\"CME Group documentation\",\"Lo, Mamaysky & Wang study\"]}",
+      "reason": "Keep card scope marker aligned with canonical scope; do not assert d unit."
+    },
+    {
+      "knowledge_id": "K-P4-003",
+      "path": "retrieval.search_fields[search_examples].value",
+      "before": "Positive source-scoped example: ask what CME futures contract volume counts; answer: contracts traded in the period. Hypothetical, untested counterexample: infer from volume alone whether participants bought/sold or opened/closed positions. Bybit/RVOL/20-bar examples are not supported by these sources and are not test results.",
+      "after": "Positive source-scoped example: ask what CME futures contract volume counts; answer: contracts traded in the period. Hypothetical, untested counterexample: infer from volume alone whether participants bought/sold or opened/closed positions. Unsupported platform-specific and indicator examples are outside the evidence and not test results.",
+      "reason": "Remove unsupported keyword associations from active retrieval examples."
+    },
+    {
+      "knowledge_id": "K-P4-004",
+      "path": "phase4.2/cards/K-P4-004.md#source-reference",
+      "before": "**المصدر المسجل:** S-P4-06، *On-Balance Volume*، StockCharts ChartSchool؛ “Calculating OBV” (معادلة المؤشر ومثال القيمة الأولى)، و“Interpreting OBV” (مقياس OBV وتحذير طفرات الحجم)، و“Divergences”. المصدر تعليمي، وأمثلته/نطاقه لا تثبت صلاحية التفسير في أسواق الكريبتو. لا يُنسب إليه اختبار كريبتو أو نتيجة أداء.",
+      "after": "**مرجع مطلوب للتحقق لا إثبات محفوظ:** S-P4-06، *On-Balance Volume*، StockCharts ChartSchool؛ الأقسام المسجلة “Calculating OBV” و“Interpreting OBV” و“Divergences” هي مواضع بحث للمراجع. نصوصها الأصلية غير محفوظة في حزمة الدليل الحالية؛ لذلك لا تثبت هذه الإحالة وحدها تفاصيل القيمة الأولى أو القيمة المطلقة أو طفرة الحجم وفترة الاستقرار. المصدر تعليمي ولا يثبت هنا صلاحية التفسير في الكريبتو أو نتيجة أداء.",
+      "reason": "Represent the registered URL/sections as a verification target, not evidence for details not preserved."
+    },
+    {
+      "knowledge_id": "K-P4-003",
+      "path": "claims[K-P4-003-C08].source_refs/internal_refs",
+      "before": [],
+      "after": {
+        "source_refs": [
+          {
+            "source_id": "S-P4-03",
+            "title": "Spot REST Market API",
+            "provider_or_author": "Binance",
+            "uri": "https://developers.binance.com/en/docs/catalog/core-trading-spot-trading/api/rest-api/market",
+            "source_type": "official_api_docs",
+            "published_at_utc": "",
+            "retrieved_at_utc": "2026-12-09",
+            "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volume fields; no RVOL or bar-delta formula is stated by the source.",
+            "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+            "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; candle-aggregate delta is source-specific, claims remain DRAFT. Context anchor only; the internal evidence note, not this primary source, supports the bounded statement about repository documentation.",
+            "registry_status": "DRAFT",
+            "claim_locator": "Context only: this claim concerns what is recorded in the repository evidence note, not what the complete primary source does or does not contain.",
+            "support_verdict": "CONTEXT_ONLY_NOT_SUPPORT"
+          },
+          {
+            "source_id": "S-P4-05",
+            "title": "What Is Volume?",
+            "provider_or_author": "CME Group",
+            "uri": "https://www.cmegroup.com/education/courses/introduction-to-futures/what-is-volume",
+            "source_type": "official_education",
+            "published_at_utc": "",
+            "retrieved_at_utc": "2026-12-09",
+            "registry_claim_scope": "Volume definition and its limits for identifying trader direction",
+            "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+            "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT. Context anchor only; the internal evidence note, not this primary source, supports the bounded statement about repository documentation.",
+            "registry_status": "DRAFT",
+            "claim_locator": "Context only: this claim concerns what is recorded in the repository evidence note, not what the complete primary source does or does not contain.",
+            "support_verdict": "CONTEXT_ONLY_NOT_SUPPORT"
+          }
+        ],
+        "internal_refs": [
+          "phase4.2/provenance/pr8_source_evidence_notes.md"
+        ]
+      },
+      "reason": "Keep required traceability while explicitly preventing the primary sources from being treated as evidence for absence; local note is the evidence object."
+    },
+    {
+      "knowledge_id": "K-P4-004",
+      "path": "claims[K-P4-004-C02].source_refs/internal_refs",
+      "before": [],
+      "after": {
+        "source_refs": [
+          {
+            "source_id": "S-P4-06",
+            "title": "On-Balance Volume",
+            "provider_or_author": "StockCharts ChartSchool",
+            "uri": "https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-indicators/on-balance-volume-obv",
+            "source_type": "technical_reference",
+            "published_at_utc": "",
+            "retrieved_at_utc": "2026-12-09",
+            "registry_claim_scope": "OBV calculation and chart interpretation sections",
+            "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+            "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT. Context anchor only; original source detail is not preserved and is not supported by this reference in the current record.",
+            "registry_status": "DRAFT",
+            "claim_locator": "Context only: primary source pointer for future verification; this claim describes the local evidence note and does not attribute the unresolved details to the source.",
+            "support_verdict": "CONTEXT_ONLY_NOT_SUPPORT"
+          }
+        ],
+        "internal_refs": [
+          "phase4.2/provenance/pr8_source_evidence_notes.md",
+          "phase4.2/provenance/K-P4-004.md"
+        ]
+      },
+      "reason": "Attribute the evidence-gap observation to local notes; retain S-P4-06 only as context, not support."
+    },
+    {
+      "knowledge_id": "ALL",
+      "path": "phase4.2/migration/canonical_records.jsonl",
+      "before_sha256": "22395b8584dbb56a4e5886b57627db6be075189b4a42e0194b39c08e6f52c866",
+      "after_sha256": "7e7c346b009b32a664b6fe2559c701dca617358848a1a2f3268fb6fcce299ab4",
+      "before_record_ids": [
+        "K-P4-001",
+        "K-P4-002",
+        "K-P4-003",
+        "K-P4-004",
+        "K-P4-005",
+        "K-P4-006",
+        "K-P4-007",
+        "K-P4-008",
+        "K-P4-009",
+        "K-P4-010",
+        "K-P4-011",
+        "K-P4-012",
+        "K-P4-013"
+      ],
+      "after_record_ids": [
+        "K-P4-001",
+        "K-P4-002",
+        "K-P4-003",
+        "K-P4-004",
+        "K-P4-005",
+        "K-P4-006",
+        "K-P4-007",
+        "K-P4-008",
+        "K-P4-009",
+        "K-P4-010",
+        "K-P4-011",
+        "K-P4-012",
+        "K-P4-013"
+      ],
+      "reason": "Synchronize canonical JSONL to the actual per-record records after documented remediation; not a migration acceptance claim."
+    },
+    {
+      "knowledge_id": "K-P4-003",
+      "path": "claims[K-P4-003-C08].source_refs[S-P4-03].quality_notes",
+      "before": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; candle-aggregate delta is source-specific, claims remain DRAFT. Context anchor only; the internal evidence note, not this primary source, supports the bounded statement about repository documentation.",
+      "after": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; candle-aggregate delta is source-specific, claims remain DRAFT.",
+      "reason": "Restore registry-identical metadata; the context-only/non-support status remains explicit in support_verdict and claim_locator."
+    },
+    {
+      "knowledge_id": "K-P4-003",
+      "path": "claims[K-P4-003-C08].source_refs[S-P4-05].quality_notes",
+      "before": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT. Context anchor only; the internal evidence note, not this primary source, supports the bounded statement about repository documentation.",
+      "after": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+      "reason": "Restore registry-identical metadata; the context-only/non-support status remains explicit in support_verdict and claim_locator."
+    },
+    {
+      "knowledge_id": "K-P4-004",
+      "path": "claims[K-P4-004-C02].source_refs[S-P4-06].quality_notes",
+      "before": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT. Context anchor only; original source detail is not preserved and is not supported by this reference in the current record.",
+      "after": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+      "reason": "Restore registry-identical metadata; the context-only/non-support status remains explicit in support_verdict and claim_locator."
+    },
+    {
+      "knowledge_id": "ALL",
+      "path": "phase4.2/migration/canonical_records.jsonl",
+      "before_sha256": "7e7c346b009b32a664b6fe2559c701dca617358848a1a2f3268fb6fcce299ab4",
+      "after_sha256": "fa4cde2cdb1f6441213803467a3f2f99082ecde0648b3274c44b59ca13386347",
+      "reason": "Resynchronize canonical record stream after registry metadata normalization."
+    }
+  ],
+  "protected_states": {
+    "K-P4-001": {
+      "knowledge_state": "DRAFT",
+      "approval_state": "PENDING"
+    },
+    "K-P4-002": {
+      "knowledge_state": "DRAFT",
+      "approval_state": "PENDING"
+    },
+    "K-P4-003": {
+      "knowledge_state": "DRAFT",
+      "approval_state": "PENDING"
+    },
+    "K-P4-004": {
+      "knowledge_state": "DRAFT",
+      "approval_state": "PENDING"
+    }
+  },
+  "source_limit": "Source registry archive_hash currently hashes the local evidence note, not upstream original source bytes; no original bytes were added or fabricated.",
+  "field_change_count": 31
+}

@@ -1,0 +1,47 @@
+{
+  "validator": "Phase 4.2 migration validator",
+  "status": "FAIL",
+  "exit_code": 1,
+  "stdout": "",
+  "stderr": "Traceback (most recent call last):\n  File \"/home/ubuntu/phase4.2.4_work/repo/phase4.2/migration/validate_phase4_2_migration.py\", line 163, in <module>\n    raise SystemExit(main())\n                     ^^^^^^\n  File \"/home/ubuntu/phase4.2.4_work/repo/phase4.2/migration/validate_phase4_2_migration.py\", line 113, in main\n    require(not canonical_claim[\"unresolved_source_labels\"], f\"unresolved source label: {kid}/{canonical_claim['claim_id']}\")\n  File \"/home/ubuntu/phase4.2.4_work/repo/phase4.2/migration/validate_phase4_2_migration.py\", line 49, in require\n    raise ValueError(message)\nValueError: unresolved source label: K-P4-001/K-P4-001-C04",
+  "interpretation": "A failure due to unresolved source labels is preserved as an evidence limitation; it is not waived or silently converted to success.",
+  "unresolved_source_claims_detected_across_records": [
+    {
+      "knowledge_id": "K-P4-001",
+      "claim_id": "K-P4-001-C04",
+      "labels": [
+        "S-P4-02: original Section II.B passage specifying d and its unit is not preserved in this evidence package."
+      ],
+      "review_disposition": "NARROW",
+      "support_verdict": "PARTIAL_SUPPORT_NEEDS_SOURCE"
+    },
+    {
+      "knowledge_id": "K-P4-003",
+      "claim_id": "K-P4-003-C04",
+      "labels": [
+        "S-P4-05: original “Active Periods” text and a directly auditable locator are needed."
+      ],
+      "review_disposition": "SUSPEND",
+      "support_verdict": "NEEDS_SOURCE_DIRECT_LOCATOR"
+    },
+    {
+      "knowledge_id": "K-P4-003",
+      "claim_id": "K-P4-003-C08",
+      "labels": [
+        "S-P4-03 and S-P4-05 original bytes are not archived here; do not infer complete-source absence or market performance."
+      ],
+      "review_disposition": "NARROW",
+      "support_verdict": "BOUNDED_INTERNAL_EVIDENCE_GAP_NOT_SOURCE_FINDING"
+    },
+    {
+      "knowledge_id": "K-P4-004",
+      "claim_id": "K-P4-004-C02",
+      "labels": [
+        "S-P4-06: original text for the 8200 example, absolute-value statement, and volume-spike stabilization caveat must be recovered and checked."
+      ],
+      "review_disposition": "NARROW",
+      "support_verdict": "BOUNDED_EVIDENCE_GAP_NEEDS_SOURCE"
+    }
+  ],
+  "validation_scope_note": "The validator exits on the first unresolved source label; the list above is a direct scan of all 13 current canonical JSON records and preserves, rather than waives, each recorded gap."
+}

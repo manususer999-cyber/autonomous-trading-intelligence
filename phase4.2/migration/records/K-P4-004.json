@@ -48,13 +48,13 @@
     },
     {
       "claim_id": "K-P4-004-C02",
-      "text": "StockCharts describes OBV as a running total and says its absolute value is not important. In the published example only, the first value is 8200 after applying the sign to the first period's volume. The source also warns that volume spikes may cause a sharp move requiring a stabilization period, without specifying its length.",
-      "claim_type": "FACT",
-      "evidence_type": "DIRECT_SOURCE_STATEMENT",
+      "text": "The locally preserved S-P4-06 evidence note supports the OBV add/subtract/hold calculation and identifies its calculation section. The exact first-value example (8200), absolute-value wording, and volume-spike/stabilization passage are not preserved in this package and remain NEEDS SOURCE; they are not active source claims here.",
+      "claim_type": "INTERPRETATION",
+      "evidence_type": "NOT_ASSESSED",
       "evidence_strength": "NOT_ASSESSED",
-      "evidence_rationale": "S-P4-06 supports the running-total description, says absolute value is not the focus, uses 8200 only in its calculation example, and warns about volume spikes and an unspecified stabilization period. Do not generalize 8200 or invent a duration.",
-      "review_disposition": "RETAIN_WITHIN_SCOPE",
-      "reviewer_support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE",
+      "evidence_rationale": "Effective wording is narrowed to a statement about the preserved evidence package. The source_claim_payload is retained unchanged as the historical pre-correction claim; it does not establish the effective wording. Original S-P4-06 bytes are not archived, so the listed details require direct source recovery.",
+      "review_disposition": "NARROW",
+      "reviewer_support_verdict": "BOUNDED_EVIDENCE_GAP_NEEDS_SOURCE",
       "source_refs": [
         {
           "source_id": "S-P4-06",
@@ -68,12 +68,17 @@
           "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
-          "claim_locator": "S-P4-06, “Calculating OBV” (example initialization), “Interpreting OBV” (absolute value and volume-spike caveat).",
-          "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+          "claim_locator": "Context only: primary source pointer for future verification; this claim describes the local evidence note and does not attribute the unresolved details to the source.",
+          "support_verdict": "CONTEXT_ONLY_NOT_SUPPORT"
         }
       ],
-      "unresolved_source_labels": [],
-      "internal_refs": [],
+      "unresolved_source_labels": [
+        "S-P4-06: original text for the 8200 example, absolute-value statement, and volume-spike stabilization caveat must be recovered and checked."
+      ],
+      "internal_refs": [
+        "phase4.2/provenance/pr8_source_evidence_notes.md",
+        "phase4.2/provenance/K-P4-004.md"
+      ],
       "source_claim_payload": {
         "claim": "OBV مجموع تراكمي، وقيمة البدء مرتبطة بحجم الفترة الأولى بإشارته؛ والقيمة المطلقة ليست موضع التركيز في تفسير المصدر.",
         "claim_type": "FACT",
@@ -482,27 +487,36 @@
       "commit_sha": "0e75e01172294d82e1527e6851cba1bfb4a59871",
       "outcome": "RETRIEVAL_SCOPE_ALIGNED; ORIGINAL_STATUS_PRESERVED",
       "rationale": "Applied source-scoped corrections from the independent initial review. Original card/record snapshots and field-level before/after values are retained."
+    },
+    {
+      "event_id": "K-P4-004-P424-B01-20261215",
+      "event_type": "CONTENT_REVIEW",
+      "actor": "Phase 4.2.4 remediation author; not an independent reviewer or owner approver",
+      "timestamp_utc": "2026-12-15T11:38:45.661007Z",
+      "reference": "phase4.2/provenance/phase4.2.4/batches/01_before_after.json",
+      "outcome": "C02 narrowed to local evidence record; details NEEDS SOURCE",
+      "rationale": "Change log preserves before/after values. Original source bytes are not present in the repository; any unresolved source-dependent detail remains NEEDS SOURCE. Knowledge state and approval state were not changed."
     }
   ],
   "retrieval": {
     "search_fields": [
       {
         "field": "search_title",
-        "value": "StockCharts OBV calculation, interpretation, and volume-spike caveat",
+        "value": "StockCharts OBV calculation and documented evidence limits",
         "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
         "scope_gate": "Source S-P4-06 only for OBV calculation/interpretation. CVD/taker distinctions are mathematical implications of the formula, not direct StockCharts statements; no crypto transfer or performance validation."
       },
       {
         "field": "search_tags",
-        "value": "OBV; on-balance volume; cumulative volume indicator; close comparison; OBV divergence; volume spike",
+        "value": "OBV; on-balance volume; cumulative volume indicator; close comparison; OBV divergence",
         "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
         "scope_gate": "Source S-P4-06 only for OBV calculation/interpretation. CVD/taker distinctions are mathematical implications of the formula, not direct StockCharts statements; no crypto transfer or performance validation."
       },
       {
         "field": "search_definition",
-        "value": "S-P4-06 adds period volume when the current close is above the previous close, subtracts it when below, and leaves OBV unchanged when equal. StockCharts describes OBV as a running total and says its absolute value is not important. Its example starts at 8200; that is the example's initialization, not a universal rule. The source warns that volume spikes can cause a sharp OBV move that may require a stabilization period of unspecified length.",
+        "value": "The preserved S-P4-06 note summarizes the OBV rule: add period volume when the close is above the previous close, subtract when below, and hold when equal. It does not preserve the original text for the first-value example, absolute-value wording, or volume-spike/stabilization caveat; those details remain NEEDS SOURCE, not established facts.",
         "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
         "scope_gate": "Source S-P4-06 only for OBV calculation/interpretation. CVD/taker distinctions are mathematical implications of the formula, not direct StockCharts statements; no crypto transfer or performance validation."
@@ -638,7 +652,8 @@
     "Evidence strength is NOT_ASSESSED per atomic claim; PR8 evidence_grade is preserved raw and is not silently equated to that scale.",
     "Record-level source_ids are not assigned to claims; only reviewer claim-level source references are linked to claims.",
     "Approval state PENDING is a project-policy mapping; no owner approval exists and knowledge_state remains DRAFT.",
-    "Candidate ranking is qualitative review only and does not approve or activate the record."
+    "Candidate ranking is qualitative review only and does not approve or activate the record.",
+    "Phase 4.2.4 remediation: legacy source_claim_payload values remain preserved as historical pre-correction payloads; effective claim text/disposition is the current claims[].text/review_disposition and the field-level batch log. No owner approval or independent review is recorded by this entry."
   ],
   "candidate_assessment": {
     "shortlist_rank": null,

@@ -124,13 +124,13 @@
     },
     {
       "claim_id": "K-P4-001-C04",
-      "text": "In the specific Lo, Mamaysky & Wang algorithm, d counts trading days after pattern completion before detection; this delay belongs to that procedure and is not a general pivot or market rule.",
+      "text": "The paper-specific procedure includes a delay between pattern completion and detection; the locally preserved note does not establish the precise operational definition or unit of d.",
       "claim_type": "FACT",
       "evidence_type": "DIRECT_SOURCE_STATEMENT",
-      "evidence_strength": "NOT_ASSESSED",
-      "evidence_rationale": "Directly supported within the paper-specific procedure: S-P4-02 §II.B describes d as the delay after completion before detection. The card and record now use the same restricted wording; no general pivot or crypto timing is implied.",
-      "review_disposition": "RETAIN_WITHIN_SCOPE",
-      "reviewer_support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE",
+      "evidence_strength": "INSUFFICIENT",
+      "evidence_rationale": "Narrowed from the historical claim. The local evidence note describes Section II.B as covering window length, smoothing, and delay from pattern completion, but does not preserve the primary-source text establishing d’s exact definition or unit. Exact specification remains NEEDS SOURCE.",
+      "review_disposition": "NARROW",
+      "reviewer_support_verdict": "PARTIAL_SUPPORT_NEEDS_SOURCE",
       "source_refs": [
         {
           "source_id": "S-P4-02",
@@ -144,11 +144,13 @@
           "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
-          "claim_locator": "S-P4-02, §II.B, paragraphs defining d and the interval t through t+l+d−1.",
-          "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+          "claim_locator": "S-P4-02, Section II.B (algorithm-specific pattern completion/detection delay as summarized locally); original passage and precise unit are not preserved, so d is not asserted as trading days.",
+          "support_verdict": "PARTIAL_SUPPORT_NEEDS_SOURCE"
         }
       ],
-      "unresolved_source_labels": [],
+      "unresolved_source_labels": [
+        "S-P4-02: original Section II.B passage specifying d and its unit is not preserved in this evidence package."
+      ],
       "internal_refs": [],
       "source_claim_payload": {
         "claim": "في إجراء الورقة المحدد، تمثل d أياماً بعد اكتمال النمط وقبل اكتشافه؛ ويستخدم الإجراء بيانات لاحقة للاكتمال.",
@@ -399,14 +401,14 @@
       "CME Group documentation",
       "Lo, Mamaysky & Wang study"
     ],
-    "timeframe": "source-defined bars and the paper's trading-day parameter d",
+    "timeframe": "source-defined bars; exact definition and unit of paper-specific d are unverified",
     "data_fields": [
       "OHLC per bar in S-P4-01",
       "paper-specific kernel-smoothed price/extrema procedure and d in S-P4-02"
     ],
     "units": [
       "OHLC price fields",
-      "trading days for d in the paper-specific procedure"
+      "d unit not verified; primary-source recovery required"
     ],
     "scope_origin": "Phase 4.2.3 source-limited alignment; prior PR8 scope preserved in legacy payload and before snapshot."
   },
@@ -520,6 +522,15 @@
       "commit_sha": "0e75e01172294d82e1527e6851cba1bfb4a59871",
       "outcome": "RETRIEVAL_SCOPE_ALIGNED; ORIGINAL_STATUS_PRESERVED",
       "rationale": "Applied source-scoped corrections from the independent initial review. Original card/record snapshots and field-level before/after values are retained."
+    },
+    {
+      "event_id": "K-P4-001-P424-B01-20261215",
+      "event_type": "CONTENT_REVIEW",
+      "actor": "Phase 4.2.4 remediation author; not an independent reviewer or owner approver",
+      "timestamp_utc": "2026-12-15T11:38:45.661007Z",
+      "reference": "phase4.2/provenance/phase4.2.4/batches/01_before_after.json",
+      "outcome": "NARROWED; exact d definition/unit NEEDS SOURCE",
+      "rationale": "Change log preserves before/after values. Original source bytes are not present in the repository; any unresolved source-dependent detail remains NEEDS SOURCE. Knowledge state and approval state were not changed."
     }
   ],
   "retrieval": {
@@ -540,7 +551,7 @@
       },
       {
         "field": "search_definition",
-        "value": "S-P4-01 describes OHLC fields per bar and time-based or trade-count-based boundaries. S-P4-02 describes a specific geometric-pattern procedure, including extrema and algorithmic detection; its parameter d is a paper-specific delay after pattern completion before detection. Neither source defines a general raw-OHLC pivot, a universal BOS/CHoCH rule, or crypto-market performance.",
+        "value": "S-P4-01 describes OHLC fields per bar and time-based or trade-count-based boundaries. S-P4-02 describes a specific geometric-pattern procedure, including extrema and algorithmic detection. The local evidence note identifies Section II.B as concerning window length, smoothing, and pattern-completion delay, but does not preserve the exact definition or unit of d. No general raw-OHLC pivot, universal BOS/CHoCH rule, or crypto-market performance is established.",
         "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
         "scope_gate": "Sources S-P4-01/S-P4-02 only: CME bar-chart description and the named paper-specific method/sample. No universal pivot/BOS/CHoCH definition or crypto/Spot/perpetual validation."
@@ -676,7 +687,8 @@
     "Evidence strength is NOT_ASSESSED per atomic claim; PR8 evidence_grade is preserved raw and is not silently equated to that scale.",
     "Record-level source_ids are not assigned to claims; only reviewer claim-level source references are linked to claims.",
     "Approval state PENDING is a project-policy mapping; no owner approval exists and knowledge_state remains DRAFT.",
-    "Candidate ranking is qualitative review only and does not approve or activate the record."
+    "Candidate ranking is qualitative review only and does not approve or activate the record.",
+    "Phase 4.2.4 remediation: legacy source_claim_payload values remain preserved as historical pre-correction payloads; effective claim text/disposition is the current claims[].text/review_disposition and the field-level batch log. No owner approval or independent review is recorded by this entry."
   ],
   "candidate_assessment": {
     "shortlist_rank": null,

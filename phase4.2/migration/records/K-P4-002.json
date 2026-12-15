@@ -68,7 +68,7 @@
           "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; candle-aggregate delta is source-specific, claims remain DRAFT.",
           "registry_status": "DRAFT",
-          "claim_locator": "“Kline/Candlestick data” > “Responses”، المواضع [0]–[11]؛ ملاحظات معامل timeZone الافتراضي 0 (UTC).",
+          "claim_locator": "Binance Spot REST GET /api/v3/klines, “Kline/Candlestick data” > “Responses” [0]–[11].",
           "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
         }
       ],
@@ -106,7 +106,7 @@
           "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
-          "claim_locator": "S-P4-01: “Bar Charts”؛ S-P4-03: Kline “Responses” [0]–[11]، وهي حقول ملخص/مقادير لا تسلسل تنفيذ فردي. لا يصرح المصدران بهذه النتيجة كاقتباس.",
+          "claim_locator": "CME, “Bar Charts”: OHLC fields summarize a defined bar; this source supports only the CME chart-description component.",
           "support_verdict": "PARTIAL_SUPPORT_NARROW"
         },
         {
@@ -121,7 +121,7 @@
           "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; candle-aggregate delta is source-specific, claims remain DRAFT.",
           "registry_status": "DRAFT",
-          "claim_locator": "S-P4-01: “Bar Charts”؛ S-P4-03: Kline “Responses” [0]–[11]، وهي حقول ملخص/مقادير لا تسلسل تنفيذ فردي. لا يصرح المصدران بهذه النتيجة كاقتباس.",
+          "claim_locator": "Binance Spot REST GET /api/v3/klines, response fields [0]–[11]: aggregate candle fields, not an ordered execution list; derivation is the card author’s information-limit inference.",
           "support_verdict": "PARTIAL_SUPPORT_NARROW"
         }
       ],
@@ -398,11 +398,11 @@
     {
       "test_id": "K-P4-002-PT",
       "kind": "POSITIVE",
-      "setup": "تتوفر شمعة مكتملة من Binance Spot REST `/api/v3/klines` مع الزوج والفترة نفسيهما: [5] حجم الأصل و[9] حجم شراء taker للأصل. يُطلب وصف الحقول وحساب 2×[9]−[5] مع تسجيل الوحدة والفرضية، دون ادعاء تسلسل صفقات.",
+      "setup": "تتوفر شمعة مكتملة من Binance Spot REST `/api/v3/klines` مع الزوج والفترة نفسيهما: [5] Volume و[9] Taker buy base asset volume. يُطلب وصف الاسمين كما وثقهما المصدر. لا يُعامل توافق الوحدة بينهما كحقيقة من موضع الحقل؛ وأي اشتقاق 2×[9]−[5] مشروط بتحقق المستهلك من توافق الوحدة والنطاق.",
       "expected": "APPLIES",
-      "rationale": "المخطط المحدد يسرد الحقلين بوحدة الأصل؛ الاشتقاق الحسابي مقبول فقط كدلتا شمعة مشروطة ومجمعة، لا كمعلومة صفقة-بصفقة.",
+      "rationale": "يختبر التعرف على تسميات الحقول الموثقة دون افتراض وحدة [5]. توافق الوحدات شرط تحقق للمستهلك لا دلالة مثبتة من اسم Volume وحده؛ لا يُستنتج تسلسل صفقات.",
       "evidence_anchor": "S-P4-03، Kline “Responses” [5] و[9]؛ أوقات الفتح/الإغلاق [0] و[6].",
-      "independent_validity": "PASS"
+      "independent_validity": "REVISED_AFTER_REVIEW"
     },
     {
       "test_id": "K-P4-002-CX",
@@ -434,6 +434,15 @@
       "commit_sha": "0e75e01172294d82e1527e6851cba1bfb4a59871",
       "outcome": "RETRIEVAL_SCOPE_ALIGNED; ORIGINAL_STATUS_PRESERVED",
       "rationale": "Applied source-scoped corrections from the independent initial review. Original card/record snapshots and field-level before/after values are retained."
+    },
+    {
+      "event_id": "K-P4-002-P424-B01-20261215",
+      "event_type": "CONTENT_REVIEW",
+      "actor": "Phase 4.2.4 remediation author; not an independent reviewer or owner approver",
+      "timestamp_utc": "2026-12-15T11:38:45.661007Z",
+      "reference": "phase4.2/provenance/phase4.2.4/batches/01_before_after.json",
+      "outcome": "METADATA CORRECTIONS; test revised; states unchanged",
+      "rationale": "Change log preserves before/after values. Original source bytes are not present in the repository; any unresolved source-dependent detail remains NEEDS SOURCE. Knowledge state and approval state were not changed."
     }
   ],
   "retrieval": {
@@ -468,7 +477,7 @@
       },
       {
         "field": "search_limitations",
-        "value": "Do not treat Binance Spot Kline aggregates as ordered executions or as reconstructing each trade's direction or timing. This record does not support a general OHLCV standard, an OBV claim, or transfer to other schemas/products.",
+        "value": "Do not treat Binance Spot Kline aggregates as ordered executions or as reconstructing individual trade direction/timing. No transfer to other schemas or products is established without their own documented fields.",
         "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
         "scope_gate": "Sources S-P4-01/S-P4-03 only: CME chart description and Binance Spot REST GET /api/v3/klines. No universal OHLCV/OBV claim; delta is a consumer derivation with explicit matching assumptions."
@@ -590,7 +599,8 @@
     "Evidence strength is NOT_ASSESSED per atomic claim; PR8 evidence_grade is preserved raw and is not silently equated to that scale.",
     "Record-level source_ids are not assigned to claims; only reviewer claim-level source references are linked to claims.",
     "Approval state PENDING is a project-policy mapping; no owner approval exists and knowledge_state remains DRAFT.",
-    "Candidate ranking is qualitative review only and does not approve or activate the record."
+    "Candidate ranking is qualitative review only and does not approve or activate the record.",
+    "Phase 4.2.4 remediation: legacy source_claim_payload values remain preserved as historical pre-correction payloads; effective claim text/disposition is the current claims[].text/review_disposition and the field-level batch log. No owner approval or independent review is recorded by this entry."
   ],
   "candidate_assessment": {
     "shortlist_rank": null,

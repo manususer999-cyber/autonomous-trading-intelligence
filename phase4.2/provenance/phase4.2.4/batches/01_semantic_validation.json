@@ -1,0 +1,80 @@
+{
+  "validator": "Phase 4.2 independent semantic integrity validator",
+  "status": "PASS",
+  "live_owner_approval_events_present": 0,
+  "live_owner_approval_authenticity_checked": false,
+  "actual_knowledge_state_counts": {
+    "DRAFT": 13
+  },
+  "actual_approval_state_counts": {
+    "PENDING": 13
+  },
+  "semantic_checks": {
+    "unique_record_claim_and_event_ids": "PASS",
+    "claim_record_relationship_links": "PASS",
+    "source_registry_attribution": "PASS",
+    "nonempty_claim_locators_and_attribution": "PASS",
+    "lifecycle_and_approval_state_consistency": "PASS",
+    "internal_reference_resolution": "PASS",
+    "canonical_jsonl_matches_per_record_files": "PASS"
+  },
+  "negative_and_protocol_tests": {
+    "total": 9,
+    "passed": 9,
+    "failed": 0,
+    "cases": [
+      {
+        "name": "duplicate_knowledge_id",
+        "result": "PASS_REJECTED",
+        "matching_error": "duplicate knowledge IDs"
+      },
+      {
+        "name": "dangling_relationship_target",
+        "result": "PASS_REJECTED",
+        "matching_error": "K-P4-001: unresolved relationship target K-P4-999"
+      },
+      {
+        "name": "source_registry_attribution_mismatch",
+        "result": "PASS_REJECTED",
+        "matching_error": "K-P4-001/K-P4-001-C01 source_refs/S-P4-01: attribution mismatch for title against registry title"
+      },
+      {
+        "name": "empty_claim_locator",
+        "result": "PASS_REJECTED",
+        "matching_error": "K-P4-001/K-P4-001-C01: empty attribution field claim_locator for S-P4-01"
+      },
+      {
+        "name": "approval_without_owner_event",
+        "result": "PASS_REJECTED",
+        "matching_error": "K-P4-001: APPROVED status requires exactly one OWNER_APPROVAL event"
+      },
+      {
+        "name": "unauthorized_owner_actor",
+        "result": "PASS_REJECTED",
+        "matching_error": "K-P4-001: approval event actor does not match the verified owner identity"
+      },
+      {
+        "name": "approval_without_live_github_evidence",
+        "result": "PASS_REJECTED",
+        "matching_error": "K-P4-001: approval authenticity cannot be verified without live GitHub evidence"
+      },
+      {
+        "name": "approval_comment_for_different_record",
+        "result": "PASS_REJECTED",
+        "matching_error": "K-P4-001: approval comment does not authorize this exact ID and revision"
+      },
+      {
+        "name": "synthetic_valid_owner_approval_protocol",
+        "result": "PASS_ACCEPTED",
+        "matching_error": ""
+      }
+    ]
+  },
+  "errors": [],
+  "limitations": [
+    "Actual records contain no OWNER_APPROVAL events; therefore no real owner approval was authenticated or claimed.",
+    "Approval authenticity is checked live against the repository owner's GitHub identity and exact PR comment only when an approval event exists; offline runs reject such events.",
+    "The approval comment protocol used by synthetic unit tests is not an approval and is never persisted as project data.",
+    "Schema validation and migration validation are separate test layers and are not run or inferred by this script."
+  ]
+}
