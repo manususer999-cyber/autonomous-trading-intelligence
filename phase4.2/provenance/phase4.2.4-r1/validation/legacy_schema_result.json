@@ -1,0 +1,15 @@
+{
+  "validation_layer": "JSON Schema only",
+  "schema_draft": "2020-12",
+  "schema_file_valid": true,
+  "records_checked": 13,
+  "status": "PASS",
+  "errors": [],
+  "not_tested_here": [
+    "cross-record or source-registry semantics",
+    "migration round-trip or losslessness",
+    "claim correctness or source support",
+    "conceptual test validity",
+    "market-data or trading performance"
+  ]
+}

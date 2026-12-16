@@ -1,0 +1,161 @@
+{
+  "validator": "R1 Batch 01 source-to-claim and preservation checks",
+  "status": "PASS",
+  "baseline_r1_commit": "a2dccd28020aabf30cdbe447e6aae1c37090f23b",
+  "frozen_candidate_commit": "55516004a607821eb7d65852dd24c21bdea0ae0c",
+  "tests_passed": 28,
+  "tests_total": 28,
+  "checks": [
+    {
+      "name": "capture_bundle_hash_matches_overlay",
+      "result": "PASS",
+      "detail": "3d033c228c846312dc18129a3aa3b9cb4590c774428eff0cd75eac52b5df8170"
+    },
+    {
+      "name": "overlay_hash_matches_batch_ledger",
+      "result": "PASS",
+      "detail": "b282aeeb4bf94e1e22162951d1d4e19c16e719dcfeb09f095e6446d6af31e3cf"
+    },
+    {
+      "name": "overlay_is_additive_and_pr8_snapshot_preserved",
+      "result": "PASS",
+      "detail": {
+        "path": "phase4.2/migration/source_registry_snapshot.json",
+        "source_pr": 8,
+        "source_head_sha": "bc535e5423c62adb9fef80670efe436cbbcee426",
+        "preserved_unchanged": true
+      }
+    },
+    {
+      "name": "overlay_source_ids_exist_in_pinned_registry",
+      "result": "PASS",
+      "detail": "S-P4-02,S-P4-03,S-P4-05"
+    },
+    {
+      "name": "historical_pr8_snapshot_unchanged:phase4.2/migration/source_registry_snapshot.json",
+      "result": "PASS",
+      "detail": "700f777c81947e90980c4843c9711f19f9b1917ecbfb2d892dddc08a16b4e19f"
+    },
+    {
+      "name": "historical_pr8_snapshot_unchanged:phase4.2/migration/fixtures/pr8_source_registry.csv",
+      "result": "PASS",
+      "detail": "066ea75343cce9619b2a0c022d301a65fee9b4cdf0ac8fa2fb04349cc0730689"
+    },
+    {
+      "name": "canonical_jsonl_equals_all_13_per_record_files",
+      "result": "PASS",
+      "detail": "canonical=13, per-record=13"
+    },
+    {
+      "name": "lifecycle_unchanged:K-P4-001",
+      "result": "PASS",
+      "detail": "DRAFT/PENDING/ORGANIZED_KNOWLEDGE"
+    },
+    {
+      "name": "registered_source_ids_only:K-P4-001",
+      "result": "PASS",
+      "detail": "record and claim references resolve to the pinned PR8 source registry"
+    },
+    {
+      "name": "lifecycle_unchanged:K-P4-002",
+      "result": "PASS",
+      "detail": "DRAFT/PENDING/ORGANIZED_KNOWLEDGE"
+    },
+    {
+      "name": "registered_source_ids_only:K-P4-002",
+      "result": "PASS",
+      "detail": "record and claim references resolve to the pinned PR8 source registry"
+    },
+    {
+      "name": "lifecycle_unchanged:K-P4-003",
+      "result": "PASS",
+      "detail": "DRAFT/PENDING/ORGANIZED_KNOWLEDGE"
+    },
+    {
+      "name": "registered_source_ids_only:K-P4-003",
+      "result": "PASS",
+      "detail": "record and claim references resolve to the pinned PR8 source registry"
+    },
+    {
+      "name": "K001_C04_definition_matches_retained_NBER_passages",
+      "result": "PASS",
+      "detail": "claim gives paper-specific d meaning; example context is verified against the retained excerpt"
+    },
+    {
+      "name": "K001_C04_locator_scope_retrieval_and_card_metadata_align",
+      "result": "PASS",
+      "detail": "claim ref, source overlay, card, retrieval definition, and record scope cross-checked"
+    },
+    {
+      "name": "K001_C04_evidence_limits_preserved",
+      "result": "PASS",
+      "detail": "no general pivot/BOS/CHoCH or crypto trigger is asserted"
+    },
+    {
+      "name": "K002_field_names_match_retained_Binance_excerpt",
+      "result": "PASS",
+      "detail": "field labels/indices checked against the excerpt and card; no unit for [5] inferred"
+    },
+    {
+      "name": "K002_formulas_are_symmetric_conditional_derivations",
+      "result": "PASS",
+      "detail": "base and quote formulas require consumer definitions, matching units, and partition assumptions"
+    },
+    {
+      "name": "K002_active_retrieval_gates_are_source_scoped_without_OBV_OHLCV",
+      "result": "PASS",
+      "detail": "all six gates identify real source IDs and exclude unrelated OBV/OHLCV cues"
+    },
+    {
+      "name": "K002_suspended_performance_claim_stays_suspended",
+      "result": "PASS",
+      "detail": "SUSPEND"
+    },
+    {
+      "name": "K003_C04_exact_CME_passages_and_bounded_claim_match",
+      "result": "PASS",
+      "detail": "activity/interest is interpretive and limited to CME futures; direction/aggressor and unique counts excluded"
+    },
+    {
+      "name": "K003_C04_source_locator_and_metadata_match_overlay",
+      "result": "PASS",
+      "detail": "claim, locator, local capture, and overlay align; not an approval"
+    },
+    {
+      "name": "K003_C08_is_internal_coverage_not_external_fact",
+      "result": "PASS",
+      "detail": "only named local evidence-package coverage is stated; primary sources are context-only"
+    },
+    {
+      "name": "K003_C04_C08_historical_payload_values_unchanged",
+      "result": "PASS",
+      "detail": "old reviewer payloads remain preserved and are identified as historical in the migration warning"
+    },
+    {
+      "name": "K003_C05_to_C07_remain_suspended",
+      "result": "PASS",
+      "detail": "C05, C06, and C07 remain suspended"
+    },
+    {
+      "name": "review_artifact_hash_matches:K-P4-001_review.md",
+      "result": "PASS",
+      "detail": "5ca9d8f62372a965132d59e7b3a7f6dbc478015fee68937acf3197b46d6af1e8"
+    },
+    {
+      "name": "review_artifact_hash_matches:K-P4-002_review.md",
+      "result": "PASS",
+      "detail": "3c4ba87be85478408f5fda66c042528ee28dd490ce685395b90b8d0162a55309"
+    },
+    {
+      "name": "review_artifact_hash_matches:K-P4-003_review.md",
+      "result": "PASS",
+      "detail": "9208d2daeebe3e071d02b9ae6ed8df174e98312f6150b9e3ddf4504dbc0db64d"
+    }
+  ],
+  "limitations": [
+    "This is a deterministic repository-consistency check, not an independent content review or source re-fetch.",
+    "Local capture hashes identify extracted Markdown/excerpt files, not publisher-hosted bytes; the NBER raw PDF download returned HTTP 403.",
+    "It does not test the Retrieval Runtime, approval-state presentation, predictive value, or market performance.",
+    "The historical source_claim_payload is deliberately not an effective claim input; runtime must prove that boundary separately."
+  ]
+}

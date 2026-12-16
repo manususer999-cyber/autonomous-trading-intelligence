@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/home/ubuntu/phase4.2.4_work/repo/phase4.2/migration/validate_phase4_2_migration.py", line 163, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/home/ubuntu/phase4.2.4_work/repo/phase4.2/migration/validate_phase4_2_migration.py", line 113, in main
+    require(not canonical_claim["unresolved_source_labels"], f"unresolved source label: {kid}/{canonical_claim['claim_id']}")
+  File "/home/ubuntu/phase4.2.4_work/repo/phase4.2/migration/validate_phase4_2_migration.py", line 49, in require
+    raise ValueError(message)
+ValueError: unresolved source label: K-P4-004/K-P4-004-C02

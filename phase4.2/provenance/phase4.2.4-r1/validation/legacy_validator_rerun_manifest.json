@@ -1,0 +1,63 @@
+{
+  "date_utc": "2026-12-16",
+  "baseline_commit": "a2dccd28020aabf30cdbe447e6aae1c37090f23b",
+  "proof_categories_are_separate": true,
+  "historical_comparison": {
+    "semantic_validator_error_count_before_batch": "225 per prior checkpoint notes",
+    "semantic_validator_error_count_after_batch": 255,
+    "consistency_positive_errors_before_batch": "50 per prior checkpoint notes",
+    "consistency_positive_errors_after_batch": 50
+  },
+  "runs": {
+    "schema": {
+      "output_path": "phase4.2/provenance/phase4.2.4-r1/validation/legacy_schema_result.json",
+      "sha256": "74ad8289af8822e0955254d5b8b04d80eb1de5ad1bc73507a7e74c49abd273cb",
+      "reported_status": "PASS",
+      "records_checked": 13,
+      "errors": 0
+    },
+    "migration": {
+      "output_path": "phase4.2/provenance/phase4.2.4-r1/validation/legacy_migration_result.txt",
+      "sha256": "05c9d26c615301776c94daf998d21a72d23c8a0cc700ea2c2b27c562473fd204",
+      "reported_status": "FAIL",
+      "first_line": "Traceback (most recent call last):",
+      "blocker": "unresolved source label K-P4-004-C02"
+    },
+    "semantic": {
+      "output_path": "phase4.2/provenance/phase4.2.4-r1/validation/legacy_semantic_result.json",
+      "sha256": "46372bf961c19e6a87ac32182d133adf6aefd7de9f42e77c00fe1b9db955fcea",
+      "reported_status": "FAIL",
+      "records_checked": null,
+      "errors": 255,
+      "source_registry_attribution": "FAIL",
+      "negative_protocol_tests": {
+        "passed": 8,
+        "total": 9,
+        "failed_case_names": [
+          "synthetic_valid_owner_approval_protocol"
+        ]
+      }
+    },
+    "consistency": {
+      "output_path": "phase4.2/provenance/phase4.2.4-r1/validation/legacy_consistency_result.json",
+      "sha256": "cc94c37b34380317ff527c5c44239cb38106635ead7e35f52320e3a16dd4040a",
+      "reported_status": "FAIL",
+      "records_checked": null,
+      "errors": null,
+      "positive_errors": 50,
+      "negative_tests": {
+        "passed": 7,
+        "total": 7
+      }
+    },
+    "r1_source_claim": {
+      "output_path": "phase4.2/provenance/phase4.2.4-r1/validation/batch01_source_claim_validation.json",
+      "sha256": "27ae11924bbd052ff485ea26fea520963dca22fca9417573e6a39e8825304d65",
+      "reported_status": "PASS",
+      "checks_passed": 28,
+      "checks_total": 28,
+      "limitations": "Repository/source-overlay consistency only; no source re-fetch, runtime, lifecycle presentation, or answer-generation test."
+    }
+  },
+  "interpretation": "Generic validators still read the immutable PR8 source registry rather than the additive R1 overlay. Their failures remain failures; the targeted R1 validator is a separate proof category and does not override them."
+}

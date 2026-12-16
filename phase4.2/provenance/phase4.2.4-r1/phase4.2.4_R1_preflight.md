@@ -64,3 +64,10 @@ Preflight did not change `main`, any existing PR, knowledge approval status, pro
 [9]: https://github.com/manususer999-cyber/autonomous-trading-intelligence/blob/bddfa980a6a0d5cec5f32d28324f19df60d37a7c/phase4.2/provenance/phase4.2.4/phase4.2.4_manifest.json "Phase 4.2.4 manifest on current PR #14 head"
 [10]: https://github.com/manususer999-cyber/autonomous-trading-intelligence/blob/bddfa980a6a0d5cec5f32d28324f19df60d37a7c/phase4.2/provenance/phase4.2.4/phase4.2.4_final_acceptance_report.md "Phase 4.2.4 final acceptance report on current PR #14 head"
 [11]: https://github.com/manususer999-cyber/autonomous-trading-intelligence/tree/b7ecace3bba9f14663bbfbfd5292349d29a2c593/scripts "PR #7 retrieval implementation at exact commit"
+
+
+## Live-state continuation addendum — 2026-12-16 14:03 UTC
+
+The R1 branch is now present locally and remotely at `a2dccd28020aabf30cdbe447e6aae1c37090f23b`. PR #15 is open as a draft, with head at that commit and base `phase4.2.4/review-corrections-20261216` at PR #14's unchanged head `bddfa980a6a0d5cec5f32d28324f19df60d37a7c`. PR #14 remains open, unmerged, and draft. `main` remains `7cd2c09840a898d75aa5b3da7550eba292be50a7`. The working tree contains uncommitted batch-01 remediation and validation artifacts; no push or PR update has yet been made from this continuation.
+
+The latest review run was resolved by selecting the nested `review_runs` entry matching `latest_review_run_id` (`8c4eb97970dc`). The top-level cached `reviewed_cards` array points to an earlier run and has per-card outcomes that do not match the latest aggregate counts. R1 uses the nested latest run and records this discrepancy without changing the historical review artifact.

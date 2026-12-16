@@ -127,8 +127,8 @@
       "text": "In the paper-specific procedure, d denotes the number of trading days that pass after a pattern is complete before it is detected; the paper’s example uses d=3. This is specific to that algorithm and sample, not a general pivot-confirmation rule.",
       "claim_type": "FACT",
       "evidence_type": "DIRECT_SOURCE_STATEMENT",
-      "evidence_strength": "INSUFFICIENT",
-      "evidence_rationale": "Directly checked against Lo, Mamaysky & Wang, §II.B: d is the post-completion delay before pattern detection, measured in trading days in the paper’s procedure; the example uses l=35 and d=3. This statement is limited to the paper’s algorithm and sample. The source does not define a general OHLC pivot, BOS/CHoCH rule, or crypto trading trigger. No raw publisher PDF bytes were archived in this batch; the direct §II.B verification is documented in phase4.2/provenance/phase4.2.4/batches/05_source_verification_addendum.md, and the source hash covers only the local note.",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "Verified against the retained public extraction of Lo, Mamaysky & Wang, §II.B: d is the number of days following pattern completion that must pass before the pattern is detected; the paper states trading-day units in the window context and uses l=35, d=3 (38 trading days) in its Section III example. This is narrow support for the paper-specific algorithm only, not a universal raw-OHLC pivot, BOS/CHoCH, or crypto trigger. The local excerpt/extraction hash is not a publisher-PDF hash; direct raw-byte download returned HTTP 403. Evidence strength remains NOT_ASSESSED; no approval or performance claim is implied.",
       "review_disposition": "NARROW",
       "reviewer_support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE",
       "source_refs": [
@@ -139,17 +139,19 @@
           "uri": "https://www.nber.org/system/files/working_papers/w7613/w7613.pdf",
           "source_type": "academic_working_paper",
           "published_at_utc": "",
-          "retrieved_at_utc": "2026-12-09",
-          "registry_claim_scope": "Section II; automated geometric pattern definitions and detection limits",
+          "retrieved_at_utc": "2026-12-16T13:29:35Z",
+          "registry_claim_scope": "Targeted supplement for K-P4-001-C04 only: Section II.B paper-specific moving-window detection procedure defines d as the number of days after pattern completion before detection; Section III example uses l=35 and d=3 in a 38-trading-day window. This does not replace broader historical registry scope for other claims and is not a universal pivot or crypto rule.",
           "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
-          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "quality_notes": "R1 primary-source passages are preserved at phase4.2/provenance/phase4.2.4-r1/source_captures/batch01_primary_source_passages.md (local excerpt-bundle SHA-256 3d033c228c846312dc18129a3aa3b9cb4590c774428eff0cd75eac52b5df8170); this is a hash of locally retained excerpts/extracted Markdown, not publisher bytes. The NBER raw-PDF download attempt returned HTTP 403; no publisher PDF bytes were captured. Claims remain DRAFT.",
           "registry_status": "DRAFT",
-          "claim_locator": "S-P4-02, §II.B, the moving-window/delay paragraph defining d and the example with l=35 and d=3; trading-day unit is stated in the paper’s procedure.",
+          "claim_locator": "S-P4-02, §II.B moving-window/delay paragraph defining d; Section III example l=35, d=3 and a 38-trading-day window; exact passage retained in phase4.2/provenance/phase4.2.4-r1/source_captures/batch01_primary_source_passages.md",
           "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
         }
       ],
       "unresolved_source_labels": [],
-      "internal_refs": [],
+      "internal_refs": [
+        "phase4.2/provenance/phase4.2.4-r1/source_captures/batch01_primary_source_passages.md"
+      ],
       "source_claim_payload": {
         "claim": "في إجراء الورقة المحدد، تمثل d أياماً بعد اكتمال النمط وقبل اكتشافه؛ ويستخدم الإجراء بيانات لاحقة للاكتمال.",
         "claim_type": "FACT",
@@ -549,7 +551,7 @@
       },
       {
         "field": "search_definition",
-        "value": "S-P4-01 describes OHLC fields per bar and time-based or trade-count-based boundaries. S-P4-02 describes a specific geometric-pattern procedure, including extrema and algorithmic detection. The local evidence note identifies Section II.B as concerning window length, smoothing, and pattern-completion delay, but does not preserve the exact definition or unit of d. No general raw-OHLC pivot, universal BOS/CHoCH rule, or crypto-market performance is established.",
+        "value": "S-P4-01 describes OHLC fields per bar and time-based or trade-count-based boundaries. S-P4-02 describes a paper-specific geometric-pattern procedure. In §II.B, d is the number of days after pattern completion before detection; the paper states trading-day units in context and gives l=35, d=3 in a 38-trading-day Section III example. This does not define a universal raw-OHLC pivot, BOS/CHoCH rule, or crypto-market performance.",
         "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
         "scope_gate": "Sources S-P4-01/S-P4-02 only: CME bar-chart description and the named paper-specific method/sample. No universal pivot/BOS/CHoCH definition or crypto/Spot/perpetual validation."
@@ -570,7 +572,7 @@
       },
       {
         "field": "search_examples",
-        "value": "No source example establishes a universal raw-OHLC pivot or crypto-platform candle timing. Any pivot example is hypothetical and conditional on an explicitly stated rule; the paper's d applies only to its own detection procedure.",
+        "value": "Source-scoped example: explain d only as the post-completion delay in the named paper-specific procedure and identify the Section III l=35, d=3 example. Counterexample: do not apply d=3 as a universal pivot delay or crypto trigger.",
         "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
         "scope_gate": "Sources S-P4-01/S-P4-02 only: CME bar-chart description and the named paper-specific method/sample. No universal pivot/BOS/CHoCH definition or crypto/Spot/perpetual validation."
@@ -687,7 +689,8 @@
     "Approval state PENDING is a project-policy mapping; no owner approval exists and knowledge_state remains DRAFT.",
     "Candidate ranking is qualitative review only and does not approve or activate the record.",
     "Phase 4.2.4 remediation: legacy source_claim_payload values remain preserved as historical pre-correction payloads; effective claim text/disposition is the current claims[].text/review_disposition and the field-level batch log. No owner approval or independent review is recorded by this entry.",
-    "Correction batch 05 (2026-12-16): effective C04 text, evidence rationale, timeframe/units, and source locator were aligned to direct §II.B verification; C05 source locators were separated. The original reviewer source_claim_payload object remains unchanged as historical data; any difference from effective fields is intentional and documented in the batch before/after record and source-verification addendum. The local source note hash is not a publisher-byte hash."
+    "Correction batch 05 (2026-12-16): effective C04 text, evidence rationale, timeframe/units, and source locator were aligned to direct §II.B verification; C05 source locators were separated. The original reviewer source_claim_payload object remains unchanged as historical data; any difference from effective fields is intentional and documented in the batch before/after record and source-verification addendum. The local source note hash is not a publisher-byte hash.",
+    "R1 Batch 1: K-P4-001-C04 was checked against a retained §II.B excerpt. The excerpt hash identifies local extracted text, not publisher PDF bytes; raw NBER download returned HTTP 403. Evidence strength remains NOT_ASSESSED; record lifecycle remains DRAFT/PENDING."
   ],
   "candidate_assessment": {
     "shortlist_rank": null,
