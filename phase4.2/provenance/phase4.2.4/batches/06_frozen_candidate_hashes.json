@@ -1,0 +1,76 @@
+{
+  "frozen_candidate_commit": "55516004a607821eb7d65852dd24c21bdea0ae0c",
+  "parent_commit": "7090f37528423a43d6ce8706fa434cc06f3cd167",
+  "verified_base_sha": "3235f37e03ddedf5279160e673552d688a1ea06e",
+  "hash_algorithm": "SHA-256",
+  "cards": {
+    "phase4.2/cards/K-P4-001.md": "04a289c27d6ed1a2b4d9ae8dc10fca08ec1e95b4ee04974876db75058a2a4dd1",
+    "phase4.2/cards/K-P4-002.md": "355989fd557b409924a2a8c4e160a8bdf0e178da355cacc4587c11a8a0f6edbd",
+    "phase4.2/cards/K-P4-003.md": "dbd9b3bb388527ea24577136b850e3140cb206f5f4a2cbf8d9cb63d23c3b2649",
+    "phase4.2/cards/K-P4-004.md": "3e16d5c0e0cd22b0646b176318766d39b04c9ce6335d667f8b60ebb20ce5b3de",
+    "phase4.2/cards/K-P4-005.md": "a931b8adc8f4eae844c819e5b1175e65daaadef6be6b41ba46c42923fe2ebce1",
+    "phase4.2/cards/K-P4-006.md": "ed8f46a0370ad07b90526a67b1ebe8ee557d7e04418fc35fc32be9a194a1f5bd",
+    "phase4.2/cards/K-P4-007.md": "f265db073dece21dba67c2077cbcad026fcf0d178a113755c50ccca5fd3de1ac",
+    "phase4.2/cards/K-P4-008.md": "8a904da12e03783b3201b2680a1cc3e4436bf69e72aa3207686795713671d714",
+    "phase4.2/cards/K-P4-009.md": "142a4edb93bb9e0f35e3d029d8361b70a410081adbb52ed1ec3b7bf95037011f",
+    "phase4.2/cards/K-P4-010.md": "7898ebaee14afdd6bfa2b180ac5f8d70efb65277f637762ef0d990c26cee062e",
+    "phase4.2/cards/K-P4-011.md": "719a6bc4383c4471119864b1212ae55d3f521ca5c6feca83682cc21c384e4bd0",
+    "phase4.2/cards/K-P4-012.md": "fe9d56da515520d3257358ebd48e7008eb5d146b4fa6f5d95e39143bdd8179c4",
+    "phase4.2/cards/K-P4-013.md": "289f5b1dd3ce57cd62a74dc71c34c15b1f07acf7879888bc6bbe2478e659eacd"
+  },
+  "legal_records": {
+    "phase4.2/migration/records/K-P4-001.json": "69fc6fdf30b778eacb3f0a1d6bda7d8e7860ed6bd7b70788af54411b7d6f62af",
+    "phase4.2/migration/records/K-P4-002.json": "1f3bae59d381e90b643b6c75eef67d7262f6804aa81931b184b10f417fa21549",
+    "phase4.2/migration/records/K-P4-003.json": "266dfad4e86adef2ce2431704502671b4cae4350f33527056523cd51cfe09144",
+    "phase4.2/migration/records/K-P4-004.json": "8f7cbf5298947f447397038147a3c37c202836acb0449d5075f0f85580508d0a",
+    "phase4.2/migration/records/K-P4-005.json": "158b2c3aa091fbc53e86ec783d6e2ccc43c49f7f15bc0beafb685420767ad448",
+    "phase4.2/migration/records/K-P4-006.json": "6ac197c80ebda3058b584ad059fac18c12b46634786c62242e40d689fe4de98d",
+    "phase4.2/migration/records/K-P4-007.json": "c95c62680a576d1848f7911d17f5078e2b5fe4f0765cecee20153c9d07ac683e",
+    "phase4.2/migration/records/K-P4-008.json": "3a8061701b1977a6cad3ca1506cfdc6f0035f268c2643b6d83ae3247efdde521",
+    "phase4.2/migration/records/K-P4-009.json": "e57ff3942709c2b7de302f796010a975cdfbbd27cbc28252871525c67582e06b",
+    "phase4.2/migration/records/K-P4-010.json": "7bf058c36eaaca93e21e215418d25904ce03261bea28bbbfc86e413b1ada3e45",
+    "phase4.2/migration/records/K-P4-011.json": "dbfa5f2f6c2f1099a0233effcf860cf9c6055e4e4d90c7b3600f5bdb49bf381c",
+    "phase4.2/migration/records/K-P4-012.json": "0dd6f2030be2358fb82c79cf8a7ffab86740f40a34c7fe3e3f50b4168be93a7e",
+    "phase4.2/migration/records/K-P4-013.json": "f2c9f3dc5d0fe6fe98b873007ed2e24a4a03acb41faf7735f6c87fdfc28f58eb"
+  },
+  "evidence_notes_and_captures": {
+    "phase4.2/provenance/phase4.2.2_source_recheck.md": "2c3d4251a38e91c1fd8d8febf8c3dbb120b922af15f3f1da191dc3f1deb2b8e2",
+    "phase4.2/provenance/phase4.2.4/batches/02_source_verification.md": "02067b29f853e3460eb37d70ccd4a06fa6fd762b4d1d73c5dd42715bea525795",
+    "phase4.2/provenance/phase4.2.4/batches/03_source_verification.md": "b7e79ca7f34128af885cdc0d4cd6f9da58f4012d71bcb8651fee58cdd3f5391d",
+    "phase4.2/provenance/phase4.2.4/batches/04_source_verification.md": "f633e04f21bc0d92c4de34f98f46d0a4c7eae46a958878aa8f0dcdeae8f81c67",
+    "phase4.2/provenance/phase4.2.4/batches/05_source_verification_addendum.md": "c069f50260139592e7633cdfa7e3f237b5bd78bd26c3e78622a168cf4a6c5f9d",
+    "phase4.2/provenance/phase4.2.4/source_captures/batch02/S-P4-03.extract.md": "625411dde05fe0d99101dff25744954dd41ad62a54925ad4d5e8f52fc7f49e20",
+    "phase4.2/provenance/phase4.2.4/source_captures/batch02/S-P4-08.extract.md": "6701dfbffcc25d088c57aad4c1ebe6add17073eef5600038fa4bfc75fc995651",
+    "phase4.2/provenance/phase4.2.4/source_captures/batch02/S-P4-08.response": "40d1d5f0baf7944a1b9f4c12d3644038e657acf4a3dfb500b2057c2269edd25f",
+    "phase4.2/provenance/phase4.2.4/source_captures/batch02/S-P4-09.extracted.md": "d9e263018b34e6f940c392b24bbc3fa4b4458d97d29108fc79d27086c59f4f98",
+    "phase4.2/provenance/phase4.2.4/source_captures/batch02/S-P4-10.extract.md": "0656eee8df2ddc8e4f0a9dae2df9f572f621e14496fe40c1dd5ff46166199c2a",
+    "phase4.2/provenance/phase4.2.4/source_captures/batch02/S-P4-10.response": "1eb26a54ffd5b84ab5d06d6d99b9f3202299970a68ebcb53630c595a60b7b7d8",
+    "phase4.2/provenance/phase4.2.4/source_captures/batch02/capture_manifest.json": "b9b300358def571b90d98d5b2e5465d4cf676a8fad6828d7cfb77ad2e9def93b",
+    "phase4.2/provenance/phase4.2.4/source_captures/batch02/capture_manifest.txt": "db9bdf45a8f58e6f07f7471a54f755e83ff9ca8389549d92162df59ea70c6a11",
+    "phase4.2/provenance/phase4.2.4/source_captures/batch02/retrieved_at_utc.txt": "918f5150ce91810fbc0ac1e518b7142eb4ac523343f2f5d5d9de177175fbfd25",
+    "phase4.2/provenance/phase4.2.4/source_captures/batch03/S-P4-12.fetch_extraction.md": "9b15c6f6bf023755274972fc06e51916dfbd1e37a5f31a3e73e8c483cd368dfc",
+    "phase4.2/provenance/phase4.2.4/source_captures/batch03/S-P4-13.fetch_extraction.md": "3803a14d9502d8b57744bc1235335bb09beae8393f0c89c5f381143c3cd41a76",
+    "phase4.2/provenance/phase4.2.4/source_captures/batch03/capture_manifest.json": "7bde089661cfacfdf9b6ff5e7b2d546954b24876b7125efd290c47685115703e",
+    "phase4.2/provenance/phase4.2.4/source_captures/batch03/verified_source_passages.md": "57c0f6046356c3ad8321dd586ec560058ac5d22ee43a4009a6aefa5b9e36366f",
+    "phase4.2/provenance/phase4.2.4/source_captures/batch04/S-P4-18.fetch_excerpt.md": "4ffe38955ed05aa10e5f06d585e0fef9a747bfe364ef734cadcf31d9c5981661",
+    "phase4.2/provenance/phase4.2.4/source_captures/batch04/S-P4-19.fetch_extraction.md": "90efeb61a644595ddbff1db6ea0dd6d6c32a624802e4d5e05c6bcee0de21f06b",
+    "phase4.2/provenance/phase4.2.4/source_captures/batch04/capture_manifest.json": "d44b8a82c2af6cc139c190b15a13254a42d24dcf33d01098367f1658812143c1",
+    "phase4.2/provenance/pr8_source_evidence_notes.md": "6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd"
+  },
+  "retrieval_related_files": {
+    "phase4.2/migration/canonical_records.jsonl": "4f456ac344605bd106eff9e1ce5133d042c4c6a969b11f0ca49e168f724ab3b5",
+    "phase4.2/provenance/phase4.2.4/checkpoints/06_all_card_audit_and_retrieval_gate.md": "dba79f0a86d05422d45cf62e6b22bd802e0ac766a0fbfd13a4120a3cf0a099c3",
+    "phase4.2/provenance/phase4.2.4/phase4.2.4_retrieval_runtime_tests.json": "b4a6e7fe49d1afc2980884d585f6968dc2a5c255dfdda6f3a43bc178506b807e"
+  },
+  "retrieval_paths_missing_from_candidate": [
+    "scripts/knowledge_core.py",
+    "scripts/retrieve_knowledge.py"
+  ],
+  "all_hashed_files_count": 51,
+  "working_tree_status": "## phase4.2.4/review-corrections-20261216\n?? phase4.2/provenance/phase4.2.4_validation_report.md",
+  "note": "Hashes bind candidate files at frozen commit. Legal records include retrieval metadata. The named runtime files expected by tests are absent from the candidate and origin/main; local evidence notes/extractions are not raw publisher bytes. Retrieval runtime has not been run.",
+  "retrieval_paths_expected_by_tests": [
+    "scripts/knowledge_core.py",
+    "scripts/retrieve_knowledge.py"
+  ]
+}
