@@ -27,7 +27,7 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Volume definition and its limits for identifying trader direction",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "CME, What Is Volume?، موضع “What is Volume?”؛ موثق في phase4_source_evidence.md، السطور 31–35.",
@@ -65,7 +65,7 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Volume definition and its limits for identifying trader direction",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "CME, What Is Volume?، موضع “Summary”؛ الاقتباس مسجل في مذكرة تدقيق K-P4-003، السطر 60، وموجز النطاق في phase4_source_evidence.md، السطر 35.",
@@ -102,9 +102,9 @@
           "source_type": "official_api_docs",
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
-          "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volume fields; no RVOL or bar-delta formula is stated by the source.",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
-          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; candle-aggregate delta is source-specific, claims remain DRAFT.",
+          "registry_claim_scope": "Binance Spot REST Kline schema and documented response field names only; no Binance-published candle-delta formula. Any consumer derivation Δ=2B−V is conditional on the consumer-defined Δ=B−S and explicit assumption V=B+S for matched fields, units, symbol, interval, and coverage.",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "quality_notes": "Rechecked 2026-12-15T11:53:54Z from the retained public-page extraction S-P4-03.extract.md (sha256:625411dde05fe0d99101dff25744954dd41ad62a54925ad4d5e8f52fc7f49e20); raw HTTP capture failed. [5] is Volume; [9] is Taker buy base asset volume; [10] is Taker buy quote asset volume; the documented timeZone notes were checked. The source does not state the proposed candle-delta formula. archive_hash continues to identify the older local evidence note, not upstream response bytes. Claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "Binance Spot REST Market API، GET /api/v3/klines، مواضع الاستجابة [5] و[7] و[9] و[10]؛ phase4_source_evidence.md، السطور 19–23، ومذكرة تدقيق K-P4-003، السطور 31–40.",
           "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
@@ -124,13 +124,13 @@
     },
     {
       "claim_id": "K-P4-003-C04",
-      "text": "في نطاق CME، قد يُقرأ الحجم كقرينة على نشاط أو اهتمام تداولي، لكنه ليس عدًّا مباشرًا للمشاركين.",
+      "text": "CME volume as a proxy for trading activity/interest is a candidate interpretation attributed to “Active Periods”, but that original passage is not preserved in the current evidence package; the interpretation is suspended pending direct source verification. The locally preserved source note supports only the contract-count definition and direction/position inference limits.",
       "claim_type": "INTERPRETATION",
       "evidence_type": "INTERPRETIVE_GUIDANCE",
-      "evidence_strength": "NOT_ASSESSED",
-      "evidence_rationale": "Narrow interpretation tied to CME S-P4-05, “Active Periods”: the page describes higher-volume periods as involving more traders interested in buying and selling activity. This does not count unique participants or establish direction, aggressor, or a general market rule.",
-      "review_disposition": "NARROW",
-      "reviewer_support_verdict": "PARTIAL_SUPPORT_NARROW",
+      "evidence_strength": "INSUFFICIENT",
+      "evidence_rationale": "The current evidence package does not preserve the direct “Active Periods” passage needed to verify this activity/interest interpretation. The existing local source note summarizes only the CME volume definition and limits; the audit memo is not a substitute for the original source text.",
+      "review_disposition": "SUSPEND",
+      "reviewer_support_verdict": "NEEDS_SOURCE_DIRECT_LOCATOR",
       "source_refs": [
         {
           "source_id": "S-P4-05",
@@ -141,14 +141,16 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Volume definition and its limits for identifying trader direction",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
-          "claim_locator": "S-P4-05, “Active Periods” and “Summary”.",
-          "support_verdict": "PARTIAL_SUPPORT_NARROW"
+          "claim_locator": "NEEDS SOURCE: original S-P4-05 “Active Periods” passage is not preserved in the evidence package; existing local note identifies “What is Volume?” and “Summary” only.",
+          "support_verdict": "NEEDS_SOURCE_DIRECT_LOCATOR"
         }
       ],
-      "unresolved_source_labels": [],
+      "unresolved_source_labels": [
+        "S-P4-05: original “Active Periods” text and a directly auditable locator are needed."
+      ],
       "internal_refs": [],
       "source_claim_payload": {
         "claim": "في نطاق CME، قد يُقرأ الحجم كقرينة على نشاط أو اهتمام تداولي، لكنه ليس عدًّا مباشرًا للمشاركين.",
@@ -178,9 +180,9 @@
           "source_type": "official_api_docs",
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
-          "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volume fields; no RVOL or bar-delta formula is stated by the source.",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
-          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; candle-aggregate delta is source-specific, claims remain DRAFT.",
+          "registry_claim_scope": "Binance Spot REST Kline schema and documented response field names only; no Binance-published candle-delta formula. Any consumer derivation Δ=2B−V is conditional on the consumer-defined Δ=B−S and explicit assumption V=B+S for matched fields, units, symbol, interval, and coverage.",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "quality_notes": "Rechecked 2026-12-15T11:53:54Z from the retained public-page extraction S-P4-03.extract.md (sha256:625411dde05fe0d99101dff25744954dd41ad62a54925ad4d5e8f52fc7f49e20); raw HTTP capture failed. [5] is Volume; [9] is Taker buy base asset volume; [10] is Taker buy quote asset volume; the documented timeZone notes were checked. The source does not state the proposed candle-delta formula. archive_hash continues to identify the older local evidence note, not upstream response bytes. Claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "مذكرة تدقيق K-P4-003، السطور 23 و27 و47؛ التقرير phase4_1_report_ar.md، السطر 33. لا يوجد موضع في المصدرين يقرر بروتوكول المقارنة هذا.",
           "support_verdict": "UNSUPPORTED_SUSPEND"
@@ -194,7 +196,7 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Volume definition and its limits for identifying trader direction",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "مذكرة تدقيق K-P4-003، السطور 23 و27 و47؛ التقرير phase4_1_report_ar.md، السطر 33. لا يوجد موضع في المصدرين يقرر بروتوكول المقارنة هذا.",
@@ -233,9 +235,9 @@
           "source_type": "official_api_docs",
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
-          "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volume fields; no RVOL or bar-delta formula is stated by the source.",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
-          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; candle-aggregate delta is source-specific, claims remain DRAFT.",
+          "registry_claim_scope": "Binance Spot REST Kline schema and documented response field names only; no Binance-published candle-delta formula. Any consumer derivation Δ=2B−V is conditional on the consumer-defined Δ=B−S and explicit assumption V=B+S for matched fields, units, symbol, interval, and coverage.",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "quality_notes": "Rechecked 2026-12-15T11:53:54Z from the retained public-page extraction S-P4-03.extract.md (sha256:625411dde05fe0d99101dff25744954dd41ad62a54925ad4d5e8f52fc7f49e20); raw HTTP capture failed. [5] is Volume; [9] is Taker buy base asset volume; [10] is Taker buy quote asset volume; the documented timeZone notes were checked. The source does not state the proposed candle-delta formula. archive_hash continues to identify the older local evidence note, not upstream response bytes. Claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "مذكرة تدقيق K-P4-003، السطران 24–25؛ phase4_source_evidence.md، موضع Binance Kline في السطور 19–23 وCME في السطور 31–35. لا يوجد موضع مصدر يعرّف RVOL أو يوثق بيانات Bybit أو قاعدة العشرين شمعة.",
           "support_verdict": "UNSUPPORTED_SUSPEND"
@@ -249,7 +251,7 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Volume definition and its limits for identifying trader direction",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "مذكرة تدقيق K-P4-003، السطران 24–25؛ phase4_source_evidence.md، موضع Binance Kline في السطور 19–23 وCME في السطور 31–35. لا يوجد موضع مصدر يعرّف RVOL أو يوثق بيانات Bybit أو قاعدة العشرين شمعة.",
@@ -287,7 +289,7 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Volume definition and its limits for identifying trader direction",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "CME, What Is Volume?، “Summary” يدعم حد استنتاج الشراء/البيع وفتح/إغلاق؛ مذكرة تدقيق K-P4-003، السطر 26، تحدد أن الصفحة لا تفحص الاختراقات أو تراكم فئة المشاركين.",
@@ -308,13 +310,13 @@
     },
     {
       "claim_id": "K-P4-003-C08",
-      "text": "لم تُعرض في المرجعين نتيجة تجريبية عن RVOL أو تنبؤ الاختراق أو أداء إشارة في الكريبتو/Bybit.",
-      "claim_type": "FACT",
-      "evidence_type": "EMPIRICAL_RESULT",
+      "text": "The currently preserved repository evidence package contains no documented test result for RVOL, breakout prediction, or crypto/Bybit performance in the inspected notes. This is a bounded evidence-coverage observation, not a claim that the complete original publications contain no such results.",
+      "claim_type": "INTERPRETATION",
+      "evidence_type": "NOT_ASSESSED",
       "evidence_strength": "NOT_ASSESSED",
-      "evidence_rationale": "Limited evidence-gap note only: the cited source locations reviewed for this card do not report RVOL, breakout, or crypto/Bybit performance tests. This is a bounded description of the inspected locations, not a direct market result.",
-      "review_disposition": "RETAIN_WITHIN_SCOPE",
-      "reviewer_support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE",
+      "evidence_rationale": "This statement describes only what is and is not recorded in the local Phase 4 source note, lines 19–35; it is not an empirical result or a direct claim about the full primary source documents.",
+      "review_disposition": "NARROW",
+      "reviewer_support_verdict": "BOUNDED_INTERNAL_EVIDENCE_GAP_NOT_SOURCE_FINDING",
       "source_refs": [
         {
           "source_id": "S-P4-03",
@@ -324,12 +326,12 @@
           "source_type": "official_api_docs",
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
-          "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volume fields; no RVOL or bar-delta formula is stated by the source.",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
-          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; candle-aggregate delta is source-specific, claims remain DRAFT.",
+          "registry_claim_scope": "Binance Spot REST Kline schema and documented response field names only; no Binance-published candle-delta formula. Any consumer derivation Δ=2B−V is conditional on the consumer-defined Δ=B−S and explicit assumption V=B+S for matched fields, units, symbol, interval, and coverage.",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "quality_notes": "Rechecked 2026-12-15T11:53:54Z from the retained public-page extraction S-P4-03.extract.md (sha256:625411dde05fe0d99101dff25744954dd41ad62a54925ad4d5e8f52fc7f49e20); raw HTTP capture failed. [5] is Volume; [9] is Taker buy base asset volume; [10] is Taker buy quote asset volume; the documented timeZone notes were checked. The source does not state the proposed candle-delta formula. archive_hash continues to identify the older local evidence note, not upstream response bytes. Claims remain DRAFT.",
           "registry_status": "DRAFT",
-          "claim_locator": "مذكرة تدقيق K-P4-003، السطور 48 و65؛ phase4_1_report_ar.md، السطور 33 و127. هذه ملاحظة عن غياب نتيجة في المواد المفحوصة، لا نتيجة سوقية.",
-          "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+          "claim_locator": "Context only: this claim concerns what is recorded in the repository evidence note, not what the complete primary source does or does not contain.",
+          "support_verdict": "CONTEXT_ONLY_NOT_SUPPORT"
         },
         {
           "source_id": "S-P4-05",
@@ -340,16 +342,18 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Volume definition and its limits for identifying trader direction",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
-          "claim_locator": "مذكرة تدقيق K-P4-003، السطور 48 و65؛ phase4_1_report_ar.md، السطور 33 و127. هذه ملاحظة عن غياب نتيجة في المواد المفحوصة، لا نتيجة سوقية.",
-          "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+          "claim_locator": "Context only: this claim concerns what is recorded in the repository evidence note, not what the complete primary source does or does not contain.",
+          "support_verdict": "CONTEXT_ONLY_NOT_SUPPORT"
         }
       ],
-      "unresolved_source_labels": [],
+      "unresolved_source_labels": [
+        "S-P4-03 and S-P4-05 original bytes are not archived here; do not infer complete-source absence or market performance."
+      ],
       "internal_refs": [
-        "phase4.2/provenance/pr9_phase4_1_report.md"
+        "phase4.2/provenance/pr8_source_evidence_notes.md"
       ],
       "source_claim_payload": {
         "claim": "لم تُعرض في المرجعين نتيجة تجريبية عن RVOL أو تنبؤ الاختراق أو أداء إشارة في الكريبتو/Bybit.",
@@ -414,9 +418,9 @@
       "source_type": "official_api_docs",
       "published_at_utc": "",
       "retrieved_at_utc": "2026-12-09",
-      "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volume fields; no RVOL or bar-delta formula is stated by the source.",
-      "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
-      "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; candle-aggregate delta is source-specific, claims remain DRAFT.",
+      "registry_claim_scope": "Binance Spot REST Kline schema and documented response field names only; no Binance-published candle-delta formula. Any consumer derivation Δ=2B−V is conditional on the consumer-defined Δ=B−S and explicit assumption V=B+S for matched fields, units, symbol, interval, and coverage.",
+      "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "quality_notes": "Rechecked 2026-12-15T11:53:54Z from the retained public-page extraction S-P4-03.extract.md (sha256:625411dde05fe0d99101dff25744954dd41ad62a54925ad4d5e8f52fc7f49e20); raw HTTP capture failed. [5] is Volume; [9] is Taker buy base asset volume; [10] is Taker buy quote asset volume; the documented timeZone notes were checked. The source does not state the proposed candle-delta formula. archive_hash continues to identify the older local evidence note, not upstream response bytes. Claims remain DRAFT.",
       "registry_status": "DRAFT",
       "claim_locator": "RECORD_LEVEL_ONLY: PR8 source_ids; not assigned to an individual claim",
       "support_verdict": "UNASSIGNED_RECORD_LEVEL_SOURCE"
@@ -430,7 +434,7 @@
       "published_at_utc": "",
       "retrieved_at_utc": "2026-12-09",
       "registry_claim_scope": "Volume definition and its limits for identifying trader direction",
-      "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+      "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
       "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
       "registry_status": "DRAFT",
       "claim_locator": "RECORD_LEVEL_ONLY: PR8 source_ids; not assigned to an individual claim",
@@ -502,6 +506,15 @@
       "commit_sha": "0e75e01172294d82e1527e6851cba1bfb4a59871",
       "outcome": "RETRIEVAL_SCOPE_ALIGNED; ORIGINAL_STATUS_PRESERVED",
       "rationale": "Applied source-scoped corrections from the independent initial review. Original card/record snapshots and field-level before/after values are retained."
+    },
+    {
+      "event_id": "K-P4-003-P424-B01-20261215",
+      "event_type": "CONTENT_REVIEW",
+      "actor": "Phase 4.2.4 remediation author; not an independent reviewer or owner approver",
+      "timestamp_utc": "2026-12-15T11:38:45.661007Z",
+      "reference": "phase4.2/provenance/phase4.2.4/batches/01_before_after.json",
+      "outcome": "C04 SUSPENDED; C08 narrowed to local evidence-gap note",
+      "rationale": "Change log preserves before/after values. Original source bytes are not present in the repository; any unresolved source-dependent detail remains NEEDS SOURCE. Knowledge state and approval state were not changed."
     }
   ],
   "retrieval": {
@@ -536,14 +549,14 @@
       },
       {
         "field": "search_limitations",
-        "value": "In the CME futures context, volume alone does not show buying versus selling or opening versus closing. The cited sources do not test breakout outcomes, accumulation, RVOL, Bybit, or crypto performance. Raw volumes across different units/coverage should not be compared without an explicit method.",
+        "value": "The preserved repository notes do not document RVOL, breakout, or crypto/Bybit performance tests; this is a coverage statement about the local notes only, not a claim about complete original sources. CME contract-volume limits and Binance Spot Kline field names do not establish those results.",
         "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
         "scope_gate": "Sources S-P4-03/S-P4-05 only: CME futures contract-volume description and Binance Spot Kline field names. No RVOL/Bybit/breakout/accumulation result is active."
       },
       {
         "field": "search_examples",
-        "value": "Positive source-scoped example: ask what CME futures contract volume counts; answer: contracts traded in the period. Hypothetical, untested counterexample: infer from volume alone whether participants bought/sold or opened/closed positions. Bybit/RVOL/20-bar examples are not supported by these sources and are not test results.",
+        "value": "Positive source-scoped example: ask what CME futures contract volume counts; answer: contracts traded in the period. Hypothetical, untested counterexample: infer from volume alone whether participants bought/sold or opened/closed positions. Unsupported platform-specific and indicator examples are outside the evidence and not test results.",
         "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
         "scope_gate": "Sources S-P4-03/S-P4-05 only: CME futures contract-volume description and Binance Spot Kline field names. No RVOL/Bybit/breakout/accumulation result is active."
@@ -658,7 +671,8 @@
     "Evidence strength is NOT_ASSESSED per atomic claim; PR8 evidence_grade is preserved raw and is not silently equated to that scale.",
     "Record-level source_ids are not assigned to claims; only reviewer claim-level source references are linked to claims.",
     "Approval state PENDING is a project-policy mapping; no owner approval exists and knowledge_state remains DRAFT.",
-    "Candidate ranking is qualitative review only and does not approve or activate the record."
+    "Candidate ranking is qualitative review only and does not approve or activate the record.",
+    "Phase 4.2.4 remediation: legacy source_claim_payload values remain preserved as historical pre-correction payloads; effective claim text/disposition is the current claims[].text/review_disposition and the field-level batch log. No owner approval or independent review is recorded by this entry."
   ],
   "candidate_assessment": {
     "shortlist_rank": null,

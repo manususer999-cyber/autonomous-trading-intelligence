@@ -27,7 +27,7 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "OHLC bar definitions; time-based versus trade-based charts",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "CME, “Bar Charts” (كما في سجل المصدر ومذكرة الأدلة؛ لا رقم صفحة/سطر مسجل).",
@@ -65,7 +65,7 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "OHLC bar definitions; time-based versus trade-based charts",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "CME, “Time-Based Charts” و“Trade-Based Charts”.",
@@ -103,7 +103,7 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Section II; automated geometric pattern definitions and detection limits",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "القسم II، فقرة الخطوات الثلاث التي تبدأ “Specifically, our algorithm contains three steps”; القسم II.A لتعريف الأنماط؛ II.B لخوارزمية التعرف.",
@@ -124,12 +124,12 @@
     },
     {
       "claim_id": "K-P4-001-C04",
-      "text": "In the specific Lo, Mamaysky & Wang algorithm, d counts trading days after pattern completion before detection; this delay belongs to that procedure and is not a general pivot or market rule.",
+      "text": "In the paper-specific procedure, d denotes the number of trading days that pass after a pattern is complete before it is detected; the paper’s example uses d=3. This is specific to that algorithm and sample, not a general pivot-confirmation rule.",
       "claim_type": "FACT",
       "evidence_type": "DIRECT_SOURCE_STATEMENT",
-      "evidence_strength": "NOT_ASSESSED",
-      "evidence_rationale": "Directly supported within the paper-specific procedure: S-P4-02 §II.B describes d as the delay after completion before detection. The card and record now use the same restricted wording; no general pivot or crypto timing is implied.",
-      "review_disposition": "RETAIN_WITHIN_SCOPE",
+      "evidence_strength": "INSUFFICIENT",
+      "evidence_rationale": "Directly checked against Lo, Mamaysky & Wang, §II.B: d is the post-completion delay before pattern detection, measured in trading days in the paper’s procedure; the example uses l=35 and d=3. This statement is limited to the paper’s algorithm and sample. The source does not define a general OHLC pivot, BOS/CHoCH rule, or crypto trading trigger. No raw publisher PDF bytes were archived in this batch; the direct §II.B verification is documented in phase4.2/provenance/phase4.2.4/batches/05_source_verification_addendum.md, and the source hash covers only the local note.",
+      "review_disposition": "NARROW",
       "reviewer_support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE",
       "source_refs": [
         {
@@ -141,10 +141,10 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Section II; automated geometric pattern definitions and detection limits",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
-          "claim_locator": "S-P4-02, §II.B, paragraphs defining d and the interval t through t+l+d−1.",
+          "claim_locator": "S-P4-02, §II.B, the moving-window/delay paragraph defining d and the example with l=35 and d=3; trading-day unit is stated in the paper’s procedure.",
           "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
         }
       ],
@@ -179,10 +179,10 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "OHLC bar definitions; time-based versus trade-based charts",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
-          "claim_locator": "S-P4-01، “Bar Charts”؛ S-P4-02، القسم II وII.A؛ لا يعرّف الموضعان اصطلاحات عامة لـBOS/CHoCH.",
+          "claim_locator": "CME “Bar Charts”: OHLC fields for a defined period; the source does not define general BOS/CHoCH or pivot nomenclature.",
           "support_verdict": "PARTIAL_SUPPORT_NARROW"
         },
         {
@@ -194,10 +194,10 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Section II; automated geometric pattern definitions and detection limits",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
-          "claim_locator": "S-P4-01، “Bar Charts”؛ S-P4-02، القسم II وII.A؛ لا يعرّف الموضعان اصطلاحات عامة لـBOS/CHoCH.",
+          "claim_locator": "Lo, Mamaysky & Wang §§II/II.A: paper-specific geometric pattern definitions and detection procedure; not a general BOS/CHoCH or pivot rule.",
           "support_verdict": "PARTIAL_SUPPORT_NARROW"
         }
       ],
@@ -232,7 +232,7 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Section II; automated geometric pattern definitions and detection limits",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "II.B يشرح استخراج extrema بخوارزمية الورقة؛ لا يضع المصدر تعريف pivot متناظراً من high خام، ولا يحدد n لهذه القاعدة.",
@@ -270,7 +270,7 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Section II; automated geometric pattern definitions and detection limits",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "II.B، وصف تأخر d؛ لا تحدد الورقة سجلّاً معيارياً لوقت وصول بيانات منصة كريبتو.",
@@ -308,7 +308,7 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Section II; automated geometric pattern definitions and detection limits",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "II–II.B للنطاق المنهجي؛ نطاق العينة التاريخية في وصف الدراسة/الملخص كما سجله التدقيق؛ لا يوجد اختبار كريبتو في السجل.",
@@ -346,7 +346,7 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "OHLC bar definitions; time-based versus trade-based charts",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "المواضع المسجلة للمصدرين لا تتضمن تعريفاً لـBOS/CHoCH أو قياساً لتدفق/نية مؤسسية؛ لا يوجد موضع مصدر دقيق يسند هذا الربط.",
@@ -361,7 +361,7 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Section II; automated geometric pattern definitions and detection limits",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "المواضع المسجلة للمصدرين لا تتضمن تعريفاً لـBOS/CHoCH أو قياساً لتدفق/نية مؤسسية؛ لا يوجد موضع مصدر دقيق يسند هذا الربط.",
@@ -399,14 +399,14 @@
       "CME Group documentation",
       "Lo, Mamaysky & Wang study"
     ],
-    "timeframe": "source-defined bars and the paper's trading-day parameter d",
+    "timeframe": "Claim-specific source intervals. For K-P4-001-C04 only, d counts trading days after pattern completion before detection in the paper-specific algorithm.",
     "data_fields": [
       "OHLC per bar in S-P4-01",
       "paper-specific kernel-smoothed price/extrema procedure and d in S-P4-02"
     ],
     "units": [
       "OHLC price fields",
-      "trading days for d in the paper-specific procedure"
+      "For K-P4-001-C04 only, d is counted in trading days as defined in the paper-specific procedure."
     ],
     "scope_origin": "Phase 4.2.3 source-limited alignment; prior PR8 scope preserved in legacy payload and before snapshot."
   },
@@ -433,7 +433,7 @@
       "published_at_utc": "",
       "retrieved_at_utc": "2026-12-09",
       "registry_claim_scope": "OHLC bar definitions; time-based versus trade-based charts",
-      "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+      "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
       "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
       "registry_status": "DRAFT",
       "claim_locator": "RECORD_LEVEL_ONLY: PR8 source_ids; not assigned to an individual claim",
@@ -448,7 +448,7 @@
       "published_at_utc": "",
       "retrieved_at_utc": "2026-12-09",
       "registry_claim_scope": "Section II; automated geometric pattern definitions and detection limits",
-      "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+      "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
       "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
       "registry_status": "DRAFT",
       "claim_locator": "RECORD_LEVEL_ONLY: PR8 source_ids; not assigned to an individual claim",
@@ -520,6 +520,15 @@
       "commit_sha": "0e75e01172294d82e1527e6851cba1bfb4a59871",
       "outcome": "RETRIEVAL_SCOPE_ALIGNED; ORIGINAL_STATUS_PRESERVED",
       "rationale": "Applied source-scoped corrections from the independent initial review. Original card/record snapshots and field-level before/after values are retained."
+    },
+    {
+      "event_id": "K-P4-001-P424-B01-20261215",
+      "event_type": "CONTENT_REVIEW",
+      "actor": "Phase 4.2.4 remediation author; not an independent reviewer or owner approver",
+      "timestamp_utc": "2026-12-15T11:38:45.661007Z",
+      "reference": "phase4.2/provenance/phase4.2.4/batches/01_before_after.json",
+      "outcome": "NARROWED; exact d definition/unit NEEDS SOURCE",
+      "rationale": "Change log preserves before/after values. Original source bytes are not present in the repository; any unresolved source-dependent detail remains NEEDS SOURCE. Knowledge state and approval state were not changed."
     }
   ],
   "retrieval": {
@@ -540,7 +549,7 @@
       },
       {
         "field": "search_definition",
-        "value": "S-P4-01 describes OHLC fields per bar and time-based or trade-count-based boundaries. S-P4-02 describes a specific geometric-pattern procedure, including extrema and algorithmic detection; its parameter d is a paper-specific delay after pattern completion before detection. Neither source defines a general raw-OHLC pivot, a universal BOS/CHoCH rule, or crypto-market performance.",
+        "value": "S-P4-01 describes OHLC fields per bar and time-based or trade-count-based boundaries. S-P4-02 describes a specific geometric-pattern procedure, including extrema and algorithmic detection. The local evidence note identifies Section II.B as concerning window length, smoothing, and pattern-completion delay, but does not preserve the exact definition or unit of d. No general raw-OHLC pivot, universal BOS/CHoCH rule, or crypto-market performance is established.",
         "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
         "scope_gate": "Sources S-P4-01/S-P4-02 only: CME bar-chart description and the named paper-specific method/sample. No universal pivot/BOS/CHoCH definition or crypto/Spot/perpetual validation."
@@ -676,7 +685,9 @@
     "Evidence strength is NOT_ASSESSED per atomic claim; PR8 evidence_grade is preserved raw and is not silently equated to that scale.",
     "Record-level source_ids are not assigned to claims; only reviewer claim-level source references are linked to claims.",
     "Approval state PENDING is a project-policy mapping; no owner approval exists and knowledge_state remains DRAFT.",
-    "Candidate ranking is qualitative review only and does not approve or activate the record."
+    "Candidate ranking is qualitative review only and does not approve or activate the record.",
+    "Phase 4.2.4 remediation: legacy source_claim_payload values remain preserved as historical pre-correction payloads; effective claim text/disposition is the current claims[].text/review_disposition and the field-level batch log. No owner approval or independent review is recorded by this entry.",
+    "Correction batch 05 (2026-12-16): effective C04 text, evidence rationale, timeframe/units, and source locator were aligned to direct §II.B verification; C05 source locators were separated. The original reviewer source_claim_payload object remains unchanged as historical data; any difference from effective fields is intentional and documented in the batch before/after record and source-verification addendum. The local source note hash is not a publisher-byte hash."
   ],
   "candidate_assessment": {
     "shortlist_rank": null,

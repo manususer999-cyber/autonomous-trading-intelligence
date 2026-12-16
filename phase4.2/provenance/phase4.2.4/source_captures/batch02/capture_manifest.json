@@ -1,0 +1,58 @@
+{
+  "capture_time_utc": "2026-12-15T11:48:32Z",
+  "note": "Hashes below identify retained local extracted text or exact HTTP response bytes as named; they do not silently claim to hash upstream server bytes after decompression/rendering.",
+  "sources": {
+    "S-P4-08": {
+      "url": "https://arxiv.org/abs/1011.6402",
+      "capture": "S-P4-08.extract.md",
+      "kind": "public-page extraction; raw registered PDF also present as S-P4-08.response",
+      "bytes": 82527,
+      "sha256": "6701dfbffcc25d088c57aad4c1ebe6add17073eef5600038fa4bfc75fc995651",
+      "raw_or_encoded_response": {
+        "file": "S-P4-08.response",
+        "bytes": 741640,
+        "sha256": "40d1d5f0baf7944a1b9f4c12d3644038e657acf4a3dfb500b2057c2269edd25f",
+        "representation": "as received by curl; content encoding may apply"
+      }
+    },
+    "S-P4-09": {
+      "url": "https://www.cmegroup.com/articles/faqs/market-by-order-mbo.html",
+      "capture": "S-P4-09.extracted.md",
+      "kind": "excerpt transcription of complete direct-fetch extraction; not raw HTML; source text also verified in tool result",
+      "bytes": 1764,
+      "sha256": "d9e263018b34e6f940c392b24bbc3fa4b4458d97d29108fc79d27086c59f4f98"
+    },
+    "S-P4-03": {
+      "url": "https://developers.binance.com/en/docs/catalog/core-trading-spot-trading/api/rest-api/market",
+      "capture": "S-P4-03.extract.md",
+      "kind": "public-page extraction; raw HTTP capture failed and empty file was discarded",
+      "bytes": 30028,
+      "sha256": "625411dde05fe0d99101dff25744954dd41ad62a54925ad4d5e8f52fc7f49e20"
+    },
+    "S-P4-10": {
+      "url": "https://www.tradingview.com/pine-script-docs/concepts/other-timeframes-and-data/",
+      "capture": "S-P4-10.extract.md",
+      "kind": "public-page extraction; raw HTTP response was gzip-compressed and retained as S-P4-10.response",
+      "bytes": 272038,
+      "sha256": "0656eee8df2ddc8e4f0a9dae2df9f572f621e14496fe40c1dd5ff46166199c2a",
+      "raw_or_encoded_response": {
+        "file": "S-P4-10.response",
+        "bytes": 96173,
+        "sha256": "1eb26a54ffd5b84ab5d06d6d99b9f3202299970a68ebcb53630c595a60b7b7d8",
+        "representation": "as received by curl; content encoding may apply"
+      }
+    }
+  },
+  "verification": {
+    "verified_at_utc": "2026-12-15T11:54:56Z",
+    "verified_scope": [
+      "S-P4-08 §3.1 sample and TAQ source separation",
+      "S-P4-09 MBP/MBO fields and depth",
+      "S-P4-03 Binance Kline fields and timeZone notes",
+      "S-P4-10 Pine high/high[1] lookahead example"
+    ],
+    "timestamp_note": "capture_manifest.capture_time_utc is 2026-12-15T11:48:32Z while retrieved_at_utc.txt is 2026-12-15T11:48:17Z; the 15-second difference is unresolved, so both original values are preserved.",
+    "archive_status": "S-P4-08 raw/encoded response retained; S-P4-10 gzip response retained; S-P4-09 excerpt only; S-P4-03 extracted page only because raw HTTP capture failed.",
+    "registry_archive_hash_note": "Existing registry archive_hash still identifies the older local evidence note. Per-source capture hashes are listed separately above and in this manifest."
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "phase": "4.2.4",
+  "batch": 4,
+  "retrieved_at_utc": "2026-12-16T03:28Z",
+  "method": "Public extraction tool for already-registered FINRA and Kelly URLs; S-P4-03 material reused from the retained batch 02 extraction and directly rechecked by the prior evidence package.",
+  "source_bytes_archived": false,
+  "files": [
+    {
+      "path": "phase4.2/provenance/phase4.2.4/source_captures/batch04/S-P4-18.fetch_excerpt.md",
+      "bytes": 1373,
+      "sha256": "4ffe38955ed05aa10e5f06d585e0fef9a747bfe364ef734cadcf31d9c5981661",
+      "representation": "extracted text/excerpt; not raw publisher response bytes"
+    },
+    {
+      "path": "phase4.2/provenance/phase4.2.4/source_captures/batch04/S-P4-19.fetch_extraction.md",
+      "bytes": 19806,
+      "sha256": "90efeb61a644595ddbff1db6ea0dd6d6c32a624802e4d5e05c6bcee0de21f06b",
+      "representation": "extracted text/excerpt; not raw publisher response bytes"
+    }
+  ]
+}

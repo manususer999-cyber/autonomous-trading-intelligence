@@ -1,0 +1,5 @@
+retrieved_at_utc=2026-12-15T11:48:32Z
+S-P4-08	S-P4-08.response	741640	40d1d5f0baf7944a1b9f4c12d3644038e657acf4a3dfb500b2057c2269edd25f
+S-P4-09	FETCH_FAILED	https://www.cmegroup.com/articles/faqs/market-by-order-mbo.html
+S-P4-03	S-P4-03.response	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+S-P4-10	S-P4-10.response	96173	1eb26a54ffd5b84ab5d06d6d99b9f3202299970a68ebcb53630c595a60b7b7d8
