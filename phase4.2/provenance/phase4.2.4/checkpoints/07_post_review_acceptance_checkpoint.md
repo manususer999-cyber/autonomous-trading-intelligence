@@ -32,4 +32,8 @@ All 27 original findings now have an individual latest reviewer decision attache
 
 ## Resume instructions
 
-Do not modify cards or legal records under this reviewed SHA without a new correction batch and fresh review. Complete the final report/manifest metadata, push the review-correction branch, open a separate draft PR against the verified base branch currently at `3235f37e03ddedf5279160e673552d688a1ea06e`, verify its URL/base/head, and leave the PR unmerged. Do not modify `main`, PR #10/#12/#13, approval states, schedules, connectors, or permissions. The phase remains `NOT ACCEPTED` until every material blocker is resolved and review/validation requirements are met.
+Do not modify cards or legal records under this reviewed SHA without a new correction batch and fresh review. Draft PR #14 has been opened against the verified base branch at `3235f37e03ddedf5279160e673552d688a1ea06e`; its URL, base, and head-at-creation are recorded below. Keep it unmerged. Do not modify `main`, PR #10/#12/#13, approval states, schedules, connectors, or permissions. Phase 4.2.4 remains `NOT ACCEPTED` until every material blocker is resolved and review/validation requirements are met.
+
+## PR opening update — 2026-12-16T04:08:34Z
+
+Draft PR [#14](https://github.com/manususer999-cyber/autonomous-trading-intelligence/pull/14) is open and unmerged. Base: `phase4.2.3/record-retrieval-alignment-20261214` at `3235f37e03ddedf5279160e673552d688a1ea06e`. Head branch: `phase4.2.4/review-corrections-20261216`; head at PR creation: `ff2b55949d0e09ef6c156691b2ed3fd12e230b6e`. Report/manifest metadata is being recorded in a subsequent PR commit. PR #10/#12/#13 were verified still open and unchanged. Phase status remains `NOT ACCEPTED`.

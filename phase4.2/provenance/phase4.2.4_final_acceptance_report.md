@@ -106,7 +106,7 @@ The frozen candidate hash manifest covers 13 cards, 13 legal records, the eviden
 
 ## Branch, pull request, and commit
 
-Remediation branch: `phase4.2.4/review-corrections-20261216`. Frozen reviewed commit: `55516004a607821eb7d65852dd24c21bdea0ae0c`. Its verified parent is `7090f37528423a43d6ce8706fa434cc06f3cd167` and its separate PR base is `3235f37e03ddedf5279160e673552d688a1ea06e`. The PR is to be opened as a draft against the branch pinned at that base commit; it will not be merged. PR #10, #12, and #13 remain untouched. The final PR number and URL will be recorded in the report checkpoint after GitHub confirms creation.
+Remediation branch: `phase4.2.4/review-corrections-20261216`. Frozen reviewed commit: `55516004a607821eb7d65852dd24c21bdea0ae0c`; its parent is `7090f37528423a43d6ce8706fa434cc06f3cd167`. Draft PR [#14](https://github.com/manususer999-cyber/autonomous-trading-intelligence/pull/14) is open from that branch to `phase4.2.3/record-retrieval-alignment-20261214`, pinned at base SHA `3235f37e03ddedf5279160e673552d688a1ea06e`. Its head SHA when GitHub created the PR was `ff2b55949d0e09ef6c156691b2ed3fd12e230b6e`; the report/manifest follow-up is pushed as a later PR commit. PR #10, #12, and #13 remain open and unchanged. PR #14 is not merged.
 
 ## Acceptance decision
 

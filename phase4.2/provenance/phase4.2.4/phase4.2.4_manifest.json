@@ -1,7 +1,7 @@
 {
   "phase": "4.2.4",
   "acceptance_status": "NOT ACCEPTED",
-  "generated_at_utc": "2026-12-16T04:05:53Z",
+  "generated_at_utc": "2026-12-16T04:08:34Z",
   "repository": "manususer999-cyber/autonomous-trading-intelligence",
   "branch": "phase4.2.4/review-corrections-20261216",
   "reviewed_candidate_commit": "55516004a607821eb7d65852dd24c21bdea0ae0c",
@@ -295,19 +295,25 @@
     "phase4.2/provenance/phase4.2.4/phase4.2.4_independent_review.json": "46e5287e3543ceab74b9edd85403b37919b204007dcd3fc172216cc21f114351",
     "phase4.2/provenance/phase4.2.4/phase4.2.4_remediation_ledger.json": "13018aa14fb98c3df3eef13d97e7c040d0fbf631e674541210f2346e9f5878d9",
     "phase4.2/provenance/phase4.2.4/phase4.2.4_evidence_chain_audit.json": "feae8c7a58493add6ead148d5d6055f885dba22a33364f1886d39cef826e18e0",
-    "phase4.2/provenance/phase4.2.4/progress.json": "51916062b8e7a495b380fce128a62d51fff51d3fb58d9efda656caf1fdd1c1eb",
-    "phase4.2/provenance/phase4.2.4_validation_report.md": "cc5bbd7ef788a4fd6db6fbd23454e90aa832a1816b1e0a4745a0beff048ecd56",
-    "phase4.2/provenance/phase4.2.4_final_acceptance_report.md": "1ac583f1f41a89e540c9d7faaabaf227be2594843e74938aa942114714c0a333",
-    "phase4.2/provenance/phase4.2.4/checkpoints/07_post_review_acceptance_checkpoint.md": "33b187fcb0b94ded70c0632640133da33af7c350b557c4c9f8dbbefc8f81b1aa",
+    "phase4.2/provenance/phase4.2.4/progress.json": "3226a329093ab9678e2a2de9794fbfaedbf248ad1a130a863b80ffb169e4ba63",
+    "phase4.2/provenance/phase4.2.4_validation_report.md": "0c464559b3d9a9cf8a830c549917a344b66ffa5dab70244cb98a82d1e2149c03",
+    "phase4.2/provenance/phase4.2.4_final_acceptance_report.md": "92ebb89918d87fe110beb34ab4f55d844c238c9935f180338af24fe723db74a4",
+    "phase4.2/provenance/phase4.2.4/checkpoints/07_post_review_acceptance_checkpoint.md": "342821e7004c521625a57791de9685498dd9d3711ec402eb4b76981ee60dfeb7",
     "phase4.2/provenance/phase4.2.4/phase4.2.4_retrieval_runtime_tests.json": "b4a6e7fe49d1afc2980884d585f6968dc2a5c255dfdda6f3a43bc178506b807e"
   },
   "retrieval_runtime": "NOT_RUN_BLOCKED; no runtime files or Phase 4 records on allowed origin/main; no simulation.",
   "migration": "INCOMPLETE; PR #2 and PR #7 original rows unavailable; 3 claim evidence gaps remain.",
   "post_review_card_or_record_changes": 0,
   "pr": {
-    "status": "PENDING_CREATION",
+    "status": "OPEN_DRAFT",
+    "number": 14,
+    "url": "https://github.com/manususer999-cyber/autonomous-trading-intelligence/pull/14",
+    "branch": "phase4.2.4/review-corrections-20261216",
+    "head_sha_at_creation": "ff2b55949d0e09ef6c156691b2ed3fd12e230b6e",
+    "target_branch": "phase4.2.3/record-retrieval-alignment-20261214",
     "target_commit": "3235f37e03ddedf5279160e673552d688a1ea06e",
-    "merged": false
+    "merged": false,
+    "existing_prs_10_12_13": "OPEN_UNCHANGED"
   },
   "self_hash_note": "This manifest intentionally does not include its own hash. Hash it after final write if an external checksum is needed."
 }

@@ -8,6 +8,8 @@ Repository: `manususer999-cyber/autonomous-trading-intelligence`. Review branch:
 
 The 13 cards and 13 legal records were frozen before review. No card or legal record was edited after the review. All card lifecycle states remain `DRAFT` and all approval states remain `PENDING`.
 
+Draft PR [#14](https://github.com/manususer999-cyber/autonomous-trading-intelligence/pull/14) is open from `phase4.2.4/review-corrections-20261216` to `phase4.2.3/record-retrieval-alignment-20261214` at base SHA `3235f37e03ddedf5279160e673552d688a1ea06e`. The PR head at creation was `ff2b55949d0e09ef6c156691b2ed3fd12e230b6e`; this report update is a subsequent commit. PR #10, #12, and #13 remain open and unchanged. PR #14 is unmerged.
+
 ## Validation results by proof type
 
 | Category | Result | What was verified |
@@ -24,7 +26,7 @@ The 13 cards and 13 legal records were frozen before review. No card or legal re
 ## Fresh card review
 
 | Card | Review outcome | Reviewer | Claim outcomes | Original finding decisions | Remaining reviewer blockers |
-|---|---|---|---|---|---|---|
+|---|---|---|---|---|---|
 | K-P4-001 | REVISE | independent-post-remediation-review-K-P4-001-2026-12-16 | {'PASS': 8, 'REVISE': 1} | {'REVISE': 1, 'PASS': 1} | Align K-P4-001 ATI_SCOPE_V1 timeframe/units and retrieval.search_definition with the directly verified C04 definition, or explicitly separate current source verification from any remaining archival limitation.; Resolve the conflicting C04 evidence_strength=INSUFFICIENT versus DIRECT_SUPPORT_WITHIN_SCOPE/rationale, and ensure source_claim_payload is never surfaced as the effective claim.; No actual retrieval runtime was run: status safety for DRAFT/PENDING and historical-vs-effective payloads remains untested and must not be represented as passed. |
 | K-P4-002 | REVISE | independent-subagent-K-P4-002-20261216 | {'PASS': 5, 'REVISE': 2} | {'REVISE': 2, 'PASS': 2} | F01 is not fully resolved: active exclusion_conditions[3] still names OBV and a general OHLCV standard.; F02 is not fully resolved at record level: the corrected active content_tests entry coexists with an unmarked top-level positive_test asserting [5] base-asset volume.; The legal record’s duplicate revised_card_markdown and test fields are not explicitly labeled as historical/proposed, so effective versus payload content is ambiguous for consumers that read fields outside retrieval.search_fields.; Actual retrieval lifecycle/status gating is unverified because the required runtime is NOT_RUN_BLOCKED; preserve DRAFT/PENDING and do not treat the metadata audit as runtime assurance. |
 | K-P4-003 | REVISE | independent-reviewer-K-P4-003-2026-12-16 | {'PASS': 7, 'REVISE': 1} | {'PASS': 3} | C04 remains suspended, but its current source locator and S-P4-05 registry claim_scope do not map the activity/interest interpretation to the directly verified Active Periods passage; retain NEEDS SOURCE/SUSPEND until that chain is made consistent in a later authorized revision.; Actual Retrieval runtime remains NOT_RUN_BLOCKED, so metadata safety and DRAFT/PENDING status enforcement cannot be confirmed operationally. Do not interpret field/schema checks as conceptual, predictive, market-data or trading-performance validation. |

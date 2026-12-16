@@ -427,5 +427,38 @@
     "external_human_review": false,
     "review_results_sha256": "f859da6d6895b36ae08f5b02a90ce7931a5971964bf0024380d5178c6dae845d",
     "review_record_sha256": "46e5287e3543ceab74b9edd85403b37919b204007dcd3fc172216cc21f114351"
+  },
+  "latest_pr_update": {
+    "verified_at_utc": "2026-12-16T04:08:34Z",
+    "repository": "manususer999-cyber/autonomous-trading-intelligence",
+    "pr_number": 14,
+    "pr_url": "https://github.com/manususer999-cyber/autonomous-trading-intelligence/pull/14",
+    "state": "OPEN",
+    "draft": true,
+    "merged": false,
+    "base_branch": "phase4.2.3/record-retrieval-alignment-20261214",
+    "base_sha": "3235f37e03ddedf5279160e673552d688a1ea06e",
+    "head_branch": "phase4.2.4/review-corrections-20261216",
+    "head_sha_at_creation": "ff2b55949d0e09ef6c156691b2ed3fd12e230b6e",
+    "existing_prs": {
+      "10": {
+        "state": "OPEN",
+        "base": "main",
+        "head_sha": "6845a43182fe28d7691f207c9919ed24fbcaf851"
+      },
+      "12": {
+        "state": "OPEN",
+        "base": "phase4.2/knowledge-schema-unification-20261213",
+        "head_sha": "0e75e01172294d82e1527e6851cba1bfb4a59871"
+      },
+      "13": {
+        "state": "OPEN",
+        "base": "phase4.2/knowledge-schema-unification-20261213",
+        "head_sha": "3235f37e03ddedf5279160e673552d688a1ea06e"
+      }
+    },
+    "main_modified": false,
+    "cards_or_legal_records_modified_after_review": false,
+    "acceptance_status": "NOT ACCEPTED"
   }
 }
