@@ -1,0 +1,313 @@
+{
+  "phase": "4.2.4",
+  "acceptance_status": "NOT ACCEPTED",
+  "generated_at_utc": "2026-12-16T04:05:53Z",
+  "repository": "manususer999-cyber/autonomous-trading-intelligence",
+  "branch": "phase4.2.4/review-corrections-20261216",
+  "reviewed_candidate_commit": "55516004a607821eb7d65852dd24c21bdea0ae0c",
+  "reviewed_candidate_parent": "7090f37528423a43d6ce8706fa434cc06f3cd167",
+  "verified_pr_base_commit": "3235f37e03ddedf5279160e673552d688a1ea06e",
+  "origin_main_at_preflight": "7cd2c09840a898d75aa5b3da7550eba292be50a7",
+  "hash_algorithm": "SHA-256",
+  "frozen_candidate_manifest": {
+    "path": "phase4.2/provenance/phase4.2.4/batches/06_frozen_candidate_hashes.json",
+    "sha256": "48b883e25a24302a889bc5af20d7781e4f873e8665ee0916467a399b1e96b736",
+    "declared_file_count": 51
+  },
+  "frozen_reviewed_inputs": {
+    "phase4.2/cards/K-P4-001.md": {
+      "sha256": "04a289c27d6ed1a2b4d9ae8dc10fca08ec1e95b4ee04974876db75058a2a4dd1",
+      "git_blob_at_reviewed_commit": "ca1601574ef5ec9ee3eed8cb38f386bc9b9b2a5e",
+      "present_at_reporting_time": true
+    },
+    "phase4.2/cards/K-P4-002.md": {
+      "sha256": "355989fd557b409924a2a8c4e160a8bdf0e178da355cacc4587c11a8a0f6edbd",
+      "git_blob_at_reviewed_commit": "5713442aa67897b15d5333be725055eaa7fdeda5",
+      "present_at_reporting_time": true
+    },
+    "phase4.2/cards/K-P4-003.md": {
+      "sha256": "dbd9b3bb388527ea24577136b850e3140cb206f5f4a2cbf8d9cb63d23c3b2649",
+      "git_blob_at_reviewed_commit": "c73470fdd69ef9be4e4ae5fce70a0cf689baf677",
+      "present_at_reporting_time": true
+    },
+    "phase4.2/cards/K-P4-004.md": {
+      "sha256": "3e16d5c0e0cd22b0646b176318766d39b04c9ce6335d667f8b60ebb20ce5b3de",
+      "git_blob_at_reviewed_commit": "0bfa6d80dc8c8c2105d0b79a623909a6a055865b",
+      "present_at_reporting_time": true
+    },
+    "phase4.2/cards/K-P4-005.md": {
+      "sha256": "a931b8adc8f4eae844c819e5b1175e65daaadef6be6b41ba46c42923fe2ebce1",
+      "git_blob_at_reviewed_commit": "e987c3208dead6b71bed9386bcb29e0f2f16083d",
+      "present_at_reporting_time": true
+    },
+    "phase4.2/cards/K-P4-006.md": {
+      "sha256": "ed8f46a0370ad07b90526a67b1ebe8ee557d7e04418fc35fc32be9a194a1f5bd",
+      "git_blob_at_reviewed_commit": "7e1059b838ff9481fa1088ad33febc03a832fbf6",
+      "present_at_reporting_time": true
+    },
+    "phase4.2/cards/K-P4-007.md": {
+      "sha256": "f265db073dece21dba67c2077cbcad026fcf0d178a113755c50ccca5fd3de1ac",
+      "git_blob_at_reviewed_commit": "2ebcacd449471a06fcd398bff7e0704dae8521dd",
+      "present_at_reporting_time": true
+    },
+    "phase4.2/cards/K-P4-008.md": {
+      "sha256": "8a904da12e03783b3201b2680a1cc3e4436bf69e72aa3207686795713671d714",
+      "git_blob_at_reviewed_commit": "6b37a06fb24fc7c25305cbabe3884b0b69b00624",
+      "present_at_reporting_time": true
+    },
+    "phase4.2/cards/K-P4-009.md": {
+      "sha256": "142a4edb93bb9e0f35e3d029d8361b70a410081adbb52ed1ec3b7bf95037011f",
+      "git_blob_at_reviewed_commit": "f016bc7afc5162a17d654257551cceee89b26d51",
+      "present_at_reporting_time": true
+    },
+    "phase4.2/cards/K-P4-010.md": {
+      "sha256": "7898ebaee14afdd6bfa2b180ac5f8d70efb65277f637762ef0d990c26cee062e",
+      "git_blob_at_reviewed_commit": "8ed241f369d9abf19227956a2d63ca996c38d8c4",
+      "present_at_reporting_time": true
+    },
+    "phase4.2/cards/K-P4-011.md": {
+      "sha256": "719a6bc4383c4471119864b1212ae55d3f521ca5c6feca83682cc21c384e4bd0",
+      "git_blob_at_reviewed_commit": "babfa39e3146452ff6d800ed0241aa9d45e4ce42",
+      "present_at_reporting_time": true
+    },
+    "phase4.2/cards/K-P4-012.md": {
+      "sha256": "fe9d56da515520d3257358ebd48e7008eb5d146b4fa6f5d95e39143bdd8179c4",
+      "git_blob_at_reviewed_commit": "e7d872b585e29f9c2cad4d32495db43013ee0c87",
+      "present_at_reporting_time": true
+    },
+    "phase4.2/cards/K-P4-013.md": {
+      "sha256": "289f5b1dd3ce57cd62a74dc71c34c15b1f07acf7879888bc6bbe2478e659eacd",
+      "git_blob_at_reviewed_commit": "ef6aa56ec257f1824a0b342fbc879b4b399b8efd",
+      "present_at_reporting_time": true
+    },
+    "phase4.2/migration/records/K-P4-001.json": {
+      "sha256": "69fc6fdf30b778eacb3f0a1d6bda7d8e7860ed6bd7b70788af54411b7d6f62af",
+      "git_blob_at_reviewed_commit": "47ff4a913382394b0ba41c7459187d27fa296331",
+      "present_at_reporting_time": true
+    },
+    "phase4.2/migration/records/K-P4-002.json": {
+      "sha256": "1f3bae59d381e90b643b6c75eef67d7262f6804aa81931b184b10f417fa21549",
+      "git_blob_at_reviewed_commit": "ecaf0765269927ea416808d3bb8bf6fbfed0943e",
+      "present_at_reporting_time": true
+    },
+    "phase4.2/migration/records/K-P4-003.json": {
+      "sha256": "266dfad4e86adef2ce2431704502671b4cae4350f33527056523cd51cfe09144",
+      "git_blob_at_reviewed_commit": "f8d2eb55aca8aa06b711d2c5401638f0103f989c",
+      "present_at_reporting_time": true
+    },
+    "phase4.2/migration/records/K-P4-004.json": {
+      "sha256": "8f7cbf5298947f447397038147a3c37c202836acb0449d5075f0f85580508d0a",
+      "git_blob_at_reviewed_commit": "818acce5a9689d7fb7e382d35aa301bc0626de5e",
+      "present_at_reporting_time": true
+    },
+    "phase4.2/migration/records/K-P4-005.json": {
+      "sha256": "158b2c3aa091fbc53e86ec783d6e2ccc43c49f7f15bc0beafb685420767ad448",
+      "git_blob_at_reviewed_commit": "3ad82403704ada226f477db86178c8d1d3003d9a",
+      "present_at_reporting_time": true
+    },
+    "phase4.2/migration/records/K-P4-006.json": {
+      "sha256": "6ac197c80ebda3058b584ad059fac18c12b46634786c62242e40d689fe4de98d",
+      "git_blob_at_reviewed_commit": "7b888e5a13a463db81ea691c2b1dca46f46bb150",
+      "present_at_reporting_time": true
+    },
+    "phase4.2/migration/records/K-P4-007.json": {
+      "sha256": "c95c62680a576d1848f7911d17f5078e2b5fe4f0765cecee20153c9d07ac683e",
+      "git_blob_at_reviewed_commit": "8dd19889aeaec99924fc056eeb043ae9ac715855",
+      "present_at_reporting_time": true
+    },
+    "phase4.2/migration/records/K-P4-008.json": {
+      "sha256": "3a8061701b1977a6cad3ca1506cfdc6f0035f268c2643b6d83ae3247efdde521",
+      "git_blob_at_reviewed_commit": "695940b1afca5343e5f059eb62d227bc8531dc00",
+      "present_at_reporting_time": true
+    },
+    "phase4.2/migration/records/K-P4-009.json": {
+      "sha256": "e57ff3942709c2b7de302f796010a975cdfbbd27cbc28252871525c67582e06b",
+      "git_blob_at_reviewed_commit": "7e65433053e09cde7a3464c9eea5b4a0c2172503",
+      "present_at_reporting_time": true
+    },
+    "phase4.2/migration/records/K-P4-010.json": {
+      "sha256": "7bf058c36eaaca93e21e215418d25904ce03261bea28bbbfc86e413b1ada3e45",
+      "git_blob_at_reviewed_commit": "f3cfaf634aebe1e66257c779763c82ae181cc307",
+      "present_at_reporting_time": true
+    },
+    "phase4.2/migration/records/K-P4-011.json": {
+      "sha256": "dbfa5f2f6c2f1099a0233effcf860cf9c6055e4e4d90c7b3600f5bdb49bf381c",
+      "git_blob_at_reviewed_commit": "54f62579d465a5f6cec35ec6a0525943127a4461",
+      "present_at_reporting_time": true
+    },
+    "phase4.2/migration/records/K-P4-012.json": {
+      "sha256": "0dd6f2030be2358fb82c79cf8a7ffab86740f40a34c7fe3e3f50b4168be93a7e",
+      "git_blob_at_reviewed_commit": "e404ddf13d6ef6103aeec52c5a9dc8e1d88b7f83",
+      "present_at_reporting_time": true
+    },
+    "phase4.2/migration/records/K-P4-013.json": {
+      "sha256": "f2c9f3dc5d0fe6fe98b873007ed2e24a4a03acb41faf7735f6c87fdfc28f58eb",
+      "git_blob_at_reviewed_commit": "e6ebf890a679a918c9f91d90ea77fbe7e27c6709",
+      "present_at_reporting_time": true
+    },
+    "phase4.2/provenance/phase4.2.2_source_recheck.md": {
+      "sha256": "2c3d4251a38e91c1fd8d8febf8c3dbb120b922af15f3f1da191dc3f1deb2b8e2",
+      "git_blob_at_reviewed_commit": "675ad58c97f195ae892f2388a8e1e786b4f7cc44",
+      "present_at_reporting_time": true
+    },
+    "phase4.2/provenance/phase4.2.4/batches/02_source_verification.md": {
+      "sha256": "02067b29f853e3460eb37d70ccd4a06fa6fd762b4d1d73c5dd42715bea525795",
+      "git_blob_at_reviewed_commit": "7218e48e9e78e3c11fb96855ae7fdb4893fc60fe",
+      "present_at_reporting_time": true
+    },
+    "phase4.2/provenance/phase4.2.4/batches/03_source_verification.md": {
+      "sha256": "b7e79ca7f34128af885cdc0d4cd6f9da58f4012d71bcb8651fee58cdd3f5391d",
+      "git_blob_at_reviewed_commit": "1ead869d27310b01e901b7fed607399e45d06da9",
+      "present_at_reporting_time": true
+    },
+    "phase4.2/provenance/phase4.2.4/batches/04_source_verification.md": {
+      "sha256": "f633e04f21bc0d92c4de34f98f46d0a4c7eae46a958878aa8f0dcdeae8f81c67",
+      "git_blob_at_reviewed_commit": "29c8a3e52a86f5030c65b4e70893284f3891f02a",
+      "present_at_reporting_time": true
+    },
+    "phase4.2/provenance/phase4.2.4/batches/05_source_verification_addendum.md": {
+      "sha256": "c069f50260139592e7633cdfa7e3f237b5bd78bd26c3e78622a168cf4a6c5f9d",
+      "git_blob_at_reviewed_commit": "b7f430c97ffd037572ec5143249676d31647340c",
+      "present_at_reporting_time": true
+    },
+    "phase4.2/provenance/phase4.2.4/source_captures/batch02/S-P4-03.extract.md": {
+      "sha256": "625411dde05fe0d99101dff25744954dd41ad62a54925ad4d5e8f52fc7f49e20",
+      "git_blob_at_reviewed_commit": "b1f3f7cd56ede199563d292a2ad7e6ff444a7b01",
+      "present_at_reporting_time": true
+    },
+    "phase4.2/provenance/phase4.2.4/source_captures/batch02/S-P4-08.extract.md": {
+      "sha256": "6701dfbffcc25d088c57aad4c1ebe6add17073eef5600038fa4bfc75fc995651",
+      "git_blob_at_reviewed_commit": "0dc7e984652f230f5a4f8c8978bbe334372b680d",
+      "present_at_reporting_time": true
+    },
+    "phase4.2/provenance/phase4.2.4/source_captures/batch02/S-P4-08.response": {
+      "sha256": "40d1d5f0baf7944a1b9f4c12d3644038e657acf4a3dfb500b2057c2269edd25f",
+      "git_blob_at_reviewed_commit": "1bb4ce1fd04313e6c787652848a996d55042c110",
+      "present_at_reporting_time": true
+    },
+    "phase4.2/provenance/phase4.2.4/source_captures/batch02/S-P4-09.extracted.md": {
+      "sha256": "d9e263018b34e6f940c392b24bbc3fa4b4458d97d29108fc79d27086c59f4f98",
+      "git_blob_at_reviewed_commit": "27b4b7147651c5b2ac5226ab9abb8026ae8628e5",
+      "present_at_reporting_time": true
+    },
+    "phase4.2/provenance/phase4.2.4/source_captures/batch02/S-P4-10.extract.md": {
+      "sha256": "0656eee8df2ddc8e4f0a9dae2df9f572f621e14496fe40c1dd5ff46166199c2a",
+      "git_blob_at_reviewed_commit": "668dd9d8ad6715c4f98aa4ff8b2143116102dee1",
+      "present_at_reporting_time": true
+    },
+    "phase4.2/provenance/phase4.2.4/source_captures/batch02/S-P4-10.response": {
+      "sha256": "1eb26a54ffd5b84ab5d06d6d99b9f3202299970a68ebcb53630c595a60b7b7d8",
+      "git_blob_at_reviewed_commit": "2242fe086040e060785844af88fb58f6a9ce0c5b",
+      "present_at_reporting_time": true
+    },
+    "phase4.2/provenance/phase4.2.4/source_captures/batch02/capture_manifest.json": {
+      "sha256": "b9b300358def571b90d98d5b2e5465d4cf676a8fad6828d7cfb77ad2e9def93b",
+      "git_blob_at_reviewed_commit": "15b18067a67ca114781ed9367cde9009fc9dc3a6",
+      "present_at_reporting_time": true
+    },
+    "phase4.2/provenance/phase4.2.4/source_captures/batch02/capture_manifest.txt": {
+      "sha256": "db9bdf45a8f58e6f07f7471a54f755e83ff9ca8389549d92162df59ea70c6a11",
+      "git_blob_at_reviewed_commit": "0e5f3b049f3cd881c7c8995d88a36eff4486d3f3",
+      "present_at_reporting_time": true
+    },
+    "phase4.2/provenance/phase4.2.4/source_captures/batch02/retrieved_at_utc.txt": {
+      "sha256": "918f5150ce91810fbc0ac1e518b7142eb4ac523343f2f5d5d9de177175fbfd25",
+      "git_blob_at_reviewed_commit": "d3e4f4cd19b3a52a91a36c5d4d998dbea8d45b12",
+      "present_at_reporting_time": true
+    },
+    "phase4.2/provenance/phase4.2.4/source_captures/batch03/S-P4-12.fetch_extraction.md": {
+      "sha256": "9b15c6f6bf023755274972fc06e51916dfbd1e37a5f31a3e73e8c483cd368dfc",
+      "git_blob_at_reviewed_commit": "d16202bde96f5b5966ffee1da0cda3bd089011dc",
+      "present_at_reporting_time": true
+    },
+    "phase4.2/provenance/phase4.2.4/source_captures/batch03/S-P4-13.fetch_extraction.md": {
+      "sha256": "3803a14d9502d8b57744bc1235335bb09beae8393f0c89c5f381143c3cd41a76",
+      "git_blob_at_reviewed_commit": "c63e400c6ab312b64ce89949aec4873efa3490ec",
+      "present_at_reporting_time": true
+    },
+    "phase4.2/provenance/phase4.2.4/source_captures/batch03/capture_manifest.json": {
+      "sha256": "7bde089661cfacfdf9b6ff5e7b2d546954b24876b7125efd290c47685115703e",
+      "git_blob_at_reviewed_commit": "1712af1ed8e2f499b44e30ce9dbeb56a3a47c7cd",
+      "present_at_reporting_time": true
+    },
+    "phase4.2/provenance/phase4.2.4/source_captures/batch03/verified_source_passages.md": {
+      "sha256": "57c0f6046356c3ad8321dd586ec560058ac5d22ee43a4009a6aefa5b9e36366f",
+      "git_blob_at_reviewed_commit": "6837842aadfdaa7c17f077a206cb2fd9c97beb79",
+      "present_at_reporting_time": true
+    },
+    "phase4.2/provenance/phase4.2.4/source_captures/batch04/S-P4-18.fetch_excerpt.md": {
+      "sha256": "4ffe38955ed05aa10e5f06d585e0fef9a747bfe364ef734cadcf31d9c5981661",
+      "git_blob_at_reviewed_commit": "b65476ad25fa88fc394150c8f9630cd3eb863e9e",
+      "present_at_reporting_time": true
+    },
+    "phase4.2/provenance/phase4.2.4/source_captures/batch04/S-P4-19.fetch_extraction.md": {
+      "sha256": "90efeb61a644595ddbff1db6ea0dd6d6c32a624802e4d5e05c6bcee0de21f06b",
+      "git_blob_at_reviewed_commit": "5987636439e846709b31b4aeb3998a99c3f352ef",
+      "present_at_reporting_time": true
+    },
+    "phase4.2/provenance/phase4.2.4/source_captures/batch04/capture_manifest.json": {
+      "sha256": "d44b8a82c2af6cc139c190b15a13254a42d24dcf33d01098367f1658812143c1",
+      "git_blob_at_reviewed_commit": "63cc667d9a1216e2724ab78ccc8abb7e3dfec3e9",
+      "present_at_reporting_time": true
+    },
+    "phase4.2/provenance/pr8_source_evidence_notes.md": {
+      "sha256": "6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "git_blob_at_reviewed_commit": "24c9183c2d04ebd5140b9db4e616068c58c97eff",
+      "present_at_reporting_time": true
+    },
+    "phase4.2/migration/canonical_records.jsonl": {
+      "sha256": "4f456ac344605bd106eff9e1ce5133d042c4c6a969b11f0ca49e168f724ab3b5",
+      "git_blob_at_reviewed_commit": "fe39057d53360afe2bf2bfcfb58f8def8ece225c",
+      "present_at_reporting_time": true
+    },
+    "phase4.2/provenance/phase4.2.4/checkpoints/06_all_card_audit_and_retrieval_gate.md": {
+      "sha256": "dba79f0a86d05422d45cf62e6b22bd802e0ac766a0fbfd13a4120a3cf0a099c3",
+      "git_blob_at_reviewed_commit": "a7e7aef67e60f462ebcf2479147817bb240d2c5c",
+      "present_at_reporting_time": true
+    },
+    "phase4.2/provenance/phase4.2.4/phase4.2.4_retrieval_runtime_tests.json": {
+      "sha256": "b4a6e7fe49d1afc2980884d585f6968dc2a5c255dfdda6f3a43bc178506b807e",
+      "git_blob_at_reviewed_commit": "c5511d5c02e74ab739aafa2a17813eb45d21a088",
+      "present_at_reporting_time": true
+    }
+  },
+  "fresh_independent_review": {
+    "run_id": "8c4eb97970dc",
+    "reviewed_commit": "55516004a607821eb7d65852dd24c21bdea0ae0c",
+    "reviewers": 13,
+    "card_outcomes": {
+      "REVISE": 11,
+      "PASS": 2
+    },
+    "finding_outcomes": {
+      "REVISE": 7,
+      "PASS": 20
+    },
+    "external_human_review": false,
+    "source_result_sha256": "f859da6d6895b36ae08f5b02a90ce7931a5971964bf0024380d5178c6dae845d",
+    "record": {
+      "path": "phase4.2/provenance/phase4.2.4/phase4.2.4_independent_review.json",
+      "sha256": "46e5287e3543ceab74b9edd85403b37919b204007dcd3fc172216cc21f114351",
+      "review_source_result_sha256": "f859da6d6895b36ae08f5b02a90ce7931a5971964bf0024380d5178c6dae845d"
+    }
+  },
+  "generated_artifacts": {
+    "phase4.2/provenance/phase4.2.4/phase4.2.4_independent_review.json": "46e5287e3543ceab74b9edd85403b37919b204007dcd3fc172216cc21f114351",
+    "phase4.2/provenance/phase4.2.4/phase4.2.4_remediation_ledger.json": "13018aa14fb98c3df3eef13d97e7c040d0fbf631e674541210f2346e9f5878d9",
+    "phase4.2/provenance/phase4.2.4/phase4.2.4_evidence_chain_audit.json": "feae8c7a58493add6ead148d5d6055f885dba22a33364f1886d39cef826e18e0",
+    "phase4.2/provenance/phase4.2.4/progress.json": "51916062b8e7a495b380fce128a62d51fff51d3fb58d9efda656caf1fdd1c1eb",
+    "phase4.2/provenance/phase4.2.4_validation_report.md": "cc5bbd7ef788a4fd6db6fbd23454e90aa832a1816b1e0a4745a0beff048ecd56",
+    "phase4.2/provenance/phase4.2.4_final_acceptance_report.md": "1ac583f1f41a89e540c9d7faaabaf227be2594843e74938aa942114714c0a333",
+    "phase4.2/provenance/phase4.2.4/checkpoints/07_post_review_acceptance_checkpoint.md": "33b187fcb0b94ded70c0632640133da33af7c350b557c4c9f8dbbefc8f81b1aa",
+    "phase4.2/provenance/phase4.2.4/phase4.2.4_retrieval_runtime_tests.json": "b4a6e7fe49d1afc2980884d585f6968dc2a5c255dfdda6f3a43bc178506b807e"
+  },
+  "retrieval_runtime": "NOT_RUN_BLOCKED; no runtime files or Phase 4 records on allowed origin/main; no simulation.",
+  "migration": "INCOMPLETE; PR #2 and PR #7 original rows unavailable; 3 claim evidence gaps remain.",
+  "post_review_card_or_record_changes": 0,
+  "pr": {
+    "status": "PENDING_CREATION",
+    "target_commit": "3235f37e03ddedf5279160e673552d688a1ea06e",
+    "merged": false
+  },
+  "self_hash_note": "This manifest intentionally does not include its own hash. Hash it after final write if an external checksum is needed."
+}

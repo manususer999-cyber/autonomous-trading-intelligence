@@ -1,0 +1,431 @@
+{
+  "phase": "4.2.4",
+  "status": "FINAL_INDEPENDENT_REVIEW_COMPLETE_NOT_ACCEPTED",
+  "last_updated_utc": "2026-12-16T04:05:53Z",
+  "repository": "manususer999-cyber/autonomous-trading-intelligence",
+  "branch": "phase4.2.4/review-corrections-20261216",
+  "head_committed": "55516004a607821eb7d65852dd24c21bdea0ae0c",
+  "verified_base_branch": "phase4.2.3/record-retrieval-alignment-20261214",
+  "verified_base_sha": "3235f37e03ddedf5279160e673552d688a1ea06e",
+  "preflight_resume_verification": {
+    "verified_at_utc": "2026-12-15T11:46:20Z",
+    "working_tree_before_checkpoint_refresh": "CLEAN",
+    "origin_main_sha": "7cd2c09840a898d75aa5b3da7550eba292be50a7",
+    "github_auth": "authenticated as manususer999-cyber; token redacted",
+    "capability_dossier": "NOT_FOUND in inspected repo/work/project paths; permissions remain only those stated by user/project task context",
+    "prs": {
+      "10": {
+        "state": "OPEN",
+        "draft": false,
+        "base": "main",
+        "head": "phase4.2/knowledge-schema-unification-20261213",
+        "head_sha": "6845a43182fe28d7691f207c9919ed24fbcaf851"
+      },
+      "12": {
+        "state": "OPEN",
+        "draft": true,
+        "base": "phase4.2/knowledge-schema-unification-20261213",
+        "head": "phase4.2.2/remediation-final-verification-20261214",
+        "head_sha": "0e75e01172294d82e1527e6851cba1bfb4a59871"
+      },
+      "13": {
+        "state": "OPEN",
+        "draft": true,
+        "base": "phase4.2/knowledge-schema-unification-20261213",
+        "head": "phase4.2.3/record-retrieval-alignment-20261214",
+        "head_sha": "3235f37e03ddedf5279160e673552d688a1ea06e"
+      }
+    },
+    "main_modified": false
+  },
+  "artifacts": {
+    "cards": 13,
+    "canonical_records": 13,
+    "card_evidence_notes": 13,
+    "original_findings": 27
+  },
+  "batches": [
+    {
+      "batch": 0,
+      "scope": "preflight",
+      "status": "COMPLETED",
+      "checkpoint": "checkpoints/00_preflight.md"
+    },
+    {
+      "batch": 1,
+      "scope": "K-P4-001 to K-P4-004",
+      "status": "COMPLETED_WITH_KNOWN_BLOCKER",
+      "cards": [
+        "K-P4-001",
+        "K-P4-002",
+        "K-P4-003",
+        "K-P4-004"
+      ],
+      "findings": 10,
+      "commit": "9d4391cd88e0929bb9cb8c16e2c75fa3b303a66b",
+      "files": [
+        "phase4.2/cards/K-P4-001.md",
+        "phase4.2/cards/K-P4-003.md",
+        "phase4.2/cards/K-P4-004.md",
+        "phase4.2/migration/records/K-P4-001.json",
+        "phase4.2/migration/records/K-P4-002.json",
+        "phase4.2/migration/records/K-P4-003.json",
+        "phase4.2/migration/records/K-P4-004.json",
+        "phase4.2/provenance/phase4.2.4/batches/01_before_snapshot.json",
+        "phase4.2/provenance/phase4.2.4/batches/01_before_after.json",
+        "phase4.2/provenance/phase4.2.4/batches/01_evidence_chain_addendum.md"
+      ],
+      "checkpoint": "checkpoints/02_batch01_remediation_applied.md",
+      "validation": {
+        "schema": "PASS (13 records; schema-only)",
+        "semantic": "PASS (all 7 semantic checks and 9/9 negative/protocol cases)",
+        "migration": "FAIL/INCOMPLETE (unresolved source labels; blocker retained)"
+      }
+    },
+    {
+      "batch": 2,
+      "scope": "K-P4-005 to K-P4-008",
+      "status": "REMEDIATION_APPLIED_WITH_MIGRATION_BLOCKER",
+      "cards": [
+        "K-P4-005",
+        "K-P4-006",
+        "K-P4-007",
+        "K-P4-008"
+      ],
+      "original_findings": 8,
+      "finding_ids": [
+        "K-P4-005-F01",
+        "K-P4-005-F02",
+        "K-P4-006-F01",
+        "K-P4-006-F02",
+        "K-P4-006-F03",
+        "K-P4-007-F01",
+        "K-P4-008-F01",
+        "K-P4-008-F02"
+      ],
+      "author_disposition": "8/8 FIXED by author; all fresh independent review PENDING",
+      "approval_states": "DRAFT/PENDING unchanged for all four records; K-P4-005-C07 remains suspended",
+      "source_verification": "Cont §3.1, CME MBP/MBO, Binance Kline fields/timeZone, TradingView high[1]/lookahead verified; source representation limitations retained",
+      "snapshot_alignment": {
+        "original_archive": "batches/02_source_registry_snapshot_before_alignment.json",
+        "original_sha256": "700f777c81947e90980c4843c9711f19f9b1917ecbfb2d892dddc08a16b4e19f",
+        "current_snapshot_aligned_to_fixture": true
+      },
+      "validation": {
+        "json_schema": "PASS; 13 records, schema only",
+        "semantic": "PASS; integrity checks and 9/9 negative/protocol cases",
+        "migration": "FAIL/INCOMPLETE; after snapshot alignment stops at unresolved earlier K-P4-001-C04",
+        "independent_content_review": "NOT_RUN",
+        "retrieval_runtime": "NOT_RUN"
+      },
+      "files": [
+        "batches/02_before_snapshot.json",
+        "batches/02_before_after.json",
+        "batches/02_remediation_ledger.json",
+        "batches/02_source_verification.md",
+        "batches/02_source_registry_snapshot_before_alignment.json",
+        "batches/02_schema_validation.log",
+        "batches/02_semantic_validation.log",
+        "batches/02_migration_validation.log",
+        "checkpoints/03_batch02_remediation_applied.md"
+      ],
+      "checkpoint": "checkpoints/03_batch02_remediation_applied.md"
+    },
+    {
+      "batch": 3,
+      "scope": "K-P4-009 to K-P4-011",
+      "status": "REMEDIATION_APPLIED_WITH_KNOWN_BLOCKERS",
+      "cards": [
+        "K-P4-009",
+        "K-P4-010",
+        "K-P4-011"
+      ],
+      "original_findings": 6,
+      "finding_ids": [
+        "K-P4-009-F01",
+        "K-P4-009-F02",
+        "K-P4-010-F01",
+        "K-P4-010-F02",
+        "K-P4-010-F03",
+        "K-P4-011-F01"
+      ],
+      "author_disposition": "5 FIXED; 1 NEEDS SOURCE (upstream raw bytes unavailable, disclosure retained); all fresh independent review PENDING",
+      "approval_states": "DRAFT/PENDING unchanged for all three records",
+      "source_verification": "S-P4-11, S-P4-12, S-P4-13, S-P4-14 re-fetched from registered public sources via extraction tool; excerpts only, no raw upstream bytes",
+      "source_capture_manifest": "source_captures/batch03/capture_manifest.json",
+      "validation": {
+        "json_schema": "PASS; 13 records, schema-only",
+        "semantic": "PASS; 7 integrity checks and 9/9 negative/protocol cases; no live owner approval events",
+        "migration": "FAIL/INCOMPLETE at pre-existing K-P4-001-C04 unresolved source label",
+        "independent_content_review": "PENDING_FRESH_INDEPENDENT_REVIEW",
+        "retrieval_runtime": "NOT_RUN"
+      },
+      "files": [
+        "batches/03_before_snapshot.json",
+        "batches/03_before_after.json",
+        "batches/03_remediation_ledger.json",
+        "batches/03_source_verification.md",
+        "batches/03_schema_validation.log",
+        "batches/03_semantic_validation.log",
+        "batches/03_migration_validation.log",
+        "source_captures/batch03/capture_manifest.json",
+        "checkpoints/04_batch03_remediation_applied.md"
+      ],
+      "checkpoint": "checkpoints/04_batch03_remediation_applied.md"
+    },
+    {
+      "batch": 4,
+      "scope": "K-P4-012 to K-P4-013",
+      "status": "REMEDIATION_APPLIED_WITH_KNOWN_BLOCKERS",
+      "cards": [
+        "K-P4-012",
+        "K-P4-013"
+      ],
+      "original_findings": 3,
+      "finding_ids": [
+        "K-P4-012-F01",
+        "K-P4-012-F02",
+        "K-P4-013-F01"
+      ],
+      "author_disposition": "3 FIXED by author; all fresh independent review PENDING",
+      "approval_states": "DRAFT/PENDING unchanged across all 13 cards/records",
+      "source_verification": "S-P4-18/19 fetched via extraction; S-P4-03 reused existing capture and corrected consumer-assumption scope in evidence note and registry; no raw publisher bytes",
+      "validation": {
+        "json_schema": "PASS; 13 records, schema-only",
+        "semantic": "PASS; all 7 integrity checks and 9/9 protocol cases",
+        "migration": "FAIL/INCOMPLETE at K-P4-001-C04 unresolved source label",
+        "independent_content_review": "PENDING_FRESH_INDEPENDENT_REVIEW",
+        "retrieval_runtime": "NOT_RUN"
+      },
+      "files": [
+        "batches/04_before_snapshot.json",
+        "batches/04_before_after.json",
+        "batches/04_remediation_ledger.json",
+        "batches/04_source_verification.md",
+        "batches/04_schema_validation.log",
+        "batches/04_semantic_validation.log",
+        "batches/04_migration_validation.log",
+        "source_captures/batch04/capture_manifest.json",
+        "checkpoints/05_batch04_remediation_applied.md"
+      ],
+      "checkpoint": "checkpoints/05_batch04_remediation_applied.md"
+    },
+    {
+      "batch": 5,
+      "scope": "Corrections to independent-review findings and restoration of original reviewer payloads across all 13 legal records",
+      "status": "REMEDIATION_APPLIED; VALIDATORS_REPORTED_SEPARATELY; MIGRATION_INCOMPLETE; FRESH_REVIEW_PENDING",
+      "cards": [
+        "K-P4-001",
+        "K-P4-002",
+        "K-P4-003",
+        "K-P4-004",
+        "K-P4-005",
+        "K-P4-006",
+        "K-P4-007",
+        "K-P4-008",
+        "K-P4-009",
+        "K-P4-010",
+        "K-P4-011",
+        "K-P4-012",
+        "K-P4-013"
+      ],
+      "source_claim_payload_match_check": "13/13 legal records exactly match original reviewer source_claims payloads",
+      "corrections": "K-P4-001, K-P4-002, K-P4-005, K-P4-009, K-P4-013; historical payload reconstruction also recorded for affected records 005-013",
+      "validation": {
+        "schema": "PASS; 13 records; schema-only",
+        "semantic": "PASS; 7 integrity checks and 9/9 negative/protocol cases",
+        "migration": "INCOMPLETE; PR2/PR7 rows absent; three source evidence gaps; current 137 links vs historical report 134",
+        "retrieval_runtime": "NOT_RUN_BLOCKED"
+      },
+      "checkpoint": "checkpoints/06_batch05_correction_and_payload_restore.md"
+    }
+  ],
+  "source_provenance": {
+    "registry_rows": 19,
+    "original_source_bytes_archived_in_repository": false,
+    "registered_hash_is_hash_of_local_evidence_note": true,
+    "status": "SOURCE_BYTE_HASH_GAP_UNRESOLVED; batches 02/03 captures are extraction/excerpt representations, not raw bytes",
+    "batch02": {
+      "capture_time_utc": "2026-12-15T11:48:32Z",
+      "retrieved_at_utc": "2026-12-15T11:48:17Z",
+      "difference_seconds": 15,
+      "difference_explanation": "UNRESOLVED",
+      "representations": {
+        "S-P4-08": "PDF response + extracted text",
+        "S-P4-09": "excerpt transcription only, not raw HTML",
+        "S-P4-03": "page extraction only; raw HTTP capture failed",
+        "S-P4-10": "gzip response + extracted text"
+      },
+      "original_registry_snapshot_sha256": "700f777c81947e90980c4843c9711f19f9b1917ecbfb2d892dddc08a16b4e19f"
+    },
+    "batch03": {
+      "retrieved_at_utc": "2026-12-15T12:04Z",
+      "representations": "Public extraction outputs/excerpts, not raw publisher response bytes",
+      "source_bytes_archived": false,
+      "raw_curl_capture": "FAILED_TLS_CERTIFICATE_VERIFICATION; verification not disabled",
+      "artifact_manifest": "phase4.2/provenance/phase4.2.4/source_captures/batch03/capture_manifest.json"
+    },
+    "batch04": {
+      "retrieved_at_utc": "2026-12-16T03:28Z",
+      "S-P4-18": "FINRA page extraction excerpt",
+      "S-P4-19": "Kelly PDF extraction passage; printed p.919 explicitly says base two",
+      "S-P4-03": "existing batch02 official-page extraction reused; no new source",
+      "source_bytes_archived": false,
+      "updated_local_evidence_note_sha256": "6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd"
+    }
+  },
+  "retrieval": {
+    "runtime_commit": "b7ecace3bba9f14663bbfbfd5292349d29a2c593",
+    "knowledge_core_sha256": "fd9009fbb7508832f79f6148e971f711b4ca6014a58c0e17cb03f89787094d74",
+    "retrieve_script_sha256": "d1b380a7fba374e16133e88d70f9d0f56075bc4ecba5e2a40c5c8dec6e3e22c9",
+    "provenance_test_sha256": "9946df0d501e7f6117bfe0df8a043ca14384703a73c05d5ad745e20bf99b27ad",
+    "source_constraint": "origin/main only; no DRAFT/PENDING promotion or candidate-branch substitution",
+    "runtime_test_status": "NOT_RUN_BLOCKED; main-only constraint prevents using b7 from a non-main branch",
+    "current_origin_main_sha": "7cd2c09840a898d75aa5b3da7550eba292be50a7",
+    "legacy_expected_runtime_commit": "b7ecace3bba9f14663bbfbfd5292349d29a2c593",
+    "legacy_expected_runtime_location": "origin/phase3/canonical-knowledge-retrieval, not origin/main",
+    "legacy_runtime_sha256_verified": "fd9009fbb7508832f79f6148e971f711b4ca6014a58c0e17cb03f89787094d74",
+    "current_main_contains_runtime": false,
+    "current_main_contains_phase4_records": false,
+    "runtime_test_artifact": "phase4.2/provenance/phase4.2.4/phase4.2.4_retrieval_runtime_tests.json"
+  },
+  "batch01_validation": {
+    "json_schema": "PASS: 13 records; explicitly does not test claims or migration",
+    "semantic": "PASS: unique IDs, links, registry attribution, locators, lifecycle, internal refs and JSONL consistency; 9/9 protocol tests. Synthetic approval test is not user approval.",
+    "migration": "FAIL/INCOMPLETE: validator rejects unresolved source labels; current records contain unresolved claims including K-P4-001-C04, K-P4-003-C04, K-P4-003-C08, K-P4-004-C02.",
+    "independent_content_review": "NOT_RUN",
+    "retrieval_runtime": "NOT_RUN"
+  },
+  "independent_review": {
+    "status": "PENDING_FRESH_REVIEW",
+    "previous_review": "13-card review of commit 7090f37528423a43d6ce8706fa434cc06f3cd167; 8 PASS and 5 REVISE; historical, not post-correction",
+    "external_human_review": false,
+    "fresh_review_scope": "all 13 cards and legal records after frozen candidate commit",
+    "fresh_review_count": 0
+  },
+  "deliverables": {
+    "phase4.2.4_remediation_ledger.json": "CREATED; all 27 verbatim original findings and individual author dispositions normalized; 22 FIXED, 4 NEEDS SOURCE, 1 NOT FIXABLE; fresh review pending",
+    "phase4.2.4_remediation_ledger.md": "CREATED; status table linked to detailed JSON",
+    "phase4.2.4_evidence_chain_audit.json": "CREATED; 110 claims structurally indexed; active source attribution and canonical snapshot checks pass; original-source and human content verification pending",
+    "phase4.2.4_retrieval_runtime_tests.json": "CREATED; 13 required scenario classes recorded NOT_RUN_BLOCKED; no simulation",
+    "phase4.2.4_validation_report.md": "UPDATED; separate validators and fresh review; NOT ACCEPTED",
+    "phase4.2.4_independent_review.json": "UPDATED; preserves historical 7090 review and appends full run 8c4eb97970dc on 55516004a607821eb7d65852dd24c21bdea0ae0c",
+    "phase4.2.4_final_acceptance_report.md": "CREATED; NOT ACCEPTED; final PR metadata pending GitHub creation",
+    "phase4.2.4_manifest.json": "CREATED; frozen inputs and output hashes recorded; PR creation pending"
+  },
+  "constraints_preserved": [
+    "main unchanged",
+    "PR #10/#12/#13 not merged or closed",
+    "no card status changed to APPROVED",
+    "no project settings, schedules, triggers, connectors, or permissions changed",
+    "no fabricated source bytes, locators, test results, or reviewer approvals"
+  ],
+  "next_action": "Finalize PR metadata after opening a separate draft PR against the verified branch at 3235f37e03ddedf5279160e673552d688a1ea06e; do not merge. Keep NOT ACCEPTED and preserve all DRAFT/PENDING states.",
+  "findings_processed_to_date": {
+    "total": 27,
+    "individually_recorded": 27,
+    "remaining": 0,
+    "author_dispositions": {
+      "NEEDS SOURCE": 4,
+      "FIXED": 22,
+      "NOT FIXABLE": 1
+    },
+    "fresh_independent_verifications": 27,
+    "latest_reviewer_outcomes": {
+      "REVISE": 7,
+      "PASS": 20
+    }
+  },
+  "batch02_validation": {
+    "json_schema": "PASS",
+    "semantic": "PASS",
+    "migration": "FAIL/INCOMPLETE at K-P4-001-C04 after snapshot alignment",
+    "review": "PENDING_FRESH_INDEPENDENT_REVIEW"
+  },
+  "evidence_chain_audit": {
+    "cards": 13,
+    "claims": 110,
+    "canonical_jsonl_matches_records": true,
+    "source_registry_snapshot_matches_fixture": true,
+    "active_source_attribution_mismatches": 0,
+    "legacy_payloads_unchanged_vs_pre_batch": true,
+    "primary_publisher_bytes_archived": false,
+    "source_support_review": "PENDING_FRESH_INDEPENDENT_REVIEW"
+  },
+  "known_blockers": [
+    "Fresh review at frozen commit 55516004a607821eb7d65852dd24c21bdea0ae0c: 2 PASS cards (K-P4-008, K-P4-010) and 11 REVISE cards; multiple canonical/history/scope/retrieval metadata mismatches remain.",
+    "Three evidence gaps remain in K-P4-003-C04, K-P4-003-C08, and K-P4-004-C02; K-P4-009 has a publisher-byte reproducibility limitation.",
+    "PR #2 and PR #7 have no original data rows; migration remains INCOMPLETE.",
+    "origin/main 7cd2c09840a898d75aa5b3da7550eba292be50a7 lacks Retrieval runtime and Phase 4 records; all 13 runtime cases remain NOT_RUN_BLOCKED.",
+    "Review consists of subagent judgments, not external human review; phase remains NOT ACCEPTED."
+  ],
+  "latest_resume_preflight": {
+    "verified_at_utc": "2026-12-16T03:55:42Z",
+    "repository": "manususer999-cyber/autonomous-trading-intelligence",
+    "branch": "phase4.2.4/review-corrections-20261216",
+    "head": "7090f37528423a43d6ce8706fa434cc06f3cd167",
+    "base_sha": "3235f37e03ddedf5279160e673552d688a1ea06e",
+    "origin_main_sha": "7cd2c09840a898d75aa5b3da7550eba292be50a7",
+    "working_tree": "DIRTY_EXPECTED_REMEDIATION_AND_NEW_CHECKPOINT_FILES",
+    "capability_dossier_path": "/home/ubuntu/operational_capability_audit_2026-12-15/OPERATIONAL_CAPABILITY_DOSSIER.md",
+    "capability_dossier_sha256": "9f072a8c3fa994324a9bd76e8f64c39d0b5cf536a568823fd31d6a2492418c4b",
+    "pull_requests": {
+      "10": {
+        "state": "OPEN",
+        "base": "main",
+        "head": "phase4.2/knowledge-schema-unification-20261213",
+        "head_sha": "6845a43182fe28d7691f207c9919ed24fbcaf851"
+      },
+      "12": {
+        "state": "OPEN",
+        "base": "phase4.2/knowledge-schema-unification-20261213",
+        "head": "phase4.2.2/remediation-final-verification-20261214",
+        "head_sha": "0e75e01172294d82e1527e6851cba1bfb4a59871"
+      },
+      "13": {
+        "state": "OPEN",
+        "base": "phase4.2/knowledge-schema-unification-20261213",
+        "head": "phase4.2.3/record-retrieval-alignment-20261214",
+        "head_sha": "3235f37e03ddedf5279160e673552d688a1ea06e"
+      }
+    },
+    "protection_and_merge_actions": "none; no protected branch or existing PR modified",
+    "retrieval": "NOT_RUN_BLOCKED; no simulation"
+  },
+  "reviewed_candidate_commit": "55516004a607821eb7d65852dd24c21bdea0ae0c",
+  "latest_independent_review": {
+    "run_id": "8c4eb97970dc",
+    "reviewed_commit": "55516004a607821eb7d65852dd24c21bdea0ae0c",
+    "started_at_utc": "2026-12-16T03:57:41.494Z",
+    "finished_at_utc": "2026-12-16T04:02:32.528Z",
+    "reviewers": 13,
+    "card_outcomes": {
+      "REVISE": 11,
+      "PASS": 2
+    },
+    "pass_cards": [
+      "K-P4-008",
+      "K-P4-010"
+    ],
+    "revise_cards": [
+      "K-P4-001",
+      "K-P4-002",
+      "K-P4-003",
+      "K-P4-004",
+      "K-P4-005",
+      "K-P4-006",
+      "K-P4-007",
+      "K-P4-009",
+      "K-P4-011",
+      "K-P4-012",
+      "K-P4-013"
+    ],
+    "finding_outcomes": {
+      "REVISE": 7,
+      "PASS": 20
+    },
+    "external_human_review": false,
+    "review_results_sha256": "f859da6d6895b36ae08f5b02a90ce7931a5971964bf0024380d5178c6dae845d",
+    "review_record_sha256": "46e5287e3543ceab74b9edd85403b37919b204007dcd3fc172216cc21f114351"
+  }
+}
