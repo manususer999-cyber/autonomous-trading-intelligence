@@ -86,11 +86,11 @@
     },
     {
       "claim_id": "K-P4-009-C03",
-      "text": "معامل بيرسون العيني القريب من الصفر لا يثبت أن متغيرات السوق مستقلة في المجتمع.",
+      "text": "A sample Pearson correlation near zero does not establish population independence; this is a general inferential point, not a result about a market sample.",
       "claim_type": "INTERPRETATION",
       "evidence_type": "TECHNICAL_OR_MATHEMATICAL_DERIVATION",
       "evidence_strength": "NOT_ASSESSED",
-      "evidence_rationale": "مراجعة المصدر: PARTIAL_SUPPORT_NARROW. إجراء التحرير: الإبقاء كتنبيه استدلالي عام مع وسمه تفسيراً؛ لا تنسب للمصدر اختباراً إحصائياً لعينة أو تقديراً لعدم اليقين.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "evidence_rationale": "Narrow mathematical interpretation; no market dataset, confidence interval, or indicator test is included.",
       "review_disposition": "NARROW",
       "reviewer_support_verdict": "PARTIAL_SUPPORT_NARROW",
       "source_refs": [
@@ -200,11 +200,11 @@
     },
     {
       "claim_id": "K-P4-009-C06",
-      "text": "S-P4-02 يتناول تعريف الأنماط الهندسية وكشفها، ولا يقدم دليلاً على استقلال أو اعتماد مخرجات مؤشرات متعددة.",
+      "text": "The cited sections of S-P4-02 (§II and §II.B) describe geometric pattern definitions and detection; they do not report a test or result about independence or dependence among multiple indicator outputs.",
       "claim_type": "FACT",
       "evidence_type": "DIRECT_SOURCE_STATEMENT",
       "evidence_strength": "NOT_ASSESSED",
-      "evidence_rationale": "مراجعة المصدر: PARTIAL_SUPPORT_NARROW. إجراء التحرير: قصر الاستشهاد به على التعريف والكشف وحدود المنهج؛ عدم نسب نتائج استقلال أو اعتماد المؤشرات إليه.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "evidence_rationale": "This is a limitation of the cited sections, not a claim about every part of the paper or a market result.",
       "review_disposition": "NARROW",
       "reviewer_support_verdict": "PARTIAL_SUPPORT_NARROW",
       "source_refs": [
@@ -250,13 +250,17 @@
     "asset_classes": []
   },
   "scope": {
-    "asset_or_domain": "all_assets",
-    "market": "research_methodology",
+    "asset_or_domain": "General probability/statistical definitions; no empirical scope for any asset or market",
+    "market": "Not market-specific; source-specific study-method description only for S-P4-02",
     "venues": [],
-    "timeframe": "not_applicable",
-    "data_fields": [],
-    "units": [],
-    "scope_origin": "PR8 record-level scope fields; exact raw values retained in legacy payload; blank venues/data_fields/units mean unspecified, not universal."
+    "timeframe": "Not applicable to the mathematical claim; examples are hypothetical and untested",
+    "data_fields": [
+      "Random variables, joint/marginal distributions, moments, and correlation where defined"
+    ],
+    "units": [
+      "Mathematical quantities defined under the cited assumptions"
+    ],
+    "scope_origin": "Phase 4.2.3 source-limited alignment; prior PR8 scope preserved in legacy payload and before snapshot."
   },
   "applicability_conditions": [
     "تُستخدم النواة الرياضية لمتغيرات عشوائية إذا توفرت العزوم المناسبة وكان لكل متغير انحراف معياري محدود وغير صفري.",
@@ -357,106 +361,65 @@
       "commit_sha": "bc535e5423c62adb9fef80670efe436cbbcee426",
       "outcome": "PASS",
       "rationale": "الاستلزام من الاستقلال إلى ارتباط صفري والعكس غير اللازم مدعومان مباشرةً بـS-P4-11. البطاقة تفصل بوضوح بين النظرية الرياضية والفرضية السوقية والإجراء المقترح، ولا تنسب اختبار اعتماد RSI/OBV أو الأطر إلى المصدر. Test review: الاختبار الموجب يختبر الاتجاه الصحيح للاستلزام بشروطه، والمثال المضاد يختبر فشل العكس باستخدام Example 18.5؛ كلاهما ملائم ومصنف بشكل صحيح."
+    },
+    {
+      "event_id": "K-P4-009-P423-ALIGN-20261214",
+      "event_type": "CONTENT_REVIEW",
+      "actor": "Phase 4.2.3 remediation agent",
+      "timestamp_utc": "2026-12-14T08:25:00Z",
+      "reference": "phase4.2/provenance/phase4.2.3/change_log.json#K-P4-009",
+      "commit_sha": "0e75e01172294d82e1527e6851cba1bfb4a59871",
+      "outcome": "RETRIEVAL_SCOPE_ALIGNED; ORIGINAL_STATUS_PRESERVED",
+      "rationale": "Applied source-scoped corrections from the independent initial review. Original card/record snapshots and field-level before/after values are retained."
     }
   ],
   "retrieval": {
     "search_fields": [
       {
         "field": "search_title",
-        "value": "توافق مؤشرات مشتقة من نفس البيانات ليس استقلالاً",
-        "origin": "PR8 knowledge_index.csv::search_title",
+        "value": "Zero correlation does not prove independence; shared data proves neither",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Source S-P4-11 supports the probability distinction. S-P4-02 supports only its cited pattern-definition/detection scope. Market examples are hypothetical, not tested results."
       },
       {
         "field": "search_tags",
-        "value": "evidence_independence; confluence; correlation; statistical independence; correlated evidence; الاستقلال الإحصائي; ترابط الأدلة",
-        "origin": "PR8 knowledge_index.csv::search_tags",
+        "value": "statistical independence; zero correlation; shared-data provenance; random variables; الاستقلال الإحصائي; الارتباط الصفري",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Source S-P4-11 supports the probability distinction. S-P4-02 supports only its cited pattern-definition/detection scope. Market examples are hypothetical, not tested results."
       },
       {
         "field": "search_definition",
-        "value": "الاستقلال الإحصائي مفهوم أقوى من عدم الارتباط. في شروط العزوم المعتادة، الاستقلال يستلزم ارتباطًا صفريًا، لكن الارتباط الصفري لا يستلزم الاستقلال. مؤشرات متعددة محسوبة من نفس OHLCV أو أطر متداخلة قد تحمل معلومات متكررة؛ عدد المؤشرات لا يساوي عدد مصادر أدلة مستقلة.",
-        "origin": "PR8 knowledge_index.csv::search_definition",
+        "value": "Under the stated moment conditions, independence implies zero correlation, but zero correlation does not imply independence (S-P4-11). Sharing an input-data source does not by itself establish dependence, independence, or repeated information in outputs. RSI/OBV or 4H/daily examples are hypothetical and untested.",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Source S-P4-11 supports the probability distinction. S-P4-02 supports only its cited pattern-definition/detection scope. Market examples are hypothetical, not tested results."
       },
       {
         "field": "search_application_conditions",
-        "value": "عيّن العينة والمتغيرات والنافذة، وشروط حساب معامل الارتباط. الاستدلال على الاستقلال يحتاج توصيفًا أوسع من معامل واحد.",
-        "origin": "PR8 knowledge_index.csv::search_application_conditions",
+        "value": "Editorial application proposal: define variables, sample, period, and coefficient before applying the distinction to specific data. A sample Pearson correlation near zero does not establish population independence. S-P4-11 is not a market-signal test.",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Source S-P4-11 supports the probability distinction. S-P4-02 supports only its cited pattern-definition/detection scope. Market examples are hypothetical, not tested results."
       },
       {
         "field": "search_limitations",
-        "value": "لا يجوز استنتاج استقلال لأن معامل ارتباط تجريبي قريب من الصفر، أو عدّ إشارات RSI/OBV/موجة 4H/يومي أدلة مستقلة بلا اختبار.",
-        "origin": "PR8 knowledge_index.csv::search_limitations",
+        "value": "This record proves neither independence nor dependence of RSI/OBV or overlapping-timeframe outputs. Its Bybit example is hypothetical and contains no Bybit data or test result. Different indicator names do not themselves test statistical relationships.",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Source S-P4-11 supports the probability distinction. S-P4-02 supports only its cited pattern-definition/detection scope. Market examples are hypothetical, not tested results."
       },
       {
         "field": "search_examples",
-        "value": "مثال صالح: ثلاثة مؤشرات سعرية من نفس شموع Bybit توصف كتعبيرات مختلفة عن نفس المصدر. مثال مضاد: اعتبارها ثلاثة مصادر متوافقة لمجرد أن مخرجاتها متقاربة.",
-        "origin": "PR8 knowledge_index.csv::search_examples",
+        "value": "Hypothetical, untested scenario: three indicators are computed from the same Bybit candles. Shared input provenance alone does not make them three independent raw-data sources and does not prove their outputs dependent, independent, or informationally redundant.",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Source S-P4-11 supports the probability distinction. S-P4-02 supports only its cited pattern-definition/detection scope. Market examples are hypothetical, not tested results."
       }
     ],
-    "search_terms": [
-      "evidence_independence",
-      "confluence",
-      "correlation",
-      "statistical independence",
-      "correlated evidence",
-      "الاستقلال الإحصائي",
-      "ترابط الأدلة"
-    ],
-    "field_metadata": [
-      {
-        "field": "search_title",
-        "value": "توافق مؤشرات مشتقة من نفس البيانات ليس استقلالاً",
-        "origin": "PR8 knowledge_index.csv::search_title",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_tags",
-        "value": "evidence_independence; confluence; correlation; statistical independence; correlated evidence; الاستقلال الإحصائي; ترابط الأدلة",
-        "origin": "PR8 knowledge_index.csv::search_tags",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_definition",
-        "value": "الاستقلال الإحصائي مفهوم أقوى من عدم الارتباط. في شروط العزوم المعتادة، الاستقلال يستلزم ارتباطًا صفريًا، لكن الارتباط الصفري لا يستلزم الاستقلال. مؤشرات متعددة محسوبة من نفس OHLCV أو أطر متداخلة قد تحمل معلومات متكررة؛ عدد المؤشرات لا يساوي عدد مصادر أدلة مستقلة.",
-        "origin": "PR8 knowledge_index.csv::search_definition",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_application_conditions",
-        "value": "عيّن العينة والمتغيرات والنافذة، وشروط حساب معامل الارتباط. الاستدلال على الاستقلال يحتاج توصيفًا أوسع من معامل واحد.",
-        "origin": "PR8 knowledge_index.csv::search_application_conditions",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_limitations",
-        "value": "لا يجوز استنتاج استقلال لأن معامل ارتباط تجريبي قريب من الصفر، أو عدّ إشارات RSI/OBV/موجة 4H/يومي أدلة مستقلة بلا اختبار.",
-        "origin": "PR8 knowledge_index.csv::search_limitations",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_examples",
-        "value": "مثال صالح: ثلاثة مؤشرات سعرية من نفس شموع Bybit توصف كتعبيرات مختلفة عن نفس المصدر. مثال مضاد: اعتبارها ثلاثة مصادر متوافقة لمجرد أن مخرجاتها متقاربة.",
-        "origin": "PR8 knowledge_index.csv::search_examples",
-        "weight": null,
-        "scope_gate": null
-      }
-    ]
+    "search_terms": [],
+    "field_metadata": []
   },
   "legacy_record_metadata": {
     "created_at_utc_raw": "2026-12-09",

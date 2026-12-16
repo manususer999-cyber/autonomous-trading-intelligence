@@ -402,13 +402,21 @@
     "asset_classes": []
   },
   "scope": {
-    "asset_or_domain": "all_assets",
-    "market": "venue_product_specific",
-    "venues": [],
-    "timeframe": "snapshot_or_event_stream",
-    "data_fields": [],
-    "units": [],
-    "scope_origin": "PR8 record-level scope fields; exact raw values retained in legacy payload; blank venues/data_fields/units mean unspecified, not universal."
+    "asset_or_domain": "CME product-specific MBP/MBO data description; Cont et al. U.S.-equity study sample for empirical OFI only",
+    "market": "CME market-data product description; NYSE TAQ quotes/trades in the cited study only",
+    "venues": [
+      "CME Group product documentation",
+      "NYSE TAQ (study sample only)"
+    ],
+    "timeframe": "A documented snapshot or event stream; empirical result limited to the study period/sample",
+    "data_fields": [
+      "CME MBP aggregated quantity/order count by price level; MBO individual order/queue details",
+      "Study consolidated quotes and consolidated trades; best bid/ask queue events for OFI"
+    ],
+    "units": [
+      "Quantity/count as documented by the specific feed; source-specific, not cross-feed comparable"
+    ],
+    "scope_origin": "Phase 4.2.3 source-limited alignment; prior PR8 scope preserved in legacy payload and before snapshot."
   },
   "applicability_conditions": [
     "وصف MBP/MBO بخصائص المصدر يقتصر على بيانات ومنتجات CME التي يحددها S-P4-09.",
@@ -460,15 +468,15 @@
     {
       "relation_type": "RELATED_TO",
       "target_id": "K-P4-005",
-      "rationale": "أُخذت العلاقة من PR #8 related_ids؛ لم يسجل صف الفهرس تعليل العلاقة.",
-      "rationale_origin": "MIGRATION_NOTE",
+      "rationale": "Related to distinguishing displayed-book information from trade flow; editorial rationale added in Phase 4.2.3. PR8 did not provide this rationale.",
+      "rationale_origin": "REVIEWED",
       "status": "OPEN"
     },
     {
       "relation_type": "RELATED_TO",
       "target_id": "K-P4-012",
-      "rationale": "أُخذت العلاقة من PR #8 related_ids؛ لم يسجل صف الفهرس تعليل العلاقة.",
-      "rationale_origin": "MIGRATION_NOTE",
+      "rationale": "Related to limits on execution inference and risk interpretation; editorial rationale added in Phase 4.2.3. PR8 did not provide this rationale.",
+      "rationale_origin": "REVIEWED",
       "status": "OPEN"
     }
   ],
@@ -504,106 +512,65 @@
       "commit_sha": "bc535e5423c62adb9fef80670efe436cbbcee426",
       "outcome": "PASS",
       "rationale": "الفصل بين MBP/MBO ضمن CME، وبين quotes وtrades، وحدود استنتاج اللقطة متسقة مع S-P4-08/09 وتقرير PR #9. النص يوسم الاستنتاج عن النية والتنفيذ كتفسير لا كاقتباس أو نتيجة تجريبية، ويصرح بأن خمسة مستويات اختيار وصفي لا حد مصدر. Test review: الاختبار الموجب يصف كمية معروضة في لقطة موثقة دون ادعاء تنفيذ، والمثال المضاد يرفض نقل مخطط CME أو استنتاج النية إلى منصة كريبتو غير موثقة. كلاهما صالح."
+    },
+    {
+      "event_id": "K-P4-006-P423-ALIGN-20261214",
+      "event_type": "CONTENT_REVIEW",
+      "actor": "Phase 4.2.3 remediation agent",
+      "timestamp_utc": "2026-12-14T08:25:00Z",
+      "reference": "phase4.2/provenance/phase4.2.3/change_log.json#K-P4-006",
+      "commit_sha": "0e75e01172294d82e1527e6851cba1bfb4a59871",
+      "outcome": "RETRIEVAL_SCOPE_ALIGNED; ORIGINAL_STATUS_PRESERVED",
+      "rationale": "Applied source-scoped corrections from the independent initial review. Original card/record snapshots and field-level before/after values are retained."
     }
   ],
   "retrieval": {
     "search_fields": [
       {
         "field": "search_title",
-        "value": "دفتر الأوامر والسيولة ليسا سجل الصفقات المنفذة",
-        "origin": "PR8 knowledge_index.csv::search_title",
+        "value": "CME MBP/MBO descriptions and limits of a single book snapshot",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Sources S-P4-09/S-P4-08 only: CME product-specific MBP/MBO description and Cont et al. study definitions/sample. No universal book rule or crypto validation."
       },
       {
         "field": "search_tags",
-        "value": "liquidity; microstructure; order_book; order book depth; resting orders; دفتر الأوامر; عمق السوق",
-        "origin": "PR8 knowledge_index.csv::search_tags",
+        "value": "CME MBP; CME MBO; market-by-price; market-by-order; order book snapshot; quote versus trade",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Sources S-P4-09/S-P4-08 only: CME product-specific MBP/MBO description and Cont et al. study definitions/sample. No universal book rule or crypto validation."
       },
       {
         "field": "search_definition",
-        "value": "بيانات MBP تلخص أوامر عند مستويات سعرية؛ بيانات MBO قد تكشف أوامر أكثر تفصيلًا حسب خصائص المنصة. دفتر الأوامر لقطة أو تدفق أوامر قائمة، بينما الصفقات المنفذة سجل تعاملات. قد يتغير الدفتر بإضافة أو إلغاء قبل التنفيذ، لذا السيولة المعروضة ليست سيولة مضمونة.",
-        "origin": "PR8 knowledge_index.csv::search_definition",
+        "value": "For CME, MBP aggregates quantity and order count by price level within the reported top 10 levels; MBO shows individual orders across price levels and queue-position information. In Cont et al.'s study sample, consolidated quotes are distinguished from consolidated trades. Interpretively, a timestamped snapshot describes displayed orders at that observation; it alone does not establish later execution or intent.",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Sources S-P4-09/S-P4-08 only: CME product-specific MBP/MBO description and Cont et al. study definitions/sample. No universal book rule or crypto validation."
       },
       {
         "field": "search_application_conditions",
-        "value": "وثق venue، المنتج، وقت اللقطة، عمق المستويات، دقة التحديث، وحدة الكمية، طريقة MBP/MBO ومعدل الفقد. تجنب مقارنة snapshot بصفقات أو بحجم شموع كأنها وحدات واحدة.",
-        "origin": "PR8 knowledge_index.csv::search_application_conditions",
+        "value": "Proposed measurement procedure: record product/feed, observation time, depth, units, fields, and available coverage. For changes, use a documented sequence from the same feed. Keep book measurements distinct from trades and candle volume; source-specific descriptions are not universal requirements.",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Sources S-P4-09/S-P4-08 only: CME product-specific MBP/MBO description and Cont et al. study definitions/sample. No universal book rule or crypto validation."
       },
       {
         "field": "search_limitations",
-        "value": "لا يثبت دفتر الأوامر تنفيذًا أو نية أو دعمًا مضمونًا. جدار ظاهر وحده لا يثبت أنه سيبقى، ولا يثبت أن مزودًا أو صانع سوق يقصد تحريك السعر.",
-        "origin": "PR8 knowledge_index.csv::search_limitations",
+        "value": "A single snapshot does not reveal why an order is present, the owner's intent, or whether displayed quantity later executes or remains. A claim that a wall guarantees support or proves market-maker intent remains suspended.",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Sources S-P4-09/S-P4-08 only: CME product-specific MBP/MBO description and Cont et al. study definitions/sample. No universal book rule or crypto validation."
       },
       {
         "field": "search_examples",
-        "value": "مثال صالح: وصف كمية معروضة في أفضل خمسة مستويات عند وقت محدد مع توضيح أنها أوامر غير منفذة. مثال مضاد: وصف مستوى بأنه دعم فعلي لأن دفترًا عابرًا أظهر أمرًا كبيرًا.",
-        "origin": "PR8 knowledge_index.csv::search_examples",
+        "value": "Hypothetical descriptive example: report quantity at five available CME MBP levels at a stated time; five is the analyst's chosen view, not a source threshold, while CME reports top 10 levels. Counterexample: do not infer guaranteed support or intent from one large displayed order.",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Sources S-P4-09/S-P4-08 only: CME product-specific MBP/MBO description and Cont et al. study definitions/sample. No universal book rule or crypto validation."
       }
     ],
-    "search_terms": [
-      "liquidity",
-      "microstructure",
-      "order_book",
-      "order book depth",
-      "resting orders",
-      "دفتر الأوامر",
-      "عمق السوق"
-    ],
-    "field_metadata": [
-      {
-        "field": "search_title",
-        "value": "دفتر الأوامر والسيولة ليسا سجل الصفقات المنفذة",
-        "origin": "PR8 knowledge_index.csv::search_title",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_tags",
-        "value": "liquidity; microstructure; order_book; order book depth; resting orders; دفتر الأوامر; عمق السوق",
-        "origin": "PR8 knowledge_index.csv::search_tags",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_definition",
-        "value": "بيانات MBP تلخص أوامر عند مستويات سعرية؛ بيانات MBO قد تكشف أوامر أكثر تفصيلًا حسب خصائص المنصة. دفتر الأوامر لقطة أو تدفق أوامر قائمة، بينما الصفقات المنفذة سجل تعاملات. قد يتغير الدفتر بإضافة أو إلغاء قبل التنفيذ، لذا السيولة المعروضة ليست سيولة مضمونة.",
-        "origin": "PR8 knowledge_index.csv::search_definition",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_application_conditions",
-        "value": "وثق venue، المنتج، وقت اللقطة، عمق المستويات، دقة التحديث، وحدة الكمية، طريقة MBP/MBO ومعدل الفقد. تجنب مقارنة snapshot بصفقات أو بحجم شموع كأنها وحدات واحدة.",
-        "origin": "PR8 knowledge_index.csv::search_application_conditions",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_limitations",
-        "value": "لا يثبت دفتر الأوامر تنفيذًا أو نية أو دعمًا مضمونًا. جدار ظاهر وحده لا يثبت أنه سيبقى، ولا يثبت أن مزودًا أو صانع سوق يقصد تحريك السعر.",
-        "origin": "PR8 knowledge_index.csv::search_limitations",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_examples",
-        "value": "مثال صالح: وصف كمية معروضة في أفضل خمسة مستويات عند وقت محدد مع توضيح أنها أوامر غير منفذة. مثال مضاد: وصف مستوى بأنه دعم فعلي لأن دفترًا عابرًا أظهر أمرًا كبيرًا.",
-        "origin": "PR8 knowledge_index.csv::search_examples",
-        "weight": null,
-        "scope_gate": null
-      }
-    ]
+    "search_terms": [],
+    "field_metadata": []
   },
   "legacy_record_metadata": {
     "created_at_utc_raw": "2026-12-09",

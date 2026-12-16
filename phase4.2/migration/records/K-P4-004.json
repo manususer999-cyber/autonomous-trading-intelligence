@@ -48,11 +48,11 @@
     },
     {
       "claim_id": "K-P4-004-C02",
-      "text": "المصدر يصف OBV بأنه مجموع تراكمي، ويذكر أن القيمة المطلقة ليست موضع التركيز في تفسيره.",
+      "text": "StockCharts describes OBV as a running total and says its absolute value is not important. In the published example only, the first value is 8200 after applying the sign to the first period's volume. The source also warns that volume spikes may cause a sharp move requiring a stabilization period, without specifying its length.",
       "claim_type": "FACT",
       "evidence_type": "DIRECT_SOURCE_STATEMENT",
       "evidence_strength": "NOT_ASSESSED",
-      "evidence_rationale": "مراجعة المصدر: DIRECT_SUPPORT_WITHIN_SCOPE. إجراء التحرير: الإبقاء على الجزء المسند عن المجموع التراكمي والقيمة المطلقة فقط؛ حُذف تفصيل تهيئة أول قيمة لأن موضعه غير متحقق في ملف الأدلة المحلي.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "evidence_rationale": "S-P4-06 supports the running-total description, says absolute value is not the focus, uses 8200 only in its calculation example, and warns about volume spikes and an unspecified stabilization period. Do not generalize 8200 or invent a duration.",
       "review_disposition": "RETAIN_WITHIN_SCOPE",
       "reviewer_support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE",
       "source_refs": [
@@ -68,7 +68,7 @@
           "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
-          "claim_locator": "“Calculating OBV” لعبارة running total وinitial value؛ “Interpreting OBV” لعبارة absolute value is not important.",
+          "claim_locator": "S-P4-06, “Calculating OBV” (example initialization), “Interpreting OBV” (absolute value and volume-spike caveat).",
           "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
         }
       ],
@@ -364,13 +364,21 @@
     "asset_classes": []
   },
   "scope": {
-    "asset_or_domain": "all_assets",
-    "market": "single_venue_single_market",
-    "venues": [],
-    "timeframe": "source_defined",
-    "data_fields": [],
-    "units": [],
-    "scope_origin": "PR8 record-level scope fields; exact raw values retained in legacy payload; blank venues/data_fields/units mean unspecified, not universal."
+    "asset_or_domain": "OBV calculation and interpretations as presented in StockCharts ChartSchool; no cross-asset performance validation",
+    "market": "Indicator reference and source illustrations only; no crypto venue validation",
+    "venues": [
+      "StockCharts ChartSchool (educational reference; underlying venue not generalized)"
+    ],
+    "timeframe": "Input-series interval; source does not prescribe a standardized interval",
+    "data_fields": [
+      "Current and previous close",
+      "Current period volume",
+      "Previous OBV value"
+    ],
+    "units": [
+      "Volume unit consistent within the input series; OBV is cumulative in that series"
+    ],
+    "scope_origin": "Phase 4.2.3 source-limited alignment; prior PR8 scope preserved in legacy payload and before snapshot."
   },
   "applicability_conditions": [
     "يُحسب OBV على سلسلة فترات تملك إغلاقاً وحجماً للفترة الحالية وإغلاق الفترة السابقة، وباستخدام اصطلاح بدء معلوم.",
@@ -464,106 +472,65 @@
       "commit_sha": "bc535e5423c62adb9fef80670efe436cbbcee426",
       "outcome": "REVISE",
       "rationale": "معادلة OBV الأساسية وتفسير الاتجاه/التباعد منسجمان مع S-P4-06 كما لخصته ملاحظات الأدلة. أما تهيئة القيمة الأولى «بحجم الفترة الأولى بإشارته» فلا تسندها الملاحظات أو سجل المصدر، وقد توحي خطأً بإشارة التغير المعتادة التي تتطلب إغلاقًا سابقًا. Test review: الاختبار الحسابي الموجب سليم. المثال المضاد سليم لأنه لا يحقق وصف قمة أعلى ولا يحدد قاعدة التقارب/المحاور."
+    },
+    {
+      "event_id": "K-P4-004-P423-ALIGN-20261214",
+      "event_type": "CONTENT_REVIEW",
+      "actor": "Phase 4.2.3 remediation agent",
+      "timestamp_utc": "2026-12-14T08:25:00Z",
+      "reference": "phase4.2/provenance/phase4.2.3/change_log.json#K-P4-004",
+      "commit_sha": "0e75e01172294d82e1527e6851cba1bfb4a59871",
+      "outcome": "RETRIEVAL_SCOPE_ALIGNED; ORIGINAL_STATUS_PRESERVED",
+      "rationale": "Applied source-scoped corrections from the independent initial review. Original card/record snapshots and field-level before/after values are retained."
     }
   ],
   "retrieval": {
     "search_fields": [
       {
         "field": "search_title",
-        "value": "OBV مسار تراكمي مبني على إشارة الإغلاق",
-        "origin": "PR8 knowledge_index.csv::search_title",
+        "value": "StockCharts OBV calculation, interpretation, and volume-spike caveat",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Source S-P4-06 only for OBV calculation/interpretation. CVD/taker distinctions are mathematical implications of the formula, not direct StockCharts statements; no crypto transfer or performance validation."
       },
       {
         "field": "search_tags",
-        "value": "volume; obv; divergence; on-balance volume; OBV divergence; حجم التوازن; تباعد OBV",
-        "origin": "PR8 knowledge_index.csv::search_tags",
+        "value": "OBV; on-balance volume; cumulative volume indicator; close comparison; OBV divergence; volume spike",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Source S-P4-06 only for OBV calculation/interpretation. CVD/taker distinctions are mathematical implications of the formula, not direct StockCharts statements; no crypto transfer or performance validation."
       },
       {
         "field": "search_definition",
-        "value": "إذا كان إغلاق الشمعة الحالية أعلى من السابقة، أضف حجم الحالية إلى OBV السابق؛ إذا كان أدنى، اطرح الحجم؛ وإذا تساوى الإغلاقان، أبق القيمة كما هي. يتغير المستوى المطلق وفق نقطة بدء السلسلة وبيانات الحجم، لذلك تقرأ البنية والقمم والقيعان ضمن سلسلة متجانسة لا كحد سعري.",
-        "origin": "PR8 knowledge_index.csv::search_definition",
+        "value": "S-P4-06 adds period volume when the current close is above the previous close, subtracts it when below, and leaves OBV unchanged when equal. StockCharts describes OBV as a running total and says its absolute value is not important. Its example starts at 8200; that is the example's initialization, not a universal rule. The source warns that volume spikes can cause a sharp OBV move that may require a stabilization period of unspecified length.",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Source S-P4-06 only for OBV calculation/interpretation. CVD/taker distinctions are mathematical implications of the formula, not direct StockCharts statements; no crypto transfer or performance validation."
       },
       {
         "field": "search_application_conditions",
-        "value": "استخدم OHLCV من أصل/زوج ومنصة وسوق وإطار واحد، واذكر مصدر الحجم ووحدته وتاريخ بدء السلسلة والإغلاق الأخير المكتمل والمعادلة وأي متوسط. التباعد يحتاج محورين واضحين ومتماثلين زمنيًا. التاريخ القصير أو المفقود يضعف المقارنة.",
-        "origin": "PR8 knowledge_index.csv::search_application_conditions",
+        "value": "Editorial reproducibility proposal, not a StockCharts requirement: record close and period-volume series, source/unit, and initialization convention. When comparing price and OBV trends, state the pivot rule and time alignment; S-P4-06 specifies no pivot algorithm, equal-high tolerance, or recommended moving average.",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Source S-P4-06 only for OBV calculation/interpretation. CVD/taker distinctions are mathematical implications of the formula, not direct StockCharts statements; no crypto transfer or performance validation."
       },
       {
         "field": "search_limitations",
-        "value": "لا يساوي OBV قيمة CVD، ولا يثبت شراء taker، أو تراكم حيتان، أو حجم مؤسسي، ولا يصلح مستوى OBV دعمًا سعريًا. التباعد وحده ليس إشارة دخول.",
-        "origin": "PR8 knowledge_index.csv::search_limitations",
+        "value": "By the calculation, OBV signs period volume using close-to-close direction, not a per-trade aggressor label; it is therefore not itself trade-level CVD or taker-buy flow. OBV levels are indicator values, not asset-price levels. The source presents divergence as a possible reversal warning, not a complete entry rule or general profitability estimate.",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Source S-P4-06 only for OBV calculation/interpretation. CVD/taker distinctions are mathematical implications of the formula, not direct StockCharts statements; no crypto transfer or performance validation."
       },
       {
         "field": "search_examples",
-        "value": "مثال صالح: السعر يصنع قمتين متقاربتين بعد تثبيت محاور 4H بينما OBV يفشل في تجاوز قمته السابقة على السلسلة نفسها؛ يسجل ذلك كتباعد محتمل لا كإشارة مؤكدة. مثال مضاد: مقارنة القيمة المطلقة لـOBV بين أصلين أو مزودين.",
-        "origin": "PR8 knowledge_index.csv::search_examples",
+        "value": "Source-scoped description: S-P4-06 illustrates price rising or making a higher peak while OBV falls or makes a lower trough as a possible reversal warning, not an execution rule. Hypothetical counterexample: comparing absolute OBV values across differently initialized or differently scaled series.",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Source S-P4-06 only for OBV calculation/interpretation. CVD/taker distinctions are mathematical implications of the formula, not direct StockCharts statements; no crypto transfer or performance validation."
       }
     ],
-    "search_terms": [
-      "volume",
-      "obv",
-      "divergence",
-      "on-balance volume",
-      "OBV divergence",
-      "حجم التوازن",
-      "تباعد OBV"
-    ],
-    "field_metadata": [
-      {
-        "field": "search_title",
-        "value": "OBV مسار تراكمي مبني على إشارة الإغلاق",
-        "origin": "PR8 knowledge_index.csv::search_title",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_tags",
-        "value": "volume; obv; divergence; on-balance volume; OBV divergence; حجم التوازن; تباعد OBV",
-        "origin": "PR8 knowledge_index.csv::search_tags",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_definition",
-        "value": "إذا كان إغلاق الشمعة الحالية أعلى من السابقة، أضف حجم الحالية إلى OBV السابق؛ إذا كان أدنى، اطرح الحجم؛ وإذا تساوى الإغلاقان، أبق القيمة كما هي. يتغير المستوى المطلق وفق نقطة بدء السلسلة وبيانات الحجم، لذلك تقرأ البنية والقمم والقيعان ضمن سلسلة متجانسة لا كحد سعري.",
-        "origin": "PR8 knowledge_index.csv::search_definition",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_application_conditions",
-        "value": "استخدم OHLCV من أصل/زوج ومنصة وسوق وإطار واحد، واذكر مصدر الحجم ووحدته وتاريخ بدء السلسلة والإغلاق الأخير المكتمل والمعادلة وأي متوسط. التباعد يحتاج محورين واضحين ومتماثلين زمنيًا. التاريخ القصير أو المفقود يضعف المقارنة.",
-        "origin": "PR8 knowledge_index.csv::search_application_conditions",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_limitations",
-        "value": "لا يساوي OBV قيمة CVD، ولا يثبت شراء taker، أو تراكم حيتان، أو حجم مؤسسي، ولا يصلح مستوى OBV دعمًا سعريًا. التباعد وحده ليس إشارة دخول.",
-        "origin": "PR8 knowledge_index.csv::search_limitations",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_examples",
-        "value": "مثال صالح: السعر يصنع قمتين متقاربتين بعد تثبيت محاور 4H بينما OBV يفشل في تجاوز قمته السابقة على السلسلة نفسها؛ يسجل ذلك كتباعد محتمل لا كإشارة مؤكدة. مثال مضاد: مقارنة القيمة المطلقة لـOBV بين أصلين أو مزودين.",
-        "origin": "PR8 knowledge_index.csv::search_examples",
-        "weight": null,
-        "scope_gate": null
-      }
-    ]
+    "search_terms": [],
+    "field_metadata": []
   },
   "legacy_record_metadata": {
     "created_at_utc_raw": "2026-12-09",

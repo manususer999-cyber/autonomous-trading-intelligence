@@ -1,0 +1,34 @@
+{
+  "result": "PASS_MIGRATION_ROUNDTRIP_AND_CANONICAL_CONSISTENCY",
+  "snapshots": {
+    "PR2": {
+      "columns": 20,
+      "rows": 0
+    },
+    "PR7": {
+      "columns": 35,
+      "rows": 0
+    },
+    "PR8": {
+      "columns": 26,
+      "rows": 13
+    },
+    "PR8_SOURCE_REGISTRY": {
+      "columns": 11,
+      "rows": 19
+    }
+  },
+  "canonical_records_schema_validated": 13,
+  "PR8_exact_row_roundtrips": 13,
+  "source_registry_exact_rows": 19,
+  "claim_level_source_links_resolved": 134,
+  "field_mapping_entries_covered_and_ordered": 92,
+  "PR2_PR7_rows_tested": 0,
+  "all_DRAFT": true,
+  "all_approval_PENDING": true,
+  "schema_validation_also_run": true,
+  "limitations": [
+    "PR2 and PR7 have zero records, so only headers and mapping coverage were checked.",
+    "This migration validator does not grade conceptual tests or independent content-review outcomes; those are reported separately."
+  ]
+}

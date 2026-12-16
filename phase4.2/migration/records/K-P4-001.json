@@ -124,11 +124,11 @@
     },
     {
       "claim_id": "K-P4-001-C04",
-      "text": "في إجراء الورقة المحدد، تمثل d أياماً بعد اكتمال النمط وقبل اكتشافه؛ ويستخدم الإجراء بيانات لاحقة للاكتمال.",
+      "text": "In the specific Lo, Mamaysky & Wang algorithm, d counts trading days after pattern completion before detection; this delay belongs to that procedure and is not a general pivot or market rule.",
       "claim_type": "FACT",
       "evidence_type": "DIRECT_SOURCE_STATEMENT",
       "evidence_strength": "NOT_ASSESSED",
-      "evidence_rationale": "مراجعة المصدر: DIRECT_SUPPORT_WITHIN_SCOPE. إجراء التحرير: الإبقاء مع حصره بخوارزمية الورقة وعدم عرضه كتأخر عام لمحاور الأسعار.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "evidence_rationale": "Directly supported within the paper-specific procedure: S-P4-02 §II.B describes d as the delay after completion before detection. The card and record now use the same restricted wording; no general pivot or crypto timing is implied.",
       "review_disposition": "RETAIN_WITHIN_SCOPE",
       "reviewer_support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE",
       "source_refs": [
@@ -144,7 +144,7 @@
           "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
-          "claim_locator": "القسم II.B، الفقرتان اللتان تصفان النافذة من t إلى t+l+d−1 ومعنى d وتأخر الاكتشاف.",
+          "claim_locator": "S-P4-02, §II.B, paragraphs defining d and the interval t through t+l+d−1.",
           "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
         }
       ],
@@ -219,7 +219,7 @@
       "claim_type": "INTERPRETATION",
       "evidence_type": "TECHNICAL_OR_MATHEMATICAL_DERIVATION",
       "evidence_strength": "NOT_ASSESSED",
-      "evidence_rationale": "مراجعة المصدر: PARTIAL_SUPPORT_NARROW. إجراء التحرير: لا يُدرج كحقيقة من المصدر؛ يذكر فقط كاشتقاق شرطي عند تبني القاعدة صراحةً، مع تحديد الحقل والنافذة والتعادلات.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "evidence_rationale": "Conditional mathematical derivation only: if a separately declared rule compares a center high with specified right-side bars, the condition cannot be evaluated before those bars exist. S-P4-02 does not define this raw-OHLC symmetric-window rule.",
       "review_disposition": "NARROW",
       "reviewer_support_verdict": "PARTIAL_SUPPORT_NARROW",
       "source_refs": [
@@ -393,13 +393,22 @@
     "asset_classes": []
   },
   "scope": {
-    "asset_or_domain": "all_assets",
-    "market": "spot_and_derivatives_if_specified",
-    "venues": [],
-    "timeframe": "source_defined",
-    "data_fields": [],
-    "units": [],
-    "scope_origin": "PR8 record-level scope fields; exact raw values retained in legacy payload; blank venues/data_fields/units mean unspecified, not universal."
+    "asset_or_domain": "CME chart-description context; Lo, Mamaysky & Wang method and historical study sample only",
+    "market": "CME educational chart context; source-specific academic method/sample; no crypto transfer validated",
+    "venues": [
+      "CME Group documentation",
+      "Lo, Mamaysky & Wang study"
+    ],
+    "timeframe": "source-defined bars and the paper's trading-day parameter d",
+    "data_fields": [
+      "OHLC per bar in S-P4-01",
+      "paper-specific kernel-smoothed price/extrema procedure and d in S-P4-02"
+    ],
+    "units": [
+      "OHLC price fields",
+      "trading days for d in the paper-specific procedure"
+    ],
+    "scope_origin": "Phase 4.2.3 source-limited alignment; prior PR8 scope preserved in legacy payload and before snapshot."
   },
   "applicability_conditions": [
     "تنطبق حقيقة OHLC فقط على bar ذي تعريف/مصدر معلوم، مع التنبه إلى أن الحاوية قد تكون زمنية أو مبنية على عدد الصفقات.",
@@ -501,105 +510,65 @@
       "commit_sha": "bc535e5423c62adb9fef80670efe436cbbcee426",
       "outcome": "REVISE",
       "rationale": "نواة OHLC والتصنيف التحليلي متسقتان مع ملاحظات S-P4-01/02 وتقرير التدقيق. لكن لا تتضمن الملفات المعطاة سندًا كافيًا للتحقق من العبارة الدقيقة أن d عدد أيام بعد اكتمال النمط وقبل اكتشافه؛ الملاحظات لا تتجاوز وصف نافذة/تأخر خاص بإجراء الدراسة. Test review: الاختباران المفاهيميان صالحان: الأول يميز الحقول الخام عن وسم معلن، والثاني يرفض تأكيدًا بلا قاعدة/بيانات مكتملة."
+    },
+    {
+      "event_id": "K-P4-001-P423-ALIGN-20261214",
+      "event_type": "CONTENT_REVIEW",
+      "actor": "Phase 4.2.3 remediation agent",
+      "timestamp_utc": "2026-12-14T08:25:00Z",
+      "reference": "phase4.2/provenance/phase4.2.3/change_log.json#K-P4-001",
+      "commit_sha": "0e75e01172294d82e1527e6851cba1bfb4a59871",
+      "outcome": "RETRIEVAL_SCOPE_ALIGNED; ORIGINAL_STATUS_PRESERVED",
+      "rationale": "Applied source-scoped corrections from the independent initial review. Original card/record snapshots and field-level before/after values are retained."
     }
   ],
   "retrieval": {
     "search_fields": [
       {
         "field": "search_title",
-        "value": "تسميات البنية مشتقة من بيانات السعر",
-        "origin": "PR8 knowledge_index.csv::search_title",
+        "value": "OHLC bars and the paper-specific geometric-pattern procedure",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Sources S-P4-01/S-P4-02 only: CME bar-chart description and the named paper-specific method/sample. No universal pivot/BOS/CHoCH definition or crypto/Spot/perpetual validation."
       },
       {
         "field": "search_tags",
-        "value": "market_structure; price_action; swing point; pivot high; قمة محورية; قاع محوري",
-        "origin": "PR8 knowledge_index.csv::search_tags",
+        "value": "OHLC; bar charts; time-based bars; trade-count bars; geometric pattern procedure; local extrema; market-structure labels",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Sources S-P4-01/S-P4-02 only: CME bar-chart description and the named paper-specific method/sample. No universal pivot/BOS/CHoCH definition or crypto/Spot/perpetual validation."
       },
       {
         "field": "search_definition",
-        "value": "OHLC يسجل الافتتاح والأعلى والأدنى والإغلاق ضمن حاوية محددة. وصف تسلسل بأنه قمة/قاع محوري أو اتجاه/كسر/استعادة ليس حقلًا خامًا؛ إنه تصنيف مشتق من اختيار نافذة وقاعدة pivot ومعالجة تعادلات الأسعار. يتطلب تعريف القمة/القاع عادةً مقارنة شمعة أو قيمة بجيرانها، ولذلك قد لا تصبح بعض المحاور مؤكدة إلا بعد ظهور بيانات لاحقة. يجب حفظ قاعدة التعريف وزمن توافرها، لا إسقاط وسم لاحق على قرار سابق.",
-        "origin": "PR8 knowledge_index.csv::search_definition",
+        "value": "S-P4-01 describes OHLC fields per bar and time-based or trade-count-based boundaries. S-P4-02 describes a specific geometric-pattern procedure, including extrema and algorithmic detection; its parameter d is a paper-specific delay after pattern completion before detection. Neither source defines a general raw-OHLC pivot, a universal BOS/CHoCH rule, or crypto-market performance.",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Sources S-P4-01/S-P4-02 only: CME bar-chart description and the named paper-specific method/sample. No universal pivot/BOS/CHoCH definition or crypto/Spot/perpetual validation."
       },
       {
         "field": "search_application_conditions",
-        "value": "يجب ذكر السوق/الزوج والمنصة والإطار والمنطقة الزمنية، قاعدة المحور، هل كانت الشمعة مكتملة وقت التصنيف، ومتى أصبحت القاعدة قابلة للحساب. بيانات شموع غير متجانسة أو شمعة غير مكتملة تخفض قوة الاستدلال. قد تختلف محاور مخطط زمني عن مخطط قائم على عدد الصفقات.",
-        "origin": "PR8 knowledge_index.csv::search_application_conditions",
+        "value": "Editorial proposal, not a source rule: when applying a locally defined label, record the field, rule, required observations, and first time it can be computed. S-P4-01 distinguishes bar-boundary types; neither source defines a platform's candle-finalization time.",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Sources S-P4-01/S-P4-02 only: CME bar-chart description and the named paper-specific method/sample. No universal pivot/BOS/CHoCH definition or crypto/Spot/perpetual validation."
       },
       {
         "field": "search_limitations",
-        "value": "لا يثبت لفظ “BOS” أو “CHoCH” وجود أمر مؤسسي أو تدفق معين، ولا يجعل كل اختراق استمرارًا، ولا يحدد العائد المتوقع.",
-        "origin": "PR8 knowledge_index.csv::search_limitations",
+        "value": "The cited sections do not define BOS/CHoCH, measure institutional flow or intent, or establish return from a label. The pivot-high window example is conditional and not a definition from S-P4-02. No crypto, Spot, or perpetual-market validation is recorded.",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Sources S-P4-01/S-P4-02 only: CME bar-chart description and the named paper-specific method/sample. No universal pivot/BOS/CHoCH definition or crypto/Spot/perpetual validation."
       },
       {
         "field": "search_examples",
-        "value": "مثال صالح: تعريف pivot-high بأنه أعلى إغلاق/قمة ضمن نافذة متناظرة، ثم الإشارة إلى أن تأكيده يتطلب شموعًا يمينية مكتملة. مثال مضاد: وسم قمة من شمعة مفتوحة ثم عدّها تأكيدًا سابقًا لاختراق.",
-        "origin": "PR8 knowledge_index.csv::search_examples",
+        "value": "No source example establishes a universal raw-OHLC pivot or crypto-platform candle timing. Any pivot example is hypothetical and conditional on an explicitly stated rule; the paper's d applies only to its own detection procedure.",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Sources S-P4-01/S-P4-02 only: CME bar-chart description and the named paper-specific method/sample. No universal pivot/BOS/CHoCH definition or crypto/Spot/perpetual validation."
       }
     ],
-    "search_terms": [
-      "market_structure",
-      "price_action",
-      "swing point",
-      "pivot high",
-      "قمة محورية",
-      "قاع محوري"
-    ],
-    "field_metadata": [
-      {
-        "field": "search_title",
-        "value": "تسميات البنية مشتقة من بيانات السعر",
-        "origin": "PR8 knowledge_index.csv::search_title",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_tags",
-        "value": "market_structure; price_action; swing point; pivot high; قمة محورية; قاع محوري",
-        "origin": "PR8 knowledge_index.csv::search_tags",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_definition",
-        "value": "OHLC يسجل الافتتاح والأعلى والأدنى والإغلاق ضمن حاوية محددة. وصف تسلسل بأنه قمة/قاع محوري أو اتجاه/كسر/استعادة ليس حقلًا خامًا؛ إنه تصنيف مشتق من اختيار نافذة وقاعدة pivot ومعالجة تعادلات الأسعار. يتطلب تعريف القمة/القاع عادةً مقارنة شمعة أو قيمة بجيرانها، ولذلك قد لا تصبح بعض المحاور مؤكدة إلا بعد ظهور بيانات لاحقة. يجب حفظ قاعدة التعريف وزمن توافرها، لا إسقاط وسم لاحق على قرار سابق.",
-        "origin": "PR8 knowledge_index.csv::search_definition",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_application_conditions",
-        "value": "يجب ذكر السوق/الزوج والمنصة والإطار والمنطقة الزمنية، قاعدة المحور، هل كانت الشمعة مكتملة وقت التصنيف، ومتى أصبحت القاعدة قابلة للحساب. بيانات شموع غير متجانسة أو شمعة غير مكتملة تخفض قوة الاستدلال. قد تختلف محاور مخطط زمني عن مخطط قائم على عدد الصفقات.",
-        "origin": "PR8 knowledge_index.csv::search_application_conditions",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_limitations",
-        "value": "لا يثبت لفظ “BOS” أو “CHoCH” وجود أمر مؤسسي أو تدفق معين، ولا يجعل كل اختراق استمرارًا، ولا يحدد العائد المتوقع.",
-        "origin": "PR8 knowledge_index.csv::search_limitations",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_examples",
-        "value": "مثال صالح: تعريف pivot-high بأنه أعلى إغلاق/قمة ضمن نافذة متناظرة، ثم الإشارة إلى أن تأكيده يتطلب شموعًا يمينية مكتملة. مثال مضاد: وسم قمة من شمعة مفتوحة ثم عدّها تأكيدًا سابقًا لاختراق.",
-        "origin": "PR8 knowledge_index.csv::search_examples",
-        "weight": null,
-        "scope_gate": null
-      }
-    ]
+    "search_terms": [],
+    "field_metadata": []
   },
   "legacy_record_metadata": {
     "created_at_utc_raw": "2026-12-09",

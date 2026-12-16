@@ -26,7 +26,7 @@
           "source_type": "official_api_docs",
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
-          "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volumes; bar-level delta formula and limitations",
+          "registry_claim_scope": "Binance Spot Kline schema and documented volume/taker-buy fields; the 2B−V formula is a conditional consumer derivation, not a source statement.",
           "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; candle-aggregate delta is source-specific, claims remain DRAFT.",
           "registry_status": "DRAFT",
@@ -64,7 +64,7 @@
           "source_type": "official_api_docs",
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
-          "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volumes; bar-level delta formula and limitations",
+          "registry_claim_scope": "Binance Spot Kline schema and documented volume/taker-buy fields; the 2B−V formula is a conditional consumer derivation, not a source statement.",
           "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; candle-aggregate delta is source-specific, claims remain DRAFT.",
           "registry_status": "DRAFT",
@@ -102,7 +102,7 @@
           "source_type": "official_api_docs",
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
-          "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volumes; bar-level delta formula and limitations",
+          "registry_claim_scope": "Binance Spot Kline schema and documented volume/taker-buy fields; the 2B−V formula is a conditional consumer derivation, not a source statement.",
           "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; candle-aggregate delta is source-specific, claims remain DRAFT.",
           "registry_status": "DRAFT",
@@ -140,7 +140,7 @@
           "source_type": "official_api_docs",
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
-          "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volumes; bar-level delta formula and limitations",
+          "registry_claim_scope": "Binance Spot Kline schema and documented volume/taker-buy fields; the 2B−V formula is a conditional consumer derivation, not a source statement.",
           "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; candle-aggregate delta is source-specific, claims remain DRAFT.",
           "registry_status": "DRAFT",
@@ -254,7 +254,7 @@
           "source_type": "official_api_docs",
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
-          "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volumes; bar-level delta formula and limitations",
+          "registry_claim_scope": "Binance Spot Kline schema and documented volume/taker-buy fields; the 2B−V formula is a conditional consumer derivation, not a source statement.",
           "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; candle-aggregate delta is source-specific, claims remain DRAFT.",
           "registry_status": "DRAFT",
@@ -292,7 +292,7 @@
           "source_type": "official_api_docs",
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
-          "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volumes; bar-level delta formula and limitations",
+          "registry_claim_scope": "Binance Spot Kline schema and documented volume/taker-buy fields; the 2B−V formula is a conditional consumer derivation, not a source statement.",
           "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; candle-aggregate delta is source-specific, claims remain DRAFT.",
           "registry_status": "DRAFT",
@@ -341,13 +341,19 @@
     "asset_classes": []
   },
   "scope": {
-    "asset_or_domain": "all_assets",
-    "market": "Binance_Spot_only",
-    "venues": [],
-    "timeframe": "completed_source_defined_candle",
-    "data_fields": [],
-    "units": [],
-    "scope_origin": "PR8 record-level scope fields; exact raw values retained in legacy payload; blank venues/data_fields/units mean unspecified, not universal."
+    "asset_or_domain": "Binance Spot symbols supported by GET /api/v3/klines only",
+    "market": "Binance Spot REST Kline schema; no transfer to other products/providers",
+    "venues": [
+      "Binance Spot REST"
+    ],
+    "timeframe": "Binance-defined Kline interval; consumer defines completeness and receipt time",
+    "data_fields": [
+      "[5] Volume; [7] Quote asset volume; [9] Taker buy base asset volume; [10] Taker buy quote asset volume"
+    ],
+    "units": [
+      "[5]/[9] only as a verified matching base-unit pair for same symbol/scope; [7]/[10] only as a verified matching quote-unit pair; never mix pairs"
+    ],
+    "scope_origin": "Phase 4.2.3 source-limited alignment; prior PR8 scope preserved in legacy payload and before snapshot."
   },
   "applicability_conditions": [
     "Binance Spot Kline فقط، مع تحديد الرمز/السوق والفترة والحقلين المستخدمين من استجابة GET /api/v3/klines.",
@@ -372,7 +378,7 @@
       "source_type": "official_api_docs",
       "published_at_utc": "",
       "retrieved_at_utc": "2026-12-09",
-      "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volumes; bar-level delta formula and limitations",
+      "registry_claim_scope": "Binance Spot Kline schema and documented volume/taker-buy fields; the 2B−V formula is a conditional consumer derivation, not a source statement.",
       "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
       "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; candle-aggregate delta is source-specific, claims remain DRAFT.",
       "registry_status": "DRAFT",
@@ -457,106 +463,65 @@
       "commit_sha": "bc535e5423c62adb9fef80670efe436cbbcee426",
       "outcome": "PASS",
       "rationale": "حقول Binance Spot وتسمياتها متسقة مع S-P4-03، وفصل Trade عن Aggregate Trade متسق مع S-P4-07. الصيغة معروضة كاشتقاق مشروط بافتراض V=B+S، لا كمعادلة منشورة؛ ولا يعمم النص على Futures أو CVD صفقي. Test review: الاختبار الموجب صحيح حسابيًا تحت الفرضية المعلنة، والمثال المضاد يرفض حساب دلتا عند غياب B. التمييز بين دلتا الشمعة وتسلسل التنفيذ واضح."
+    },
+    {
+      "event_id": "K-P4-013-P423-ALIGN-20261214",
+      "event_type": "CONTENT_REVIEW",
+      "actor": "Phase 4.2.3 remediation agent",
+      "timestamp_utc": "2026-12-14T08:25:00Z",
+      "reference": "phase4.2/provenance/phase4.2.3/change_log.json#K-P4-013",
+      "commit_sha": "0e75e01172294d82e1527e6851cba1bfb4a59871",
+      "outcome": "RETRIEVAL_SCOPE_ALIGNED; ORIGINAL_STATUS_PRESERVED",
+      "rationale": "Applied source-scoped corrections from the independent initial review. Original card/record snapshots and field-level before/after values are retained."
     }
   ],
   "retrieval": {
     "search_fields": [
       {
         "field": "search_title",
-        "value": "دلتا taker المجمعة في Binance Spot Kline",
-        "origin": "PR8 knowledge_index.csv::search_title",
+        "value": "Conditional taker-delta derivation from Binance Spot Kline fields",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Source S-P4-03 only for Kline field names; S-P4-07 only for stream-field distinctions if cited. Formula is a consumer derivation conditional on V=B+S and matched fields; no cumulative or performance claim."
       },
       {
         "field": "search_tags",
-        "value": "volume; taker_delta; order_flow; aggregated taker delta; taker-buy volume; دلتا taker المجمعة; حجم شراء taker",
-        "origin": "PR8 knowledge_index.csv::search_tags",
+        "value": "Binance Spot Kline; Volume; Quote asset volume; Taker buy base asset volume; Taker buy quote asset volume; conditional delta derivation",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Source S-P4-03 only for Kline field names; S-P4-07 only for stream-field distinctions if cited. Formula is a consumer derivation conditional on V=B+S and matched fields; no cumulative or performance claim."
       },
       {
         "field": "search_definition",
-        "value": "إذا وثق Kline إجمالي حجم الأصل الأساسي `V_base` وحجم شراء taker الأساسي `B_base`، فدلتا الشمعة المجمعة هي `2 × B_base − V_base`. وبالمثل، على وحدة عملة التسعير، `2 × B_quote − V_quote`. الاشتقاق يفترض أن الحقلين متطابقان في السوق والفترة والوحدة، وأن إجمالي الحجم مقسوم بين شراء taker وبيع taker وفق دلالة المزود. جمع دلتا الشموع ينتج مسارًا تراكميًا مجمعًا على مستوى الشموع، لا ترتيبًا زمنيًا للتنفيذ داخل كل شمعة.",
-        "origin": "PR8 knowledge_index.csv::search_definition",
+        "value": "In Binance Spot GET /api/v3/klines, [5] is named Volume, [7] Quote asset volume, [9] Taker buy base asset volume, and [10] Taker buy quote asset volume. If a consumer defines Δ=B−S and assumes V=B+S for matching fields, symbol, interval, coverage, and units, algebra gives Δ_base=2×[9]−[5] and Δ_quote=2×[10]−[7]. This is conditional derivation, not a Binance-published formula; the source does not establish V=B+S. No cumulative delta claim is active.",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Source S-P4-03 only for Kline field names; S-P4-07 only for stream-field distinctions if cited. Formula is a consumer derivation conditional on V=B+S and matched fields; no cumulative or performance claim."
       },
       {
         "field": "search_application_conditions",
-        "value": "يلزم تحديد الرمز والزوج وSpot والـendpoint والإطار والمنطقة الزمنية ووقت الاستلام والوحدة وآخر شمعة مكتملة. استبعد الشمعة المفتوحة من التأكيد؛ تحقق من عدم سلبية القيم ومن `0 ≤ B ≤ V`. عند غياب الحقل أو اختلاف تغطيته، صرّح بأن الدلتا غير متاحة. لا تخلط وحدة الأصل بوحدة التسعير.",
-        "origin": "PR8 knowledge_index.csv::search_application_conditions",
+        "value": "Identify Binance Spot endpoint, symbol, interval, matched field pair, units, and coverage. The consumer defines bar completeness and receipt time; the source does not define client-side finality. Non-negativity and 0≤B≤V are proposed quality gates, not Binance guarantees. If the pair or units are unclear, suspend the delta interpretation.",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Source S-P4-03 only for Kline field names; S-P4-07 only for stream-field distinctions if cited. Formula is a consumer derivation conditional on V=B+S and matched fields; no cumulative or performance claim."
       },
       {
         "field": "search_limitations",
-        "value": "لا يعيد الاشتقاق ترتيب التداولات أو توقيتها داخل الشمعة، ولا يصف Perpetual أو مصدرًا آخر، ولا يثبت وحده أثرًا سعريًا أو ميزة تنبؤية. لا يمكن تطبيقه على OHLCV قياسي لا يتضمن حجم taker-buy موثقًا.",
-        "origin": "PR8 knowledge_index.csv::search_limitations",
+        "value": "The derivation does not recover execution order/timing within a candle, does not describe Perpetual or other providers, and has no demonstrated price or predictive effect. [5] is labeled Volume, not explicitly “base asset volume.”",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Source S-P4-03 only for Kline field names; S-P4-07 only for stream-field distinctions if cited. Formula is a consumer derivation conditional on V=B+S and matched fields; no cumulative or performance claim."
       },
       {
         "field": "search_examples",
-        "value": "إذا كان إجمالي الحجم الأساسي 10 وحدات وحجم شراء taker الأساسي 6، فالدلتا المجمعة 2 وحدة أساس؛ وإذا كان إجمالي الحجم 10 ولا يوجد حقل شراء taker، فلا يمكن حساب دلتا موقع من OHLCV وحده. المثال المضاد هو وصف هذه النتيجة بأنها CVD trade-level أو استنتاج تسلسل التنفيذ داخل الشمعة.",
-        "origin": "PR8 knowledge_index.csv::search_examples",
+        "value": "Hypothetical arithmetic only: if matched Binance Spot inputs are V=10 and B=6, and the consumer assumes V=B+S and defines Δ=B−S, the result is 2 in the input unit. These are not Binance measurements. Without a documented taker-buy field, the formula cannot be evaluated; do not call a Kline aggregate trade-level CVD.",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Source S-P4-03 only for Kline field names; S-P4-07 only for stream-field distinctions if cited. Formula is a consumer derivation conditional on V=B+S and matched fields; no cumulative or performance claim."
       }
     ],
-    "search_terms": [
-      "volume",
-      "taker_delta",
-      "order_flow",
-      "aggregated taker delta",
-      "taker-buy volume",
-      "دلتا taker المجمعة",
-      "حجم شراء taker"
-    ],
-    "field_metadata": [
-      {
-        "field": "search_title",
-        "value": "دلتا taker المجمعة في Binance Spot Kline",
-        "origin": "PR8 knowledge_index.csv::search_title",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_tags",
-        "value": "volume; taker_delta; order_flow; aggregated taker delta; taker-buy volume; دلتا taker المجمعة; حجم شراء taker",
-        "origin": "PR8 knowledge_index.csv::search_tags",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_definition",
-        "value": "إذا وثق Kline إجمالي حجم الأصل الأساسي `V_base` وحجم شراء taker الأساسي `B_base`، فدلتا الشمعة المجمعة هي `2 × B_base − V_base`. وبالمثل، على وحدة عملة التسعير، `2 × B_quote − V_quote`. الاشتقاق يفترض أن الحقلين متطابقان في السوق والفترة والوحدة، وأن إجمالي الحجم مقسوم بين شراء taker وبيع taker وفق دلالة المزود. جمع دلتا الشموع ينتج مسارًا تراكميًا مجمعًا على مستوى الشموع، لا ترتيبًا زمنيًا للتنفيذ داخل كل شمعة.",
-        "origin": "PR8 knowledge_index.csv::search_definition",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_application_conditions",
-        "value": "يلزم تحديد الرمز والزوج وSpot والـendpoint والإطار والمنطقة الزمنية ووقت الاستلام والوحدة وآخر شمعة مكتملة. استبعد الشمعة المفتوحة من التأكيد؛ تحقق من عدم سلبية القيم ومن `0 ≤ B ≤ V`. عند غياب الحقل أو اختلاف تغطيته، صرّح بأن الدلتا غير متاحة. لا تخلط وحدة الأصل بوحدة التسعير.",
-        "origin": "PR8 knowledge_index.csv::search_application_conditions",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_limitations",
-        "value": "لا يعيد الاشتقاق ترتيب التداولات أو توقيتها داخل الشمعة، ولا يصف Perpetual أو مصدرًا آخر، ولا يثبت وحده أثرًا سعريًا أو ميزة تنبؤية. لا يمكن تطبيقه على OHLCV قياسي لا يتضمن حجم taker-buy موثقًا.",
-        "origin": "PR8 knowledge_index.csv::search_limitations",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_examples",
-        "value": "إذا كان إجمالي الحجم الأساسي 10 وحدات وحجم شراء taker الأساسي 6، فالدلتا المجمعة 2 وحدة أساس؛ وإذا كان إجمالي الحجم 10 ولا يوجد حقل شراء taker، فلا يمكن حساب دلتا موقع من OHLCV وحده. المثال المضاد هو وصف هذه النتيجة بأنها CVD trade-level أو استنتاج تسلسل التنفيذ داخل الشمعة.",
-        "origin": "PR8 knowledge_index.csv::search_examples",
-        "weight": null,
-        "scope_gate": null
-      }
-    ]
+    "search_terms": [],
+    "field_metadata": []
   },
   "legacy_record_metadata": {
     "created_at_utc_raw": "2026-12-10",

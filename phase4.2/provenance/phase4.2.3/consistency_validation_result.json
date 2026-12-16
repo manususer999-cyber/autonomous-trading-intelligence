@@ -1,0 +1,77 @@
+{
+  "validator": "Phase 4.2.3 cross-artifact/retrieval consistency; separate from JSON Schema, legacy semantic, and migration validators",
+  "positive_dataset_status": "PASS",
+  "positive_errors": [],
+  "negative_tests": {
+    "passed": 7,
+    "total": 7,
+    "cases": [
+      {
+        "name": "01 retrieval field missing scope gate",
+        "expected": "REJECT",
+        "result": "PASS",
+        "detected_errors": [
+          "K-P4-001: missing/out-of-scope gate for search_title"
+        ]
+      },
+      {
+        "name": "02 active claim without attribution",
+        "expected": "REJECT",
+        "result": "PASS",
+        "detected_errors": [
+          "K-P4-001/K-P4-001-C01: active claim has no source refs"
+        ]
+      },
+      {
+        "name": "03 suspended claim promoted into retrieval",
+        "expected": "REJECT",
+        "result": "PASS",
+        "detected_errors": [
+          "K-P4-001/K-P4-001-C08: suspended/rejected claim appears in active retrieval"
+        ]
+      },
+      {
+        "name": "04 card/record scope mismatch",
+        "expected": "REJECT",
+        "result": "PASS",
+        "detected_errors": [
+          "K-P4-001: card scope marker differs from record.scope"
+        ]
+      },
+      {
+        "name": "05 hypothetical market example unlabelled",
+        "expected": "REJECT",
+        "result": "PASS",
+        "detected_errors": [
+          "K-P4-009: market/indicator example lacks hypothetical/untested label"
+        ]
+      },
+      {
+        "name": "06 duplicate retrieval path",
+        "expected": "REJECT",
+        "result": "PASS",
+        "detected_errors": [
+          "K-P4-001: duplicate/unjustified legacy retrieval path remains active"
+        ]
+      },
+      {
+        "name": "07 missing before/change history",
+        "expected": "REJECT",
+        "result": "PASS",
+        "detected_errors": [
+          "K-P4-001: before/reviewer manifest missing"
+        ]
+      }
+    ]
+  },
+  "checks": {
+    "retrieval_scope_gates": "covered",
+    "active_claim_attribution": "covered",
+    "suspended_rejected_retrieval": "covered",
+    "card_record_scope_alignment": "covered",
+    "hypothetical_example_labels": "covered",
+    "duplicate_retrieval": "covered",
+    "history_and_provenance": "covered"
+  },
+  "interpretation_limit": "Passing these consistency checks does not establish source truth, conceptual correctness, predictive ability, or trading performance."
+}

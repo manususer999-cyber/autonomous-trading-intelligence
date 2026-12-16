@@ -1,0 +1,726 @@
+{
+  "schema_version": "ati.knowledge/1.0.0-proposal",
+  "knowledge_id": "K-P4-001",
+  "revision": "0.1.0-proposal",
+  "identity": {
+    "title": "تسميات البنية تصنيفات تحليلية مشتقة من بيانات الـbar",
+    "definition": "يقدم مخطط bar أربعة مقادير لكل فترة: الافتتاح والأعلى والأدنى والإغلاق.",
+    "aliases": []
+  },
+  "claims": [
+    {
+      "claim_id": "K-P4-001-C01",
+      "text": "يقدم مخطط bar أربعة مقادير لكل فترة: الافتتاح والأعلى والأدنى والإغلاق.",
+      "claim_type": "FACT",
+      "evidence_type": "DIRECT_SOURCE_STATEMENT",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: DIRECT_SUPPORT_WITHIN_SCOPE. إجراء التحرير: الإبقاء بصيغة مقيدة بالـbar/الفترة، لا باعتبارها مواصفة لكل API أو منصة.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "RETAIN_WITHIN_SCOPE",
+      "reviewer_support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE",
+      "source_refs": [
+        {
+          "source_id": "S-P4-01",
+          "title": "CME Chart Types",
+          "provider_or_author": "CME Group",
+          "uri": "https://www.cmegroup.com/education/courses/technical-analysis/chart-types-candlestick-line-bar",
+          "source_type": "official_education",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "OHLC bar definitions; time-based versus trade-based charts",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "CME, “Bar Charts” (كما في سجل المصدر ومذكرة الأدلة؛ لا رقم صفحة/سطر مسجل).",
+          "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "يقدم مخطط bar أربعة مقادير لكل فترة: الافتتاح والأعلى والأدنى والإغلاق.",
+        "claim_type": "FACT",
+        "editorial_action": "الإبقاء بصيغة مقيدة بالـbar/الفترة، لا باعتبارها مواصفة لكل API أو منصة.",
+        "evidence_type": "DIRECT_SOURCE_STATEMENT",
+        "locator": "CME, “Bar Charts” (كما في سجل المصدر ومذكرة الأدلة؛ لا رقم صفحة/سطر مسجل).",
+        "source_id": "S-P4-01",
+        "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+      }
+    },
+    {
+      "claim_id": "K-P4-001-C02",
+      "text": "قد تكون حدود الـbar زمنية أو مبنية على عدد الصفقات.",
+      "claim_type": "FACT",
+      "evidence_type": "DIRECT_SOURCE_STATEMENT",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: DIRECT_SUPPORT_WITHIN_SCOPE. إجراء التحرير: الإبقاء وإضافة أن نوع الحاوية يتبع إعداد المخطط/مصدر البيانات.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "RETAIN_WITHIN_SCOPE",
+      "reviewer_support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE",
+      "source_refs": [
+        {
+          "source_id": "S-P4-01",
+          "title": "CME Chart Types",
+          "provider_or_author": "CME Group",
+          "uri": "https://www.cmegroup.com/education/courses/technical-analysis/chart-types-candlestick-line-bar",
+          "source_type": "official_education",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "OHLC bar definitions; time-based versus trade-based charts",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "CME, “Time-Based Charts” و“Trade-Based Charts”.",
+          "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "قد تكون حدود الـbar زمنية أو مبنية على عدد الصفقات.",
+        "claim_type": "FACT",
+        "editorial_action": "الإبقاء وإضافة أن نوع الحاوية يتبع إعداد المخطط/مصدر البيانات.",
+        "evidence_type": "DIRECT_SOURCE_STATEMENT",
+        "locator": "CME, “Time-Based Charts” و“Trade-Based Charts”.",
+        "source_id": "S-P4-01",
+        "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+      }
+    },
+    {
+      "claim_id": "K-P4-001-C03",
+      "text": "تصف ورقة Lo وMamaysky وWang إجراءً يعرّف النمط هندسياً، بما في ذلك extrema، ثم يتبعه باستخراج/كشف خوارزمي.",
+      "claim_type": "FACT",
+      "evidence_type": "DIRECT_SOURCE_STATEMENT",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: DIRECT_SUPPORT_WITHIN_SCOPE. إجراء التحرير: الإبقاء منسوباً إلى إجراء الورقة، وعدم تعميمه كتعريف موحد لكل بنية سوقية.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "RETAIN_WITHIN_SCOPE",
+      "reviewer_support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE",
+      "source_refs": [
+        {
+          "source_id": "S-P4-02",
+          "title": "Foundations of Technical Analysis",
+          "provider_or_author": "Lo, Mamaysky & Wang",
+          "uri": "https://www.nber.org/system/files/working_papers/w7613/w7613.pdf",
+          "source_type": "academic_working_paper",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Section II; automated geometric pattern definitions and detection limits",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "القسم II، فقرة الخطوات الثلاث التي تبدأ “Specifically, our algorithm contains three steps”; القسم II.A لتعريف الأنماط؛ II.B لخوارزمية التعرف.",
+          "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "تصف ورقة Lo وMamaysky وWang إجراءً يعرّف النمط هندسياً، بما في ذلك extrema، ثم يتبعه باستخراج/كشف خوارزمي.",
+        "claim_type": "FACT",
+        "editorial_action": "الإبقاء منسوباً إلى إجراء الورقة، وعدم تعميمه كتعريف موحد لكل بنية سوقية.",
+        "evidence_type": "DIRECT_SOURCE_STATEMENT",
+        "locator": "القسم II، فقرة الخطوات الثلاث التي تبدأ “Specifically, our algorithm contains three steps”; القسم II.A لتعريف الأنماط؛ II.B لخوارزمية التعرف.",
+        "source_id": "S-P4-02",
+        "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+      }
+    },
+    {
+      "claim_id": "K-P4-001-C04",
+      "text": "في إجراء الورقة المحدد، تمثل d أياماً بعد اكتمال النمط وقبل اكتشافه؛ ويستخدم الإجراء بيانات لاحقة للاكتمال.",
+      "claim_type": "FACT",
+      "evidence_type": "DIRECT_SOURCE_STATEMENT",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: DIRECT_SUPPORT_WITHIN_SCOPE. إجراء التحرير: الإبقاء مع حصره بخوارزمية الورقة وعدم عرضه كتأخر عام لمحاور الأسعار.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "RETAIN_WITHIN_SCOPE",
+      "reviewer_support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE",
+      "source_refs": [
+        {
+          "source_id": "S-P4-02",
+          "title": "Foundations of Technical Analysis",
+          "provider_or_author": "Lo, Mamaysky & Wang",
+          "uri": "https://www.nber.org/system/files/working_papers/w7613/w7613.pdf",
+          "source_type": "academic_working_paper",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Section II; automated geometric pattern definitions and detection limits",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "القسم II.B، الفقرتان اللتان تصفان النافذة من t إلى t+l+d−1 ومعنى d وتأخر الاكتشاف.",
+          "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "في إجراء الورقة المحدد، تمثل d أياماً بعد اكتمال النمط وقبل اكتشافه؛ ويستخدم الإجراء بيانات لاحقة للاكتمال.",
+        "claim_type": "FACT",
+        "editorial_action": "الإبقاء مع حصره بخوارزمية الورقة وعدم عرضه كتأخر عام لمحاور الأسعار.",
+        "evidence_type": "DIRECT_SOURCE_STATEMENT",
+        "locator": "القسم II.B، الفقرتان اللتان تصفان النافذة من t إلى t+l+d−1 ومعنى d وتأخر الاكتشاف.",
+        "source_id": "S-P4-02",
+        "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+      }
+    },
+    {
+      "claim_id": "K-P4-001-C05",
+      "text": "تسميات مثل القمة/القاع المحوري أو اتجاه/كسر/استعادة تصنيفات تحليلية وليست ضمن مقادير OHLC الأربعة المعروضة؛ والتعريف يتوقف على القاعدة المختارة.",
+      "claim_type": "INTERPRETATION",
+      "evidence_type": "INTERPRETIVE_GUIDANCE",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: PARTIAL_SUPPORT_NARROW. إجراء التحرير: الإبقاء كتفسير ضيق للفصل بين حقول الـbar والتصنيف التحليلي؛ حذف أي إيحاء بتوحيد المصطلحات.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "NARROW",
+      "reviewer_support_verdict": "PARTIAL_SUPPORT_NARROW",
+      "source_refs": [
+        {
+          "source_id": "S-P4-01",
+          "title": "CME Chart Types",
+          "provider_or_author": "CME Group",
+          "uri": "https://www.cmegroup.com/education/courses/technical-analysis/chart-types-candlestick-line-bar",
+          "source_type": "official_education",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "OHLC bar definitions; time-based versus trade-based charts",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "S-P4-01، “Bar Charts”؛ S-P4-02، القسم II وII.A؛ لا يعرّف الموضعان اصطلاحات عامة لـBOS/CHoCH.",
+          "support_verdict": "PARTIAL_SUPPORT_NARROW"
+        },
+        {
+          "source_id": "S-P4-02",
+          "title": "Foundations of Technical Analysis",
+          "provider_or_author": "Lo, Mamaysky & Wang",
+          "uri": "https://www.nber.org/system/files/working_papers/w7613/w7613.pdf",
+          "source_type": "academic_working_paper",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Section II; automated geometric pattern definitions and detection limits",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "S-P4-01، “Bar Charts”؛ S-P4-02، القسم II وII.A؛ لا يعرّف الموضعان اصطلاحات عامة لـBOS/CHoCH.",
+          "support_verdict": "PARTIAL_SUPPORT_NARROW"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "تسميات مثل القمة/القاع المحوري أو اتجاه/كسر/استعادة تصنيفات تحليلية وليست ضمن مقادير OHLC الأربعة المعروضة؛ والتعريف يتوقف على القاعدة المختارة.",
+        "claim_type": "INTERPRETATION",
+        "editorial_action": "الإبقاء كتفسير ضيق للفصل بين حقول الـbar والتصنيف التحليلي؛ حذف أي إيحاء بتوحيد المصطلحات.",
+        "evidence_type": "INTERPRETIVE_GUIDANCE",
+        "locator": "S-P4-01، “Bar Charts”؛ S-P4-02، القسم II وII.A؛ لا يعرّف الموضعان اصطلاحات عامة لـBOS/CHoCH.",
+        "source_id": "S-P4-01;S-P4-02",
+        "support_verdict": "PARTIAL_SUPPORT_NARROW"
+      }
+    },
+    {
+      "claim_id": "K-P4-001-C06",
+      "text": "إذا عُرّف pivot-high بأنه أعلى high في نافذة متناظرة مركزها الشمعة، فلا يمكن التحقق من شرط النافذة قبل اكتمال أشرطة الجانب الأيمن المحددة.",
+      "claim_type": "INTERPRETATION",
+      "evidence_type": "TECHNICAL_OR_MATHEMATICAL_DERIVATION",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: PARTIAL_SUPPORT_NARROW. إجراء التحرير: لا يُدرج كحقيقة من المصدر؛ يذكر فقط كاشتقاق شرطي عند تبني القاعدة صراحةً، مع تحديد الحقل والنافذة والتعادلات.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "NARROW",
+      "reviewer_support_verdict": "PARTIAL_SUPPORT_NARROW",
+      "source_refs": [
+        {
+          "source_id": "S-P4-02",
+          "title": "Foundations of Technical Analysis",
+          "provider_or_author": "Lo, Mamaysky & Wang",
+          "uri": "https://www.nber.org/system/files/working_papers/w7613/w7613.pdf",
+          "source_type": "academic_working_paper",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Section II; automated geometric pattern definitions and detection limits",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "II.B يشرح استخراج extrema بخوارزمية الورقة؛ لا يضع المصدر تعريف pivot متناظراً من high خام، ولا يحدد n لهذه القاعدة.",
+          "support_verdict": "PARTIAL_SUPPORT_NARROW"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "إذا عُرّف pivot-high بأنه أعلى high في نافذة متناظرة مركزها الشمعة، فلا يمكن التحقق من شرط النافذة قبل اكتمال أشرطة الجانب الأيمن المحددة.",
+        "claim_type": "INTERPRETATION",
+        "editorial_action": "لا يُدرج كحقيقة من المصدر؛ يذكر فقط كاشتقاق شرطي عند تبني القاعدة صراحةً، مع تحديد الحقل والنافذة والتعادلات.",
+        "evidence_type": "TECHNICAL_OR_MATHEMATICAL_DERIVATION",
+        "locator": "II.B يشرح استخراج extrema بخوارزمية الورقة؛ لا يضع المصدر تعريف pivot متناظراً من high خام، ولا يحدد n لهذه القاعدة.",
+        "source_id": "S-P4-02",
+        "support_verdict": "PARTIAL_SUPPORT_NARROW"
+      }
+    },
+    {
+      "claim_id": "K-P4-001-C07",
+      "text": "يوصى بتسجيل تعريف الوسم وأول وقت صار فيه قابلاً للحساب من البيانات المكتملة لمنع إسناد معرفة لاحقة إلى وقت سابق.",
+      "claim_type": "PROCEDURE",
+      "evidence_type": "PROPOSED_PROCEDURE",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: PARTIAL_SUPPORT_NARROW. إجراء التحرير: الإبقاء كتوصية إجرائية تحريرية، لا كشرط منصوص عليه في المصدر أو ضمان ضد كل أشكال look-ahead.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "NARROW",
+      "reviewer_support_verdict": "PARTIAL_SUPPORT_NARROW",
+      "source_refs": [
+        {
+          "source_id": "S-P4-02",
+          "title": "Foundations of Technical Analysis",
+          "provider_or_author": "Lo, Mamaysky & Wang",
+          "uri": "https://www.nber.org/system/files/working_papers/w7613/w7613.pdf",
+          "source_type": "academic_working_paper",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Section II; automated geometric pattern definitions and detection limits",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "II.B، وصف تأخر d؛ لا تحدد الورقة سجلّاً معيارياً لوقت وصول بيانات منصة كريبتو.",
+          "support_verdict": "PARTIAL_SUPPORT_NARROW"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "يوصى بتسجيل تعريف الوسم وأول وقت صار فيه قابلاً للحساب من البيانات المكتملة لمنع إسناد معرفة لاحقة إلى وقت سابق.",
+        "claim_type": "PROCEDURE",
+        "editorial_action": "الإبقاء كتوصية إجرائية تحريرية، لا كشرط منصوص عليه في المصدر أو ضمان ضد كل أشكال look-ahead.",
+        "evidence_type": "PROPOSED_PROCEDURE",
+        "locator": "II.B، وصف تأخر d؛ لا تحدد الورقة سجلّاً معيارياً لوقت وصول بيانات منصة كريبتو.",
+        "source_id": "S-P4-02",
+        "support_verdict": "PARTIAL_SUPPORT_NARROW"
+      }
+    },
+    {
+      "claim_id": "K-P4-001-C08",
+      "text": "تثبت نتائج خوارزمية الورقة أو تعريفاتها صحة/أداء تسمية محاور عامة في أسواق الكريبتو أو على منصات ومنتجات مختلفة.",
+      "claim_type": "HYPOTHESIS",
+      "evidence_type": "EMPIRICAL_RESULT",
+      "evidence_strength": "INSUFFICIENT",
+      "evidence_rationale": "مراجعة المصدر: UNSUPPORTED_SUSPEND. إجراء التحرير: تعليق الادعاء؛ لا تُنقل نتيجة الأسهم إلى Spot أو العقود الدائمة أو منصات/أطر أخرى دون دليل واختبار منفصل.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "SUSPEND",
+      "reviewer_support_verdict": "UNSUPPORTED_SUSPEND",
+      "source_refs": [
+        {
+          "source_id": "S-P4-02",
+          "title": "Foundations of Technical Analysis",
+          "provider_or_author": "Lo, Mamaysky & Wang",
+          "uri": "https://www.nber.org/system/files/working_papers/w7613/w7613.pdf",
+          "source_type": "academic_working_paper",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Section II; automated geometric pattern definitions and detection limits",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "II–II.B للنطاق المنهجي؛ نطاق العينة التاريخية في وصف الدراسة/الملخص كما سجله التدقيق؛ لا يوجد اختبار كريبتو في السجل.",
+          "support_verdict": "UNSUPPORTED_SUSPEND"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "تثبت نتائج خوارزمية الورقة أو تعريفاتها صحة/أداء تسمية محاور عامة في أسواق الكريبتو أو على منصات ومنتجات مختلفة.",
+        "claim_type": "HYPOTHESIS",
+        "editorial_action": "تعليق الادعاء؛ لا تُنقل نتيجة الأسهم إلى Spot أو العقود الدائمة أو منصات/أطر أخرى دون دليل واختبار منفصل.",
+        "evidence_type": "EMPIRICAL_RESULT",
+        "locator": "II–II.B للنطاق المنهجي؛ نطاق العينة التاريخية في وصف الدراسة/الملخص كما سجله التدقيق؛ لا يوجد اختبار كريبتو في السجل.",
+        "source_id": "S-P4-02",
+        "support_verdict": "UNSUPPORTED_SUSPEND"
+      }
+    },
+    {
+      "claim_id": "K-P4-001-C09",
+      "text": "تسمية BOS/CHoCH وحدها تثبت أمراً مؤسسياً أو تدفقاً/نية محددة.",
+      "claim_type": "HYPOTHESIS",
+      "evidence_type": "INTERPRETIVE_GUIDANCE",
+      "evidence_strength": "INSUFFICIENT",
+      "evidence_rationale": "مراجعة المصدر: UNSUPPORTED_SUSPEND. إجراء التحرير: لا تُقبل هذه الدلالة؛ احتفظ فقط بالتنبيه التحريري أن الاسم لا يثبت هذا الاستنتاج، ولا تنسب التنبيه كنتيجة تجريبية للمصدرين.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "SUSPEND",
+      "reviewer_support_verdict": "UNSUPPORTED_SUSPEND",
+      "source_refs": [
+        {
+          "source_id": "S-P4-01",
+          "title": "CME Chart Types",
+          "provider_or_author": "CME Group",
+          "uri": "https://www.cmegroup.com/education/courses/technical-analysis/chart-types-candlestick-line-bar",
+          "source_type": "official_education",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "OHLC bar definitions; time-based versus trade-based charts",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "المواضع المسجلة للمصدرين لا تتضمن تعريفاً لـBOS/CHoCH أو قياساً لتدفق/نية مؤسسية؛ لا يوجد موضع مصدر دقيق يسند هذا الربط.",
+          "support_verdict": "UNSUPPORTED_SUSPEND"
+        },
+        {
+          "source_id": "S-P4-02",
+          "title": "Foundations of Technical Analysis",
+          "provider_or_author": "Lo, Mamaysky & Wang",
+          "uri": "https://www.nber.org/system/files/working_papers/w7613/w7613.pdf",
+          "source_type": "academic_working_paper",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Section II; automated geometric pattern definitions and detection limits",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "المواضع المسجلة للمصدرين لا تتضمن تعريفاً لـBOS/CHoCH أو قياساً لتدفق/نية مؤسسية؛ لا يوجد موضع مصدر دقيق يسند هذا الربط.",
+          "support_verdict": "UNSUPPORTED_SUSPEND"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "تسمية BOS/CHoCH وحدها تثبت أمراً مؤسسياً أو تدفقاً/نية محددة.",
+        "claim_type": "HYPOTHESIS",
+        "editorial_action": "لا تُقبل هذه الدلالة؛ احتفظ فقط بالتنبيه التحريري أن الاسم لا يثبت هذا الاستنتاج، ولا تنسب التنبيه كنتيجة تجريبية للمصدرين.",
+        "evidence_type": "INTERPRETIVE_GUIDANCE",
+        "locator": "المواضع المسجلة للمصدرين لا تتضمن تعريفاً لـBOS/CHoCH أو قياساً لتدفق/نية مؤسسية؛ لا يوجد موضع مصدر دقيق يسند هذا الربط.",
+        "source_id": "S-P4-01;S-P4-02",
+        "support_verdict": "UNSUPPORTED_SUSPEND"
+      }
+    }
+  ],
+  "knowledge_state": "DRAFT",
+  "approval_state": "PENDING",
+  "knowledge_layer": "ORGANIZED_KNOWLEDGE",
+  "classification": {
+    "school": "cross_school",
+    "concept_tags": [
+      "market_structure",
+      "price_action"
+    ],
+    "asset_classes": []
+  },
+  "scope": {
+    "asset_or_domain": "all_assets",
+    "market": "spot_and_derivatives_if_specified",
+    "venues": [],
+    "timeframe": "source_defined",
+    "data_fields": [],
+    "units": [],
+    "scope_origin": "PR8 record-level scope fields; exact raw values retained in legacy payload; blank venues/data_fields/units mean unspecified, not universal."
+  },
+  "applicability_conditions": [
+    "تنطبق حقيقة OHLC فقط على bar ذي تعريف/مصدر معلوم، مع التنبه إلى أن الحاوية قد تكون زمنية أو مبنية على عدد الصفقات.",
+    "ينطبق تفسير «التصنيف التحليلي» عند التصريح بقاعدة الوسم؛ لا تفترض قاعدة pivot معيارية.",
+    "لنقل مثال إلى بيانات كريبتو، وثّق الزوج/المنتج (Spot أو مشتق)، والمنصة ومصدر البيانات ونوع الـbar والإطار والمنطقة الزمنية واكتمال الشموع؛ هذا توثيق مطلوب للتطبيق وليس تحققاً من صلاحيته.",
+    "إذا اختيرت قاعدة تعتمد بيانات يمينية أو تأخراً محدداً، فسجّل شروطها وعدد الأشرطة/التأخر وأول وقت توفر؛ لا تنسب ذلك إلى المصدر إلا ضمن خوارزمية الورقة المحددة."
+  ],
+  "exclusion_conditions": [
+    "استبعد تعميم تعريفات الورقة أو نتائجها على الكريبتو أو على منتجات/منصات أخرى بوصفها مثبتة تجريبياً.",
+    "استبعد تأكيد pivot حين تكون قاعدة الوسم غير معلنة أو حين لا تكتمل بيانات الجانب الذي تشترطه القاعدة؛ لا يقرر المصدر متى تغلق شمعة منصة بعينها.",
+    "استبعد اعتبار نافذة متناظرة أو معالجة تعادل أو اختيار high مقابل close قاعدةً مستمدة من S-P4-01/02.",
+    "استبعد تفسير BOS/CHoCH كدليل على تدفق أو أمر مؤسسي أو كضمان لاستمرار الحركة أو عائد."
+  ],
+  "invalidation_conditions": [],
+  "record_sources": [
+    {
+      "source_id": "S-P4-01",
+      "title": "CME Chart Types",
+      "provider_or_author": "CME Group",
+      "uri": "https://www.cmegroup.com/education/courses/technical-analysis/chart-types-candlestick-line-bar",
+      "source_type": "official_education",
+      "published_at_utc": "",
+      "retrieved_at_utc": "2026-12-09",
+      "registry_claim_scope": "OHLC bar definitions; time-based versus trade-based charts",
+      "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+      "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+      "registry_status": "DRAFT",
+      "claim_locator": "RECORD_LEVEL_ONLY: PR8 source_ids; not assigned to an individual claim",
+      "support_verdict": "UNASSIGNED_RECORD_LEVEL_SOURCE"
+    },
+    {
+      "source_id": "S-P4-02",
+      "title": "Foundations of Technical Analysis",
+      "provider_or_author": "Lo, Mamaysky & Wang",
+      "uri": "https://www.nber.org/system/files/working_papers/w7613/w7613.pdf",
+      "source_type": "academic_working_paper",
+      "published_at_utc": "",
+      "retrieved_at_utc": "2026-12-09",
+      "registry_claim_scope": "Section II; automated geometric pattern definitions and detection limits",
+      "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+      "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+      "registry_status": "DRAFT",
+      "claim_locator": "RECORD_LEVEL_ONLY: PR8 source_ids; not assigned to an individual claim",
+      "support_verdict": "UNASSIGNED_RECORD_LEVEL_SOURCE"
+    }
+  ],
+  "relationships": [
+    {
+      "relation_type": "RELATED_TO",
+      "target_id": "K-P4-002",
+      "rationale": "أُخذت العلاقة من PR #8 related_ids؛ لم يسجل صف الفهرس تعليل العلاقة.",
+      "rationale_origin": "MIGRATION_NOTE",
+      "status": "OPEN"
+    },
+    {
+      "relation_type": "RELATED_TO",
+      "target_id": "K-P4-007",
+      "rationale": "أُخذت العلاقة من PR #8 related_ids؛ لم يسجل صف الفهرس تعليل العلاقة.",
+      "rationale_origin": "MIGRATION_NOTE",
+      "status": "OPEN"
+    },
+    {
+      "relation_type": "RELATED_TO",
+      "target_id": "K-P4-008",
+      "rationale": "أُخذت العلاقة من PR #8 related_ids؛ لم يسجل صف الفهرس تعليل العلاقة.",
+      "rationale_origin": "MIGRATION_NOTE",
+      "status": "OPEN"
+    }
+  ],
+  "related_cases": [],
+  "related_experiments": [],
+  "content_tests": [
+    {
+      "test_id": "K-P4-001-PT",
+      "kind": "POSITIVE",
+      "setup": "سجل محلل OHLC من bars معلومة المصدر ونوع الحاوية، ويعلن قاعدة هندسية محددة لتسمية نمط؛ لا يصف الوسم بأنه حقل خام ولا يدّعي تحققاً تنبؤياً.",
+      "expected": "APPLIES",
+      "rationale": "ينطبق التمييز بين قيم الـbar والتصنيف التحليلي؛ وتعرض S-P4-02 تعريف الأنماط هندسياً في إجراء محدد. التطبيق لا يثبت صلاحية الوسم أو أداءه في السوق المذكور.",
+      "evidence_anchor": "S-P4-01، “Bar Charts”؛ S-P4-02، القسم II وخطوة تعريف النمط هندسياً.",
+      "independent_validity": "PASS"
+    },
+    {
+      "test_id": "K-P4-001-CX",
+      "kind": "COUNTEREXAMPLE",
+      "setup": "تُوسم قمة من شمعة كريبتو مفتوحة بأنها pivot-high مؤكدة، ثم يُعاد إسناد الوسم إلى وقتها السابق، دون تحديد الحقل أو النافذة أو اكتمال البيانات أو المنصة.",
+      "expected": "DOES_NOT_APPLY",
+      "rationale": "يفتقد المثال قاعدة قابلة لإعادة الإنتاج ووقت توفرها، كما أن المصدرين لا يثبتان تأكيداً عاماً لمحور من شمعة مفتوحة أو توقيت إغلاق منصة كريبتو؛ لا يمكن تقديمه كادعاء مدعوم.",
+      "evidence_anchor": "S-P4-02، القسم II.B (تأخر الكشف خاص بإجراء الورقة)؛ S-P4-01، أقسام أنواع الـbar (لا تحدد توقيت منصة كريبتو).",
+      "independent_validity": "PASS"
+    }
+  ],
+  "review_history": [
+    {
+      "event_id": "K-P4-001-IR-778ab5ad9989",
+      "event_type": "INDEPENDENT_REVIEW",
+      "actor": "independent validation job 778ab5ad9989",
+      "timestamp_utc": "2026-12-13T08:11:37.080Z",
+      "reference": "phase4.2/provenance/reviewer/independent_validation.json#K-P4-001",
+      "commit_sha": "bc535e5423c62adb9fef80670efe436cbbcee426",
+      "outcome": "REVISE",
+      "rationale": "نواة OHLC والتصنيف التحليلي متسقتان مع ملاحظات S-P4-01/02 وتقرير التدقيق. لكن لا تتضمن الملفات المعطاة سندًا كافيًا للتحقق من العبارة الدقيقة أن d عدد أيام بعد اكتمال النمط وقبل اكتشافه؛ الملاحظات لا تتجاوز وصف نافذة/تأخر خاص بإجراء الدراسة. Test review: الاختباران المفاهيميان صالحان: الأول يميز الحقول الخام عن وسم معلن، والثاني يرفض تأكيدًا بلا قاعدة/بيانات مكتملة."
+    }
+  ],
+  "retrieval": {
+    "search_fields": [
+      {
+        "field": "search_title",
+        "value": "تسميات البنية مشتقة من بيانات السعر",
+        "origin": "PR8 knowledge_index.csv::search_title",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_tags",
+        "value": "market_structure; price_action; swing point; pivot high; قمة محورية; قاع محوري",
+        "origin": "PR8 knowledge_index.csv::search_tags",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_definition",
+        "value": "OHLC يسجل الافتتاح والأعلى والأدنى والإغلاق ضمن حاوية محددة. وصف تسلسل بأنه قمة/قاع محوري أو اتجاه/كسر/استعادة ليس حقلًا خامًا؛ إنه تصنيف مشتق من اختيار نافذة وقاعدة pivot ومعالجة تعادلات الأسعار. يتطلب تعريف القمة/القاع عادةً مقارنة شمعة أو قيمة بجيرانها، ولذلك قد لا تصبح بعض المحاور مؤكدة إلا بعد ظهور بيانات لاحقة. يجب حفظ قاعدة التعريف وزمن توافرها، لا إسقاط وسم لاحق على قرار سابق.",
+        "origin": "PR8 knowledge_index.csv::search_definition",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_application_conditions",
+        "value": "يجب ذكر السوق/الزوج والمنصة والإطار والمنطقة الزمنية، قاعدة المحور، هل كانت الشمعة مكتملة وقت التصنيف، ومتى أصبحت القاعدة قابلة للحساب. بيانات شموع غير متجانسة أو شمعة غير مكتملة تخفض قوة الاستدلال. قد تختلف محاور مخطط زمني عن مخطط قائم على عدد الصفقات.",
+        "origin": "PR8 knowledge_index.csv::search_application_conditions",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_limitations",
+        "value": "لا يثبت لفظ “BOS” أو “CHoCH” وجود أمر مؤسسي أو تدفق معين، ولا يجعل كل اختراق استمرارًا، ولا يحدد العائد المتوقع.",
+        "origin": "PR8 knowledge_index.csv::search_limitations",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_examples",
+        "value": "مثال صالح: تعريف pivot-high بأنه أعلى إغلاق/قمة ضمن نافذة متناظرة، ثم الإشارة إلى أن تأكيده يتطلب شموعًا يمينية مكتملة. مثال مضاد: وسم قمة من شمعة مفتوحة ثم عدّها تأكيدًا سابقًا لاختراق.",
+        "origin": "PR8 knowledge_index.csv::search_examples",
+        "weight": null,
+        "scope_gate": null
+      }
+    ],
+    "search_terms": [
+      "market_structure",
+      "price_action",
+      "swing point",
+      "pivot high",
+      "قمة محورية",
+      "قاع محوري"
+    ],
+    "field_metadata": [
+      {
+        "field": "search_title",
+        "value": "تسميات البنية مشتقة من بيانات السعر",
+        "origin": "PR8 knowledge_index.csv::search_title",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_tags",
+        "value": "market_structure; price_action; swing point; pivot high; قمة محورية; قاع محوري",
+        "origin": "PR8 knowledge_index.csv::search_tags",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_definition",
+        "value": "OHLC يسجل الافتتاح والأعلى والأدنى والإغلاق ضمن حاوية محددة. وصف تسلسل بأنه قمة/قاع محوري أو اتجاه/كسر/استعادة ليس حقلًا خامًا؛ إنه تصنيف مشتق من اختيار نافذة وقاعدة pivot ومعالجة تعادلات الأسعار. يتطلب تعريف القمة/القاع عادةً مقارنة شمعة أو قيمة بجيرانها، ولذلك قد لا تصبح بعض المحاور مؤكدة إلا بعد ظهور بيانات لاحقة. يجب حفظ قاعدة التعريف وزمن توافرها، لا إسقاط وسم لاحق على قرار سابق.",
+        "origin": "PR8 knowledge_index.csv::search_definition",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_application_conditions",
+        "value": "يجب ذكر السوق/الزوج والمنصة والإطار والمنطقة الزمنية، قاعدة المحور، هل كانت الشمعة مكتملة وقت التصنيف، ومتى أصبحت القاعدة قابلة للحساب. بيانات شموع غير متجانسة أو شمعة غير مكتملة تخفض قوة الاستدلال. قد تختلف محاور مخطط زمني عن مخطط قائم على عدد الصفقات.",
+        "origin": "PR8 knowledge_index.csv::search_application_conditions",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_limitations",
+        "value": "لا يثبت لفظ “BOS” أو “CHoCH” وجود أمر مؤسسي أو تدفق معين، ولا يجعل كل اختراق استمرارًا، ولا يحدد العائد المتوقع.",
+        "origin": "PR8 knowledge_index.csv::search_limitations",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_examples",
+        "value": "مثال صالح: تعريف pivot-high بأنه أعلى إغلاق/قمة ضمن نافذة متناظرة، ثم الإشارة إلى أن تأكيده يتطلب شموعًا يمينية مكتملة. مثال مضاد: وسم قمة من شمعة مفتوحة ثم عدّها تأكيدًا سابقًا لاختراق.",
+        "origin": "PR8 knowledge_index.csv::search_examples",
+        "weight": null,
+        "scope_gate": null
+      }
+    ]
+  },
+  "legacy_record_metadata": {
+    "created_at_utc_raw": "2026-12-09",
+    "last_reviewed_at_utc_raw": "2026-12-09",
+    "notes_raw": "record_version=0.1.0; reviewer=Manus; owner_approval=not_received; محاور السعر وتعريفات الاختراق حساسة لقاعدة التحديد؛ دليل وصفي لا يثبت التنبؤ.",
+    "claim_type_raw": "INTERPRETATION",
+    "evidence_grade_raw": "moderate",
+    "verification_status_raw": "DRAFT",
+    "record_path_raw": "01_KNOWLEDGE/core_principles/phase4_knowledge_core_drafts.md"
+  },
+  "legacy_payloads": [
+    {
+      "source_schema": "PR8 knowledge_index.csv (26 columns)",
+      "source_pr": 8,
+      "source_head_sha": "bc535e5423c62adb9fef80670efe436cbbcee426",
+      "source_path": "phase4.2/migration/fixtures/pr8_index.csv",
+      "field_order": [
+        "knowledge_id",
+        "title",
+        "claim_type",
+        "knowledge_layer",
+        "school",
+        "concept_tags",
+        "asset_or_domain",
+        "market_scope",
+        "timeframe_scope",
+        "verification_status",
+        "evidence_grade",
+        "source_ids",
+        "related_ids",
+        "contradiction_ids",
+        "case_ids",
+        "experiment_ids",
+        "record_path",
+        "created_at_utc",
+        "last_reviewed_at_utc",
+        "notes",
+        "search_title",
+        "search_tags",
+        "search_definition",
+        "search_application_conditions",
+        "search_limitations",
+        "search_examples"
+      ],
+      "fields": {
+        "knowledge_id": "K-P4-001",
+        "title": "تسميات البنية مشتقة من بيانات السعر",
+        "claim_type": "INTERPRETATION",
+        "knowledge_layer": "ORGANIZED_KNOWLEDGE",
+        "school": "cross_school",
+        "concept_tags": "market_structure;price_action",
+        "asset_or_domain": "all_assets",
+        "market_scope": "spot_and_derivatives_if_specified",
+        "timeframe_scope": "source_defined",
+        "verification_status": "DRAFT",
+        "evidence_grade": "moderate",
+        "source_ids": "S-P4-01;S-P4-02",
+        "related_ids": "K-P4-002;K-P4-007;K-P4-008",
+        "contradiction_ids": "",
+        "case_ids": "",
+        "experiment_ids": "",
+        "record_path": "01_KNOWLEDGE/core_principles/phase4_knowledge_core_drafts.md",
+        "created_at_utc": "2026-12-09",
+        "last_reviewed_at_utc": "2026-12-09",
+        "notes": "record_version=0.1.0; reviewer=Manus; owner_approval=not_received; محاور السعر وتعريفات الاختراق حساسة لقاعدة التحديد؛ دليل وصفي لا يثبت التنبؤ.",
+        "search_title": "تسميات البنية مشتقة من بيانات السعر",
+        "search_tags": "market_structure; price_action; swing point; pivot high; قمة محورية; قاع محوري",
+        "search_definition": "OHLC يسجل الافتتاح والأعلى والأدنى والإغلاق ضمن حاوية محددة. وصف تسلسل بأنه قمة/قاع محوري أو اتجاه/كسر/استعادة ليس حقلًا خامًا؛ إنه تصنيف مشتق من اختيار نافذة وقاعدة pivot ومعالجة تعادلات الأسعار. يتطلب تعريف القمة/القاع عادةً مقارنة شمعة أو قيمة بجيرانها، ولذلك قد لا تصبح بعض المحاور مؤكدة إلا بعد ظهور بيانات لاحقة. يجب حفظ قاعدة التعريف وزمن توافرها، لا إسقاط وسم لاحق على قرار سابق.",
+        "search_application_conditions": "يجب ذكر السوق/الزوج والمنصة والإطار والمنطقة الزمنية، قاعدة المحور، هل كانت الشمعة مكتملة وقت التصنيف، ومتى أصبحت القاعدة قابلة للحساب. بيانات شموع غير متجانسة أو شمعة غير مكتملة تخفض قوة الاستدلال. قد تختلف محاور مخطط زمني عن مخطط قائم على عدد الصفقات.",
+        "search_limitations": "لا يثبت لفظ “BOS” أو “CHoCH” وجود أمر مؤسسي أو تدفق معين، ولا يجعل كل اختراق استمرارًا، ولا يحدد العائد المتوقع.",
+        "search_examples": "مثال صالح: تعريف pivot-high بأنه أعلى إغلاق/قمة ضمن نافذة متناظرة، ثم الإشارة إلى أن تأكيده يتطلب شموعًا يمينية مكتملة. مثال مضاد: وسم قمة من شمعة مفتوحة ثم عدّها تأكيدًا سابقًا لاختراق."
+      },
+      "source_registry_rows": [
+        {
+          "source_id": "S-P4-01",
+          "title": "CME Chart Types",
+          "author_or_provider": "CME Group",
+          "url": "https://www.cmegroup.com/education/courses/technical-analysis/chart-types-candlestick-line-bar",
+          "source_type": "official_education",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "claim_scope": "OHLC bar definitions; time-based versus trade-based charts",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "status": "DRAFT"
+        },
+        {
+          "source_id": "S-P4-02",
+          "title": "Foundations of Technical Analysis",
+          "author_or_provider": "Lo, Mamaysky & Wang",
+          "url": "https://www.nber.org/system/files/working_papers/w7613/w7613.pdf",
+          "source_type": "academic_working_paper",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "claim_scope": "Section II; automated geometric pattern definitions and detection limits",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "status": "DRAFT"
+        }
+      ]
+    }
+  ],
+  "migration_state": "MAPPED",
+  "migration_warnings": [
+    "Evidence strength is NOT_ASSESSED per atomic claim; PR8 evidence_grade is preserved raw and is not silently equated to that scale.",
+    "Record-level source_ids are not assigned to claims; only reviewer claim-level source references are linked to claims.",
+    "Approval state PENDING is a project-policy mapping; no owner approval exists and knowledge_state remains DRAFT.",
+    "Candidate ranking is qualitative review only and does not approve or activate the record."
+  ],
+  "candidate_assessment": {
+    "shortlist_rank": null,
+    "scores_0_to_2": {
+      "source_strength": 2,
+      "technical_accuracy": 2,
+      "applicability_clarity": 2,
+      "testability": 1,
+      "crypto_usefulness": 1,
+      "distinctness": 1
+    },
+    "rationale": "لم يرد ضمن الخمسة الأعلى في ترتيب المراجع المستقل؛ هذا ليس رفضاً للمفهوم.",
+    "remaining_limit": "المرشح المنقح يفصل الحقائق المصدرية عن الاستنتاج والإجراء، مع تضييق واضح للنطاق. الاختبار مفاهيمي لا تجريبي ولا توجد نتائج كريبتو، والفائدة إجرائية أكثر من كونها إشارة سوقية؛ كما يتداخل موضوعه مع K-P4-002 وK-P4-007 وK-P4-008. هذه درجات تقييم للمرشح وليست احتمالات أو توصية اعتماد.",
+    "not_an_approval": true
+  }
+}

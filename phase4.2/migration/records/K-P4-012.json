@@ -3,7 +3,7 @@
   "knowledge_id": "K-P4-012",
   "revision": "0.1.0-proposal",
   "identity": {
-    "title": "الإبطال والمخاطرة مشروطان بآلية التنفيذ",
+    "title": "موضوعان منفصلان: تنفيذ أوامر الوقف ونموذج Kelly",
     "definition": "في سياق FINRA لأوامر الأسهم الأمريكية، يتحول أمر الوقف إلى أمر سوق بمجرد بلوغ سعر الوقف.",
     "aliases": []
   },
@@ -124,11 +124,11 @@
     },
     {
       "claim_id": "K-P4-012-C04",
-      "text": "في المثال الثنائي للرهان المتكرر، يعبّر Kelly عن النمو اللوغاريتمي بـ G = q log(1+ℓ) + p log(1−ℓ) ويختار ℓ بتعظيم G وفق مدخلات النموذج.",
+      "text": "In the binary repeated-wager example, Kelly writes G=q log₂(1+ℓ)+p log₂(1−ℓ) and selects ℓ by maximizing G under the model inputs.",
       "claim_type": "FACT",
       "evidence_type": "TECHNICAL_OR_MATHEMATICAL_DERIVATION",
       "evidence_strength": "NOT_ASSESSED",
-      "evidence_rationale": "مراجعة المصدر: DIRECT_SUPPORT_WITHIN_SCOPE. إجراء التحرير: الإبقاء كاشتقاق خاص بنموذج الرهان المعروض، لا كوصفة تداول.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "evidence_rationale": "S-P4-19 defines G with base-2 logarithms and gives the binary repeated-wager example and maximization. This does not establish a market-wide risk fraction.",
       "review_disposition": "RETAIN_WITHIN_SCOPE",
       "reviewer_support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE",
       "source_refs": [
@@ -144,7 +144,7 @@
           "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
-          "claim_locator": "الصفحات المطبوعة 919–920؛ المثال الثنائي ومعادلة النمو وتعظيمها.",
+          "claim_locator": "S-P4-19, printed p. 919 for G and log base 2; pp. 919–920 for the binary example and optimization.",
           "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
         }
       ],
@@ -448,13 +448,21 @@
     "asset_classes": []
   },
   "scope": {
-    "asset_or_domain": "all_assets",
-    "market": "venue_and_instrument_specific",
-    "venues": [],
-    "timeframe": "scenario_horizon",
-    "data_fields": [],
-    "units": [],
-    "scope_origin": "PR8 record-level scope fields; exact raw values retained in legacy payload; blank venues/data_fields/units mean unspecified, not universal."
+    "asset_or_domain": "FINRA-described U.S. equity stop-order mechanics; Kelly repeated-wager mathematical model, not a market asset",
+    "market": "U.S. equity order mechanics in FINRA; repeated wagers under Kelly's model",
+    "venues": [
+      "FINRA investor guidance (U.S. equities)",
+      "Kelly paper (mathematical repeated-wager model)"
+    ],
+    "timeframe": "Stop-trigger/execution event in FINRA description; repeated bets in Kelly model; no general trading horizon",
+    "data_fields": [
+      "Stop/stop-limit trigger and execution prices",
+      "Kelly model probabilities, odds/payoffs, and log-growth G"
+    ],
+    "units": [
+      "U.S. equity prices in FINRA examples; model-defined fractions/payoffs in Kelly"
+    ],
+    "scope_origin": "Phase 4.2.3 source-limited alignment; prior PR8 scope preserved in legacy payload and before snapshot."
   },
   "applicability_conditions": [
     "يُستخدم وصف أمر الوقف ضمن نطاق الأسهم الأمريكية وآليات الأوامر التي يشرحها FINRA فقط.",
@@ -562,107 +570,65 @@
       "commit_sha": "bc535e5423c62adb9fef80670efe436cbbcee426",
       "outcome": "PASS",
       "rationale": "آلية stop/stop-limit مقيدة بسياق FINRA للأسهم الأمريكية، وKelly معروض كنموذج رهان ذي افتراضات لا كنسبة مخاطرة عامة. الصيغة الشاملة للخسارة وإجراء السيناريو غير المدعومين عُلّقا بدل تمريرهما كحقائق. Test review: الموجب يختبر تحذير سعر التنفيذ ضمن نطاق المصدر، والمثال المضاد يصنف نقل الآلية إلى عقد كريبتو بلا مواصفات على أنه بيانات غير كافية؛ كلاهما صالح."
+    },
+    {
+      "event_id": "K-P4-012-P423-ALIGN-20261214",
+      "event_type": "CONTENT_REVIEW",
+      "actor": "Phase 4.2.3 remediation agent",
+      "timestamp_utc": "2026-12-14T08:25:00Z",
+      "reference": "phase4.2/provenance/phase4.2.3/change_log.json#K-P4-012",
+      "commit_sha": "0e75e01172294d82e1527e6851cba1bfb4a59871",
+      "outcome": "RETRIEVAL_SCOPE_ALIGNED; ORIGINAL_STATUS_PRESERVED",
+      "rationale": "Applied source-scoped corrections from the independent initial review. Original card/record snapshots and field-level before/after values are retained."
     }
   ],
   "retrieval": {
     "search_fields": [
       {
         "field": "search_title",
-        "value": "الإبطال والمخاطرة مشروطان بآلية التنفيذ",
-        "origin": "PR8 knowledge_index.csv::search_title",
+        "value": "FINRA U.S.-equity stop orders and Kelly's repeated-wager model",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Sources S-P4-18/S-P4-19 only; title joins two distinct source contexts."
       },
       {
         "field": "search_tags",
-        "value": "risk; invalidation; scenario; execution; execution slippage; scenario invalidation; انزلاق التنفيذ; إبطال السيناريو",
-        "origin": "PR8 knowledge_index.csv::search_tags",
+        "value": "FINRA stop order; stop-limit; U.S. equities; execution price; Kelly; logarithmic growth; repeated wagers; log2",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "FINRA tags: S-P4-18 U.S.-equity order mechanics. Kelly tags: S-P4-19 repeated-wager logarithmic-growth model only."
       },
       {
         "field": "search_definition",
-        "value": "السيناريو القابل للتكذيب يحدد شرط تفعيل وشرط إبطال وأفقًا وبيانات لازمة. خسارة المركز الممكنة تعتمد على فرق سعر الدخول والخروج، حجم المركز، والرسوم والانزلاق والتنفيذ؛ أمر الوقف لا يضمن سعر التنفيذ. صيغة Kelly لتعظيم النمو اللوغاريتمي تعتمد نموذج رهان واحتمالات ومكاسب معلومة نسبيًا، ولا تعطي نسبة عامة دون تقدير صالح.",
-        "origin": "PR8 knowledge_index.csv::search_definition",
+        "value": "In the U.S.-equity context described by FINRA, a stop order becomes a market order when its stop price is reached and execution may differ from that price; a stop-limit constrains price but may not execute. In Kelly's repeated-wager model, G is exponential growth rate expressed with base-2 logarithms; the binary example is G=q log₂(1+ℓ)+p log₂(1−ℓ), optimized under the model inputs and assumptions. Neither is a general asset-specific trading recipe.",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "FINRA clause: U.S.-equity mechanics in S-P4-18. Kelly clause: repeated-wager model in S-P4-19 only; no market-specific recipe."
       },
       {
         "field": "search_application_conditions",
-        "value": "افصل الأصل عن التنفيذ؛ استخدم سيولة ورسوم وانزلاق وساعات سوق وأمر المنصة المحددة. افصح عن فجوة التنفيذ أو احتمال عدم الامتلاء، واحتفظ بنطاقات بدل دقة زائفة.",
-        "origin": "PR8 knowledge_index.csv::search_application_conditions",
+        "value": "FINRA applies only to the U.S.-equity order mechanics it describes; it does not establish crypto/platform behavior. Kelly applies to the repeated-wager model and assumptions in the paper; it does not validate probability calibration or execution for a traded asset.",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "S-P4-18 U.S. equities only; S-P4-19 model assumptions only. No crypto transfer or execution calibration."
       },
       {
         "field": "search_limitations",
-        "value": "لا يجيز استعمال وقف سعري كضمان خسارة قصوى، ولا اعتماد نسبة مخاطرة ثابتة مستنتجة من Kelly بلا معايرة احتمالات وشروط النموذج، ولا استنتاج ربحية من جودة رسم السيناريو.",
-        "origin": "PR8 knowledge_index.csv::search_limitations",
+        "value": "FINRA does not guarantee execution at the stop price, and a stop-limit may not execute. Kelly's derivation is specific to repeated wagers and its probabilities/payoffs/assumptions; it supplies no independent universal risk fraction. Neither source reports a trading-scenario profitability test.",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Sources S-P4-18/S-P4-19: FINRA stop mechanics and Kelly model are separate scopes; neither supports a general trading-risk rule or profitability claim."
       },
       {
         "field": "search_examples",
-        "value": "مثال صالح: اختبار استراتيجية مع سعر دخول وخروج قابلين للتنفيذ، رسوم وانزلاق وحد فشل محدد. مثال مضاد: R:R محسوب من إغلاق مثالي دون فحص هل لامس الهدف قبل الإبطال أو هل كان الحد قابلًا للتعبئة.",
-        "origin": "PR8 knowledge_index.csv::search_examples",
+        "value": "FINRA example: a U.S. equity sell stop at $50 becomes a market order when triggered and may execute below $50; a stop-limit may remain unfilled. Kelly example: the binary repeated-wager model on printed pp. 919–920, not an asset trade.",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Sources S-P4-18/S-P4-19: FINRA example scoped to U.S. equities; Kelly example scoped to the repeated-wager model. Examples are source descriptions, not market tests."
       }
     ],
-    "search_terms": [
-      "risk",
-      "invalidation",
-      "scenario",
-      "execution",
-      "execution slippage",
-      "scenario invalidation",
-      "انزلاق التنفيذ",
-      "إبطال السيناريو"
-    ],
-    "field_metadata": [
-      {
-        "field": "search_title",
-        "value": "الإبطال والمخاطرة مشروطان بآلية التنفيذ",
-        "origin": "PR8 knowledge_index.csv::search_title",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_tags",
-        "value": "risk; invalidation; scenario; execution; execution slippage; scenario invalidation; انزلاق التنفيذ; إبطال السيناريو",
-        "origin": "PR8 knowledge_index.csv::search_tags",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_definition",
-        "value": "السيناريو القابل للتكذيب يحدد شرط تفعيل وشرط إبطال وأفقًا وبيانات لازمة. خسارة المركز الممكنة تعتمد على فرق سعر الدخول والخروج، حجم المركز، والرسوم والانزلاق والتنفيذ؛ أمر الوقف لا يضمن سعر التنفيذ. صيغة Kelly لتعظيم النمو اللوغاريتمي تعتمد نموذج رهان واحتمالات ومكاسب معلومة نسبيًا، ولا تعطي نسبة عامة دون تقدير صالح.",
-        "origin": "PR8 knowledge_index.csv::search_definition",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_application_conditions",
-        "value": "افصل الأصل عن التنفيذ؛ استخدم سيولة ورسوم وانزلاق وساعات سوق وأمر المنصة المحددة. افصح عن فجوة التنفيذ أو احتمال عدم الامتلاء، واحتفظ بنطاقات بدل دقة زائفة.",
-        "origin": "PR8 knowledge_index.csv::search_application_conditions",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_limitations",
-        "value": "لا يجيز استعمال وقف سعري كضمان خسارة قصوى، ولا اعتماد نسبة مخاطرة ثابتة مستنتجة من Kelly بلا معايرة احتمالات وشروط النموذج، ولا استنتاج ربحية من جودة رسم السيناريو.",
-        "origin": "PR8 knowledge_index.csv::search_limitations",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_examples",
-        "value": "مثال صالح: اختبار استراتيجية مع سعر دخول وخروج قابلين للتنفيذ، رسوم وانزلاق وحد فشل محدد. مثال مضاد: R:R محسوب من إغلاق مثالي دون فحص هل لامس الهدف قبل الإبطال أو هل كان الحد قابلًا للتعبئة.",
-        "origin": "PR8 knowledge_index.csv::search_examples",
-        "weight": null,
-        "scope_gate": null
-      }
-    ]
+    "search_terms": [],
+    "field_metadata": []
   },
   "legacy_record_metadata": {
     "created_at_utc_raw": "2026-12-09",

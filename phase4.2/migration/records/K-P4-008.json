@@ -90,7 +90,7 @@
       "claim_type": "PROCEDURE",
       "evidence_type": "DIRECT_SOURCE_STATEMENT",
       "evidence_strength": "NOT_ASSESSED",
-      "evidence_rationale": "مراجعة المصدر: DIRECT_SUPPORT_WITHIN_SCOPE. إجراء التحرير: تعميم المثال إلى شرط الإزاحة فقط؛ الصيغة high[1] غير متحققة من ملخص المصدر المحلي.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "evidence_rationale": "TradingView's source documents a high[1] with lookahead_on example for a prior confirmed HTF value. The card keeps the narrower description for scope and brevity, not because the example is absent from the source.",
       "review_disposition": "RETAIN_WITHIN_SCOPE",
       "reviewer_support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE",
       "source_refs": [
@@ -409,13 +409,21 @@
     "asset_classes": []
   },
   "scope": {
-    "asset_or_domain": "all_assets",
-    "market": "source_specific_market",
-    "venues": [],
-    "timeframe": "source_defined",
-    "data_fields": [],
-    "units": [],
-    "scope_origin": "PR8 record-level scope fields; exact raw values retained in legacy payload; blank venues/data_fields/units mean unspecified, not universal."
+    "asset_or_domain": "TradingView Pine Script higher-timeframe data behavior; Binance Spot Kline fields only for named schema context",
+    "market": "Pine Script execution/history behavior; Binance Spot REST Kline only",
+    "venues": [
+      "TradingView Pine Script documentation",
+      "Binance Spot REST"
+    ],
+    "timeframe": "Higher-timeframe request behavior as documented for Pine; source-defined Kline intervals",
+    "data_fields": [
+      "Pine HTF expression values and lookahead/offset behavior",
+      "Binance Kline response field names, where relevant"
+    ],
+    "units": [
+      "Price/time fields in source-specific chart context"
+    ],
+    "scope_origin": "Phase 4.2.3 source-limited alignment; prior PR8 scope preserved in legacy payload and before snapshot."
   },
   "applicability_conditions": [
     "الادعاء التقني عن تغير بيانات HTF وlookahead ينطبق عند استخدام Pine Script والوظائف/الآليات التي توثقها S-P4-10.",
@@ -525,106 +533,65 @@
       "commit_sha": "bc535e5423c62adb9fef80670efe436cbbcee426",
       "outcome": "REVISE",
       "rationale": "التحذير الخاص بـPine/HTF وlookahead ضمن النطاق الذي يثبته S-P4-10 وتقرير PR #9، كما أن تقييد Binance Spot ورفض استنتاج نهائية السجل من Close time صحيحان. لكن المثال النصي الدقيق high[1] لا يظهر في ملخصات المصدر المرفقة، التي تثبت فقط الحاجة إلى offset مناسب. Test review: الاختبار المفاهيمي الموجب سليم من حيث النمط العام في Pine، والمثال المضاد يطلب الحكم على نهائية Kline دون دليل كافٍ، وهو اختبار صالح لـINSUFFICIENT_DATA."
+    },
+    {
+      "event_id": "K-P4-008-P423-ALIGN-20261214",
+      "event_type": "CONTENT_REVIEW",
+      "actor": "Phase 4.2.3 remediation agent",
+      "timestamp_utc": "2026-12-14T08:25:00Z",
+      "reference": "phase4.2/provenance/phase4.2.3/change_log.json#K-P4-008",
+      "commit_sha": "0e75e01172294d82e1527e6851cba1bfb4a59871",
+      "outcome": "RETRIEVAL_SCOPE_ALIGNED; ORIGINAL_STATUS_PRESERVED",
+      "rationale": "Applied source-scoped corrections from the independent initial review. Original card/record snapshots and field-level before/after values are retained."
     }
   ],
   "retrieval": {
     "search_fields": [
       {
         "field": "search_title",
-        "value": "الشمعة الأعلى غير المكتملة قد تتغير",
-        "origin": "PR8 knowledge_index.csv::search_title",
+        "value": "Unconfirmed higher-timeframe values and lookahead in Pine Script",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Sources S-P4-10/S-P4-03 only: TradingView Pine HTF/lookahead behavior and Binance Spot Kline schema. No universal provider finality or predictive benefit."
       },
       {
         "field": "search_tags",
-        "value": "higher_timeframe; repainting; lookahead; higher timeframe candle; lookahead bias; شمعة إطار أعلى; تسرب المستقبل",
-        "origin": "PR8 knowledge_index.csv::search_tags",
+        "value": "TradingView Pine; higher-timeframe request; lookahead_on; offset; repainting; confirmed HTF value",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Sources S-P4-10/S-P4-03 only: TradingView Pine HTF/lookahead behavior and Binance Spot Kline schema. No universal provider finality or predictive benefit."
       },
       {
         "field": "search_definition",
-        "value": "قيمة OHLC لإطار أعلى خلال تكوينه ليست نهائية: القمة والقاع والإغلاق والحجم قد تتغير حتى انتهاء الفترة. في Pine Script، تحذر الوثائق من تسرب قيمة إطار أعلى نهائية إلى أشرطة تاريخية إذا استُخدمت `lookahead_on` دون إزاحة مناسبة. الحدث الظاهر داخل شمعة مفتوحة إنذار مبكر لا تأكيد بإغلاقها.",
-        "origin": "PR8 knowledge_index.csv::search_definition",
+        "value": "In Pine Script, real-time bars can contain unconfirmed higher-timeframe values. TradingView illustrates an unconfirmed high changing after reload and explains that lookahead_on without a suitable historical offset can expose a final HTF value on historical bars before it was available. This behavior is not generalized here to every OHLCV provider or field.",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Sources S-P4-10/S-P4-03 only: TradingView Pine HTF/lookahead behavior and Binance Spot Kline schema. No universal provider finality or predictive benefit."
       },
       {
         "field": "search_application_conditions",
-        "value": "عيّن تعريف اكتمال المصدر وتوقيت الاستلام، وأزح بيانات HTF المؤكدة في الاختبارات التاريخية، واحفظ snapshot وقت القرار. قوانين منصة واحدة لا تضمن دلالات منصة أخرى.",
-        "origin": "PR8 knowledge_index.csv::search_application_conditions",
+        "value": "Proposed protocol: record the source's completion rule and local receipt time and, where useful, retain a decision snapshot; this does not prove market-record finality. For the documented Pine pattern requiring a prior confirmed HTF value, apply the offset to the expression with lookahead_on as in the source-specific implementation. Binance Close time alone does not establish client receipt finality.",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Sources S-P4-10/S-P4-03 only: TradingView Pine HTF/lookahead behavior and Binance Spot Kline schema. No universal provider finality or predictive benefit."
       },
       {
         "field": "search_limitations",
-        "value": "لا ينسب إلى الماضي معلومة لم تكن معروفة لحظتها، ولا يسمي لمس مستوى أو ارتفاعًا داخل الشمعة تأكيدًا مكتملًا.",
-        "origin": "PR8 knowledge_index.csv::search_limitations",
+        "value": "Within Pine, do not treat a final HTF value exposed historically by lookahead_on without the appropriate offset as information available earlier. An event inside an open bar is not a completed-close condition only when the declared source/test protocol requires that close; this is a definition, not a prediction result.",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Sources S-P4-10/S-P4-03 only: TradingView Pine HTF/lookahead behavior and Binance Spot Kline schema. No universal provider finality or predictive benefit."
       },
       {
         "field": "search_examples",
-        "value": "مثال صالح: تسجيل سعر يخترق نطاقًا في منتصف شمعة 4H كإنذار، ثم انتظار الإغلاق لتأكيد مستقل. مثال مضاد: اختبار نموذج تاريخي يقرأ أعلى/إغلاق اليوم الكامل قبل أن تقع تلك القيم.",
-        "origin": "PR8 knowledge_index.csv::search_examples",
+        "value": "Hypothetical, non-performance example: lookahead_on without offset can expose a final HTF high on earlier historical bars; the documented high[1] with lookahead_on pattern requests a prior confirmed HTF value. No predictive quality follows from this behavior.",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Sources S-P4-10/S-P4-03 only: TradingView Pine HTF/lookahead behavior and Binance Spot Kline schema. No universal provider finality or predictive benefit."
       }
     ],
-    "search_terms": [
-      "higher_timeframe",
-      "repainting",
-      "lookahead",
-      "higher timeframe candle",
-      "lookahead bias",
-      "شمعة إطار أعلى",
-      "تسرب المستقبل"
-    ],
-    "field_metadata": [
-      {
-        "field": "search_title",
-        "value": "الشمعة الأعلى غير المكتملة قد تتغير",
-        "origin": "PR8 knowledge_index.csv::search_title",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_tags",
-        "value": "higher_timeframe; repainting; lookahead; higher timeframe candle; lookahead bias; شمعة إطار أعلى; تسرب المستقبل",
-        "origin": "PR8 knowledge_index.csv::search_tags",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_definition",
-        "value": "قيمة OHLC لإطار أعلى خلال تكوينه ليست نهائية: القمة والقاع والإغلاق والحجم قد تتغير حتى انتهاء الفترة. في Pine Script، تحذر الوثائق من تسرب قيمة إطار أعلى نهائية إلى أشرطة تاريخية إذا استُخدمت `lookahead_on` دون إزاحة مناسبة. الحدث الظاهر داخل شمعة مفتوحة إنذار مبكر لا تأكيد بإغلاقها.",
-        "origin": "PR8 knowledge_index.csv::search_definition",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_application_conditions",
-        "value": "عيّن تعريف اكتمال المصدر وتوقيت الاستلام، وأزح بيانات HTF المؤكدة في الاختبارات التاريخية، واحفظ snapshot وقت القرار. قوانين منصة واحدة لا تضمن دلالات منصة أخرى.",
-        "origin": "PR8 knowledge_index.csv::search_application_conditions",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_limitations",
-        "value": "لا ينسب إلى الماضي معلومة لم تكن معروفة لحظتها، ولا يسمي لمس مستوى أو ارتفاعًا داخل الشمعة تأكيدًا مكتملًا.",
-        "origin": "PR8 knowledge_index.csv::search_limitations",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_examples",
-        "value": "مثال صالح: تسجيل سعر يخترق نطاقًا في منتصف شمعة 4H كإنذار، ثم انتظار الإغلاق لتأكيد مستقل. مثال مضاد: اختبار نموذج تاريخي يقرأ أعلى/إغلاق اليوم الكامل قبل أن تقع تلك القيم.",
-        "origin": "PR8 knowledge_index.csv::search_examples",
-        "weight": null,
-        "scope_gate": null
-      }
-    ]
+    "search_terms": [],
+    "field_metadata": []
   },
   "legacy_record_metadata": {
     "created_at_utc_raw": "2026-12-09",

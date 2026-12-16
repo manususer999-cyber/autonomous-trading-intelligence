@@ -1,0 +1,730 @@
+{
+  "schema_version": "ati.knowledge/1.0.0-proposal",
+  "knowledge_id": "K-P4-006",
+  "revision": "0.1.0-proposal",
+  "identity": {
+    "title": "حدود ما تثبته بيانات دفتر الأوامر",
+    "definition": "في منتج CME، يجمع MBP الكمية وعدد الأوامر بحسب مستوى السعر ضمن عمق معلن، بينما يقدم MBO معلومات على مستوى الأمر وموضع الطابور بتفصيل أكبر.",
+    "aliases": []
+  },
+  "claims": [
+    {
+      "claim_id": "K-P4-006-C01",
+      "text": "في منتج CME، يجمع MBP الكمية وعدد الأوامر بحسب مستوى السعر ضمن عمق معلن، بينما يقدم MBO معلومات على مستوى الأمر وموضع الطابور بتفصيل أكبر.",
+      "claim_type": "FACT",
+      "evidence_type": "DIRECT_SOURCE_STATEMENT",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: DIRECT_SUPPORT_WITHIN_SCOPE. إجراء التحرير: الإبقاء مع تقييد العبارة صراحة بمنتج CME وعدم تعميم حقولها أو حدودها على كل منصة.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "RETAIN_WITHIN_SCOPE",
+      "reviewer_support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE",
+      "source_refs": [
+        {
+          "source_id": "S-P4-09",
+          "title": "Market by Order FAQ",
+          "provider_or_author": "CME Group",
+          "uri": "https://www.cmegroup.com/articles/faqs/market-by-order-mbo.html",
+          "source_type": "official_market_data_docs",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "MBP versus MBO data structure and scope",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "Background؛ MBP versus MBO",
+          "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "في منتج CME، يجمع MBP الكمية وعدد الأوامر بحسب مستوى السعر ضمن عمق معلن، بينما يقدم MBO معلومات على مستوى الأمر وموضع الطابور بتفصيل أكبر.",
+        "claim_type": "FACT",
+        "editorial_action": "الإبقاء مع تقييد العبارة صراحة بمنتج CME وعدم تعميم حقولها أو حدودها على كل منصة.",
+        "evidence_type": "DIRECT_SOURCE_STATEMENT",
+        "locator": "Background؛ MBP versus MBO",
+        "source_id": "S-P4-09",
+        "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+      }
+    },
+    {
+      "claim_id": "K-P4-006-C02",
+      "text": "في بيانات الدراسة، عُرضت بيانات consolidated quotes وconsolidated trades كقاعدتي بيانات منفصلتين؛ ووصفت trades بوقت وسعر وحجم.",
+      "claim_type": "FACT",
+      "evidence_type": "DIRECT_SOURCE_STATEMENT",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: DIRECT_SUPPORT_WITHIN_SCOPE. إجراء التحرير: الإبقاء كمثال خاص ببيانات الدراسة وأسهمها، لا كتعريف عالمي لكل مزودي السوق.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "RETAIN_WITHIN_SCOPE",
+      "reviewer_support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE",
+      "source_refs": [
+        {
+          "source_id": "S-P4-08",
+          "title": "The Price Impact of Order Book Events",
+          "provider_or_author": "Cont, Kukanov & Stoikov",
+          "uri": "https://arxiv.org/abs/1011.6402",
+          "source_type": "academic_paper",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Sections 2.1-2.3 and 5; OFI definition, sample-specific result and caveat",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "§3.1، وصف بيانات TAQ ومجموعتي consolidated quotes وconsolidated trades",
+          "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "في بيانات الدراسة، عُرضت بيانات consolidated quotes وconsolidated trades كقاعدتي بيانات منفصلتين؛ ووصفت trades بوقت وسعر وحجم.",
+        "claim_type": "FACT",
+        "editorial_action": "الإبقاء كمثال خاص ببيانات الدراسة وأسهمها، لا كتعريف عالمي لكل مزودي السوق.",
+        "evidence_type": "DIRECT_SOURCE_STATEMENT",
+        "locator": "§3.1، وصف بيانات TAQ ومجموعتي consolidated quotes وconsolidated trades",
+        "source_id": "S-P4-08",
+        "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+      }
+    },
+    {
+      "claim_id": "K-P4-006-C03",
+      "text": "تغير حجم طابور أفضل bid/ask قد ينتج عن أحداث مختلفة؛ ومن أمثلة الدراسة انخفاض طابور bid بسبب بيع سوقي أو إلغاء أمر شراء.",
+      "claim_type": "FACT",
+      "evidence_type": "DIRECT_SOURCE_STATEMENT",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: DIRECT_SUPPORT_WITHIN_SCOPE. إجراء التحرير: الإبقاء ضمن سياق أحداث الطابور التي تصفها الدراسة، وعدم إسناد سبب وحيد لتغير مرصود دون حقول تفصل الحدث.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "RETAIN_WITHIN_SCOPE",
+      "reviewer_support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE",
+      "source_refs": [
+        {
+          "source_id": "S-P4-08",
+          "title": "The Price Impact of Order Book Events",
+          "provider_or_author": "Cont, Kukanov & Stoikov",
+          "uri": "https://arxiv.org/abs/1011.6402",
+          "source_type": "academic_paper",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Sections 2.1-2.3 and 5; OFI definition, sample-specific result and caveat",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "§2.1، أحداث تغير الطابور وتعريف OFI",
+          "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "تغير حجم طابور أفضل bid/ask قد ينتج عن أحداث مختلفة؛ ومن أمثلة الدراسة انخفاض طابور bid بسبب بيع سوقي أو إلغاء أمر شراء.",
+        "claim_type": "FACT",
+        "editorial_action": "الإبقاء ضمن سياق أحداث الطابور التي تصفها الدراسة، وعدم إسناد سبب وحيد لتغير مرصود دون حقول تفصل الحدث.",
+        "evidence_type": "DIRECT_SOURCE_STATEMENT",
+        "locator": "§2.1، أحداث تغير الطابور وتعريف OFI",
+        "source_id": "S-P4-08",
+        "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+      }
+    },
+    {
+      "claim_id": "K-P4-006-C04",
+      "text": "لقطة الكتاب تصف الكمية المعروضة عند وقت الرصد؛ ولا تثبت وحدها تنفيذها لاحقاً أو سبب وجود الأمر أو نية صاحبه.",
+      "claim_type": "INTERPRETATION",
+      "evidence_type": "INTERPRETIVE_GUIDANCE",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: PARTIAL_SUPPORT_NARROW. إجراء التحرير: الإبقاء بوصفه قيداً استدلالياً على اللقطة، مع التصريح بأنه تفسير لا اقتباس أو نتيجة عن النوايا.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "NARROW",
+      "reviewer_support_verdict": "PARTIAL_SUPPORT_NARROW",
+      "source_refs": [
+        {
+          "source_id": "S-P4-08",
+          "title": "The Price Impact of Order Book Events",
+          "provider_or_author": "Cont, Kukanov & Stoikov",
+          "uri": "https://arxiv.org/abs/1011.6402",
+          "source_type": "academic_paper",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Sections 2.1-2.3 and 5; OFI definition, sample-specific result and caveat",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "§2.1 لتعدد أسباب انخفاض الطابور؛ §3.1 لفصل بيانات quotes عن trades. لا يقدم المصدر موضعاً يقرر حرفياً قاعدة عامة عن النية أو التنفيذ اللاحق.",
+          "support_verdict": "PARTIAL_SUPPORT_NARROW"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "لقطة الكتاب تصف الكمية المعروضة عند وقت الرصد؛ ولا تثبت وحدها تنفيذها لاحقاً أو سبب وجود الأمر أو نية صاحبه.",
+        "claim_type": "INTERPRETATION",
+        "editorial_action": "الإبقاء بوصفه قيداً استدلالياً على اللقطة، مع التصريح بأنه تفسير لا اقتباس أو نتيجة عن النوايا.",
+        "evidence_type": "INTERPRETIVE_GUIDANCE",
+        "locator": "§2.1 لتعدد أسباب انخفاض الطابور؛ §3.1 لفصل بيانات quotes عن trades. لا يقدم المصدر موضعاً يقرر حرفياً قاعدة عامة عن النية أو التنفيذ اللاحق.",
+        "source_id": "S-P4-08",
+        "support_verdict": "PARTIAL_SUPPORT_NARROW"
+      }
+    },
+    {
+      "claim_id": "K-P4-006-C05",
+      "text": "معادلات الدراسة (1)–(3) نماذج/مواصفات لعلاقة OFI بتغير السعر ضمن افتراضات الدراسة، وليست تعريفاً لبيانات MBP/MBO أو ضماناً لتنفيذ الكمية المعروضة.",
+      "claim_type": "INTERPRETATION",
+      "evidence_type": "TECHNICAL_OR_MATHEMATICAL_DERIVATION",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: PARTIAL_SUPPORT_NARROW. إجراء التحرير: إبقاء هذا الفصل التوضيحي؛ عدم عرض معادلات OFI كهوية عامة أو كدليل على تنفيذ أو ربحية.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "NARROW",
+      "reviewer_support_verdict": "PARTIAL_SUPPORT_NARROW",
+      "source_refs": [
+        {
+          "source_id": "S-P4-08",
+          "title": "The Price Impact of Order Book Events",
+          "provider_or_author": "Cont, Kukanov & Stoikov",
+          "uri": "https://arxiv.org/abs/1011.6402",
+          "source_type": "academic_paper",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Sections 2.1-2.3 and 5; OFI definition, sample-specific result and caveat",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "§§2.2–2.3، المعادلات (1)–(3) وافتراضات النموذج؛ لا يوجد موضع يدعم استنتاج ضمان التنفيذ.",
+          "support_verdict": "PARTIAL_SUPPORT_NARROW"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "معادلات الدراسة (1)–(3) نماذج/مواصفات لعلاقة OFI بتغير السعر ضمن افتراضات الدراسة، وليست تعريفاً لبيانات MBP/MBO أو ضماناً لتنفيذ الكمية المعروضة.",
+        "claim_type": "INTERPRETATION",
+        "editorial_action": "إبقاء هذا الفصل التوضيحي؛ عدم عرض معادلات OFI كهوية عامة أو كدليل على تنفيذ أو ربحية.",
+        "evidence_type": "TECHNICAL_OR_MATHEMATICAL_DERIVATION",
+        "locator": "§§2.2–2.3، المعادلات (1)–(3) وافتراضات النموذج؛ لا يوجد موضع يدعم استنتاج ضمان التنفيذ.",
+        "source_id": "S-P4-08",
+        "support_verdict": "PARTIAL_SUPPORT_NARROW"
+      }
+    },
+    {
+      "claim_id": "K-P4-006-C06",
+      "text": "أبلغت الدراسة عن علاقة إحصائية قصيرة الأجل بين OFI وتغيرات أسعار الأسهم المدروسة، مع قيد التداخل المشار إليه في الحاشية 3.",
+      "claim_type": "FACT",
+      "evidence_type": "EMPIRICAL_RESULT",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: PARTIAL_SUPPORT_NARROW. إجراء التحرير: ذكرها فقط كخلفية تجريبية محدودة؛ لا نقلها إلى الكريبتو أو تحويلها إلى سببية أو إشارة تداول.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "NARROW",
+      "reviewer_support_verdict": "PARTIAL_SUPPORT_NARROW",
+      "source_refs": [
+        {
+          "source_id": "S-P4-08",
+          "title": "The Price Impact of Order Book Events",
+          "provider_or_author": "Cont, Kukanov & Stoikov",
+          "uri": "https://arxiv.org/abs/1011.6402",
+          "source_type": "academic_paper",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Sections 2.1-2.3 and 5; OFI definition, sample-specific result and caveat",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "§5 والحاشية 3؛ نطاق بيانات العينة وتصميمها في §3.1",
+          "support_verdict": "PARTIAL_SUPPORT_NARROW"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "أبلغت الدراسة عن علاقة إحصائية قصيرة الأجل بين OFI وتغيرات أسعار الأسهم المدروسة، مع قيد التداخل المشار إليه في الحاشية 3.",
+        "claim_type": "FACT",
+        "editorial_action": "ذكرها فقط كخلفية تجريبية محدودة؛ لا نقلها إلى الكريبتو أو تحويلها إلى سببية أو إشارة تداول.",
+        "evidence_type": "EMPIRICAL_RESULT",
+        "locator": "§5 والحاشية 3؛ نطاق بيانات العينة وتصميمها في §3.1",
+        "source_id": "S-P4-08",
+        "support_verdict": "PARTIAL_SUPPORT_NARROW"
+      }
+    },
+    {
+      "claim_id": "K-P4-006-C07",
+      "text": "ينبغي توثيق المنصة والمنتج ووقت الرصد والعمق والوحدة وتعريف الحقول والتغطية قبل تحليل الكتاب أو مقارنة بياناته.",
+      "claim_type": "PROCEDURE",
+      "evidence_type": "PROPOSED_PROCEDURE",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "مراجعة المصدر: PARTIAL_SUPPORT_NARROW. إجراء التحرير: الإبقاء كإجراء تحريري/تشغيلي مقترح، لا كتعليمات منقولة حرفياً من المصدر.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "NARROW",
+      "reviewer_support_verdict": "PARTIAL_SUPPORT_NARROW",
+      "source_refs": [
+        {
+          "source_id": "S-P4-09",
+          "title": "Market by Order FAQ",
+          "provider_or_author": "CME Group",
+          "uri": "https://www.cmegroup.com/articles/faqs/market-by-order-mbo.html",
+          "source_type": "official_market_data_docs",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "MBP versus MBO data structure and scope",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "Background؛ MBP versus MBO؛ ويُستأنس بنطاق بيانات الدراسة في S-P4-08 §3.1. لا يسرد المصدران هذا الإجراء العام كاملاً ولا يحددان معدل فقد أو دقة تحديث موحدين.",
+          "support_verdict": "PARTIAL_SUPPORT_NARROW"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "ينبغي توثيق المنصة والمنتج ووقت الرصد والعمق والوحدة وتعريف الحقول والتغطية قبل تحليل الكتاب أو مقارنة بياناته.",
+        "claim_type": "PROCEDURE",
+        "editorial_action": "الإبقاء كإجراء تحريري/تشغيلي مقترح، لا كتعليمات منقولة حرفياً من المصدر.",
+        "evidence_type": "PROPOSED_PROCEDURE",
+        "locator": "Background؛ MBP versus MBO؛ ويُستأنس بنطاق بيانات الدراسة في S-P4-08 §3.1. لا يسرد المصدران هذا الإجراء العام كاملاً ولا يحددان معدل فقد أو دقة تحديث موحدين.",
+        "source_id": "S-P4-09",
+        "support_verdict": "PARTIAL_SUPPORT_NARROW"
+      }
+    },
+    {
+      "claim_id": "K-P4-006-C08",
+      "text": "الخمسة مستويات العليا حد أو معيار يحدده المصدر لبيانات MBP.",
+      "claim_type": "FACT",
+      "evidence_type": "DIRECT_SOURCE_STATEMENT",
+      "evidence_strength": "INSUFFICIENT",
+      "evidence_rationale": "مراجعة المصدر: UNSUPPORTED_SUSPEND. إجراء التحرير: تعليق أي تقديم للخمسة كحد موثق؛ يمكن استعمالها فقط كاختيار عددي توضيحي من المحلل إذا توافرت المستويات.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "SUSPEND",
+      "reviewer_support_verdict": "UNSUPPORTED_SUSPEND",
+      "source_refs": [
+        {
+          "source_id": "S-P4-09",
+          "title": "Market by Order FAQ",
+          "provider_or_author": "CME Group",
+          "uri": "https://www.cmegroup.com/articles/faqs/market-by-order-mbo.html",
+          "source_type": "official_market_data_docs",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "MBP versus MBO data structure and scope",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "MBP versus MBO؛ توثيق CME المذكور في سجل التدقيق يحدد أعلى 10 مستويات لـMBP، ولا يدعم أن خمسة حد المصدر.",
+          "support_verdict": "UNSUPPORTED_SUSPEND"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "الخمسة مستويات العليا حد أو معيار يحدده المصدر لبيانات MBP.",
+        "claim_type": "FACT",
+        "editorial_action": "تعليق أي تقديم للخمسة كحد موثق؛ يمكن استعمالها فقط كاختيار عددي توضيحي من المحلل إذا توافرت المستويات.",
+        "evidence_type": "DIRECT_SOURCE_STATEMENT",
+        "locator": "MBP versus MBO؛ توثيق CME المذكور في سجل التدقيق يحدد أعلى 10 مستويات لـMBP، ولا يدعم أن خمسة حد المصدر.",
+        "source_id": "S-P4-09",
+        "support_verdict": "UNSUPPORTED_SUSPEND"
+      }
+    },
+    {
+      "claim_id": "K-P4-006-C09",
+      "text": "تعريفات MBP/MBO ووصف تغير الكتاب ونتائج OFI في الدراسة تنطبق على كل الأصول والمنصات، بما فيها الكريبتو.",
+      "claim_type": "FACT",
+      "evidence_type": "DIRECT_SOURCE_STATEMENT",
+      "evidence_strength": "INSUFFICIENT",
+      "evidence_rationale": "مراجعة المصدر: UNSUPPORTED_SUSPEND. إجراء التحرير: تعليق التعميم؛ لا تستخدم ادعاءً عن منصة أو سوق كريبتو إلا بعد توثيق مخططها واختبار بياناتها.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "SUSPEND",
+      "reviewer_support_verdict": "UNSUPPORTED_SUSPEND",
+      "source_refs": [
+        {
+          "source_id": "S-P4-09",
+          "title": "Market by Order FAQ",
+          "provider_or_author": "CME Group",
+          "uri": "https://www.cmegroup.com/articles/faqs/market-by-order-mbo.html",
+          "source_type": "official_market_data_docs",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "MBP versus MBO data structure and scope",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "MBP versus MBO يخص خصائص CME؛ S-P4-08 §§3.1 و5 يخص بيانات الدراسة ونتائجها. لا يوجد موضع يدعم هذا التعميم.",
+          "support_verdict": "UNSUPPORTED_SUSPEND"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "تعريفات MBP/MBO ووصف تغير الكتاب ونتائج OFI في الدراسة تنطبق على كل الأصول والمنصات، بما فيها الكريبتو.",
+        "claim_type": "FACT",
+        "editorial_action": "تعليق التعميم؛ لا تستخدم ادعاءً عن منصة أو سوق كريبتو إلا بعد توثيق مخططها واختبار بياناتها.",
+        "evidence_type": "DIRECT_SOURCE_STATEMENT",
+        "locator": "MBP versus MBO يخص خصائص CME؛ S-P4-08 §§3.1 و5 يخص بيانات الدراسة ونتائجها. لا يوجد موضع يدعم هذا التعميم.",
+        "source_id": "S-P4-09",
+        "support_verdict": "UNSUPPORTED_SUSPEND"
+      }
+    },
+    {
+      "claim_id": "K-P4-006-C10",
+      "text": "وجود جدار أو أمر كبير يثبت دعماً مستقبلياً أو نية مزود/صانع سوق لتحريك السعر.",
+      "claim_type": "INTERPRETATION",
+      "evidence_type": "INTERPRETIVE_GUIDANCE",
+      "evidence_strength": "INSUFFICIENT",
+      "evidence_rationale": "مراجعة المصدر: UNSUPPORTED_SUSPEND. إجراء التحرير: حذف الادعاء الإيجابي؛ يُسمح فقط بقول إن اللقطة وحدها لا تكشف النية أو تثبت استمرار الأمر، مع وصفه كتفسير محدود.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "SUSPEND",
+      "reviewer_support_verdict": "UNSUPPORTED_SUSPEND",
+      "source_refs": [
+        {
+          "source_id": "S-P4-08",
+          "title": "The Price Impact of Order Book Events",
+          "provider_or_author": "Cont, Kukanov & Stoikov",
+          "uri": "https://arxiv.org/abs/1011.6402",
+          "source_type": "academic_paper",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Sections 2.1-2.3 and 5; OFI definition, sample-specific result and caveat",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "§2.1 يدعم فقط تعدد أسباب تغير الطابور؛ لا يتناول المصدران الجدران كإشارة أو يقيسان النية أو استمرار الأمر.",
+          "support_verdict": "UNSUPPORTED_SUSPEND"
+        }
+      ],
+      "unresolved_source_labels": [],
+      "internal_refs": [],
+      "source_claim_payload": {
+        "claim": "وجود جدار أو أمر كبير يثبت دعماً مستقبلياً أو نية مزود/صانع سوق لتحريك السعر.",
+        "claim_type": "INTERPRETATION",
+        "editorial_action": "حذف الادعاء الإيجابي؛ يُسمح فقط بقول إن اللقطة وحدها لا تكشف النية أو تثبت استمرار الأمر، مع وصفه كتفسير محدود.",
+        "evidence_type": "INTERPRETIVE_GUIDANCE",
+        "locator": "§2.1 يدعم فقط تعدد أسباب تغير الطابور؛ لا يتناول المصدران الجدران كإشارة أو يقيسان النية أو استمرار الأمر.",
+        "source_id": "S-P4-08",
+        "support_verdict": "UNSUPPORTED_SUSPEND"
+      }
+    }
+  ],
+  "knowledge_state": "DRAFT",
+  "approval_state": "PENDING",
+  "knowledge_layer": "ORGANIZED_KNOWLEDGE",
+  "classification": {
+    "school": "cross_school",
+    "concept_tags": [
+      "liquidity",
+      "microstructure",
+      "order_book"
+    ],
+    "asset_classes": []
+  },
+  "scope": {
+    "asset_or_domain": "all_assets",
+    "market": "venue_product_specific",
+    "venues": [],
+    "timeframe": "snapshot_or_event_stream",
+    "data_fields": [],
+    "units": [],
+    "scope_origin": "PR8 record-level scope fields; exact raw values retained in legacy payload; blank venues/data_fields/units mean unspecified, not universal."
+  },
+  "applicability_conditions": [
+    "وصف MBP/MBO بخصائص المصدر يقتصر على بيانات ومنتجات CME التي يحددها S-P4-09.",
+    "ينبغي أن تكون اللقطة أو السلسلة الزمنية من تغذية محددة، مع معرفة المنتج والوقت والعمق والوحدات وحقول البيانات المتاحة.",
+    "تحليل التغير يتطلب بيانات متتابعة كافية ومعلومة التغطية؛ ولا تساوي بيانات quotes أو الكتاب بيانات trades.",
+    "نتيجة OFI في S-P4-08 لا تنطبق إلا ضمن عينة الدراسة ونموذجها وافتراضاتها؛ أي نقل إلى سوق آخر يحتاج بيانات واختباراً منفصلين."
+  ],
+  "exclusion_conditions": [
+    "لا تعمم تسميات أو حقول MBP/MBO الخاصة بـCME على منصات أو منتجات أخرى دون مواصفاتها.",
+    "لا تستنتج من لقطة منفردة تنفيذ أمر لاحق أو استمراره أو سببه أو نية صاحبه.",
+    "لا تصف أمراً ظاهراً بأنه دعم مضمون أو إشارة مثبتة.",
+    "لا تقارن كمية كتاب مباشرة بتداولات أو حجم شمعة دون توحيد الوحدة والنطاق الزمني وتعريف المقياس.",
+    "لا تنقل نتائج الدراسة إلى الكريبتو، ولا تحولها إلى سببية أو ربحية أو توصية تداول."
+  ],
+  "invalidation_conditions": [],
+  "record_sources": [
+    {
+      "source_id": "S-P4-08",
+      "title": "The Price Impact of Order Book Events",
+      "provider_or_author": "Cont, Kukanov & Stoikov",
+      "uri": "https://arxiv.org/abs/1011.6402",
+      "source_type": "academic_paper",
+      "published_at_utc": "",
+      "retrieved_at_utc": "2026-12-09",
+      "registry_claim_scope": "Sections 2.1-2.3 and 5; OFI definition, sample-specific result and caveat",
+      "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+      "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+      "registry_status": "DRAFT",
+      "claim_locator": "RECORD_LEVEL_ONLY: PR8 source_ids; not assigned to an individual claim",
+      "support_verdict": "UNASSIGNED_RECORD_LEVEL_SOURCE"
+    },
+    {
+      "source_id": "S-P4-09",
+      "title": "Market by Order FAQ",
+      "provider_or_author": "CME Group",
+      "uri": "https://www.cmegroup.com/articles/faqs/market-by-order-mbo.html",
+      "source_type": "official_market_data_docs",
+      "published_at_utc": "",
+      "retrieved_at_utc": "2026-12-09",
+      "registry_claim_scope": "MBP versus MBO data structure and scope",
+      "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+      "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+      "registry_status": "DRAFT",
+      "claim_locator": "RECORD_LEVEL_ONLY: PR8 source_ids; not assigned to an individual claim",
+      "support_verdict": "UNASSIGNED_RECORD_LEVEL_SOURCE"
+    }
+  ],
+  "relationships": [
+    {
+      "relation_type": "RELATED_TO",
+      "target_id": "K-P4-005",
+      "rationale": "أُخذت العلاقة من PR #8 related_ids؛ لم يسجل صف الفهرس تعليل العلاقة.",
+      "rationale_origin": "MIGRATION_NOTE",
+      "status": "OPEN"
+    },
+    {
+      "relation_type": "RELATED_TO",
+      "target_id": "K-P4-012",
+      "rationale": "أُخذت العلاقة من PR #8 related_ids؛ لم يسجل صف الفهرس تعليل العلاقة.",
+      "rationale_origin": "MIGRATION_NOTE",
+      "status": "OPEN"
+    }
+  ],
+  "related_cases": [],
+  "related_experiments": [],
+  "content_tests": [
+    {
+      "test_id": "K-P4-006-PT",
+      "kind": "POSITIVE",
+      "setup": "لقطة موثقة من CME MBP تعرض الكميات المجمعة في خمسة مستويات متاحة، مع تحديد المنتج والوقت والوحدات، ويقتصر الوصف على ما كان معروضاً في تلك اللقطة.",
+      "expected": "APPLIES",
+      "rationale": "ينطبق الوصف المباشر لبنية MBP على منتج CME؛ عدد الخمسة اختيار وصفي داخل العمق المتاح، وليس حداً من المصدر ولا ادعاء تنفيذ.",
+      "evidence_anchor": "S-P4-09، Background وMBP versus MBO.",
+      "independent_validity": "PASS"
+    },
+    {
+      "test_id": "K-P4-006-CX",
+      "kind": "COUNTEREXAMPLE",
+      "setup": "لقطة منفردة لدفتر عقد دائم في منصة كريبتو تعرض أمراً كبيراً؛ يستنتج المحلل منها أن السعر لديه دعم مضمون وأن صانع السوق يقصد تحريكه.",
+      "expected": "DOES_NOT_APPLY",
+      "rationale": "لا يثبت مصدر CME مخطط المنصة الأخرى، ولا تكشف اللقطة وحدها بقاء الأمر أو تنفيذه أو نية صاحبه؛ الادعاء يتجاوز الدليل.",
+      "evidence_anchor": "S-P4-09، MBP versus MBO يحدد نطاق CME؛ S-P4-08، §2.1 يبين أن تغير الطابور قد ينتج عن أحداث مختلفة ولا يثبت النية.",
+      "independent_validity": "PASS"
+    }
+  ],
+  "review_history": [
+    {
+      "event_id": "K-P4-006-IR-778ab5ad9989",
+      "event_type": "INDEPENDENT_REVIEW",
+      "actor": "independent validation job 778ab5ad9989",
+      "timestamp_utc": "2026-12-13T08:11:37.080Z",
+      "reference": "phase4.2/provenance/reviewer/independent_validation.json#K-P4-006",
+      "commit_sha": "bc535e5423c62adb9fef80670efe436cbbcee426",
+      "outcome": "PASS",
+      "rationale": "الفصل بين MBP/MBO ضمن CME، وبين quotes وtrades، وحدود استنتاج اللقطة متسقة مع S-P4-08/09 وتقرير PR #9. النص يوسم الاستنتاج عن النية والتنفيذ كتفسير لا كاقتباس أو نتيجة تجريبية، ويصرح بأن خمسة مستويات اختيار وصفي لا حد مصدر. Test review: الاختبار الموجب يصف كمية معروضة في لقطة موثقة دون ادعاء تنفيذ، والمثال المضاد يرفض نقل مخطط CME أو استنتاج النية إلى منصة كريبتو غير موثقة. كلاهما صالح."
+    }
+  ],
+  "retrieval": {
+    "search_fields": [
+      {
+        "field": "search_title",
+        "value": "دفتر الأوامر والسيولة ليسا سجل الصفقات المنفذة",
+        "origin": "PR8 knowledge_index.csv::search_title",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_tags",
+        "value": "liquidity; microstructure; order_book; order book depth; resting orders; دفتر الأوامر; عمق السوق",
+        "origin": "PR8 knowledge_index.csv::search_tags",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_definition",
+        "value": "بيانات MBP تلخص أوامر عند مستويات سعرية؛ بيانات MBO قد تكشف أوامر أكثر تفصيلًا حسب خصائص المنصة. دفتر الأوامر لقطة أو تدفق أوامر قائمة، بينما الصفقات المنفذة سجل تعاملات. قد يتغير الدفتر بإضافة أو إلغاء قبل التنفيذ، لذا السيولة المعروضة ليست سيولة مضمونة.",
+        "origin": "PR8 knowledge_index.csv::search_definition",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_application_conditions",
+        "value": "وثق venue، المنتج، وقت اللقطة، عمق المستويات، دقة التحديث، وحدة الكمية، طريقة MBP/MBO ومعدل الفقد. تجنب مقارنة snapshot بصفقات أو بحجم شموع كأنها وحدات واحدة.",
+        "origin": "PR8 knowledge_index.csv::search_application_conditions",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_limitations",
+        "value": "لا يثبت دفتر الأوامر تنفيذًا أو نية أو دعمًا مضمونًا. جدار ظاهر وحده لا يثبت أنه سيبقى، ولا يثبت أن مزودًا أو صانع سوق يقصد تحريك السعر.",
+        "origin": "PR8 knowledge_index.csv::search_limitations",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_examples",
+        "value": "مثال صالح: وصف كمية معروضة في أفضل خمسة مستويات عند وقت محدد مع توضيح أنها أوامر غير منفذة. مثال مضاد: وصف مستوى بأنه دعم فعلي لأن دفترًا عابرًا أظهر أمرًا كبيرًا.",
+        "origin": "PR8 knowledge_index.csv::search_examples",
+        "weight": null,
+        "scope_gate": null
+      }
+    ],
+    "search_terms": [
+      "liquidity",
+      "microstructure",
+      "order_book",
+      "order book depth",
+      "resting orders",
+      "دفتر الأوامر",
+      "عمق السوق"
+    ],
+    "field_metadata": [
+      {
+        "field": "search_title",
+        "value": "دفتر الأوامر والسيولة ليسا سجل الصفقات المنفذة",
+        "origin": "PR8 knowledge_index.csv::search_title",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_tags",
+        "value": "liquidity; microstructure; order_book; order book depth; resting orders; دفتر الأوامر; عمق السوق",
+        "origin": "PR8 knowledge_index.csv::search_tags",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_definition",
+        "value": "بيانات MBP تلخص أوامر عند مستويات سعرية؛ بيانات MBO قد تكشف أوامر أكثر تفصيلًا حسب خصائص المنصة. دفتر الأوامر لقطة أو تدفق أوامر قائمة، بينما الصفقات المنفذة سجل تعاملات. قد يتغير الدفتر بإضافة أو إلغاء قبل التنفيذ، لذا السيولة المعروضة ليست سيولة مضمونة.",
+        "origin": "PR8 knowledge_index.csv::search_definition",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_application_conditions",
+        "value": "وثق venue، المنتج، وقت اللقطة، عمق المستويات، دقة التحديث، وحدة الكمية، طريقة MBP/MBO ومعدل الفقد. تجنب مقارنة snapshot بصفقات أو بحجم شموع كأنها وحدات واحدة.",
+        "origin": "PR8 knowledge_index.csv::search_application_conditions",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_limitations",
+        "value": "لا يثبت دفتر الأوامر تنفيذًا أو نية أو دعمًا مضمونًا. جدار ظاهر وحده لا يثبت أنه سيبقى، ولا يثبت أن مزودًا أو صانع سوق يقصد تحريك السعر.",
+        "origin": "PR8 knowledge_index.csv::search_limitations",
+        "weight": null,
+        "scope_gate": null
+      },
+      {
+        "field": "search_examples",
+        "value": "مثال صالح: وصف كمية معروضة في أفضل خمسة مستويات عند وقت محدد مع توضيح أنها أوامر غير منفذة. مثال مضاد: وصف مستوى بأنه دعم فعلي لأن دفترًا عابرًا أظهر أمرًا كبيرًا.",
+        "origin": "PR8 knowledge_index.csv::search_examples",
+        "weight": null,
+        "scope_gate": null
+      }
+    ]
+  },
+  "legacy_record_metadata": {
+    "created_at_utc_raw": "2026-12-09",
+    "last_reviewed_at_utc_raw": "2026-12-09",
+    "notes_raw": "record_version=0.1.0; reviewer=Manus; owner_approval=not_received; السجل المرصود يصف عروضًا قابلة للتغير لا تنفيذًا مضمونًا أو نية.",
+    "claim_type_raw": "INTERPRETATION",
+    "evidence_grade_raw": "moderate",
+    "verification_status_raw": "DRAFT",
+    "record_path_raw": "01_KNOWLEDGE/core_principles/phase4_knowledge_core_drafts.md"
+  },
+  "legacy_payloads": [
+    {
+      "source_schema": "PR8 knowledge_index.csv (26 columns)",
+      "source_pr": 8,
+      "source_head_sha": "bc535e5423c62adb9fef80670efe436cbbcee426",
+      "source_path": "phase4.2/migration/fixtures/pr8_index.csv",
+      "field_order": [
+        "knowledge_id",
+        "title",
+        "claim_type",
+        "knowledge_layer",
+        "school",
+        "concept_tags",
+        "asset_or_domain",
+        "market_scope",
+        "timeframe_scope",
+        "verification_status",
+        "evidence_grade",
+        "source_ids",
+        "related_ids",
+        "contradiction_ids",
+        "case_ids",
+        "experiment_ids",
+        "record_path",
+        "created_at_utc",
+        "last_reviewed_at_utc",
+        "notes",
+        "search_title",
+        "search_tags",
+        "search_definition",
+        "search_application_conditions",
+        "search_limitations",
+        "search_examples"
+      ],
+      "fields": {
+        "knowledge_id": "K-P4-006",
+        "title": "دفتر الأوامر والسيولة ليسا سجل الصفقات المنفذة",
+        "claim_type": "INTERPRETATION",
+        "knowledge_layer": "ORGANIZED_KNOWLEDGE",
+        "school": "cross_school",
+        "concept_tags": "liquidity;microstructure;order_book",
+        "asset_or_domain": "all_assets",
+        "market_scope": "venue_product_specific",
+        "timeframe_scope": "snapshot_or_event_stream",
+        "verification_status": "DRAFT",
+        "evidence_grade": "moderate",
+        "source_ids": "S-P4-08;S-P4-09",
+        "related_ids": "K-P4-005;K-P4-012",
+        "contradiction_ids": "",
+        "case_ids": "",
+        "experiment_ids": "",
+        "record_path": "01_KNOWLEDGE/core_principles/phase4_knowledge_core_drafts.md",
+        "created_at_utc": "2026-12-09",
+        "last_reviewed_at_utc": "2026-12-09",
+        "notes": "record_version=0.1.0; reviewer=Manus; owner_approval=not_received; السجل المرصود يصف عروضًا قابلة للتغير لا تنفيذًا مضمونًا أو نية.",
+        "search_title": "دفتر الأوامر والسيولة ليسا سجل الصفقات المنفذة",
+        "search_tags": "liquidity; microstructure; order_book; order book depth; resting orders; دفتر الأوامر; عمق السوق",
+        "search_definition": "بيانات MBP تلخص أوامر عند مستويات سعرية؛ بيانات MBO قد تكشف أوامر أكثر تفصيلًا حسب خصائص المنصة. دفتر الأوامر لقطة أو تدفق أوامر قائمة، بينما الصفقات المنفذة سجل تعاملات. قد يتغير الدفتر بإضافة أو إلغاء قبل التنفيذ، لذا السيولة المعروضة ليست سيولة مضمونة.",
+        "search_application_conditions": "وثق venue، المنتج، وقت اللقطة، عمق المستويات، دقة التحديث، وحدة الكمية، طريقة MBP/MBO ومعدل الفقد. تجنب مقارنة snapshot بصفقات أو بحجم شموع كأنها وحدات واحدة.",
+        "search_limitations": "لا يثبت دفتر الأوامر تنفيذًا أو نية أو دعمًا مضمونًا. جدار ظاهر وحده لا يثبت أنه سيبقى، ولا يثبت أن مزودًا أو صانع سوق يقصد تحريك السعر.",
+        "search_examples": "مثال صالح: وصف كمية معروضة في أفضل خمسة مستويات عند وقت محدد مع توضيح أنها أوامر غير منفذة. مثال مضاد: وصف مستوى بأنه دعم فعلي لأن دفترًا عابرًا أظهر أمرًا كبيرًا."
+      },
+      "source_registry_rows": [
+        {
+          "source_id": "S-P4-08",
+          "title": "The Price Impact of Order Book Events",
+          "author_or_provider": "Cont, Kukanov & Stoikov",
+          "url": "https://arxiv.org/abs/1011.6402",
+          "source_type": "academic_paper",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "claim_scope": "Sections 2.1-2.3 and 5; OFI definition, sample-specific result and caveat",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "status": "DRAFT"
+        },
+        {
+          "source_id": "S-P4-09",
+          "title": "Market by Order FAQ",
+          "author_or_provider": "CME Group",
+          "url": "https://www.cmegroup.com/articles/faqs/market-by-order-mbo.html",
+          "source_type": "official_market_data_docs",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "claim_scope": "MBP versus MBO data structure and scope",
+          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "status": "DRAFT"
+        }
+      ]
+    }
+  ],
+  "migration_state": "MAPPED",
+  "migration_warnings": [
+    "Evidence strength is NOT_ASSESSED per atomic claim; PR8 evidence_grade is preserved raw and is not silently equated to that scale.",
+    "Record-level source_ids are not assigned to claims; only reviewer claim-level source references are linked to claims.",
+    "Approval state PENDING is a project-policy mapping; no owner approval exists and knowledge_state remains DRAFT.",
+    "Candidate ranking is qualitative review only and does not approve or activate the record."
+  ],
+  "candidate_assessment": {
+    "shortlist_rank": 2,
+    "scores_0_to_2": {
+      "source_strength": 1,
+      "technical_accuracy": 2,
+      "applicability_clarity": 2,
+      "testability": 2,
+      "crypto_usefulness": 1,
+      "distinctness": 1
+    },
+    "rationale": "يعالج تمييزًا مستقلًا ومهمًا بين بيانات الكتاب والتداولات، واختباراه مضبوطَان ولا يخلطان لقطة دفتر الأوامر بالنية أو التنفيذ.",
+    "remaining_limit": "المرجع الوصفي خاص بـCME ونتيجة OFI تخص بيانات أسهم؛ لا تحقق مباشرًا على منصة كريبتو.",
+    "not_an_approval": true
+  }
+}

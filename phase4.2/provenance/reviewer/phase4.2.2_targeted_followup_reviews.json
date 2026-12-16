@@ -1,0 +1,111 @@
+{
+  "review_round": "Phase 4.2.2 targeted follow-up to resolve cross-card scope causing initial INCOMPLETE verdicts",
+  "date": "2026-12-14",
+  "independence": "Four fresh Manus subagents reviewed one card each; none authored or edited the card. These are independent subagent reviews, not external human reviews.",
+  "limitations": "Reviewers were instructed to inspect only the named card and its record, canonical entry, and already-registered sources. No reviewer changed files, lifecycle state, or approval state. All cards remain DRAFT/PENDING.",
+  "reviews": [
+    {
+      "card_id": "K-P4-006",
+      "reviewer_id": "independent-subagent-crypto-project-auditor-K-P4-006-2026-12-14",
+      "reviewer_is_author_or_editor": false,
+      "reviewed_sha256": "103d903b198952afba6985580ada1e7dfe7d0669e1b85ac608e48c19df0fa22e",
+      "expected_sha256": "103d903b198952afba6985580ada1e7dfe7d0669e1b85ac608e48c19df0fa22e",
+      "hash_match": true,
+      "verdict": "PASS",
+      "sources_checked": ["S-P4-08", "S-P4-09"],
+      "evidence_and_notes": [
+        "CME MBP/MBO: MBP aggregates quantity and order counts at price levels, with the reviewed product limited to 10 levels; MBO exposes individual orders and order priority. Supported by S-P4-09, Background and MBP versus MBO.",
+        "The TAQ study describes separate consolidated quote and trade datasets with timestamps, prices, and trade sizes; support is limited to that study and its sample. Supported by S-P4-08 §3.1.",
+        "A decrease in bid quantity may represent a market sell or a cancelled buy; the queue change alone does not identify a unique cause. Supported by S-P4-08 §2.1.",
+        "The card properly labels inference and proposed procedures; suspended claims do not reappear as established facts. The empirical OFI result remains specific to the study's equities and dataset.",
+        "Positive and counterexample conceptual tests are sound. They do not test a crypto venue or trading performance.",
+        "Canonical record and individual JSON record are structurally consistent. Retrieval metadata is broadly aligned, with minor scope-gate and optional data-quality-condition caveats. The reviewer noted the path supplied for the registry was absent and used the existing registry at phase4.2/migration/fixtures/pr8_source_registry.csv instead."
+      ],
+      "candidate_assessment": {
+        "evidence_quality": "Good within scope: official CME product description plus one academic study with a limited equities sample.",
+        "technical_correctness": "High for MBP/MBO, quotes/trades, and limits of interpreting queue changes.",
+        "scope_precision": "High in card text; retrieval should keep the CME and equities-study limitations explicit.",
+        "testability": "High for conceptual cases; no crypto-market test was run.",
+        "practical_value": "Moderate to good as guidance for describing order-book data without overclaiming; not a trading signal.",
+        "limitations": "No demonstrated transfer to crypto venues; cannot infer future execution or intent from a snapshot.",
+        "recommendation": "Keep as a DRAFT candidate within its current scope; do not elevate to a strategy or operational signal."
+      }
+    },
+    {
+      "card_id": "K-P4-008",
+      "reviewer_id": "independent-subagent-K-P4-008-2026-12-14",
+      "reviewer_is_author_or_editor": false,
+      "reviewed_sha256": "e651752b910e688968ad06973591100b54ba077e9a0eed9029c87e41fab57b88",
+      "expected_sha256": "e651752b910e688968ad06973591100b54ba077e9a0eed9029c87e41fab57b88",
+      "hash_match": true,
+      "verdict": "REVISE",
+      "sources_checked": ["S-P4-03", "S-P4-10"],
+      "evidence_and_notes": [
+        "TradingView documents that realtime bars can contain unconfirmed higher-timeframe values and that values can change when the higher-timeframe bar closes and the script restarts; the card limits this to Pine/HTF behavior. S-P4-10, Other timeframes and data → Avoiding repainting → Higher-timeframe data.",
+        "The prior-value pattern with lookahead_on is supported only within the documented Pine pattern; the card does not generalize the rule to every use of lookahead_on. S-P4-10, lookahead and Higher-timeframe data sections.",
+        "Binance Spot Kline response documents Open time, OHLCV, and Close time fields [0]–[6]. S-P4-03, GET /api/v3/klines → Responses.",
+        "Positive and counterexample tests are conceptually valid but are not backtests. The core card is scoped and source-supported.",
+        "Revision is required because retrieval.search_definition asserts an unqualified generalization that OHLC values, including volume, change during every HTF candle; the record itself suspends the broad generalization. Retrieval also presents a mid-4H break as a general early-warning example, elevates proposed snapshot/timestamp procedures to general application conditions, and duplicates C02/C03."
+      ],
+      "recommendation": "Keep the source-supported Pine/HTF and Binance Spot Kline claims, but reconcile active retrieval fields and remove or clarify the duplicate claim. No content approval."
+    },
+    {
+      "card_id": "K-P4-009",
+      "reviewer_id": "INDEPENDENT-SUBAGENT-K-P4-009-2026-12-14",
+      "reviewer_is_author_or_editor": false,
+      "reviewed_sha256": "68e36ac1697c970ad64a4c6f60aa44453725795f4ad75b1ab4bf3043e768b748",
+      "expected_sha256": "68e36ac1697c970ad64a4c6f60aa44453725795f4ad75b1ab4bf3043e768b748",
+      "hash_match": true,
+      "verdict": "REVISE",
+      "sources_checked": ["S-P4-02", "S-P4-11"],
+      "evidence_and_notes": [
+        "Penn State STAT 414 lesson 18.3 supports that independence implies zero correlation under the stated moment conditions; Example 18.5 supports that zero correlation does not imply independence. The extractor hid mathematical symbols in the example, so the reviewer verified the stated conclusion and locator but could not independently recompute its distribution from extracted text.",
+        "The sample-correlation interpretation is correctly presented as a limited interpretation, not a market estimate. The shared-OHLCV indicator idea remains a suspended hypothesis, not a source-supported market finding.",
+        "The positive and counterexample tests are conceptually sound and not a market or performance test.",
+        "Revision is required because retrieval.search_examples names Bybit and three indicators without marking them as hypothetical and may imply that shared input proves dependence or duplicated information; retrieval must preserve the card's distinction between common data origin and statistical dependence."
+      ],
+      "candidate_assessment": {
+        "evidence_quality": "Strong for the mathematical core from a university statistics source; the NBER pattern-detection paper supports only its narrow pattern-detection description.",
+        "technical_correctness": "Correct under stated conditions; no crypto indicator dependence is established.",
+        "scope_precision": "Good in card text, weaker in retrieval examples and headings.",
+        "testability": "High for the two mathematical conceptual cases; no empirical indicator test.",
+        "practical_value": "Methodological value in preventing invalid independence claims, not a market signal.",
+        "limitations": "The Bybit example is not tested; the source does not support market-specific indicator dependence; extracted Penn State equations were unavailable for recomputation.",
+        "recommendation": "Retain as a DRAFT mathematical candidate and revise retrieval to label indicator examples as conceptual and preserve the scope boundary."
+      }
+    },
+    {
+      "card_id": "K-P4-013",
+      "reviewer_id": "subagent-review-KP4-013-20261214T0948+02:00",
+      "reviewer_is_author_or_editor": false,
+      "reviewed_sha256": "b1fa328d50b25caa0b46e5aaa3f82ae69e573e90bfba770a69ab4280c2cdcc6f",
+      "expected_sha256": "b1fa328d50b25caa0b46e5aaa3f82ae69e573e90bfba770a69ab4280c2cdcc6f",
+      "hash_match": true,
+      "verdict": "REVISE",
+      "sources_checked": ["S-P4-03", "S-P4-07"],
+      "evidence_and_notes": [
+        "Binance Spot Kline names [5] Volume, [7] Quote asset volume, [9] Taker buy base asset volume, and [10] Taker buy quote asset volume. It does not publish 2B−V or guarantee V=B+S. S-P4-03, GET /api/v3/klines → Responses.",
+        "2B−V is algebraically valid only when Δ=B−S, V=B+S, and the market, period, coverage, and units match. The card text states this condition; the example V=10, B=6 yields +2 only under that assumption.",
+        "The registered Binance streams distinguish raw Trade Streams from aggregate trades; the card's limitation on reconstructing execution order from a candle is a representational inference, not a claimed source quote. S-P4-07, Trade Streams and Aggregate Trade Streams.",
+        "Completeness and value checks are user-defined consumer checks, not Binance guarantees. Positive/counterexample tests are conceptual and not backtests.",
+        "Revision is required because active retrieval labels [5] as base-asset volume despite the documented name Volume, adds cumulative delta beyond the card and registered source evidence, overstates completion checks as instructions, and sets timeframe to source-defined completion when the record says the consumer defines it."
+      ],
+      "candidate_assessment": {
+        "evidence_quality": "Moderate: official sources support field names and stream descriptions, not the partition assumption underlying the derivation.",
+        "technical_correctness": "High only when V=B+S and inputs match; invalid as an unconditional Binance formula.",
+        "scope_precision": "Good in the card, but retrieval and timeframe metadata need correction.",
+        "testability": "High for conceptual arithmetic; no backtest.",
+        "practical_value": "Moderate as a conditional measure definition, not a signal.",
+        "limitations": "The sources do not establish V=B+S, market efficacy, or a CVD interpretation at every execution.",
+        "recommendation": "Keep as a DRAFT conditional derivation; revise retrieval and scope metadata before any approval discussion."
+      }
+    }
+  ],
+  "consolidated_status_after_follow_up": {
+    "K-P4-006": "PASS",
+    "K-P4-008": "REVISE",
+    "K-P4-009": "REVISE",
+    "K-P4-013": "REVISE",
+    "note": "These targeted outcomes supplement but do not overwrite the original 13-review result JSON."
+  }
+}

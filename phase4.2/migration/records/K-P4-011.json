@@ -249,7 +249,7 @@
       "claim_type": "FACT",
       "evidence_type": "DIRECT_SOURCE_STATEMENT",
       "evidence_strength": "NOT_ASSESSED",
-      "evidence_rationale": "مراجعة المصدر: DIRECT_SUPPORT_WITHIN_SCOPE. إجراء التحرير: ذكر نطاق البصمة كما هو في بيانات السجل فقط؛ عدم استخدامها لإثبات سلامة أو هوية الصفحة الخارجية.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "evidence_rationale": "Supported by the local PR8 source-registry row and its quality_notes only: the stored hash covers the local evidence note, not upstream page bytes. This is not verified by the ALFRED page and is not a hash of that page.",
       "review_disposition": "RETAIN_WITHIN_SCOPE",
       "reviewer_support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE",
       "source_refs": [
@@ -379,13 +379,25 @@
     "asset_classes": []
   },
   "scope": {
-    "asset_or_domain": "all_assets",
-    "market": "source_specific",
-    "venues": [],
-    "timeframe": "source_defined",
-    "data_fields": [],
-    "units": [],
-    "scope_origin": "PR8 record-level scope fields; exact raw values retained in legacy payload; blank venues/data_fields/units mean unspecified, not universal."
+    "asset_or_domain": "ALFRED economic-data revisions; Databento timestamp fields; statistical missingness concepts; W3C PROV-DM model",
+    "market": "No universal market-data schema; source-specific data and methodology only",
+    "venues": [
+      "ALFRED/FRED",
+      "Databento",
+      "W3C PROV-DM",
+      "Statistical literature"
+    ],
+    "timeframe": "Source-specific publication/revision and event/receive timestamps; missingness model-dependent",
+    "data_fields": [
+      "ALFRED real-time periods/vintages",
+      "Databento ts_event, ts_in_delta, ts_recv",
+      "MCAR/MAR/MNAR definitions",
+      "PROV-DM entities, activities, agents, derivations"
+    ],
+    "units": [
+      "Timestamps and data units according to each source's own definitions"
+    ],
+    "scope_origin": "Phase 4.2.3 source-limited alignment; prior PR8 scope preserved in legacy payload and before snapshot."
   },
   "applicability_conditions": [
     "عند تفسير نسخ ALFRED، افصل الفترة المرجعية عن فترة/نسخة إتاحة القيمة أو تنقيحها؛ ولا تعمم المثال خارج بياناته الاقتصادية.",
@@ -526,107 +538,65 @@
       "commit_sha": "bc535e5423c62adb9fef80670efe436cbbcee426",
       "outcome": "PASS",
       "rationale": "الفصل بين ALFRED الاقتصادي، وحقول Databento الخاصة بالموفر، وآليات MCAR/MAR/MNAR، وPROV-DM كنموذج عام متسق مع S-P4-14–17. الإجراءات مقترحات معلّمة بوضوح، ولا تُنقل ضمانات Databento إلى الكريبتو. كما يميز النص بصمة الملاحظة المحلية عن المصدر الخارجي. Test review: الاختبار الموجب محصور بمثال ALFRED، والمضاد يرفض ادعاء نقطة زمنية تاريخية لبيانات كريبتو بلا أرشيف/وقت استلام؛ كلاهما صحيح."
+    },
+    {
+      "event_id": "K-P4-011-P423-ALIGN-20261214",
+      "event_type": "CONTENT_REVIEW",
+      "actor": "Phase 4.2.3 remediation agent",
+      "timestamp_utc": "2026-12-14T08:25:00Z",
+      "reference": "phase4.2/provenance/phase4.2.3/change_log.json#K-P4-011",
+      "commit_sha": "0e75e01172294d82e1527e6851cba1bfb4a59871",
+      "outcome": "RETRIEVAL_SCOPE_ALIGNED; ORIGINAL_STATUS_PRESERVED",
+      "rationale": "Applied source-scoped corrections from the independent initial review. Original card/record snapshots and field-level before/after values are retained."
     }
   ],
   "retrieval": {
     "search_fields": [
       {
         "field": "search_title",
-        "value": "جودة البيانات تشمل زمن المعرفة والمفقودات والمنشأ",
-        "origin": "PR8 knowledge_index.csv::search_title",
+        "value": "Source-specific data vintages, timestamps, missingness, and provenance",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Sources S-P4-14 through S-P4-17 only: source-specific ALFRED, Databento, missingness, and PROV-DM material. No universal crypto/market schema or performance claim."
       },
       {
         "field": "search_tags",
-        "value": "data_quality; missingness; provenance; point_in_time; point-in-time data; data provenance; البيانات المتاحة وقت القرار; منشأ البيانات",
-        "origin": "PR8 knowledge_index.csv::search_tags",
+        "value": "ALFRED revisions; Databento timestamps; MCAR; MAR; MNAR; W3C PROV-DM; point-in-time provenance",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Sources S-P4-14 through S-P4-17 only: source-specific ALFRED, Databento, missingness, and PROV-DM material. No universal crypto/market schema or performance claim."
       },
       {
         "field": "search_definition",
-        "value": "كل سجل يحتاج تمييز وقت الحدث عن وقت النشر أو الاستلام، ونسخة البيانات المتاحة عند القرار. البيانات الاقتصادية قد تنقح؛ كما يمكن تصنيف المفقودات MCAR/MAR/MNAR، ولا تثبت فحوص البيانات المرصودة وحدها أن الفقد MAR. نموذج provenance يربط الكيان بالنشاط والوكيل والاشتقاق. بصمة ملف ملاحظات محلية لا تساوي بصمة المصدر الخارجي.",
-        "origin": "PR8 knowledge_index.csv::search_definition",
+        "value": "ALFRED documents availability/vintages for specified economic data. Databento defines ts_event, ts_in_delta, and ts_recv with provider-specific meanings; ts_recv is not the user's receipt time. MCAR/MAR/MNAR depend on variables and missingness mechanisms, and observed-data checks alone do not establish MAR. PROV-DM permits entities, activities, agents, and derivations but does not guarantee a record includes every relation. The local source registry says its hash covers the local evidence note, not upstream bytes.",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Sources S-P4-14 through S-P4-17 only: source-specific ALFRED, Databento, missingness, and PROV-DM material. No universal crypto/market schema or performance claim."
       },
       {
         "field": "search_application_conditions",
-        "value": "لكل اختبار point-in-time، احفظ نسخة الملف أو معرف artifact، وtimestamp event/retrieval، المنطقة الزمنية، حالة المفقود، وطريقة الاشتقاق. عند غياب الأرشيف الأصلي سمِّ البصمة بصمة للملاحظات المحلية.",
-        "origin": "PR8 knowledge_index.csv::search_application_conditions",
+        "value": "Editorial point-in-time proposal: define source of truth, decision time, available version when known, and source/local-receipt timestamps with their meanings; document missingness and derivation assumptions. If no trusted archive exists, do not claim historical reconstruction. This is not a universal source requirement.",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Sources S-P4-14 through S-P4-17 only: source-specific ALFRED, Databento, missingness, and PROV-DM material. No universal crypto/market schema or performance claim."
       },
       {
         "field": "search_limitations",
-        "value": "لا تستخدم بيانات منقحة وكأنها كانت متاحة تاريخيًا، ولا تُملأ فجوات سوقية دون تسجيل طريقة الاستكمال، ولا تسمِّ hash لمذكرة بحثية بصمة للصفحة الأصلية.",
-        "origin": "PR8 knowledge_index.csv::search_limitations",
+        "value": "The ALFRED revision example is limited to economic data and is not generalized to market prices. The cited local registry hash is for the evidence note, not an external source page. Exclude the prior generic market-gap-fill instruction from active retrieval.",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Sources S-P4-14 through S-P4-17 only: source-specific ALFRED, Databento, missingness, and PROV-DM material. No universal crypto/market schema or performance claim."
       },
       {
         "field": "search_examples",
-        "value": "مثال صالح: تقرير ماكرو يستخدم نسخة ALFRED المتاحة في يوم القرار، ويحتفظ بالقيم المنقحة منفصلة. مثال مضاد: اختبار تاريخي يعيد استخدام القيمة المنقحة المتاحة الآن دون تسجيلها.",
-        "origin": "PR8 knowledge_index.csv::search_examples",
+        "value": "Limited source example: ALFRED shows a January 1990 unemployment value of 5.3% in the February 2, 1990 vintage and a revised 5.4% value on March 8, 1996. This illustrates economic-data vintages only, not crypto-market data or backtest performance.",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Sources S-P4-14 through S-P4-17 only: source-specific ALFRED, Databento, missingness, and PROV-DM material. No universal crypto/market schema or performance claim."
       }
     ],
-    "search_terms": [
-      "data_quality",
-      "missingness",
-      "provenance",
-      "point_in_time",
-      "point-in-time data",
-      "data provenance",
-      "البيانات المتاحة وقت القرار",
-      "منشأ البيانات"
-    ],
-    "field_metadata": [
-      {
-        "field": "search_title",
-        "value": "جودة البيانات تشمل زمن المعرفة والمفقودات والمنشأ",
-        "origin": "PR8 knowledge_index.csv::search_title",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_tags",
-        "value": "data_quality; missingness; provenance; point_in_time; point-in-time data; data provenance; البيانات المتاحة وقت القرار; منشأ البيانات",
-        "origin": "PR8 knowledge_index.csv::search_tags",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_definition",
-        "value": "كل سجل يحتاج تمييز وقت الحدث عن وقت النشر أو الاستلام، ونسخة البيانات المتاحة عند القرار. البيانات الاقتصادية قد تنقح؛ كما يمكن تصنيف المفقودات MCAR/MAR/MNAR، ولا تثبت فحوص البيانات المرصودة وحدها أن الفقد MAR. نموذج provenance يربط الكيان بالنشاط والوكيل والاشتقاق. بصمة ملف ملاحظات محلية لا تساوي بصمة المصدر الخارجي.",
-        "origin": "PR8 knowledge_index.csv::search_definition",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_application_conditions",
-        "value": "لكل اختبار point-in-time، احفظ نسخة الملف أو معرف artifact، وtimestamp event/retrieval، المنطقة الزمنية، حالة المفقود، وطريقة الاشتقاق. عند غياب الأرشيف الأصلي سمِّ البصمة بصمة للملاحظات المحلية.",
-        "origin": "PR8 knowledge_index.csv::search_application_conditions",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_limitations",
-        "value": "لا تستخدم بيانات منقحة وكأنها كانت متاحة تاريخيًا، ولا تُملأ فجوات سوقية دون تسجيل طريقة الاستكمال، ولا تسمِّ hash لمذكرة بحثية بصمة للصفحة الأصلية.",
-        "origin": "PR8 knowledge_index.csv::search_limitations",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_examples",
-        "value": "مثال صالح: تقرير ماكرو يستخدم نسخة ALFRED المتاحة في يوم القرار، ويحتفظ بالقيم المنقحة منفصلة. مثال مضاد: اختبار تاريخي يعيد استخدام القيمة المنقحة المتاحة الآن دون تسجيلها.",
-        "origin": "PR8 knowledge_index.csv::search_examples",
-        "weight": null,
-        "scope_gate": null
-      }
-    ]
+    "search_terms": [],
+    "field_metadata": []
   },
   "legacy_record_metadata": {
     "created_at_utc_raw": "2026-12-09",
@@ -772,7 +742,7 @@
       "crypto_usefulness": 1,
       "distinctness": 1
     },
-    "rationale": "صياغة منضبطة تربط كل مفهوم بمصدره وتفصل الإجراء المقترح عن الحقيقة، مع اختبار صالح لقصور بيانات point-in-time.",
+    "rationale": "Candidate assessment concerns source-linked concepts only. Its conceptual tests are examples tied to the ALFRED vintage illustration and archive limits; they do not establish market-data validity, trading performance, or completeness of any provenance record.",
     "remaining_limit": "الأمثلة الأساسية اقتصادية/خاصة بمزودين، ولا تثبت وجود أرشفة تاريخية موثوقة لمنصة كريبتو.",
     "not_an_approval": true
   }

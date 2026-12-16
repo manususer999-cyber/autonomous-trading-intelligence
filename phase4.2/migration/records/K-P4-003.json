@@ -3,7 +3,7 @@
   "knowledge_id": "K-P4-003",
   "revision": "0.1.0-proposal",
   "identity": {
-    "title": "الحجم وحدوده: لا يستنتج وحده جهة الشراء أو البيع",
+    "title": "حدود استدلال الحجم في CME Futures وحقول Binance Spot Kline",
     "definition": "في نطاق عقود CME الآجلة، يُحسب الحجم بعدّ العقود المتداولة خلال فترة.",
     "aliases": []
   },
@@ -102,7 +102,7 @@
           "source_type": "official_api_docs",
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
-          "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volumes; bar-level delta formula and limitations",
+          "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volume fields; no RVOL or bar-delta formula is stated by the source.",
           "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; candle-aggregate delta is source-specific, claims remain DRAFT.",
           "registry_status": "DRAFT",
@@ -128,7 +128,7 @@
       "claim_type": "INTERPRETATION",
       "evidence_type": "INTERPRETIVE_GUIDANCE",
       "evidence_strength": "NOT_ASSESSED",
-      "evidence_rationale": "مراجعة المصدر: PARTIAL_SUPPORT_NARROW. إجراء التحرير: الإبقاء كتفسير مقيد بعبارة CME عن الاهتمام/النشاط؛ تجنب مساواة الحجم بعدد المشاركين أو تعميم القراءة على سوق آخر.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "evidence_rationale": "Narrow interpretation tied to CME S-P4-05, “Active Periods”: the page describes higher-volume periods as involving more traders interested in buying and selling activity. This does not count unique participants or establish direction, aggressor, or a general market rule.",
       "review_disposition": "NARROW",
       "reviewer_support_verdict": "PARTIAL_SUPPORT_NARROW",
       "source_refs": [
@@ -144,7 +144,7 @@
           "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
-          "claim_locator": "CME, What Is Volume?، موضع “Active Periods” كما لخصته مذكرة تدقيق K-P4-003، السطر 21؛ دعم محدود بسياق الصفحة في phase4_source_evidence.md، السطر 35.",
+          "claim_locator": "S-P4-05, “Active Periods” and “Summary”.",
           "support_verdict": "PARTIAL_SUPPORT_NARROW"
         }
       ],
@@ -166,7 +166,7 @@
       "claim_type": "PROCEDURE",
       "evidence_type": "PROPOSED_PROCEDURE",
       "evidence_strength": "INSUFFICIENT",
-      "evidence_rationale": "مراجعة المصدر: UNSUPPORTED_SUSPEND. إجراء التحرير: يمكن عرضه فقط كاحتياط تحريري مقترح، لا كحقيقة مثبتة أو قاعدة تداولية؛ لا تنسبه إلى المصدرين.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "evidence_rationale": "Suspended: the registered CME and Binance sources do not establish a general comparison protocol or a crypto/RVOL procedure. Preserve as suspended; do not retrieve as fact.",
       "review_disposition": "SUSPEND",
       "reviewer_support_verdict": "UNSUPPORTED_SUSPEND",
       "source_refs": [
@@ -178,7 +178,7 @@
           "source_type": "official_api_docs",
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
-          "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volumes; bar-level delta formula and limitations",
+          "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volume fields; no RVOL or bar-delta formula is stated by the source.",
           "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; candle-aggregate delta is source-specific, claims remain DRAFT.",
           "registry_status": "DRAFT",
@@ -203,7 +203,7 @@
       ],
       "unresolved_source_labels": [],
       "internal_refs": [
-        "../provenance/pr9_phase4_1_report.md"
+        "phase4.2/provenance/pr9_phase4_1_report.md"
       ],
       "source_claim_payload": {
         "claim": "توحيد السوق والمنصة ووحدة الحجم والفترة وخط الأساس شرط منهجي مقترح لجعل المقارنة أوضح، وليس استنتاجًا مباشرًا للمصدرين.",
@@ -221,7 +221,7 @@
       "claim_type": "PROCEDURE",
       "evidence_type": "PROPOSED_PROCEDURE",
       "evidence_strength": "INSUFFICIENT",
-      "evidence_rationale": "مراجعة المصدر: UNSUPPORTED_SUSPEND. إجراء التحرير: تعليق الصيغة والمثال بوصفهما ادعاءين مصدرِيّين؛ لا يحتفظ بهما إلا كتَعريف/إجراء مستقل موسوم بوضوح، بعد تحديد المنهج والبيانات.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "evidence_rationale": "Suspended: S-P4-03/S-P4-05 do not document Bybit, RVOL, or a 20-bar baseline. Preserve as suspended; no performance or breakout test was run.",
       "review_disposition": "SUSPEND",
       "reviewer_support_verdict": "UNSUPPORTED_SUSPEND",
       "source_refs": [
@@ -233,7 +233,7 @@
           "source_type": "official_api_docs",
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
-          "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volumes; bar-level delta formula and limitations",
+          "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volume fields; no RVOL or bar-delta formula is stated by the source.",
           "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; candle-aggregate delta is source-specific, claims remain DRAFT.",
           "registry_status": "DRAFT",
@@ -274,7 +274,7 @@
       "claim_type": "INTERPRETATION",
       "evidence_type": "INTERPRETIVE_GUIDANCE",
       "evidence_strength": "INSUFFICIENT",
-      "evidence_rationale": "مراجعة المصدر: UNSUPPORTED_SUSPEND. إجراء التحرير: تعليق الادعاء بصيغته الحالية؛ المصدر لا يختبر الاختراق أو التراكم. يمكن الاكتفاء بحد المصدر المباشر: الحجم وحده لا يحدد شراء/بيع أو فتح/إغلاق في نطاق CME.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "evidence_rationale": "Suspended: the sources do not test breakout confirmation or accumulation by a trader class. Do not retrieve as a source-backed finding.",
       "review_disposition": "SUSPEND",
       "reviewer_support_verdict": "UNSUPPORTED_SUSPEND",
       "source_refs": [
@@ -312,7 +312,7 @@
       "claim_type": "FACT",
       "evidence_type": "EMPIRICAL_RESULT",
       "evidence_strength": "NOT_ASSESSED",
-      "evidence_rationale": "مراجعة المصدر: DIRECT_SUPPORT_WITHIN_SCOPE. إجراء التحرير: ذكر الغياب كحد للأدلة فقط؛ لا تُعرض أي نتيجة تداول أو ربحية.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "evidence_rationale": "Limited evidence-gap note only: the cited source locations reviewed for this card do not report RVOL, breakout, or crypto/Bybit performance tests. This is a bounded description of the inspected locations, not a direct market result.",
       "review_disposition": "RETAIN_WITHIN_SCOPE",
       "reviewer_support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE",
       "source_refs": [
@@ -324,7 +324,7 @@
           "source_type": "official_api_docs",
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
-          "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volumes; bar-level delta formula and limitations",
+          "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volume fields; no RVOL or bar-delta formula is stated by the source.",
           "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; candle-aggregate delta is source-specific, claims remain DRAFT.",
           "registry_status": "DRAFT",
@@ -349,7 +349,7 @@
       ],
       "unresolved_source_labels": [],
       "internal_refs": [
-        "../provenance/pr9_phase4_1_report.md"
+        "phase4.2/provenance/pr9_phase4_1_report.md"
       ],
       "source_claim_payload": {
         "claim": "لم تُعرض في المرجعين نتيجة تجريبية عن RVOL أو تنبؤ الاختراق أو أداء إشارة في الكريبتو/Bybit.",
@@ -375,13 +375,22 @@
     "asset_classes": []
   },
   "scope": {
-    "asset_or_domain": "all_assets",
-    "market": "source_specific_market",
-    "venues": [],
-    "timeframe": "source_defined",
-    "data_fields": [],
-    "units": [],
-    "scope_origin": "PR8 record-level scope fields; exact raw values retained in legacy payload; blank venues/data_fields/units mean unspecified, not universal."
+    "asset_or_domain": "CME futures contracts described by CME and Binance Spot Kline symbols only",
+    "market": "CME futures-volume education; Binance Spot REST Kline field schema; contexts remain separate",
+    "venues": [
+      "CME Group documentation",
+      "Binance Spot REST"
+    ],
+    "timeframe": "CME reporting period; Binance Kline interval as documented",
+    "data_fields": [
+      "CME contract volume",
+      "Binance Kline [5] Volume, [7] Quote asset volume, [9] Taker buy base asset volume, [10] Taker buy quote asset volume"
+    ],
+    "units": [
+      "CME contracts",
+      "Binance field units only as documented/verified; do not infer the [5] unit from its label"
+    ],
+    "scope_origin": "Phase 4.2.3 source-limited alignment; prior PR8 scope preserved in legacy payload and before snapshot."
   },
   "applicability_conditions": [
     "تعريف عدّ العقود وحدّ الاستدلال على الشراء/البيع أو فتح/إغلاق ينطبقان هنا على عقود CME الآجلة التي تصفها صفحة S-P4-05 فقط.",
@@ -405,7 +414,7 @@
       "source_type": "official_api_docs",
       "published_at_utc": "",
       "retrieved_at_utc": "2026-12-09",
-      "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volumes; bar-level delta formula and limitations",
+      "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volume fields; no RVOL or bar-delta formula is stated by the source.",
       "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
       "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; candle-aggregate delta is source-specific, claims remain DRAFT.",
       "registry_status": "DRAFT",
@@ -483,106 +492,65 @@
       "commit_sha": "bc535e5423c62adb9fef80670efe436cbbcee426",
       "outcome": "REVISE",
       "rationale": "تعريف حجم عقود CME وحدوده وحقول Binance Spot كما صيغت مقيدة بنطاقها ومتسقة مع S-P4-03/05؛ لا يظهر تعميم RVOL أو ادعاء Bybit في النسخة المنقحة. Test review: المثال المضاد سليم. لكن وسم positive_test غير منضبط: إعداده يسأل إن كان الحجم وحده يحدد اتجاه الشراء/البيع، وإجابته DOES_NOT_APPLY؛ هذا اختبار مضاد لحد الاستدلال لا اختبار موجب. اجعل الاختبار الموجب تطبيقًا لتعريف حجم CME، وانقل سؤال الاتجاه إلى المثال المضاد."
+    },
+    {
+      "event_id": "K-P4-003-P423-ALIGN-20261214",
+      "event_type": "CONTENT_REVIEW",
+      "actor": "Phase 4.2.3 remediation agent",
+      "timestamp_utc": "2026-12-14T08:25:00Z",
+      "reference": "phase4.2/provenance/phase4.2.3/change_log.json#K-P4-003",
+      "commit_sha": "0e75e01172294d82e1527e6851cba1bfb4a59871",
+      "outcome": "RETRIEVAL_SCOPE_ALIGNED; ORIGINAL_STATUS_PRESERVED",
+      "rationale": "Applied source-scoped corrections from the independent initial review. Original card/record snapshots and field-level before/after values are retained."
     }
   ],
   "retrieval": {
     "search_fields": [
       {
         "field": "search_title",
-        "value": "الحجم لا يحدد اتجاه المبادرة",
-        "origin": "PR8 knowledge_index.csv::search_title",
+        "value": "CME futures contract volume and Binance Spot Kline fields",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Sources S-P4-03/S-P4-05 only: CME futures contract-volume description and Binance Spot Kline field names. No RVOL/Bybit/breakout/accumulation result is active."
       },
       {
         "field": "search_tags",
-        "value": "volume; units; participation; relative volume; base volume; حجم التداول; وحدة الحجم",
-        "origin": "PR8 knowledge_index.csv::search_tags",
+        "value": "CME futures volume; contract count; Binance Spot Kline; Volume; Quote asset volume; Taker buy base/quote asset volume",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Sources S-P4-03/S-P4-05 only: CME futures contract-volume description and Binance Spot Kline field names. No RVOL/Bybit/breakout/accumulation result is active."
       },
       {
         "field": "search_definition",
-        "value": "الحجم يمثل كمية تنفيذ أو عقود وفق مقياس السوق. بعض المنصات تعرض حجم الأصل الأساسي أو حجم عملة التسعير أو عدد العقود. مجموع الكميات المنفذة يصف المشاركة، ولا يميز وحده ضغط شراء مبادرًا عن بيع مبادر؛ لكل صفقة مشترٍ وبائع.",
-        "origin": "PR8 knowledge_index.csv::search_definition",
+        "value": "For CME futures in S-P4-05, volume counts contracts traded during a period; volume alone does not identify whether participants are buying or selling, or opening or closing positions. Separately, Binance Spot Kline names fields [5] Volume, [7] Quote asset volume, [9] Taker buy base asset volume, and [10] Taker buy quote asset volume. These sources do not define a universal volume unit or aggressor field.",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Sources S-P4-03/S-P4-05 only: CME futures contract-volume description and Binance Spot Kline field names. No RVOL/Bybit/breakout/accumulation result is active."
       },
       {
         "field": "search_application_conditions",
-        "value": "وثق الأصل/الزوج، Spot أو مشتق، المنصة، وحدة الحجم، نافذة التاريخ، اكتمال الشمعة، وخط الأساس. انتبه إلى تغير الجلسات أو انقطاع البيانات.",
-        "origin": "PR8 knowledge_index.csv::search_application_conditions",
+        "value": "Proposed comparison procedure, not a source rule: state product, market, source, documented field/unit, period, and any chosen baseline. The sources do not prescribe a universal candle-completion, session, or missing-data protocol.",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Sources S-P4-03/S-P4-05 only: CME futures contract-volume description and Binance Spot Kline field names. No RVOL/Bybit/breakout/accumulation result is active."
       },
       {
         "field": "search_limitations",
-        "value": "الحجم المرتفع لا يعني شراءً صافيًا، ولا يؤكد اختراقًا أو يثبت تراكم فئة متداولين. لا تقارن أحجامًا بوحدات أو تغطيات مختلفة مباشرة.",
-        "origin": "PR8 knowledge_index.csv::search_limitations",
+        "value": "In the CME futures context, volume alone does not show buying versus selling or opening versus closing. The cited sources do not test breakout outcomes, accumulation, RVOL, Bybit, or crypto performance. Raw volumes across different units/coverage should not be compared without an explicit method.",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Sources S-P4-03/S-P4-05 only: CME futures contract-volume description and Binance Spot Kline field names. No RVOL/Bybit/breakout/accumulation result is active."
       },
       {
         "field": "search_examples",
-        "value": "مثال صالح: RVOL محسوب من شموع 4H Spot مكتملة في Bybit باستخدام قاعدة 20 شمعة معلنة. مثال مضاد: وصف حجم أصل أساسي في منصة بأنه أعلى من حجم عقود في منصة أخرى.",
-        "origin": "PR8 knowledge_index.csv::search_examples",
+        "value": "Positive source-scoped example: ask what CME futures contract volume counts; answer: contracts traded in the period. Hypothetical, untested counterexample: infer from volume alone whether participants bought/sold or opened/closed positions. Bybit/RVOL/20-bar examples are not supported by these sources and are not test results.",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Sources S-P4-03/S-P4-05 only: CME futures contract-volume description and Binance Spot Kline field names. No RVOL/Bybit/breakout/accumulation result is active."
       }
     ],
-    "search_terms": [
-      "volume",
-      "units",
-      "participation",
-      "relative volume",
-      "base volume",
-      "حجم التداول",
-      "وحدة الحجم"
-    ],
-    "field_metadata": [
-      {
-        "field": "search_title",
-        "value": "الحجم لا يحدد اتجاه المبادرة",
-        "origin": "PR8 knowledge_index.csv::search_title",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_tags",
-        "value": "volume; units; participation; relative volume; base volume; حجم التداول; وحدة الحجم",
-        "origin": "PR8 knowledge_index.csv::search_tags",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_definition",
-        "value": "الحجم يمثل كمية تنفيذ أو عقود وفق مقياس السوق. بعض المنصات تعرض حجم الأصل الأساسي أو حجم عملة التسعير أو عدد العقود. مجموع الكميات المنفذة يصف المشاركة، ولا يميز وحده ضغط شراء مبادرًا عن بيع مبادر؛ لكل صفقة مشترٍ وبائع.",
-        "origin": "PR8 knowledge_index.csv::search_definition",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_application_conditions",
-        "value": "وثق الأصل/الزوج، Spot أو مشتق، المنصة، وحدة الحجم، نافذة التاريخ، اكتمال الشمعة، وخط الأساس. انتبه إلى تغير الجلسات أو انقطاع البيانات.",
-        "origin": "PR8 knowledge_index.csv::search_application_conditions",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_limitations",
-        "value": "الحجم المرتفع لا يعني شراءً صافيًا، ولا يؤكد اختراقًا أو يثبت تراكم فئة متداولين. لا تقارن أحجامًا بوحدات أو تغطيات مختلفة مباشرة.",
-        "origin": "PR8 knowledge_index.csv::search_limitations",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_examples",
-        "value": "مثال صالح: RVOL محسوب من شموع 4H Spot مكتملة في Bybit باستخدام قاعدة 20 شمعة معلنة. مثال مضاد: وصف حجم أصل أساسي في منصة بأنه أعلى من حجم عقود في منصة أخرى.",
-        "origin": "PR8 knowledge_index.csv::search_examples",
-        "weight": null,
-        "scope_gate": null
-      }
-    ]
+    "search_terms": [],
+    "field_metadata": []
   },
   "legacy_record_metadata": {
     "created_at_utc_raw": "2026-12-09",

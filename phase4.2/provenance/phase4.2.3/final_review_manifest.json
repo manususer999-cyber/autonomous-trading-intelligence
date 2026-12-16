@@ -1,0 +1,147 @@
+{
+  "phase": "4.2.3",
+  "review_finished_at_utc": "2026-12-14T08:32:46.627Z",
+  "base_commit": "0e75e01172294d82e1527e6851cba1bfb4a59871",
+  "review_count": 13,
+  "required_count": 13,
+  "failures": [],
+  "verdicts": {
+    "REVISE": 13
+  },
+  "severity_counts": {
+    "P2": 17,
+    "P3": 10
+  },
+  "reviews": [
+    {
+      "knowledge_id": "K-P4-001",
+      "verdict": "REVISE",
+      "card_sha256": "f234ce5bb4567eaac09b843b2def0e05041517bbdc31bef3b8bd4ddfeb2d16be",
+      "reviewed_card_sha256": "f234ce5bb4567eaac09b843b2def0e05041517bbdc31bef3b8bd4ddfeb2d16be",
+      "record_sha256": "f26d12b50c97d6f05f58fb45d61ca13c2bf35f038f140e1ae5a711d5d54dfedc",
+      "reviewed_record_sha256": "f26d12b50c97d6f05f58fb45d61ca13c2bf35f038f140e1ae5a711d5d54dfedc",
+      "hashes_match": true,
+      "finding_count": 2
+    },
+    {
+      "knowledge_id": "K-P4-002",
+      "verdict": "REVISE",
+      "card_sha256": "355989fd557b409924a2a8c4e160a8bdf0e178da355cacc4587c11a8a0f6edbd",
+      "reviewed_card_sha256": "355989fd557b409924a2a8c4e160a8bdf0e178da355cacc4587c11a8a0f6edbd",
+      "record_sha256": "a2367f9c7a7b0b028d0502f22a89362fe13b8b27b3e1f5286e795deca1f361b1",
+      "reviewed_record_sha256": "a2367f9c7a7b0b028d0502f22a89362fe13b8b27b3e1f5286e795deca1f361b1",
+      "hashes_match": true,
+      "finding_count": 4
+    },
+    {
+      "knowledge_id": "K-P4-003",
+      "verdict": "REVISE",
+      "card_sha256": "73adbb2c0619293358c1ada94c5e399eabd85c850684177829968ac770eac9e2",
+      "reviewed_card_sha256": "73adbb2c0619293358c1ada94c5e399eabd85c850684177829968ac770eac9e2",
+      "record_sha256": "9dcce71b1c1ee19218edd442197496b17792e33f890e23842fb4c6baf1a0c638",
+      "reviewed_record_sha256": "9dcce71b1c1ee19218edd442197496b17792e33f890e23842fb4c6baf1a0c638",
+      "hashes_match": true,
+      "finding_count": 3
+    },
+    {
+      "knowledge_id": "K-P4-004",
+      "verdict": "REVISE",
+      "card_sha256": "7d4990e86ae41ba58cb76111935996ccbb437452b76e25e43d119a34999ad3b8",
+      "reviewed_card_sha256": "7d4990e86ae41ba58cb76111935996ccbb437452b76e25e43d119a34999ad3b8",
+      "record_sha256": "c747c51dcae353d32acb35ab1c9d95c8dfd42dfc8206bab3eef85cda215c5375",
+      "reviewed_record_sha256": "c747c51dcae353d32acb35ab1c9d95c8dfd42dfc8206bab3eef85cda215c5375",
+      "hashes_match": true,
+      "finding_count": 1
+    },
+    {
+      "knowledge_id": "K-P4-005",
+      "verdict": "REVISE",
+      "card_sha256": "17ffcb68db75173fe78460ec357f15bd504dc50b867a83605f8edf10a651a4b1",
+      "reviewed_card_sha256": "17ffcb68db75173fe78460ec357f15bd504dc50b867a83605f8edf10a651a4b1",
+      "record_sha256": "4a633d4114400045004da9088a795382c92e3674b3c511a816cccf04ee6178d5",
+      "reviewed_record_sha256": "4a633d4114400045004da9088a795382c92e3674b3c511a816cccf04ee6178d5",
+      "hashes_match": true,
+      "finding_count": 2
+    },
+    {
+      "knowledge_id": "K-P4-006",
+      "verdict": "REVISE",
+      "card_sha256": "e0659ab08c4c7035ef4f7c583307b5d32f4d0ce58c0fca34f3d2bbe66d0dd5cb",
+      "reviewed_card_sha256": "e0659ab08c4c7035ef4f7c583307b5d32f4d0ce58c0fca34f3d2bbe66d0dd5cb",
+      "record_sha256": "bcff3d24fb79e1652f2f577567731b1670075ababa235f7165a1161584e07107",
+      "reviewed_record_sha256": "bcff3d24fb79e1652f2f577567731b1670075ababa235f7165a1161584e07107",
+      "hashes_match": true,
+      "finding_count": 3
+    },
+    {
+      "knowledge_id": "K-P4-007",
+      "verdict": "REVISE",
+      "card_sha256": "adc6b3bc8238d91936661fe0b14e98b4d39a13c0855ffefd5e001dc7eaf648a7",
+      "reviewed_card_sha256": "adc6b3bc8238d91936661fe0b14e98b4d39a13c0855ffefd5e001dc7eaf648a7",
+      "record_sha256": "863656e3a00c9892b4ac2547f91d7571928b16635f1297c6c47f9a897ede3ce0",
+      "reviewed_record_sha256": "863656e3a00c9892b4ac2547f91d7571928b16635f1297c6c47f9a897ede3ce0",
+      "hashes_match": true,
+      "finding_count": 1
+    },
+    {
+      "knowledge_id": "K-P4-008",
+      "verdict": "REVISE",
+      "card_sha256": "4ab797c872df6ce4720eb2200b77dae3bf9f653bb7cf6c08c7ef965933c7bc2f",
+      "reviewed_card_sha256": "4ab797c872df6ce4720eb2200b77dae3bf9f653bb7cf6c08c7ef965933c7bc2f",
+      "record_sha256": "59c6469dba9c0d9edef247f60797a242928699a7906dda4d1f6031ada91a74f8",
+      "reviewed_record_sha256": "59c6469dba9c0d9edef247f60797a242928699a7906dda4d1f6031ada91a74f8",
+      "hashes_match": true,
+      "finding_count": 2
+    },
+    {
+      "knowledge_id": "K-P4-009",
+      "verdict": "REVISE",
+      "card_sha256": "151802d59ad131f8d5069b1ad78dd99aa15d25ea08f8930b81b5fb942cb96866",
+      "reviewed_card_sha256": "151802d59ad131f8d5069b1ad78dd99aa15d25ea08f8930b81b5fb942cb96866",
+      "record_sha256": "2344ef6b3d59961b02bb44f58e83188182dcce4bb748019be365cc5ca34fa3e6",
+      "reviewed_record_sha256": "2344ef6b3d59961b02bb44f58e83188182dcce4bb748019be365cc5ca34fa3e6",
+      "hashes_match": true,
+      "finding_count": 2
+    },
+    {
+      "knowledge_id": "K-P4-010",
+      "verdict": "REVISE",
+      "card_sha256": "5232bbb11ccb9b965981d5c0f44a8cd654396409e4d8f9db421ce2a90af67800",
+      "reviewed_card_sha256": "5232bbb11ccb9b965981d5c0f44a8cd654396409e4d8f9db421ce2a90af67800",
+      "record_sha256": "e2d96f743f1ddc921004800b0ebc70e7d33c9d3e443d9614dd4af18cc511435c",
+      "reviewed_record_sha256": "e2d96f743f1ddc921004800b0ebc70e7d33c9d3e443d9614dd4af18cc511435c",
+      "hashes_match": true,
+      "finding_count": 3
+    },
+    {
+      "knowledge_id": "K-P4-011",
+      "verdict": "REVISE",
+      "card_sha256": "0eca2b06afb8211ddeec6d47b4fe6c0dcaab56ad89e43ade7e28cfdb19e64ad7",
+      "reviewed_card_sha256": "0eca2b06afb8211ddeec6d47b4fe6c0dcaab56ad89e43ade7e28cfdb19e64ad7",
+      "record_sha256": "b75064382fcf3779cfcc9a9fe0ef13fca2ba49af2e2f7513f3c1403cd08619f7",
+      "reviewed_record_sha256": "b75064382fcf3779cfcc9a9fe0ef13fca2ba49af2e2f7513f3c1403cd08619f7",
+      "hashes_match": true,
+      "finding_count": 1
+    },
+    {
+      "knowledge_id": "K-P4-012",
+      "verdict": "REVISE",
+      "card_sha256": "fe9d56da515520d3257358ebd48e7008eb5d146b4fa6f5d95e39143bdd8179c4",
+      "reviewed_card_sha256": "fe9d56da515520d3257358ebd48e7008eb5d146b4fa6f5d95e39143bdd8179c4",
+      "record_sha256": "5673d89bab06e5133508339a0e735e40958cd09dd165e93a603ad55f6969495c",
+      "reviewed_record_sha256": "5673d89bab06e5133508339a0e735e40958cd09dd165e93a603ad55f6969495c",
+      "hashes_match": true,
+      "finding_count": 2
+    },
+    {
+      "knowledge_id": "K-P4-013",
+      "verdict": "REVISE",
+      "card_sha256": "289f5b1dd3ce57cd62a74dc71c34c15b1f07acf7879888bc6bbe2478e659eacd",
+      "reviewed_card_sha256": "289f5b1dd3ce57cd62a74dc71c34c15b1f07acf7879888bc6bbe2478e659eacd",
+      "record_sha256": "10ed02a8ffb6f8bdc74014490ab8aa55b9de8119b351c4bdf55aefaccae4b407",
+      "reviewed_record_sha256": "10ed02a8ffb6f8bdc74014490ab8aa55b9de8119b351c4bdf55aefaccae4b407",
+      "hashes_match": true,
+      "finding_count": 1
+    }
+  ]
+}

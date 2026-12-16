@@ -355,13 +355,18 @@
     "asset_classes": []
   },
   "scope": {
-    "asset_or_domain": "all_assets",
-    "market": "research_methodology",
+    "asset_or_domain": "Research-method definitions and procedures in White (2000) and Bailey et al.; no empirical crypto scope",
+    "market": "Statistical research methodology; asset/strategy-specific only when study inputs satisfy the method",
     "venues": [],
-    "timeframe": "strategy_specific",
-    "data_fields": [],
-    "units": [],
-    "scope_origin": "PR8 record-level scope fields; exact raw values retained in legacy payload; blank venues/data_fields/units mean unspecified, not universal."
+    "timeframe": "Strategy-specific performance matrix and partition scheme; not a market timeframe rule",
+    "data_fields": [
+      "Candidate performance measure and benchmark for White",
+      "Synchronized T×N performance matrix and CSCV partitions for PBO"
+    ],
+    "units": [
+      "Study-defined performance metric, consistent within each method"
+    ],
+    "scope_origin": "Phase 4.2.3 source-limited alignment; prior PR8 scope preserved in legacy payload and before snapshot."
   },
   "applicability_conditions": [
     "يُحدد السؤال المراد اختباره ومجموعة النماذج/الاستراتيجيات التي دخلت البحث ومقياس الأداء قبل تفسير النتيجة.",
@@ -465,105 +470,65 @@
       "commit_sha": "bc535e5423c62adb9fef80670efe436cbbcee426",
       "outcome": "REVISE",
       "rationale": "الفصل بين White Reality Check وPBO/CSCV جيد، ومصفوفة الأداء وتقسيم CSCV متسقان مع نطاق S-P4-12/13 كما يلخصه التقرير. لكن الوصف يضيّق الاختبارين إلى عوائد/تطبيق مالي على نحو قد يوحي أن مقاييس الأداء غير العائدية لا يمكن أن تكون مدخلًا مطلقًا، كما أن شروط stationarity/regularity المحددة لا يمكن التحقق منها من ملخصات الملفات وحدها. Test review: المثال المضاد صالح فقط إذا كان المقصود غياب مصفوفة أداء متزامنة ومجموعة تجارب/benchmark ملائمة؛ لا تصنف درجات التصنيف والاسترجاع كنوع بيانات غير صالح مبدئيًا إذا أمكن تعريف مقياس أداء ومصفوفة مناسبة. الاختبار الموجب يفرق الطرق إجمالًا لكنه يحتاج تحديد مدخلات كل طريقة على حدة."
+    },
+    {
+      "event_id": "K-P4-010-P423-ALIGN-20261214",
+      "event_type": "CONTENT_REVIEW",
+      "actor": "Phase 4.2.3 remediation agent",
+      "timestamp_utc": "2026-12-14T08:25:00Z",
+      "reference": "phase4.2/provenance/phase4.2.3/change_log.json#K-P4-010",
+      "commit_sha": "0e75e01172294d82e1527e6851cba1bfb4a59871",
+      "outcome": "RETRIEVAL_SCOPE_ALIGNED; ORIGINAL_STATUS_PRESERVED",
+      "rationale": "Applied source-scoped corrections from the independent initial review. Original card/record snapshots and field-level before/after values are retained."
     }
   ],
   "retrieval": {
     "search_fields": [
       {
         "field": "search_title",
-        "value": "البحث على خيارات متعددة يرفع خطر فرط المواءمة",
-        "origin": "PR8 knowledge_index.csv::search_title",
+        "value": "White Reality Check and CSCV/PBO require method-specific inputs",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Sources S-P4-12/S-P4-13 only: research-method definitions and procedure-specific inputs. No crypto/venue performance validation or universal experiment-count threshold."
       },
       {
         "field": "search_tags",
-        "value": "multiple_testing; backtest_overfitting; multiple testing; backtest overfitting; فرط المواءمة; تعدد الاختبارات",
-        "origin": "PR8 knowledge_index.csv::search_tags",
+        "value": "White Reality Check; data snooping; benchmark; bootstrap; PBO; CSCV; synchronized performance matrix T×N",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Sources S-P4-12/S-P4-13 only: research-method definitions and procedure-specific inputs. No crypto/venue performance validation or universal experiment-count threshold."
       },
       {
         "field": "search_definition",
-        "value": "اختبار عدد كبير من قواعد أو إعدادات ثم اختيار الأفضل على العينة نفسها يخلق تحيز اختيار/تنقيب. White’s Reality Check يختبر أفضل أداء نسبيًا لمعيار ضمن مواصفات البحث وعينة محددة. Bailey وآخرون يصفون CSCV لقياس احتمال فرط المواءمة ضمن نتائج تجارب مجمعة. يلزم حفظ كامل سجل التجارب وخط الأساس.",
-        "origin": "PR8 knowledge_index.csv::search_definition",
+        "value": "White defines data snooping in relation to reusing a dataset for inference/model selection; Reality Check tests the best candidate from a specification search against a defined benchmark using a max statistic and bootstrap under the paper's assumptions. Bailey et al. define PBO through the in-sample winner's out-of-sample rank relative to the median and describe CSCV using a synchronized T×N performance matrix and complementary IS/OOS partitions. A benchmark is part of White's question, not a general PBO requirement.",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Sources S-P4-12/S-P4-13 only: research-method definitions and procedure-specific inputs. No crypto/venue performance validation or universal experiment-count threshold."
       },
       {
         "field": "search_application_conditions",
-        "value": "سجّل كل محاولة، الأصول والفترات وتكاليف التداول وطريقة اختيار الاستراتيجية، ثم استخدم إجراءً ملائمًا لتجارب مترابطة وحجم العينة.",
-        "origin": "PR8 knowledge_index.csv::search_application_conditions",
+        "value": "For White, define the candidate set, performance measure, benchmark, and comparison, then follow the paper's statistic/bootstrap assumptions. For CSCV/PBO, provide synchronized T×N performance data and apply the paper's partition procedure. Costs are included only if they define the performance question; the papers do not mandate a universal cost field.",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Sources S-P4-12/S-P4-13 only: research-method definitions and procedure-specific inputs. No crypto/venue performance validation or universal experiment-count threshold."
       },
       {
         "field": "search_limitations",
-        "value": "لا يمكن حساب PBO/Reality Check من اختبار تصنيف retrieval أو من عدد أمثلة اصطناعية فقط. لا يضمن مقياس تاريخي النجاح المستقبلي.",
-        "origin": "PR8 knowledge_index.csv::search_limitations",
+        "value": "A single retrieval/classification score or a count of synthetic examples alone is insufficient; applicability depends on method-compatible experiments and inputs. Synthetic inputs are not excluded by themselves, but results apply to that setup. No future-performance guarantee follows.",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Sources S-P4-12/S-P4-13 only: research-method definitions and procedure-specific inputs. No crypto/venue performance validation or universal experiment-count threshold."
       },
       {
         "field": "search_examples",
-        "value": "مثال صالح: 200 استراتيجية على عوائد يومية مع سجل كامل وخط أساس، ثم إجراء مصحح مع نطاق صلاحية. مثال مضاد: اختيار قاعدة فائزة بعد عشرات المحاولات ثم عرض أفضل نتيجة فقط.",
-        "origin": "PR8 knowledge_index.csv::search_examples",
+        "value": "Hypothetical method example, not a threshold: White requires a defined candidate set, metric, and benchmark; CSCV requires a synchronized T×N matrix that can be partitioned as described. A count such as 200 is not a source-backed sufficiency rule.",
+        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": null
+        "scope_gate": "Sources S-P4-12/S-P4-13 only: research-method definitions and procedure-specific inputs. No crypto/venue performance validation or universal experiment-count threshold."
       }
     ],
-    "search_terms": [
-      "multiple_testing",
-      "backtest_overfitting",
-      "multiple testing",
-      "backtest overfitting",
-      "فرط المواءمة",
-      "تعدد الاختبارات"
-    ],
-    "field_metadata": [
-      {
-        "field": "search_title",
-        "value": "البحث على خيارات متعددة يرفع خطر فرط المواءمة",
-        "origin": "PR8 knowledge_index.csv::search_title",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_tags",
-        "value": "multiple_testing; backtest_overfitting; multiple testing; backtest overfitting; فرط المواءمة; تعدد الاختبارات",
-        "origin": "PR8 knowledge_index.csv::search_tags",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_definition",
-        "value": "اختبار عدد كبير من قواعد أو إعدادات ثم اختيار الأفضل على العينة نفسها يخلق تحيز اختيار/تنقيب. White’s Reality Check يختبر أفضل أداء نسبيًا لمعيار ضمن مواصفات البحث وعينة محددة. Bailey وآخرون يصفون CSCV لقياس احتمال فرط المواءمة ضمن نتائج تجارب مجمعة. يلزم حفظ كامل سجل التجارب وخط الأساس.",
-        "origin": "PR8 knowledge_index.csv::search_definition",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_application_conditions",
-        "value": "سجّل كل محاولة، الأصول والفترات وتكاليف التداول وطريقة اختيار الاستراتيجية، ثم استخدم إجراءً ملائمًا لتجارب مترابطة وحجم العينة.",
-        "origin": "PR8 knowledge_index.csv::search_application_conditions",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_limitations",
-        "value": "لا يمكن حساب PBO/Reality Check من اختبار تصنيف retrieval أو من عدد أمثلة اصطناعية فقط. لا يضمن مقياس تاريخي النجاح المستقبلي.",
-        "origin": "PR8 knowledge_index.csv::search_limitations",
-        "weight": null,
-        "scope_gate": null
-      },
-      {
-        "field": "search_examples",
-        "value": "مثال صالح: 200 استراتيجية على عوائد يومية مع سجل كامل وخط أساس، ثم إجراء مصحح مع نطاق صلاحية. مثال مضاد: اختيار قاعدة فائزة بعد عشرات المحاولات ثم عرض أفضل نتيجة فقط.",
-        "origin": "PR8 knowledge_index.csv::search_examples",
-        "weight": null,
-        "scope_gate": null
-      }
-    ]
+    "search_terms": [],
+    "field_metadata": []
   },
   "legacy_record_metadata": {
     "created_at_utc_raw": "2026-12-09",

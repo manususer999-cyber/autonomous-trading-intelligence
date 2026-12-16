@@ -1,0 +1,1368 @@
+{
+  "failures": [],
+  "reviews": [
+    {
+      "card_sha256": "632c3481a02d0809305d42587362fb2330fe5e189a181fa21903c4a8024721c3",
+      "claim_source_alignment": "تحققت مباشرة من المصدرين المسجلين فقط: S-P4-01 يذكر أربعة مقادير لكل bar/فترة وحدوداً زمنية أو بعدد الصفقات؛ S-P4-02، القسم II، يعرّف خطوات إجراء الأنماط هندسياً ويصف extrema وخوارزمية محددة. القسم II.B يعرّف d كتأخر بعد اكتمال النمط إلى اكتشافه في ذلك الإجراء، فيسند C04 بعد تقييده وإعادة مواءمة البطاقة. لا يسند المصدران تعريف pivot عام من high/close خام، نافذة متناظرة، قاعدة تعادل، BOS/CHoCH، توقيت منصة كريبتو أو تعميم أداء إلى الكريبتو/Spot/perpetual. ملاحظات المصدر تؤكد أن archive_hash المحفوظ بصمة للملاحظة المحلية لا لبايتات المصدر الأصلي.",
+      "field_findings": [
+        {
+          "claim_disposition": "narrow",
+          "current_value": "all_assets",
+          "evidence_locator": "S-P4-01: صفحة Chart Types، المقدمة وقسم Bar Charts؛ S-P4-02: القسم II، والأقسام II–III لنطاق الإجراء والدراسة؛ بطاقة K-P4-001، الفقرة 9.",
+          "field": "scope.asset_or_domain",
+          "issue": "النطاق النشط أوسع من نطاق مصدري CME وLo وآخرين، ومن استثناءات البطاقة الصريحة لعدم نقل النتائج إلى الكريبتو أو غيره تجريبياً.",
+          "proposed_value": "نطاق الادعاءات مصدر-محدد: وصف CME لمخططات العقود؛ وخوارزمية Lo وآخرين وعينتها المحددة فقط. لا تعميم تجريبي على فئات أصول أخرى.",
+          "reason": "يصف CME رسوم أسواق العقود، وورقة Lo وآخرين تقدم إجراءً ودراسةً ضمن نطاقها، ولا يثبت أي منهما صلاحية عامة أو انتقالاً تجريبياً إلى الكريبتو. احتفظ بقيمة all_assets كما وردت تاريخياً في legacy_payload وسجل التصحيح الفعال دون محوها.",
+          "source_id": "S-P4-01;S-P4-02"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "spot_and_derivatives_if_specified",
+          "evidence_locator": "S-P4-01: المقدمة وقسم Bar Charts؛ S-P4-02: القسم II وII.B والمنهج/العينة كما يحددها المصدر؛ البطاقة، الفقرتان 9 و11.",
+          "field": "scope.market",
+          "issue": "قد يُفهم النطاق الفعال على أنه يسند قابلية التطبيق أو صحة الادعاءات لسوق Spot والمشتقات متى حُددت، بينما الأدلة لا تحقق هذا التعميم.",
+          "proposed_value": "S-P4-01: سياق تعليمي لمخططات العقود؛ S-P4-02: إجراء وعينة الدراسة كما وردا بالمصدر. لا إثبات لتطبيق Spot أو perpetual أو crypto؛ يتطلب أي نقل تحققاً مستقلاً.",
+          "reason": "وجود شروط للتطبيق في البطاقة لا يحول وصفاً أو نتيجةً ضمن عينة المصدر إلى تحقق سوقي آخر. ينبغي جعل حد النقل بوابة نطاق صريحة، مع الإبقاء على القيمة القديمة في الحمولة التاريخية.",
+          "source_id": "S-P4-01;S-P4-02"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "[] (غير محدد، وفق scope_origin)",
+          "evidence_locator": "S-P4-01: قسم Bar Charts؛ S-P4-02: القسم II، الخطوات الثلاث، والقسم II.B، إجراء kernel/extrema.",
+          "field": "scope.data_fields",
+          "issue": "الحقول غير محددة في النطاق الفعال رغم أن المطالبات تقتصر على bar/OHLC، وإجراء الدراسة المحدد يستعمل سلسلة سعر مقدرة لا قاعدة OHLC pivot عامة.",
+          "proposed_value": "S-P4-01: قيم OHLC المعروضة لكل bar؛ S-P4-02: سلسلة الأسعار وإجراء kernel/extrema الخاص بالورقة. لا تعريف pivot خام من high/close ضمن نافذة متناظرة.",
+          "reason": "تحديد حقول البيانات يمنع استرجاع تعريفات عامة للمحاور أو حقولاً غير مشمولة. أبقِ الفراغ الأصلي في التاريخ ولا تفسره كتغطية شاملة.",
+          "source_id": "S-P4-01;S-P4-02"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "البطاقة تقول إنها حذفت التفاصيل الكمية عن تأخر الكشف لأن الملف المحلي لا يحفظ موضعاً كافياً؛ السجل يبقي C04 كحقيقة مباشرة: d أيام بعد اكتمال النمط وقبل اكتشافه.",
+          "evidence_locator": "S-P4-02، PDF، القسم II.B، الفقرات التي تبدأ “Our algorithm begins with a sample of prices” و“The parameter d controls”، حيث يعرّف d كعدد الأيام بعد اكتمال النمط وقبل اكتشافه؛ قارن البطاقة الفقرة 7 والسجل C04، source_refs/claim_locator عند الأسطر 127–159.",
+          "field": "card ¶7 وclaims[K-P4-001-C04].text/source_claim_payload/evidence_rationale",
+          "issue": "عدم اتساق بين البطاقة والسجل حول C04. تحقق المصدر الأصلي المسجل مباشرةً يسند الوصف المحدد لـd، ولذلك سبب الحذف في البطاقة لم يعد قائماً بعد استعادة موضع II.B الدقيق.",
+          "proposed_value": "وحّد النص الفعال على: «في خوارزمية Lo وMamaysky وWang المحددة، d عدد أيام التداول التي تمر بعد اكتمال النمط قبل اكتشافه؛ هذا تأخر خاص بإجراء الورقة، وليس قاعدة عامة لكل pivot أو سوق». حدّث rationale/locator للإشارة إلى هذا الموضع، ولا تعمم القيمة أو معناها.",
+          "reason": "النص الأصلي يشرح أن d يعالج تأخر اكتشاف النمط بعد اكتماله، ويصف حساب العوائد بعد ذلك؛ فالتأييد المباشر قائم ضمن الإجراء المحدد. المطلوب تسوية البطاقة مع C04 وتضييق النطاق، لا إسقاط الدليل أو تحويله إلى تأخر عام. لا تغيّر DRAFT/PENDING.",
+          "source_id": "S-P4-02"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "إسناد PARTIAL_SUPPORT_NARROW إلى S-P4-02 مع locator يقر بأن الورقة لا تعرّف pivot متناظراً من high خام ولا تحدد n؛ والادعاء نفسه اشتقاق شرطي.",
+          "evidence_locator": "S-P4-02، القسم II.B، الفقرة التي تشرح تحديد extrema من إشارة المشتقة واستخدام الأسعار الأصلية حول extremum؛ قارن locator الحالي في C06 عند الأسطر 238–250.",
+          "field": "claims[K-P4-001-C06].source_claim_payload/evidence_rationale",
+          "issue": "نص الادعاء أضيق وأفضل من rationale: المصدر لا يسند تعريف النافذة المتماثلة من OHLC الخام. لا ينبغي أن يوحي إسناد المصدر بأن تلك قاعدة ورقية.",
+          "proposed_value": "احتفظ بالعبارة فقط كاشتقاق رياضي شرطي لقاعدة يعلنها المستخدم: إذا اشترط التعريف مقارنة high في المركز بأشرطة يمينية محددة، فلا يُتحقق من الشرط قبل توافر تلك الأشرطة. صرّح في rationale وsource_claim_payload أن S-P4-02 لا يعرّف هذه القاعدة؛ لا تعرض الاشتقاق كحقيقة مصدرية.",
+          "reason": "القسم II.B يحدد استخراج extrema في خوارزمية paper-specific على تقدير kernel، ويصف تأخر d؛ لا يضع تعريفاً عاماً لنافذة pivot متناظرة من high خام. هذا يبرر تضييق الادعاء وإبقاء طبيعته الشرطية، لا نسب تفاصيل القاعدة إلى المصدر.",
+          "source_id": "S-P4-02"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "market_structure; price_action; swing point; pivot high; قمة محورية; قاع محوري (متكررة في المسارات الثلاثة)",
+          "evidence_locator": "S-P4-01: قسم Bar Charts؛ S-P4-02: القسم II وII.A؛ البطاقة الفقرة 9 وقائمة الاستثناءات، السطور 412–414 من السجل.",
+          "field": "retrieval.search_fields.search_tags + retrieval.search_terms + retrieval.field_metadata[search_tags]",
+          "issue": "تعمل مصطلحات pivot/swing كمدخلات نشطة قد توحي بأن السجل يعرّف هذه المفاهيم أو يسند قاعدة عامة لها، خلافاً لحدود البطاقة؛ والوسوم المتكررة لها القيمة نفسها.",
+          "proposed_value": "وسوم/مصطلحات فعالة ضيقة: market_structure; price_action; OHLC; analytical_pattern؛ وإذا أبقي pivot_high/قمة محورية فلتوسم صراحةً «قاعدة شرطية/مثال فقط، لا تعريفاً معيارياً». طابق field_metadata مع الوسوم النشطة.",
+          "reason": "المصدران يدعمان حقول bar وبيان إجراء محدد لتعريف الأنماط؛ لا يعرّفان pivot عاماً أو BOS/CHoCH. قصر الاسترجاع على المفاهيم المدعومة يمنع أن تتحول الكلمات المفتاحية إلى استدعاء لتأكيد محور عام.",
+          "source_id": "S-P4-01;S-P4-02"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "تعريف نشط يقرر أن التصنيف مشتق من اختيار نافذة وقاعدة pivot ومعالجة تعادلات الأسعار، وأن القمم عادةً تقارن بالجيران وقد تتأكد بعد بيانات لاحقة.",
+          "evidence_locator": "S-P4-01: قسم Bar Charts وقسما Time-Based Charts وTrade-Based Charts؛ S-P4-02: القسم II، الخطوات الثلاث، وII.A؛ عدم وجود قاعدة pivot عامة في المواضع المسجلة.",
+          "field": "retrieval.search_fields.search_definition + retrieval.field_metadata[search_definition]",
+          "issue": "يجمع نص الاسترجاع بين النواة المدعومة وتعميمات عن قاعدة pivot، فض التعادلات، المقارنة بالجيران، والتأخر؛ لا يسند المصدران هذه القواعد العامة. ويتكرر النص نفسه في metadata.",
+          "proposed_value": "«يعرض مخطط bar قيم OHLC لكل حاوية؛ ويمكن أن تتبع الحاوية زمناً أو عدداً من الصفقات. في إجراء Lo وآخرين المحدد، تُعرّف الأنماط هندسياً (ومنها local extrema) ثم تُستخرج/تُكتشف بخوارزمية. لا يشكل ذلك تعريف pivot عاماً ولا تعريفاً لـBOS/CHoCH». اجعل النص نفسه في metadata.",
+          "reason": "CME يسند OHLC ونوعي حدود bar، وLo وآخرون يسندون تعريفاً هندسياً وخوارزمية ضمن إجراء محدد. لا مصدر مسجل يضع معالجة تعادلات raw high/low أو قاعدة نافذة متناظرة عامة. هذا التغيير يقتصر على دعم المصدرين ولا يقرر صحة أي وسم سوقي.",
+          "source_id": "S-P4-01;S-P4-02"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "يشترط ذكر السوق/الزوج/المنصة/الإطار/المنطقة الزمنية/قاعدة المحور/اكتمال الشمعة/وقت الحساب، ويقرر أن عدم التجانس أو الشمعة غير المكتملة يخفض قوة الاستدلال.",
+          "evidence_locator": "S-P4-01: قسما Time-Based Charts وTrade-Based Charts؛ S-P4-02: القسم II.B لوصف d وحدوده؛ بطاقة K-P4-001 الفقرتان 7 و9، والسجل applicability_conditions 404–408.",
+          "field": "retrieval.search_fields.search_application_conditions + retrieval.field_metadata[search_application_conditions]",
+          "issue": "يمزج توصية توثيق محلية مع صيغة إلزامية عامة، ويقرر أثراً على قوة الاستدلال لا يسنده المصدران، كما يطبق مصطلحات شموع/محاور على نطاق سوقي غير محدد.",
+          "proposed_value": "«إرشاد تطبيقي مقترح لا قاعدة مصدرية: عند تطبيق تعريف محلي، وثّق الحقل والقاعدة وشروط اكتمال بياناتها ووقت أول حساب. يذكر S-P4-01 أن bar قد يكون زمنياً أو قائماً على عدد الصفقات. لا تستنتج توقيت إغلاق أو جودة منصة/بيانات بعينها من المصدرين». أعد النص نفسه في metadata.",
+          "reason": "البطاقة نفسها تفصل توثيق المنصة والزوج عن صلاحية القاعدة وتصفه إجراءً مقترحاً؛ ملاحظات المصدر تؤكد أن S-P4-01 لا يحدد توقيت منصة بعينها وS-P4-02 لا يضع سجلاً معيارياً لوقت بيانات كريبتو. لذلك يلزم إبقاء الإرشاد موسوماً كمقترح، وعدم عرض أثر القوة كحقيقة.",
+          "source_id": "S-P4-01;S-P4-02"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "«لا يثبت لفظ BOS/CHoCH وجود أمر مؤسسي أو تدفق معين، ولا يجعل كل اختراق استمراراً، ولا يحدد العائد المتوقع».",
+          "evidence_locator": "S-P4-01: نطاق صفحة Chart Types وأقسام Bar Charts؛ S-P4-02: القسم II وII.A؛ لا يتناول الموضعان BOS/CHoCH أو تدفقاً مؤسسياً، كما يقر locator الحالي في C09 عند الأسطر 352–379.",
+          "field": "retrieval.search_fields.search_limitations + retrieval.field_metadata[search_limitations]",
+          "issue": "تحذير معقول لكنه يظهر في الاسترجاع كحقيقة عامة مثبتة، مع أن المصدرين لا يعرّفان BOS/CHoCH ولا يقيسان تدفقاً أو نية مؤسسية؛ ويجب ألا تنسب إليهما نفياً تجريبياً عاماً.",
+          "proposed_value": "«لا يعرّف S-P4-01 أو S-P4-02 اصطلاحي BOS/CHoCH أو يقيسان تدفقاً/نية مؤسسية؛ لذا لا يسند هذا السجل استنتاج تدفق أو أمر مؤسسي أو عائد من مجرد التسمية». أعد الصياغة ذاتها في metadata.",
+          "reason": "الحد الصحيح هنا حدّ لما تسنده المصادر، لا برهان شامل على استحالة العلاقة. الصياغة المقترحة تزيل الإيحاء بوجود نتيجة تجريبية، وتحافظ على التحذير التحريري في نطاق الدليل.",
+          "source_id": "S-P4-01;S-P4-02"
+        },
+        {
+          "claim_disposition": "exclude",
+          "current_value": "مثال إيجابي يعرّف pivot-high بأعلى إغلاق/قمة في نافذة متناظرة وبأشرطة يمينية مكتملة، ومثال مضاد من شمعة كريبتو مفتوحة ووسم سابق لاختراق؛ النص مكرر في metadata.",
+          "evidence_locator": "S-P4-02: القسم II.B، تعريف extrema بالخوارزمية، والبطاقة تستبعد النافذة المتناظرة/تعادل الأسعار من كونها قاعدة مصدرية؛ S-P4-01: قسم Trade-Based Charts لا يحدد توقيت منصة كريبتو.",
+          "field": "retrieval.search_fields.search_examples + retrieval.field_metadata[search_examples]",
+          "issue": "المثال الإيجابي يخلط high وclose ولا يحدد القاعدة/التعادلات، والمثال المضاد يضيف منصة/سوقاً وتوقيتاً لا يثبتهما المصدران. كلاهما قد يسترجع كأنه قاعدة مسندة رغم استثناء البطاقة الصريح لتعريف pivot عام.",
+          "proposed_value": "أوقف الأمثلة السوقية النشطة؛ القيمة الفعالة المقترحة: «لا يتضمن المصدران مثالاً يثبت قاعدة pivot عامة من OHLC أو توقيت شمعة منصة كريبتو؛ أي مثال pivot يجب أن يوسم كافتراضي وشرطي لا كقاعدة مصدرية». وحافظ على نص المثالين السابقين في payload التاريخي دون حذفه.",
+          "reason": "S-P4-02 يعرض extrema وخوارزمية ورقية محددة لا نافذة pivot خام متناظرة، وS-P4-01 يشرح أنواع bars دون تحديد وقت إغلاق منصة كريبتو. تعليق الأمثلة من الاسترجاع النشط لا يعني محوها من التاريخ.",
+          "source_id": "S-P4-01;S-P4-02"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "scope_gate=null في جميع الحقول الستة في search_fields وفي نسخ field_metadata الستة.",
+          "evidence_locator": "S-P4-01 وS-P4-02: نطاقا المصدرين في السجل ومذكرة الأدلة، السطور 7–17؛ السجل retrieval عند 507–601، حيث كل scope_gate=null؛ Phase 4.2.2 report، السطور 66–69.",
+          "field": "retrieval.search_fields[*].scope_gate + retrieval.field_metadata[*].scope_gate",
+          "issue": "غياب بوابات النطاق يتيح استرجاع العبارات على نحو لا يفرق بين حقيقة OHLC، وإجراء الدراسة المحدد، والإرشاد التحريري أو الادعاءات المعلقة؛ ويضاعف metadata المسارات بلا قيد إضافي.",
+          "proposed_value": "أضف بوابة لكل مجال: OHLC محصور في وصف bar بالمصدر؛ الخوارزمية/extrema وتأخر d محصور في S-P4-02؛ إرشادات التوثيق موسومة كمقترحات؛ pivot الخام وBOS/CHoCH وتعميم أداء الكريبتو غير مدعومة/معلقة ولا تسترجع كحقائق. طابق البوابات في metadata.",
+          "reason": "سجل المصدر يضع كلا المصدرين DRAFT ويحدد نطاقاً مختلفاً لكل واحد، والبطاقة تستبعد نقل الأداء وتعريفات pivot. البوابة تجعل الفرق فعالاً في Retrieval بدلاً من الاعتماد على نص البطاقة وحده.",
+          "source_id": "S-P4-01;S-P4-02"
+        }
+      ],
+      "history_preservation_requirements": [
+        "الإبقاء حرفياً على قيم PR8 القديمة، ولا سيما asset_or_domain=all_assets، وحقول retrieval الخمسة، في legacy_payload؛ لا تمحَ ولا تستبدل بصمت.",
+        "سجّل كل قيمة فعالة مصححة مع القيمة السابقة وسببها وموضع المصدر وsource_id ومعرّف المراجعة، وبيّن أن أمثلة pivot القديمة مستبعدة من الاسترجاع النشط لا محذوفة من التاريخ.",
+        "احتفظ بنص C04 القديم وسجل التغيير الذي يوحد البطاقة والسجل، مع locator II.B وتحديد أن d يخص خوارزمية الورقة فقط.",
+        "لا تغيّر knowledge_state=DRAFT أو approval_state=PENDING أو حالات المصادر المسجلة DRAFT؛ لا ترفع نتيجة الاتساق إلى إثبات صحة.",
+        "حافظ على قيم السجل المنفصل والموحد كما كانت عند التدقيق ضمن النسخة التاريخية؛ تم التحقق من أن كائن K-P4-001 في canonical_records.jsonl يطابق record المنفصل تماماً وقت المراجعة."
+      ],
+      "id": "K-P4-001",
+      "notes": "لم يُعدّل أي ملف. بصمة البطاقة والسجل تحسبان على الملفين المحددين كما قُرئا. سجل JSON المنفصل يطابق نسخة K-P4-001 في canonical_records.jsonl، لكن هذا التطابق وفحوص الاتساق لا يثبتان صحة الادعاءات. نطاق الحكم REVISE هو مواءمة C04 وscope وحقول الاسترجاع النشطة، وليس رفض نواة OHLC أو اعتماد البطاقة.",
+      "record_sha256": "5848d9c02646c6ea45c1da3321a295be16e5aa7f0f1aa9a87599b8704e9c2e4c",
+      "scope_alignment": "المتن يضيق نقل الدليل ويحدد التطبيق والاستثناءات على نحو منسجم إجمالاً، لكن scope الفعال all_assets وspot_and_derivatives_if_specified يتسعان عن المصدرين. scope_origin يوضح أن الفراغات ليست شمولاً؛ مع ذلك ينبغي تحديد المجالات والحقول المصدرية النشطة وجعل Retrieval مقيداً بها. ادعاءات C01–C03 مدعومة ضمن مواضعها؛ C08 وC09 معلقتان على نحو سليم، وC06 مشروط ويحتاج فصل الاشتقاق عن الإسناد المباشر. لا أرى موجباً لتوسيع التطبيق أو اعتبار النجاح البنيوي دليلاً على صحة المحتوى.",
+      "unresolved_gaps": [
+        "لم تُحفظ بايتات المصدرين الأصليين أو بصماتهما upstream في سجل المصادر؛ البصمة المسجلة تغطي ملاحظة الأدلة المحلية. تم التحقق من الروابط المسجلة مباشرةً الآن، لكن ذلك لا ينشئ أرشيفاً ثابتاً للمصدر.",
+        "لا يوجد ضمن المصدرين تعريف مسند لقاعدة pivot-high/low من OHLC خام، أو نافذة متناظرة، أو فض تعادلات، ولا تعريف عام لـBOS/CHoCH أو توقيت وصول بيانات منصة.",
+        "لا توجد نتيجة اختبار كريبتو أو نقل مثبت للأداء بين Spot والعقود الدائمة والمنصات/الأطر؛ تبقى هذه التطبيقات غير مثبتة.",
+        "تعليل العلاقات مع K-P4-002/007/008 مسجل في السجل كـMIGRATION_NOTE مع بقاء العلاقات OPEN؛ لم تُراجع تلك المعرفات لأن التدقيق محصور في K-P4-001، فلا ينبغي تفسير rationale الترحيل كتعليل موضوعي مستقل."
+      ],
+      "verdict": "REVISE"
+    },
+    {
+      "card_sha256": "20b005c49c827b533e73a3f85e5975bc460093803ef3c429a5b450618070272c",
+      "claim_source_alignment": "C01 and C02 align with the original CME and Binance sections. C03 and C05 are acceptable only as narrow structural inferences from aggregate fields, not literal source statements. C04/C06 correctly identify derivation/procedure status but must not imply Binance publishes the formula, guarantees its assumptions, or mandates the checklist. C07 is correctly SUSPENDed and must remain unavailable as an active supported retrieval claim. Retrieval's generic OHLCV/OBV/initiative assertions and Binance source-scope wording need narrowing as detailed above.",
+      "field_findings": [
+        {
+          "claim_disposition": "narrow",
+          "current_value": "all_assets; market=source_specific_market; timeframe=source_defined. scope_origin states that blank venues/data_fields/units are unspecified, but asset_or_domain is explicitly all_assets.",
+          "evidence_locator": "S-P4-01, “Bar Charts”, “Time-Based Charts”, “Trade-Based Charts”; S-P4-03, “Kline/Candlestick data” > GET /api/v3/klines.",
+          "field": "scope.asset_or_domain (record scope); card lines 6-15",
+          "issue": "The active scope says all assets although the card is expressly limited to CME's chart description and Binance Spot REST /api/v3/klines. The empty fields do not cure the explicit all_assets value.",
+          "proposed_value": "asset_or_domain=source_specific_only; market=CME chart-description context and Binance Spot REST only; retain source_defined timeframe. Preserve the old all_assets value only in legacy_payloads/history.",
+          "reason": "CME's section describes chart bars, while Binance's endpoint is explicitly Kline/Candlestick data for a symbol; neither supports an all-assets applicability claim.",
+          "source_id": "S-P4-01; S-P4-03"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "search_title=OHLCV تجميع فاقد للتفاصيل داخل الفترة; search_tags/search_terms=ohlcv; data_limits; OHLCV bar; intrabar sequence; تجميع الشموع; ترتيب الصفقات داخل الشمعة. All corresponding scope_gate values are null.",
+          "evidence_locator": "Record retrieval lines 422-519, especially search_title/search_tags at 425-437 and 475-489; source registry S-P4-01 and S-P4-03 claim_scope.",
+          "field": "retrieval.search_title, search_tags, search_terms, field_metadata[search_title/search_tags] and their null scope_gate values",
+          "issue": "The active retrieval labels and ungated terms can retrieve this record for generic OHLCV claims beyond its two registered source contexts; they present the concept as general OHLCV knowledge rather than source-limited claims.",
+          "proposed_value": "Use a title such as “CME OHLC chart fields and Binance Spot Kline aggregates”; constrain tags/terms to CME OHLC/bar boundaries and Binance Spot Kline aggregate fields/information limits; set scope_gate on each search_fields and field_metadata item to “CME chart description or Binance Spot REST GET /api/v3/klines only; no universal OHLCV/OBV claim.”",
+          "reason": "S-P4-01 supports its own OHLC chart and bar-boundary discussion; S-P4-03 supports the named Binance Spot endpoint/schema. Neither establishes a universal OHLCV standard.",
+          "source_id": "S-P4-01; S-P4-03"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "“سجل OHLCV الأساسي للفترة يختزل مسار التداول إلى أسعار افتتاح/أعلى/أدنى/إغلاق وحجم وفق تعريف المزود. لا يحدد ترتيب المسار بين الأعلى والأدنى، ولا يحدد وحده جهة المبادرة...” followed by Binance Spot aggregate-delta language.",
+          "evidence_locator": "S-P4-01, “Bar Charts” and the candlestick discussion of buying/selling pressure and control at close; S-P4-03, “Kline/Candlestick data” > “Responses” [0]-[11].",
+          "field": "retrieval.search_definition and field_metadata[search_definition]",
+          "issue": "The opening asserts a provider-generic OHLCV schema and volume convention not established by CME's four-field OHLC section. The claim that a candle does not determine initiative direction is too broad: CME expressly describes visual clues to buying/selling pressure and control at the close. The defensible limit is per-trade taker side/sequence, not every price-action inference.",
+          "proposed_value": "Replace with a source-scoped definition: “CME describes an OHLC bar as open, high, low and close for a period and describes time-based and trade-count-based bar boundaries. Binance Spot GET /api/v3/klines separately lists the documented response fields, including aggregate volume and taker-buy fields. These aggregate fields do not provide an ordered list of executions; any candle delta is a conditional derivation, not a Binance-published formula.”",
+          "reason": "This preserves the supported facts and the narrow structural inference, without attributing volume to CME, asserting a global OHLCV schema, or denying the interpretive candle clues CME actually describes.",
+          "source_id": "S-P4-01; S-P4-03"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "“احتفظ باسم endpoint، الزوج والسوق، الوحدة، توقيت الفتح والإغلاق، المنطقة الزمنية، وسياسة الشمعة الجارية. تحقّق من توثيق المصدر؛ قد تكون حقول الإضافات في مزود غير موجودة في آخر.”",
+          "evidence_locator": "Card lines 13-15; S-P4-03, “Kline/Candlestick data” query parameters and “Responses” [0]-[11].",
+          "field": "retrieval.search_application_conditions and field_metadata[search_application_conditions]",
+          "issue": "The checklist is framed as generally applicable across unspecified providers and products. In the card it is editorial guidance for the scoped calculation, not a source-imposed universal procedure.",
+          "proposed_value": "Limit the active guidance to the card's stated contexts: identify CME chart/bar definition when describing OHLC; for a Binance Spot Kline derivation, identify the endpoint, symbol, interval, field pair, units, time settings, and whether the candle is complete. Label this as a proposed documentation checklist, not a Binance requirement.",
+          "reason": "The original card explicitly presents these as proposed documentation recommendations; Binance documents the endpoint parameters and fields, but does not require the full checklist. Other providers/products are excluded absent registered schema sources.",
+          "source_id": "S-P4-03"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "Retrieval says “لا يجوز استنتاج CVD ... من OHLCV القياسي أو OBV”; record exclusion_conditions[3] says “لا تسند لهذه البطاقة ادعاءات خاصة بـOBV...”",
+          "evidence_locator": "Record retrieval lines 453-457 and exclusion_conditions lines 319-324; card lines 10, 13, 15; S-P4-03, “Responses” [0]-[11].",
+          "field": "retrieval.search_limitations and field_metadata[search_limitations]; record exclusion_conditions[3]",
+          "issue": "OBV is not in the card's scoped claims and is not covered by either registered source for this record. The active retrieval limitation broadens the assertion to generic OHLCV and OBV; CVD is also not defined by the registered sources, although the card narrowly excludes treating a candle aggregate as a per-trade flow reconstruction.",
+          "proposed_value": "Remove OBV and generic OHLCV assertions from active retrieval/exclusions. State only: “Do not treat the specified Binance Spot Kline aggregate fields as an ordered per-trade record or as reconstructing individual execution direction/timing; do not generalize the fields to other schemas.” Preserve the old text in legacy history.",
+          "reason": "S-P4-03 documents aggregate Kline response fields, not OBV or CVD definitions. The card itself limits the conclusion to execution-level reconstruction and excludes other providers/products.",
+          "source_id": "S-P4-03"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "The positive example calls [5] “total base” and [9] “taker-buy base”; the counterexample says not to infer initiative from candle color or total volume alone.",
+          "evidence_locator": "S-P4-03, “Kline/Candlestick data” > “Responses” [5] and [9]; S-P4-01, “Candlestick Charts” and “Using Candlestick Charts”.",
+          "field": "retrieval.search_examples and field_metadata[search_examples]",
+          "issue": "Binance's response table labels [5] “Volume”, not “base asset volume”; the positive example overstates the registered locator's label. The negative example can be read to deny all directional clues from candle appearance, while CME explicitly describes visual buying/selling-pressure and close-control clues.",
+          "proposed_value": "Positive example: “For a completed Binance Spot Kline, consider [5] Volume and [9] Taker buy base asset volume only as a conditional aggregate derivation if same-unit, pair, interval, scope, and V=B+S assumptions hold; do not call it a per-trade sequence.” Counterexample: “Do not infer each execution's taker side or timing from candle color or aggregate volume.”",
+          "reason": "This uses Binance's exact field label, preserves the card's explicit assumptions, and distinguishes individual trade-flow facts from CME's expressly described visual interpretation of bars/candles.",
+          "source_id": "S-P4-01; S-P4-03"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "C04 says 2B−V is derivable in base units with B=[9] and V=[5], subject to unit/scope/period matching and the stated split assumption. The source locator labels [5] as Volume and [9] as Taker buy base asset volume.",
+          "evidence_locator": "S-P4-03, “Kline/Candlestick data” > “Responses” [5], [7], [9], [10]; card line 10; record claim K-P4-002-C04 lines 141-175.",
+          "field": "claims[K-P4-002-C04].text and card line 10; source_refs[].claim_locator",
+          "issue": "The original Binance response table does not explicitly label [5] as base-asset volume or publish the delta formula or V=B+S assumption. The card does call the equation a conditional mathematical derivation, but the active claim/source metadata must not imply that Binance directly verifies the unit equivalence or formula.",
+          "proposed_value": "Retain only as a conditional mathematical derivation: define V as [5] Volume and B as [9] Taker buy base asset volume; state that the identity is applicable only if V and B are verified to be same-unit, same-symbol/interval/scope quantities and V=B+S, with S the complementary sell-taker amount. Explicitly state that Binance documents the fields, not the equation or assumptions; do not assert actual sample validity.",
+          "reason": "The registered source supports the field labels and existence, while the local evidence notes and card correctly identify the formula as derived and untested. The scoped conditional avoids filling the unit gap by assumption.",
+          "source_id": "S-P4-03"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "“Klines schema and documented aggregate taker-buy base/quote volumes; bar-level delta formula and limitations”",
+          "evidence_locator": "S-P4-03, “Kline/Candlestick data” > “Responses” [5], [7], [9], [10]; comparison with source_registry_csv S-P4-03 claim_scope.",
+          "field": "record_sources[S-P4-03].registry_claim_scope and claims[].source_refs[S-P4-03].registry_claim_scope",
+          "issue": "The registry scope wording can be read as saying the original Binance source documents the bar-level delta formula. The fetched original endpoint documentation lists fields but no delta formula or V=B+S assumption; the record's claim-level rationale correctly treats it as a derivation.",
+          "proposed_value": "Narrow the active source-scope description to “Klines schema and documented aggregate taker-buy base/quote volume fields; any bar-level delta formula/limitations are reviewer derivations, not source statements.” Keep the original registry row and legacy copy unchanged.",
+          "reason": "The active source metadata should distinguish directly documented fields from a conditional derivation; the original Binance source does not state the formula.",
+          "source_id": "S-P4-03"
+        }
+      ],
+      "history_preservation_requirements": [
+        "Do not delete or overwrite the original PR8 values in legacy_payloads, including all_assets, retrieval text, tags, examples, or exclusions; append active corrections with rationale, source locator, and disposition.",
+        "Keep all existing DRAFT/PENDING states unchanged; do not alter suspended C07's historical claim, rationale, or disposition.",
+        "Do not rewrite the prior review_history event about timezone wording. It is historical and refers to an earlier reviewed version; if necessary, append a dated clarification that the current card no longer asserts those semantics.",
+        "Update search_fields and field_metadata together, while retaining prior values in the immutable legacy payload; assign explicit scope_gate values to active search paths."
+      ],
+      "id": "K-P4-002",
+      "notes": "SHA-256 values are for the exact supplied card and record files. Original registered CME and Binance pages were checked directly; no other source or subject was introduced. CME confirms OHLC fields and time-/trade-based bar boundaries and also describes visual buying/selling-pressure clues. Binance confirms Kline fields [0]-[11], the timeZone parameter (default 0 UTC; intervals interpreted in that zone when provided; startTime/endTime always UTC), and field [5]'s exact label “Volume”; it publishes no delta formula. The current card deliberately does not state those timezone semantics; the older review-history rationale should remain historical rather than be silently edited. This verdict assesses alignment only; consistency or conceptual tests do not establish content truth or trading performance.",
+      "record_sha256": "f0af2247e58620269383b87c4a423bc2d1f8948ef539f7f5c069b2e8fab7aff8",
+      "scope_alignment": "The card's active applicability and exclusions are generally narrow and align with the two registered sources: CME OHLC/bar-boundary description and Binance Spot REST Kline fields/conditional derivation. The record's explicit all_assets value and ungated generic retrieval do not align and should be narrowed. Existing source-specific market/timeframe labels and blank field/unit lists are not a substitute for correcting all_assets.",
+      "unresolved_gaps": [
+        "The original Binance response labels [5] only “Volume”; it does not explicitly state in that response table that [5] is denominated in the base asset, nor does it state V=B+S. Therefore the base-unit delta must remain conditional on verifying unit compatibility and the partition assumption; no sample was validated in this review."
+      ],
+      "verdict": "REVISE"
+    },
+    {
+      "card_sha256": "c6988b9fb28056b4d873ff05030e8fa10dfb6fc5ac372f521a701e49bc061e51",
+      "claim_source_alignment": "تؤيد صفحات S-P4-05 تعريف العدّ وحدود شراء/بيع وفتح/إغلاق وقراءة activity/interest المحدودة، وتؤيد S-P4-03 أسماء الحقول الأربعة كما هي. لا تسند هذه الصفحات تعميمات RVOL/Bybit، ولا تعميم جهة المبادرة، ولا بروتوكول مقارنة أو اختبار اختراق/تراكم؛ C05–C07 معلقة على نحو صحيح ويجب ألا تنشط عبر Retrieval. C08 ملاحظة فجوة مقبولة بعد وصفها كتغطية للمواد المفحوصة لا كدعم مباشر. تكرار المصادر في مصادر السجل لهوية واحدة، ولا يثبت استقلال corroboration.",
+      "field_findings": [
+        {
+          "claim_disposition": "narrow",
+          "current_value": "asset_or_domain=all_assets; market=source_specific_market; venues=[]; timeframe=source_defined; data_fields=[]; units=[]",
+          "evidence_locator": "S-P4-05: “What is Volume?”، الفقرة الأولى؛ S-P4-03: “Kline/Candlestick data” > GET /api/v3/klines، حقول الاستجابة [5], [7], [9], [10].",
+          "field": "scope.asset_or_domain; scope.market; scope.venues; scope.timeframe; scope.data_fields; scope.units",
+          "issue": "النطاق النشط all_assets أوسع من البطاقة ومن المصدرين؛ السجل نفسه يبين أن المصدرين مقيدان بسياقين منفصلين، كما أن القوائم الفارغة لا تحفظ حدود الحقول والوحدات التي تسندها المراجع.",
+          "proposed_value": "asset_or_domain=source-specific instruments; market=CME futures contracts and, separately, Binance Spot REST Kline; venues=[CME Group, Binance Spot REST]; timeframe=CME reporting period / Binance Kline interval as documented; data_fields=[CME contract volume; Binance Kline [5] Volume, [7] Quote asset volume, [9] Taker buy base asset volume, [10] Taker buy quote asset volume]; units=[CME contracts; Binance fields only as named in schema, with no inferred unit for [5]].",
+          "reason": "بطاقة K-P4-003 عنوانها ومتنها يحصران المادة في عقود CME الآجلة ومخطط Binance Spot Kline، وتمنع تعميمها على الأصول والمنصات الأخرى. صفحة CME تعد العقود المتداولة؛ Binance يوثق أسماء حقول بعينها، لا معيار حجم عالميًا.",
+          "source_id": "S-P4-05; S-P4-03"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "الحجم لا يحدد اتجاه المبادرة",
+          "evidence_locator": "S-P4-05: “Summary”، الجملة “What volume can’t show however, is whether traders are buying or selling, or opening or closing a position.”",
+          "field": "retrieval.search_fields.search_title; retrieval.field_metadata.search_title",
+          "issue": "العنوان يعمم حكم CME على الحجم ويستعمل “اتجاه المبادرة” الذي لا تعرفه صفحة CME ولا تقيسه؛ تكراره في field_metadata يجعل المسار الواسع فعالًا هناك أيضًا.",
+          "proposed_value": "حجم عقود CME لا يبين وحده الشراء/البيع أو فتح/إغلاق المراكز",
+          "reason": "الصياغة تقتصر على السؤال الذي تجيب عنه CME، ولا تستنتج aggressor أو جهة مبادرة ولا توحي بأن الحكم ينطبق على كل حجم أو سوق.",
+          "source_id": "S-P4-05"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "volume; units; participation; relative volume; base volume; حجم التداول; وحدة الحجم (وتتكرر مفردات البحث في search_terms).",
+          "evidence_locator": "S-P4-03: “Kline/Candlestick data” > GET /api/v3/klines، [5] Volume مقابل [7], [9], [10]؛ S-P4-05: “What is Volume?” و“Summary”.",
+          "field": "retrieval.search_fields.search_tags; retrieval.search_terms; retrieval.field_metadata.search_tags",
+          "issue": "relative volume/RVOL وbase volume يستدعيان تطبيقات أو تسمية لا تثبتها المراجع؛ Binance يسمي [5] Volume فقط، ولا توثق CME معيار وحدات عامًّا. التكرار في field_metadata/search_terms يتيح الاسترجاع الأوسع نفسه.",
+          "proposed_value": "volume; units; CME futures; Binance Spot Kline; Quote asset volume; Taker buy base/quote asset volume; حجم التداول; وحدة الحجم",
+          "reason": "يحفظ مصطلحات البحث المرتبطة مباشرة بموضوع البطاقة وحقول Binance المسماة دون جعل RVOL أو تسمية base volume لـ[5] ادعاءً فعالًا.",
+          "source_id": "S-P4-03; S-P4-05"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "الحجم يمثل كمية تنفيذ أو عقود وفق مقياس السوق. بعض المنصات تعرض حجم الأصل الأساسي أو حجم عملة التسعير أو عدد العقود. مجموع الكميات المنفذة يصف المشاركة، ولا يميز وحده ضغط شراء مبادرًا عن بيع مبادر؛ لكل صفقة مشترٍ وبائع.",
+          "evidence_locator": "S-P4-05: “What is Volume?” و“Summary”; S-P4-03: “Kline/Candlestick data” > GET /api/v3/klines، tuple response [5], [7], [9], [10].",
+          "field": "retrieval.search_fields.search_definition; retrieval.field_metadata.search_definition",
+          "issue": "تعريف عام لسائر الأسواق والمنصات، ويخلط بين buying/selling لدى CME وبين aggressor/المبادرة، ويصف مجموع الكميات بأنه مقياس مشاركة عام. لا تدعم المراجع هذا التعميم ولا عبارة لكل صفقة كتعريف للمبادرة.",
+          "proposed_value": "في عقود CME الآجلة، يحصي الحجم العقود المتداولة خلال فترة، ولا يبين وحده إن كان المتداولون يشترون أو يبيعون أو يفتحون أو يغلقون المراكز. وفي Binance Spot Kline، الحقول المسماة في المخطط هي [5] Volume و[7] Quote asset volume و[9] Taker buy base asset volume و[10] Taker buy quote asset volume. هذان سياقان منفصلان؛ لا يستنتج منهما تعريف عام أو جهة مبادرة في سوق آخر.",
+          "reason": "هذا يطابق الادعاءات C01–C03 في السجل والبطاقة، ويحافظ على التمييز بين اسم الحقل والتفسير، دون تنشيط صيغة RVOL أو تعميم نوع وحدة الحجم.",
+          "source_id": "S-P4-05; S-P4-03"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "وثق الأصل/الزوج، Spot أو مشتق، المنصة، وحدة الحجم، نافذة التاريخ، اكتمال الشمعة، وخط الأساس. انتبه إلى تغير الجلسات أو انقطاع البيانات.",
+          "evidence_locator": "S-P4-03: “Kline/Candlestick data” > GET /api/v3/klines، query parameters symbol/interval/timeZone وملاحظات التوقيت؛ S-P4-05: “What is Volume?”، اختلاف intervals المذكور لتعقب حجم العقود.",
+          "field": "retrieval.search_fields.search_application_conditions; retrieval.field_metadata.search_application_conditions",
+          "issue": "العبارة تعرض شروطًا عامة نشطة وتضيف اكتمال الشمعة وتغير الجلسات/انقطاع البيانات، وهي غير مذكورة كمتطلبات في المصدرين؛ لا توثق Binance هذه الصفحة فيها شرط إغلاق الشمعة بهذا المعنى.",
+          "proposed_value": "كتوصية منهجية تحريرية عند مقارنة هذه الأمثلة فقط، سجّل المنتج/السوق، مصدر البيانات، اسم الحقل ووحدته كما يوثقه المصدر، والفترة وخط الأساس. هذه توصية للبطاقة لا شرط قرره المصدران؛ لا تستنتج من المصدرين متطلبات عامة لاكتمال الشمعة أو الجلسة أو فجوات البيانات.",
+          "reason": "متن البطاقة يصف التسجيل عند المقارنة بأنه احتياط منهجي مقترح، لا حقيقة مصدرية. الحقول الزمنية في Binance توثق interval وtimeZone وstart/endTime، لكنها لا تسند بقية القائمة كشرط عام.",
+          "source_id": "S-P4-03; S-P4-05"
+        },
+        {
+          "claim_disposition": "suspend",
+          "current_value": "الحجم المرتفع لا يعني شراءً صافيًا، ولا يؤكد اختراقًا أو يثبت تراكم فئة متداولين. لا تقارن أحجامًا بوحدات أو تغطيات مختلفة مباشرة. ويعلّق C07 هذا الادعاء بوصفه غير مدعوم بصيغته الحالية.",
+          "evidence_locator": "S-P4-05: “Summary”، فقرة volume spike عند 2360 والجملة الختامية عن buying/selling وopening/closing؛ لا يوجد في موضعي المصدر المسجلين اختبار اختراق أو قياس تراكم. S-P4-03: مخطط Kline المذكور يثبت حقولًا لا بروتوكول مقارنة.",
+          "field": "retrieval.search_fields.search_limitations; retrieval.field_metadata.search_limitations; claims[K-P4-003-C07].source_claim_payload",
+          "issue": "الاسترجاع يعرض نفي الاختراق والتراكم كحد عام فعّال رغم أن C07 نفسه SUSPEND؛ CME لا يختبر اختراقًا ولا يقيس تراكم فئة. وتوصية عدم المقارنة المباشرة منهجية وليست قاعدة صرح بها المصدران.",
+          "proposed_value": "في نطاق عقود CME التي تصفها S-P4-05، الحجم وحده لا يبين الشراء/البيع أو فتح/إغلاق المراكز، ولا تعني طفرة الحجم بالضرورة دخول المشترين أو ارتداد السعر. لم يفحص المصدران اختبار اختراق أو تراكم فئة متداولين؛ وعدم مقارنة قيم خام مختلفة السوق/الوحدة/التغطية احتياط منهجي مقترح لا نتيجة مصدرية. أبقِ C07 معلّقًا ولا تسترجعه كحقيقة.",
+          "reason": "تستند الجملة الأولى إلى حد CME المعلن ومثاله؛ أما الاختراق/التراكم فخارج موضوع الأدلة. البطاقة نفسها لا تعرض نتيجة اختبارية لهذه الادعاءات، بل تفصل الاحتياط المنهجي عن الحقيقة المصدرية.",
+          "source_id": "S-P4-05; S-P4-03"
+        },
+        {
+          "claim_disposition": "suspend",
+          "current_value": "مثال صالح: RVOL محسوب من شموع 4H Spot مكتملة في Bybit باستخدام قاعدة 20 شمعة معلنة. مثال مضاد: وصف حجم أصل أساسي في منصة بأنه أعلى من حجم عقود في منصة أخرى.",
+          "evidence_locator": "S-P4-05: “What is Volume?” لتعريف العدّ، و“Summary” لحد الاستدلال؛ S-P4-03: GET /api/v3/klines موضع [5] المسمى Volume فقط.",
+          "field": "retrieval.search_fields.search_examples; retrieval.field_metadata.search_examples; claims[K-P4-003-C06].source_claim_payload",
+          "issue": "المثال الأول هو بالضبط التطبيق المعلّق في C06؛ لا يوثق S-P4-03 حقول Bybit، ولا يعرف S-P4-05 RVOL أو قاعدة 20 شمعة. المثال المضاد قد يوحي خطأً بأن Binance [5] مسمى base volume وبأن المصدر يضع اختبارًا لهذه المقارنة.",
+          "proposed_value": "مثال موجب مفاهيمي: اسأل عن تعريف حجم عقد CME خلال فترة؛ المتوقع أن يجيب بعدّ العقود المتداولة. مثال مضاد مفاهيمي: لا تستنتج من حجم CME وحده هل المتداولون يشترون/يبيعون أو يفتحون/يغلقون المراكز. لا تعرض RVOL/Bybit/20 شمعة كأمثلة مدعومة؛ أبقِ ادعاء C06 التاريخي محفوظًا ومعلّقًا.",
+          "reason": "الاختباران المفاهيميان في السجل والبطاقة مصاغان على هذين الموضعين المصدرين، بخلاف المثال المسحوب من حمولة PR8 القديمة. لا يثبت نجاح الاتساق أو الاختبار المفاهيمي أداءً سوقيًا.",
+          "source_id": "S-P4-05; S-P4-03"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "تستبعد استنتاج صافي الشراء/البيع أو جهة المبادرة من حجم CME؛ وتستبعد مقارنة القيم الخام المختلفة؛ وتستبعد صلاحية Bybit/Perpetuals/RVOL 20 شمعة/4H ما لم توثق منفصلًا.",
+          "evidence_locator": "S-P4-05: “Summary”; S-P4-03: GET /api/v3/klines، [5], [7], [9], [10].",
+          "field": "exclusion_conditions[1] وexclusion_conditions[3–5]",
+          "issue": "الاتجاه العام للاستثناءات متسق مع البطاقة، لكن صافي الشراء/جهة المبادرة أوسع من نص CME الحرفي، وعدم المقارنة قاعدة منهجية، لا نتيجة مباشرة للمصدر. كذلك يجب فهم استثناءات Bybit/RVOL كحدود للدليل لا كادعاء موثق عنها.",
+          "proposed_value": "اقصر حد CME على أن الحجم وحده لا يبين الشراء/البيع أو فتح/إغلاق المراكز؛ لا تنسب له تعريف aggressor. صغ عدم مقارنة القيم الخام كاحتياط منهجي معلن. أبقِ Bybit وPerpetuals وRVOL خارج الانطباق المدعوم حاليًا، دون تغيير السجل التاريخي.",
+          "reason": "هذا يوفق الاستثناءات بنطاق مصدر CME، وحقول Binance Spot المحددة، وبيان البطاقة أن توحيد القياسات توصية تحريرية وليست نتيجة المصدرين.",
+          "source_id": "S-P4-05; S-P4-03"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "C04=NARROW/PARTIAL_SUPPORT_NARROW؛ يربط القراءة بموضع “Active Periods” كما لخصته مذكرة تدقيق K-P4-003، ويصف الحجم كقرينة على النشاط/الاهتمام لا عدّ مباشر للمشاركين.",
+          "evidence_locator": "S-P4-05: “Active Periods”، جملة “more traders are actively interested in buying and selling”; و“What is Volume?” لتعريف عدّ العقود.",
+          "field": "claims[K-P4-003-C04].source_claim_payload.locator; claims[K-P4-003-C04].evidence_rationale",
+          "issue": "الحكم والتضييق مناسبان، لكن locator الحالي يمر عبر ملخص التدقيق بدل وصف الموضع المباشر للمصدر؛ ينبغي ألا يظهر الملخص بوصفه الدليل الأصلي.",
+          "proposed_value": "أبقِ C04 محدودًا كتفسير لا حقيقة عامة: CME تقول في “Active Periods” إن الأوقات ذات الحجم الأعلى تعني أن مزيدًا من المتداولين مهتمون بنشاط بالشراء والبيع؛ لذا يجوز وصفه كقرينة نشاط/اهتمام في هذا السياق، لا كعدّ للمتداولين الفريدين. أشر مباشرة إلى S-P4-05، “Active Periods”، مع بقاء الحكم NARROW.",
+          "reason": "النص الأصلي يسند صياغة activity/interest في سياق عقود futures؛ ولا يقدم عدًّا مباشرًا لأشخاص/متداولين فريدين. البصمة في السجل تخص ملاحظة محلية لا بايتات CME.",
+          "source_id": "S-P4-05"
+        },
+        {
+          "claim_disposition": "suspend",
+          "current_value": "الحمولات/rationales تصنف C05–C07 UNSUPPORTED_SUSPEND، لكن بعض source_id/locators تخلط S-P4-03/S-P4-05 بتقرير PR9 أو phase4_1_report_ar.md ومذكرة التدقيق.",
+          "evidence_locator": "S-P4-03: GET /api/v3/klines، الحقول [5], [7], [9], [10]؛ S-P4-05: “What is Volume?” و“Summary”. سجل المصدر يحدد أن archive_hash يغطي ملاحظة محلية لا بايتات المصدر.",
+          "field": "claims[K-P4-003-C05–C07].source_claim_payload.source_id/locator; evidence_rationale",
+          "issue": "الاستنتاج بأن المصادر لا تثبت الإجراء أو RVOL/Bybit أو الاختراق/التراكم سليم، لكن معرفات التقارير الداخلية ليست source_id مسجلًا ولا ينبغي الخلط بينها وبين الدليل الأصلي. كما أن هذه الحمولة التاريخية ليست سببًا لإعادة تنشيط مطالبات معلقة.",
+          "proposed_value": "أبقِ C05–C07 معلقة كما هي تاريخيًا ولا تعرضها كحقائق Retrieval. لأي صياغة نشطة جديدة، اجعل source_id مقتصرًا على S-P4-03 و/أو S-P4-05، وحدد مواضعها الأصلية ثم اذكر صراحةً أن تلك المواضع لا تقرر RVOL/Bybit أو بروتوكول المقارنة أو اختبار اختراق/تراكم. لا تستبدل الحمولة التاريخية المحفوظة بصمت.",
+          "reason": "السجل يعرّف source_refs كسجلات مصدر ذات source_id من registry، ويحتفظ بحمولات PR8 تاريخيًا. نتائج تقرير Phase 4.2.2 نفسها تنبه إلى عدم حذف القيم المصدرية القديمة أو إعادة الادعاءات المعلقة كحقائق.",
+          "source_id": "S-P4-03; S-P4-05"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "لم تُعرض في المرجعين نتيجة تجريبية عن RVOL أو تنبؤ الاختراق أو أداء إشارة في الكريبتو/Bybit؛ verdict DIRECT_SUPPORT_WITHIN_SCOPE مع locators في مذكرات/تقارير تدقيق داخلية.",
+          "evidence_locator": "S-P4-05: “What is Volume?” و“Summary”; S-P4-03: “Kline/Candlestick data” > GET /api/v3/klines، response schema. الحكم محصور في نطاق البطاقة والمواضع المسجلة المفحوصة.",
+          "field": "claims[K-P4-003-C08].text; source_claim_payload; evidence_rationale",
+          "issue": "هذه ملاحظة غياب، لا بيان مباشر صادر عن CME أو Binance؛ كما أن الإسناد الحالي يستخدم وثائق تدقيق لا source_id أصليًا خالصًا. لذلك وصفها بالدعم المباشر أو تعميمها خارج مواضع المصدر المفحوصة زائد.",
+          "proposed_value": "في موضعي المصدر المسجلين اللذين فُحصا لهذه البطاقة، لم يظهر اختبار RVOL أو اختراق أو نتيجة أداء للكريبتو/Bybit؛ هذه فجوة دليل وليست نتيجة سوقية أو قولًا مباشرًا للمصدر. أعد تصنيف الإسناد كتحديد نطاق/فجوة محدود، واربطه بـS-P4-03 وS-P4-05 ومواضعهما فقط.",
+          "reason": "CME مادة تعليمية عن حجم عقود futures وBinance توثيق مخطط Spot API؛ كلاهما يثبت ما يصفه موضعه، لا نتيجة تجريبية أو أداءً. التضييق يحافظ على الملاحظة دون ادعاء إثبات سلبي شامل.",
+          "source_id": "S-P4-03; S-P4-05"
+        }
+      ],
+      "history_preservation_requirements": [
+        "الإبقاء على قيم PR8 القديمة كاملةً في legacy_payloads؛ لا تحذف أو تستبدل تاريخيًا all_assets أو حقول Retrieval القديمة أو الأمثلة القديمة.",
+        "لا تمحُ C05–C07 أو تغيّر نصها/حكمها التاريخي؛ احتفظ بحالات SUSPEND واجعل أي صياغة أضيق جديدة إضافة قابلة للتتبع، ولا تسمح باسترجاع المعلّق كحقيقة.",
+        "أبقِ knowledge_state=DRAFT وapproval_state=PENDING؛ لا تفسر اتساق المخطط أو صلاحية الاختبارات المفاهيمية على أنه إثبات صحة أو اعتماد.",
+        "احتفظ بتمييز provenance بين معرفات المصادر الأصلية S-P4-03/S-P4-05 وبين تقارير التدقيق الداخلية؛ archive_hash المدوّن بصمة لمذكرة أدلة محلية وليس لبايتات المصدر الأصلي."
+      ],
+      "id": "K-P4-003",
+      "notes": "مقارنة JSON السجل المفرد مع صف K-P4-003 في canonical_records.jsonl أعطت تطابقًا دلاليًا كاملًا. لم يُعدّل أي ملف. تم التحقق من المصدرين المسجلين فقط: S-P4-05 عند “What is Volume?”, “Active Periods”, “Summary”، وS-P4-03 عند GET /api/v3/klines والاستجابة [5], [7], [9], [10] ومعاملات symbol/interval/timeZone. الحكم REVISE لأن حقول Retrieval والنطاق الفعالين أوسع من البطاقة والدليل؛ لا يدل ذلك على خلل أو صحة تداولية.",
+      "record_sha256": "84216367a7d721f111834db1781b2604c5871d2cff81ab690c07c5fa7ad16e85",
+      "scope_alignment": "متن البطاقة وعنوانها محصوران بعقود CME الآجلة وحقول Binance Spot Kline، لكن scope.asset_or_domain=all_assets يناقض ذلك مباشرة. شروط التطبيق الأولى والثانية والاستثناءات الجوهرية متوافقة مع البطاقة؛ يجب فقط فصل الاحتياط المنهجي المقترح عن شروط المصدر، وتضييق صياغة استثناء المبادرة إلى ما يقوله CME حرفيًا. test positive/counterexample متوافقان مع النص المحدد.",
+      "unresolved_gaps": [
+        "فُحصت حقول الاسترجاع الممثلة في السجل الموحد (search_fields وfield_metadata وsearch_terms)، لكن لم يُرفق أو يُختبر محرك Retrieval/إعداده التشغيلي؛ الأوزان وscope_gate كلها null، لذلك لا يمكن الجزم بسلوك التنفيذ أو بنتائج الاسترجاع الفعلية.",
+        "الدليل المحفوظ على هيئة archive_hash لا يحفظ نسخًا بايتية من صفحتي المصدر؛ تم فحص الرابطين الأصليين المسجلين مباشرة في هذه المراجعة، لكن البصمة لا تثبت بايتات upstream أو ثبات الصفحة تاريخيًا."
+      ],
+      "verdict": "REVISE"
+    },
+    {
+      "card_sha256": "66e84352dd570072ead3e9720536042ab9d88fb8f7702faaeebd7a04a7649896",
+      "claim_source_alignment": "تحققت من رابط S-P4-06 المسجل نفسه. المصدر يدعم معادلة الأعلى/الأدنى/المساوي، وصف running total، عدم أهمية القيمة المطلقة، قيمة 8200 في المثال وحده، وتحذير الطفرات وفترة استقرار غير محددة، ووصف التباعد كتنبيه لاحتمال انعكاس مع أنماط محددة. لا يدعم تعريف pivots/القمم المتقاربة أو شروط 4H، تعميم النتائج للكريبتو/كل المنصات، قاعدة تنفيذ أو أداء تنبؤي. الاستبعادات المتعلقة بـCVD/taker استنتاج رياضي معلّم في البطاقة لا اقتباس مباشر. المصدر في السجل DRAFT؛ وarchive_hash المدوّن لبصمة مذكرة الأدلة المحلية لا بايتات المصدر الأصلي.",
+      "field_findings": [
+        {
+          "claim_disposition": "narrow",
+          "current_value": "النص يجمع ادعاءات المجموع التراكمي والقيمة المطلقة، وأول قيمة 8200 بوصفها حجم الفترة الأولى بإشارته، وتحذير طفرات الحجم؛ لكن rationale يقول إن تفاصيل قيمة البدء حُذفت لعدم تحقق موضعها، ويقتصر إجراء التحرير على إبقاء المجموع التراكمي والقيمة المطلقة.",
+          "evidence_locator": "StockCharts S-P4-06، Calculating OBV (الفقرة بعد مثال الجدول: first value 8200 is first period's positive/negative volume)؛ Interpreting OBV (absolute value; volume spikes and settling period). البطاقة، الأسطر 6–10؛ السجل JSON، C02 الأسطر 50–56 و71–84.",
+          "field": "claims[K-P4-004-C02].text / evidence_rationale",
+          "issue": "التناقض بين البطاقة والسجل وداخل السجل: البطاقة تقصر 8200 على مثال المصدر، وتذكر تحذير الطفرات؛ rationale يعامل قيمة البدء كأنها غير موثقة ويحذفها من النواة، ولا يعكس التحذير. صفحة StockCharts الأصلية تدعم 8200 ضمن المثال فقط، وتقول إن طفرات الحجم قد تسبب حركة حادة تحتاج فترة استقرار غير محددة.",
+          "proposed_value": "اجعل الادعاء الفعال أضيق هكذا: «يصف المصدر OBV بأنه مجموع تراكمي، ويقول إن القيمة المطلقة ليست مهمة؛ وفي المثال المنشور فقط تساوي القيمة الأولى 8200 حجم الفترة الأولى بإشارته بعد تعيينها. ويحذر من أن طفرات الحجم قد تسبب حركة حادة تتطلب فترة استقرار، دون تحديد مدتها». حدّث rationale ليقرر أن 8200 اصطلاح المثال لا قاعدة عامة، وأن تحذير الطفرات مسند بلا مدة ثابتة.",
+          "reason": "النص الحالي قريب من المصدر لكن rationale يناقضه ويطمس حدود التعميم. التحديد المثالّي يمنع تحويل تهيئة StockCharts إلى اصطلاح عام، وإضافة التحذير تطابق البطاقة والمصدر؛ لا ينتج عن ذلك أي حكم أداء.",
+          "source_id": "S-P4-06"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "claim: «OBV مجموع تراكمي، وقيمة البدء مرتبطة بحجم الفترة الأولى بإشارته؛ والقيمة المطلقة ليست موضع التركيز في تفسير المصدر.» editorial_action: توثيق اصطلاح التهيئة وعدم مقارنة مستويات مطلقة بلا مراعاة البداية والوحدة. لا يذكر الحمولة تحذير طفرات الحجم، ولا تقصر القيمة الأولى على المثال.",
+          "evidence_locator": "StockCharts S-P4-06، Calculating OBV وInterpreting OBV؛ السجل JSON، source_claim_payload للأسطر 77–85، مقابل الادعاء والرationale في الأسطر 51–56؛ بطاقة الأسطر 6–10.",
+          "field": "claims[K-P4-004-C02].source_claim_payload",
+          "issue": "الحمولة المحفوظة لا تطابق الادعاء الفعال أو البطاقة: تعمم اصطلاح البدء وتغفل تحذير الطفرات. وبحسب المخطط هي حمولة الادعاء الأصلية المحفوظة؛ لا ينبغي استبدالها أو حذفها بصمت.",
+          "proposed_value": "اترك source_claim_payload الحالي كما هو كقيمة تاريخية. أضف مقابله تصحيحاً فعالاً مؤرخاً/قابلاً للتتبع يقول: «التهيئة 8200 واردة في المثال فقط وليست قاعدة عامة؛ المصدر يصف OBV بأنه running total، ويقول إن القيمة المطلقة غير مهمة، ويحذر من طفرات الحجم التي قد تستلزم فترة استقرار غير محددة». اربط التصحيح بـS-P4-06 وبملاحظة المراجعة، واحتفظ بالقيمة القديمة حرفياً.",
+          "reason": "هذا يفصل الحمولة الأصلية عن دلالة السجل الحالية مع حفظ التاريخ، ويعالج كلا الإغفالين دون الادعاء بقاعدة تهيئة عامة أو مدة محددة.",
+          "source_id": "S-P4-06"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "«يتغير المستوى المطلق وفق نقطة بدء السلسلة وبيانات الحجم، لذلك تقرأ البنية والقمم والقيعان ضمن سلسلة متجانسة لا كحد سعري.» القيمة مكررة في مساري الاسترجاع وكلاهما بلا scope_gate.",
+          "evidence_locator": "StockCharts S-P4-06، anchors #how_is_obv_calculated و#how_do_you_interpret_obv؛ بطاقة الأسطر 6–8 و15–16؛ سجل retrieval.search_fields وfield_metadata، الأسطر 486–490 و539–543.",
+          "field": "retrieval.search_definition وretrieval.field_metadata[search_definition]",
+          "issue": "جوهر المعادلة سليم، لكن «ضمن سلسلة متجانسة» توجيه تحريري لا قاعدة يقررها المصدر، وعبارة اختلاف المستوى وفق بيانات الحجم أوسع من الاقتباس دون تمييز الاشتقاق الرياضي. غياب بوابة النطاق يسمح باسترجاع التفسير خارج حدوده.",
+          "proposed_value": "في المسارين: أبقِ معادلة الأعلى/الأدنى/المساوي، وقل إن المصدر يصف OBV بأنه مجموع تراكمي وإن القيمة المطلقة ليست مهمة؛ ووضّح أن 8200 قيمة بدء للمثال لا قاعدة عامة. أضف أن استخدام سلسلة متسقة عند المقارنة اقتراح قابلية تكرار تحريري، لا شرط يفرضه المصدر. اجعل scope_gate: «حساب OBV من الإغلاق الحالي والسابق وحجم الفترة؛ التفسير فقط كما تصفه أقسام S-P4-06، بلا تعميم تجريبي إلى أسواق/منصات أخرى».",
+          "reason": "المعادلات مدعومة مباشرة؛ أما تجانس السلسلة فشرط مقارنة مقترح يجب ألا يبدو كاقتباس. المصدر يصرح بعدم أهمية القيمة المطلقة ويعرض اصطلاح البدء في مثال بعينه فقط.",
+          "source_id": "S-P4-06"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "«استخدم OHLCV من أصل/زوج ومنصة وسوق وإطار واحد... والإغلاق الأخير المكتمل... وأي متوسط... التاريخ القصير أو المفقود يضعف المقارنة.» القيمة مكررة في المسارين وبلا scope_gate.",
+          "evidence_locator": "StockCharts S-P4-06، Calculating OBV وInterpreting OBV/Divergences؛ البطاقة، الأسطر 15–16؛ السجل JSON retrieval، الأسطر 493–497 و546–550.",
+          "field": "retrieval.search_application_conditions وretrieval.field_metadata[search_application_conditions]",
+          "issue": "يمزج بين ضوابط التكرار المقترحة وبين متطلبات قد تُفهم على أنها من المصدر؛ لا يذكر S-P4-06 قاعدة الإغلاق المكتمل أو قيود قصر/فقد التاريخ، ولا توصي البطاقة بمتوسط أو معيار له. المحاور والتزامن غير محددين في المصدر.",
+          "proposed_value": "في المسارين: «للتكرار فقط، سجّل سلسلة الإغلاق وحجم الفترة ومصدر/وحدة الحجم واصطلاح البدء؛ هذه ضوابط تحريرية مقترحة لا متطلبات StockCharts. إذا قارنت الاتجاه أو التباعد، فصرّح بقاعدة المحاور ومحاذاتها؛ لا تحدد S-P4-06 خوارزمية pivots أو معيار قرب القمم. لا تنسب للمصدر أثراً كمياً لقصر التاريخ أو فقده، ولا إعداد متوسط موصى به». عيّن scope_gate إلى نطاق S-P4-06 ووسم هذه الشروط بأنها اقتراحات البطاقة.",
+          "reason": "هذا يطابق القسم الموسوم في البطاقة بأنه شروط تحريرية مقترحة، ويزيل الادعاءات غير المسندة عن أثر طول/فقد التاريخ والمتوسط.",
+          "source_id": "S-P4-06"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "المثال «الصالح» يسمي قمتين سعريتين متقاربتين، بعد تثبيت pivots على 4H، مع فشل OBV في تجاوز قمته السابقة تباعداً محتملاً؛ المثال نفسه مكرر في metadata.",
+          "evidence_locator": "StockCharts S-P4-06، anchor #how_do_you_read_obv_divergences؛ البطاقة، الأسطر 8 و20؛ السجل JSON retrieval، الأسطر 507–511 و560–564.",
+          "field": "retrieval.search_examples وretrieval.field_metadata[search_examples]",
+          "issue": "المثال لا يطابق حرفياً وصف StockCharts للتباعد الهابط الذي يقتضي ارتفاع السعر/قمة أعلى مقابل هبوط OBV/قاع أدنى؛ «متقاربتين» و4H ومحاورها لا يحددها المصدر. كما أن البطاقة نفسها تقول إن هذا لا يصنف تلقائياً كتباعد مصدرّي.",
+          "proposed_value": "استبدل المثال الفعال في المسارين بمثال وصفي موسوم: «وفق وصف S-P4-06 فقط: يتحرك السعر صعوداً أو يسجل قمة أعلى، فيما يتحرك OBV هبوطاً أو يسجل قاعاً أدنى؛ يعرض المصدر ذلك كتنبيه إلى انعكاس محتمل، لا كقاعدة تنفيذ أو تحقق مستقل. أما قمتان متقاربتان مع عدم تجاوز OBV قمته السابقة فلا تصنفان وحدهما تباعداً منشوراً دون قاعدة إضافية معلنة». ضيّق المثال المضاد لمقارنة قيم مطلقة فقط عند اختلاف التهيئة أو الوحدات.",
+          "reason": "التعريف في المصدر محدد بنمط اتجاه/قمة أو قاع؛ القمم المتقاربة و4H اختيارات تطبيقية غير مسندة. صياغة التنبيه الاحتمالي تمنع تقديمه كإشارة مؤكدة.",
+          "source_id": "S-P4-06"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "«لا يساوي OBV قيمة CVD، ولا يثبت شراء taker أو تراكم حيتان أو حجم مؤسسي، ولا يصلح مستوى OBV دعمًا سعريًا. التباعد وحده ليس إشارة دخول.» مكرر وبلا scope_gate.",
+          "evidence_locator": "StockCharts S-P4-06، Calculating OBV وInterpreting OBV/Divergences؛ البطاقة، الأسطر 8 و13 و25؛ السجل JSON retrieval، الأسطر 500–504 و553–557.",
+          "field": "retrieval.search_limitations وretrieval.field_metadata[search_limitations]",
+          "issue": "قيود CVD/taker/الهوية استنتاج من متغيرات معادلة OBV وليست تصريحات حرفية للمصدر؛ وقول «التباعد وحده ليس إشارة دخول» قد يوحي بأن المصدر اختبر عدم صلاحيته، بينما المصدر يعرضه كإنذار محتمل ولا يحدد قواعد دخول/تنفيذ. يلزم تمييز المنسوب عن الاشتقاق.",
+          "proposed_value": "في المسارين: «بحسب بنية المعادلة، يوقّع OBV حجم الفترة بمقارنة الإغلاقين، لا بوسم جهة المبادرة للصفقات؛ لذلك لا يساوي بذاته تدفقاً صفقيّاً/ CVD ولا يثبت شراء taker أو هوية المشاركين. دعم/مقاومة OBV المذكور في المصدر يخص خط المؤشر. يعرض المصدر التباعد كتنبيه لاحتمال انعكاس ولا يحدد به وحده قاعدة دخول أو تنفيذ، ولا يقدم تقديراً عاماً للربحية». أضف scope_gate يوضح أن تفصيل CVD/taker اشتقاق رياضي لا قول مباشر من StockCharts.",
+          "reason": "التمييز يبقي القيود المفيدة التي تقرها البطاقة، لكنه يمنع نسبة مصطلحات أو نتائج أداء إلى المصدر، ويفرق بين عدم وجود قاعدة تنفيذ في المصدر وبين إثبات فشل استراتيجية.",
+          "source_id": "S-P4-06"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "كل حقول البحث وmetadata لها scope_gate=null؛ النطاق الموحد asset_or_domain=all_assets مع data_fields وunits فارغين وtimeframe=source_defined. scope_origin يقول إن الفراغ غير محدد لا عالمي، لكن all_assets صريح.",
+          "evidence_locator": "سجل JSON، scope الأسطر 366–374 وretrieval scope_gate الأسطر 470–512 و523–565؛ البطاقة، الأسطر 10 و13 و16 و25؛ سجل المصدر S-P4-06، نطاق «OBV calculation and chart interpretation sections»؛ مذكرة الأدلة، الأسطر 37–41.",
+          "field": "retrieval.scope_gate (جميع search_fields وfield_metadata)؛ scope.asset_or_domain/data_fields/units/timeframe",
+          "issue": "النطاق الفعال أوسع من الدليل/البطاقة: S-P4-06 تعليمي، يعرض أمثلة أسهم ولا يثبت انتقال تفسيره إلى الكريبتو أو جميع الأصول/المنصات. كما لا يقيّد نطاق السجل صراحةً بالحقول التي تتطلبها معادلة OBV، ولا يمنع مسارات الاسترجاع من تجاوز ذلك.",
+          "proposed_value": "ضيّق النطاق النشط إلى «سلسلة فترات ذات إغلاق حالي وسابق وحجم فترة، مع OBV سابق؛ لا يثبت المصدر صلاحية تفسيرية عامة عبر فئات الأصول». حدّث data_fields إلى الإغلاق الحالي والسابق، حجم الفترة، وOBV السابق؛ units إلى وحدة حجم معلومة ومتسقة داخل السلسلة؛ timeframe إلى «فترة المصدر/السلسلة، بلا إطار زمني معياري». أبقِ قيد السوق/المصدر كما هو إن كان يصف سلسلة مقارنة واحدة، وعيّن scope_gate للحقول التفسيرية إلى وصف S-P4-06 فقط مع التصريح بعدم إثبات النقل إلى الكريبتو/المنصات.",
+          "reason": "المعادلة نفسها عامة كحساب على الحقول المذكورة، لكن صلاحية التفسير ونطاق النقل غير مثبتين. الحقول الفارغة لا تعني العالمية بحسب scope_origin، إلا أن قيمة all_assets الحالية تعمم صراحةً. البطاقة تفصل الحساب الجبري عن النقل السوقي.",
+          "source_id": "S-P4-06"
+        },
+        {
+          "claim_disposition": "exclude",
+          "current_value": "مصدر Binance Spot REST Market API موجود في record_sources بحالة DRAFT وclaim_locator=RECORD_LEVEL_ONLY وsupport_verdict=UNASSIGNED_RECORD_LEVEL_SOURCE؛ البطاقة ومراجع الادعاءات الفعالة تسند موضوع OBV إلى S-P4-06 فقط.",
+          "evidence_locator": "السجل JSON، record_sources الأسطر 387–417؛ source_registry_csv، صف S-P4-03؛ البطاقة، الأسطر 10 و13.",
+          "field": "record_sources[S-P4-03]",
+          "issue": "ارتباط PR8 التاريخي بالمصدر S-P4-03 لا يجعله دليلاً على تعريف OBV أو قيوده، وقد يضلل مستخدم السجل إذا اعتبره مصدراً فعالاً. السجل يصرح حالياً بأنه غير معيّن لادعاء، وهو تمييز صحيح يجب الحفاظ عليه.",
+          "proposed_value": "اجعل S-P4-06 المصدر الفعال لادعاءات K-P4-004؛ احتفظ بـS-P4-03 وسطره وبياناته في legacy payload/تاريخ الترحيل مع وسمه بأنه ارتباط مصدر سجلّي قديم غير مسند لأي ادعاء في هذه البطاقة، لا تحذفه من التاريخ ولا تستخدمه لدعم retrieval أو claim.",
+          "reason": "سجل المصادر يحدد S-P4-03 بوثائق Binance Spot Kline وبيانات taker-buy، لكنه لا يثبت تعريف OBV؛ بطاقة المعرفة لا تعرضه مصدراً، ومراجع C01–C09 مرتبطة بـS-P4-06.",
+          "source_id": "S-P4-03"
+        }
+      ],
+      "history_preservation_requirements": [
+        "لا تحذف أو تستبدل قيم PR8 أو الحمولة source_claim_payload الأصلية؛ احتفظ بها حرفياً في السجل التاريخي/legacy.",
+        "سجّل أي قيمة فعالة مصححة كملاحظة تصحيح جديدة قابلة للتتبع، مع القيمة السابقة والجديدة والسبب وlocator وS-P4-06 وحكم retain/narrow/suspend/exclude.",
+        "لا تغيّر knowledge_state=DRAFT أو approval_state=PENDING، ولا تستنتج اعتماداً من نجاح التحقق أو اتساق السجل.",
+        "احتفظ بسجل S-P4-03 كارتباط تاريخي غير معيّن لادعاء، حتى لو لم يعد مصدراً فعالاً لدعم محتوى OBV.",
+        "اربط أي إعادة مراجعة مستقبلية ببصمتي البطاقة والسجل بعد التصحيح؛ البصمتان الواردتان هنا تخصان الملفات الحالية فقط.",
+        "لا تحذف التاريخ القديم ولا تعِد كتابة نتيجة المراجعة السابقة؛ أضف تسوية C02 وأي تصحيحات retrieval كسجل لاحق مستقل."
+      ],
+      "id": "K-P4-004",
+      "notes": "لم تُعدّل أي ملف. قورنت البطاقة بالسجل الموحد وبنسخة canonical_records.jsonl: كائن K-P4-004 في السجل الموحد مطابق للكائن في canonical_records.jsonl. فُحصت source registry/evidence notes وcard provenance وتقرير Phase 4.2.2 والمواصفة المحددة. DRAFT/PENDING محفوظتان. الحكم REVISE بسبب تناقض C02 ومسارات retrieval والنطاق، لا بسبب نجاح/فشل اتساق آلي ولا باعتباره دليلاً على صحة محتوى سوقي. SHA-256 البطاقة والسجل كما في الحقول أعلاه.",
+      "record_sha256": "4f2ab35faead400c14650befbe486ccf947acb053c72b58b1cafe0560f06c7a3",
+      "scope_alignment": "يوجد عدم تطابق يستلزم التضييق: النطاق all_assets وscope_gate الفارغ أوسع من أمثلة S-P4-06 وحدود البطاقة. الحساب قابل للتطبيق جبرياً فقط على سلسلة الإغلاقات وحجم الفترة اللازمة؛ لا يثبت المصدر انتقال التفسير إلى كل الأصول أو الكريبتو. شروط توثيق المنصة/الوحدة والمحاور في البطاقة إجرائية مقترحة وليست مواصفات مصدرية. روابط RELATED_TO موسومة بوضوح بأنها MIGRATION_NOTE وليست أدلة محتوى.",
+      "unresolved_gaps": [
+        "archive_hash في سجل المصدر/المراجع يحسب مذكرة الأدلة المحلية لا نسخة ثابتة من صفحة StockCharts الأصلية؛ تم التحقق من الصفحة المسجلة الحالية، لكن لا يمكن بهذه الملفات إثبات تطابق بايتاتها مع نسختها عند تاريخ 2026-12-09.",
+        "لا يحدد S-P4-06 خوارزمية pivots أو سماحية القمم المتقاربة أو إطاراً زمنياً معيارياً؛ لذلك تبقى أمثلة هذه البطاقة مشروطة بقواعد تطبيق معلنة ولا يمكن نسبتها للمصدر.",
+        "لا يوجد في المصادر المسجلة اختبار مستقل لأداء OBV/التباعد في الكريبتو أو عبر المنصات والمنتجات؛ الادعاءات التجريبية تبقى معلقة/مستبعدة لا مثبتة.",
+        "S-P4-03 محفوظ كارتباط مصدر على مستوى السجل فقط؛ لا يوجد له تعيين claim-level في K-P4-004، ولا أستخدمه للتحقق من ادعاءات OBV."
+      ],
+      "verdict": "REVISE"
+    },
+    {
+      "card_sha256": "0cda4c543b101b02f622cecfa29ba140e4795c6926294c1797e59619fce991dc",
+      "claim_source_alignment": "C01 وC02 مدعومان مباشرة من S-P4-07؛ C03 اشتقاق مشروط كما ينبغي مع غياب تحويل صريح لـm أو صيغة CVD؛ C04 مدعوم بتعريف §2.1؛ C05 مدعوم لكن text/payload/rationale غير متسقة؛ C06 استدلال حدودي سليم؛ C07 يتلقى تأكيداً لوجود حقول Kline من S-P4-03 لكن لا لصيغة delta المنشورة، وهو معلق في البطاقة والسجل؛ C08 نصه أوسع من payload ويحتاج وسم استنتاج OBV بوضوح؛ C09 إجراء تحريري لا قاعدة مصدرية كما يقر rationale. لا يمثل نجاح الاتساق أو الاختبارات إثباتاً لصحة المحتوى.",
+      "field_findings": [
+        {
+          "claim_disposition": "narrow",
+          "current_value": "asset_or_domain=all_assets; market=venue_specific_spot_or_derivative; venues=[], data_fields=[], units=[]; timeframe=source_defined.",
+          "evidence_locator": "S-P4-07: قسما Trade Streams وAggregate Trade Streams؛ S-P4-08: Abstract، §3.1 (NYSE TAQ، 50 سهماً، أبريل 2010)، §§2.1–2.3 و§5.",
+          "field": "scope.asset_or_domain / market / venues / data_fields / units",
+          "issue": "المجال النشط أوسع من البطاقة ومراجعها: S-P4-07 يوثق Binance Spot WebSocket فقط، بينما النتيجة التجريبية لـS-P4-08 تخص بيانات وأسهم العينة المدروسة؛ لا يوجد سند في هذين المصدرين لتعميم مشتقات أو جميع الأصول. الحقول الخالية لا تلغي قيمة all_assets ولا تقيد الاسترجاع.",
+          "proposed_value": "قصر النطاق على تعريفات Binance Spot WebSocket (حقول الصفقات) وOFI وفق تعريف دراسة Cont؛ وقصر النتيجة التجريبية على عينة NYSE TAQ ذات 50 سهماً أميركياً في أبريل 2010. اذكر الحقول: p,q,T,m في streams؛ وأسعار وكميات أفضل bid/ask في تعريف OFI. لا تعمم إلى Futures/Perpetual أو كريبتو تجريبياً.",
+          "reason": "المصدران يحددان مجالين مختلفين ومحدودين، والبطاقة نفسها تنص على عدم تعميم Binance Spot أو نقل نتيجة الأسهم إلى الكريبتو. مجال all_assets مع Spot-or-derivative لا يطابق تلك الحدود.",
+          "source_id": "S-P4-07;S-P4-08"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "CVD الصفقي يتبع جهة المبادرة المشتقة من «علامة aggressor موثقة»؛ صيغة شراء taker ناقص بيع taker؛ ويتضمن التعريف أيضاً Kline delta وOFI.",
+          "evidence_locator": "S-P4-07: Aggregate Trade Streams وTrade Streams، مقدمة كل stream وحقول الاستجابة p,q,T,m ووصف m: “Is the buyer the market maker?”؛ تقابلها البطاقة §7–9.",
+          "field": "retrieval.search_fields[search_definition] وretrieval.field_metadata[search_definition]",
+          "issue": "صياغة «علامة aggressor موثقة» تعرض m كما لو كان حقلاً مباشراً لاتجاه المبادرة. Binance يعرّف m بأنه هل المشتري market maker، ولا ينص على تحويل m إلى taker buy/sell أو على صيغة CVD. كما لا يميز النص بوضوح بين الاشتقاق التشغيلي المشروط والنص المصدر.",
+          "proposed_value": "تقول Binance Spot Trade Streams وAggregate Trade Streams إن m يحدد هل المشتري market maker، مع p وq وT. يمكن تعريف تدفق موقّع تشغيلياً فقط بعد إعلان قاعدة تحويل m إلى جهة taker والتحقق منها، وتوحيد الرمز والوحدة والفترة والتغطية؛ لا تسمي Binance m حقلاً aggressor ولا تنسب إليها صيغة CVD.",
+          "reason": "يحفظ ذلك المعلومة المباشرة ويعرض الاشتقاق كاشتقاق مشروط، مطابقاً للبطاقة ولـC01 وC03، دون ادعاء أن المصدر يحدد جهة المبادرة صراحةً.",
+          "source_id": "S-P4-07"
+        },
+        {
+          "claim_disposition": "suspend",
+          "current_value": "«يمكن لحقول حجم taker-buy المجمعة والموثقة أن تدعم تقدير دلتا على مستوى الشمعة»؛ والبطاقة لا تعرض هذا كادعاء فعال، فيما K-P4-005-C07 مصنف SUSPEND.",
+          "evidence_locator": "S-P4-03: GET /api/v3/klines > Responses، tuple fields [5] Volume، [7] Quote asset volume، [9] Taker buy base asset volume، [10] Taker buy quote asset volume؛ لا تظهر معادلة دلتا في هذا الموضع. السجل: C07 وsource_claim_payload؛ البطاقة §39.",
+          "field": "retrieval.search_fields[search_definition] وretrieval.field_metadata[search_definition] — فقرة Kline",
+          "issue": "مسار الاسترجاع يعيد تقديم موضوع Kline كحقيقة فعالة رغم تعليق C07 واستبعاده من نص البطاقة. المصدر الأصلي المسجل يثبت وجود حقول الحجم، لكنه لا ينشر معادلة دلتا في موضع Kline؛ فلا يجوز للمسار تجاوز حالة الادعاء أو البطاقة.",
+          "proposed_value": "احذف من التعريف الفعال ادعاء أن Kline يثبت/يدعم دلتا شمعة. أبقِ C07 معلّقاً في الاسترجاع إلى أن تُواءم البطاقة والسجل بمراجعة مستقلة. ويمكن فقط تسجيل ملاحظة غير استنتاجية بأن مخطط Spot Kline يسرد حقول إجمالي الحجم وtaker-buy؛ لا تعرضها كصيغة دلتا أو كـCVD.",
+          "reason": "الصفحة الأصلية تؤكد الحقول [5] و[7] و[9] و[10]، لكنها لا تسمي صيغة دلتا؛ والأهم أن الادعاء ما زال معلقاً والبطاقة تقول صراحة إنها لا تستعمل S-P4-03 لإسناد صيغة Kline هنا. يجب ألا يعيد Retrieval تقديم ادعاء معلّق كحقيقة.",
+          "source_id": "S-P4-03"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "«يُشتق من تغيرات أفضل bid/ask والطوابير مع الإضافات والتنفيذ والإلغاء وفق تعريف الدراسة».",
+          "evidence_locator": "S-P4-08: §2.1، تعريف e_n وOFI_k؛ الفقرة التفسيرية لانخفاض q^B بوصفه إزالة بسبب market sell أو cancel، وبالمثل عند تغير السعر؛ وانظر claim C04 والبطاقة §11.",
+          "field": "retrieval.search_fields[search_definition] وretrieval.field_metadata[search_definition] — تعريف OFI",
+          "issue": "الجوهر مدعوم، لكن عبارة التجميع قد تُفهم على أن سبب كل تغير في الطابور معلوم على نحو فريد. الورقة تشرح أن نقص الكمية قد ينتج من تنفيذ سوقي أو إلغاء، وتعريفها يحسب مساهمة الحدث من تغير السعر والكمية لا من تعيين مؤكد لسبب كل تغير.",
+          "proposed_value": "OFI في تعريف Cont et al. مجموع مساهمات أحداث مبنية على تغيرات أسعار وكميات طوابير أفضل bid/ask خلال فترة؛ تشمل آثاره مساهمات السوق والحد والـcancel، لكن لا تحدد البيانات بالضرورة سبب كل تغير مفرد على نحو فريد. لا تعمم هذا التعريف على كل منتج يسمى OFI.",
+          "reason": "يحافظ على التعريف المنشور وعلى تحذير البطاقة من الجزم بسبب كل تغير، ويمنع توسيع صياغة الاسترجاع إلى معرفة أسباب الأحداث.",
+          "source_id": "S-P4-08"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "المثال الإيجابي يصف Binance Spot trades مع «علم موثق» لبناء CVD؛ ويضيف Kline موثقاً لحساب دلتا تجميعية. المثال السلبي يذكر حجم الشمعة الخضراء وdelta Kline.",
+          "evidence_locator": "S-P4-07: Trade Streams وAggregate Trade Streams؛ S-P4-08: §2.1؛ سجل K-P4-005-C02,C03,C07 وcontent_tests K-P4-005-PT/CX.",
+          "field": "retrieval.search_fields[search_examples] وretrieval.field_metadata[search_examples]",
+          "issue": "عبارة «علم موثق» قد تُفهم كأن m نفسه اتجاه taker/aggressor مباشر، ومثال Kline يعيد تفعيل مضمون C07 المعلق. الأمثلة الفعالة يجب أن تطابق قيد البطاقة: تحويل معلن ومتحقق لـm؛ ولا تعرض Kline delta كادعاء حالي.",
+          "proposed_value": "مثال ينطبق: Binance Spot Trade Stream يحوي p,q,T,m لنافذة ورمز محددين، مع قاعدة تحويل buyer-is-maker إلى جهة taker معلنة ومتحقق منها وتغطية معلومة؛ الناتج تدفق موقّع تشغيلي مشروط. Aggregate Trade Stream يسمى تدفقاً مجمعاً لأمر taker لا سجلاً خاماً لكل تنفيذ. مثال لا ينطبق: OHLCV غير موقع وحده لحساب CVD/OFI وفق التعريفين. احذف مثال Kline delta من المسار النشط ما دام C07 معلقاً.",
+          "reason": "هذه الصياغة تعكس شرط C03 والتمييز المباشر في C02 والاختبارين المفاهيميين؛ وتمنع التسويق لادعاء Kline المعلق كحالة صالحة.",
+          "source_id": "S-P4-07;S-P4-08;S-P4-03"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "يقول إن CVD لا يحسب صفقيّاً من OBV أو لون الشمعة أو حجم غير موقع؛ وإن دلتا الشمعة التجميعية لا تكشف مسار الصفقات؛ ثم يقيّد التعميم والسببية والربحية.",
+          "evidence_locator": "S-P4-07: حقول Trade Streams؛ S-P4-08: §2.1 و§5 والحاشية 3؛ ملاحظة البطاقة §20 وC08 locator في السجل؛ S-P4-06: “Calculating OBV” يعرّف OBV من حجم الفترة واتجاه الإغلاق، ولا يقدم مقارنة مع CVD/OFI.",
+          "field": "retrieval.search_fields[search_limitations] وretrieval.field_metadata[search_limitations]",
+          "issue": "حدود OHLCV/OFI مدعومة عند قصرها على المدخلات المطلوبة، لكن البطاقة تسجل أن مقارنة OBV وحقول Kline غير مثبتة ضمن S-P4-07/08، وأن C08 لم يثبت مساواة OBV أو عدمها كمقارنة مصدرية. كما أن الإشارة إلى candle delta تعتمد على ادعاء Kline المعلق.",
+          "proposed_value": "لا يحسب التدفق الموقّع وفق التعريف التشغيلي دون كميات تنفيذ وعلامة اتجاه قابلة للتفسير؛ ولا يحسب OFI وفق Cont دون أحداث أفضل bid/ask وكميات طوابيرها. لا تعرض OBV أو Kline delta كبديل/مكافئ أو كحقيقة مصدرية في هذا السجل؛ أبقِ مقارنة OBV خارج الادعاء المصدري حتى تُصغ كتفسير محدود بمراجعها. لا تعمم نتيجة الدراسة إلى السببية أو الكريبتو أو الربحية.",
+          "reason": "المصادر المسجلة تثبت حقول streams وتعريف OFI وحدوده، لكنها لا تقدم مقارنتها المباشرة مع OBV؛ كما أن card C07 معلّق. هذا يطابق تحفظات البطاقة وsource_claim_payload لـC08.",
+          "source_id": "S-P4-06;S-P4-07;S-P4-08;S-P4-03"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "كل عناصر search_fields وfield_metadata الستة تحمل scope_gate=null؛ search_tags تتضمن «جهة المبادرة».",
+          "evidence_locator": "K-P4-005.json: retrieval.search_fields lines 507–549 وfield_metadata lines 560–602؛ S-P4-07: وصف m؛ S-P4-08: Abstract و§3.1.",
+          "field": "retrieval.search_fields وretrieval.field_metadata — scope_gate؛ search_tags",
+          "issue": "لا يوجد بوابة نطاق لأي مسار نشط رغم اختلاف نطاق Binance Spot عن عينة Cont، وقد توحي «جهة المبادرة» بأن المصدر يوفر حقل aggressor مباشر. التكرار في field_metadata يكرر نفس القيم غير المقيدة.",
+          "proposed_value": "ضع scope_gate موحداً وصريحاً لكل حقل ومسار metadata: «تعريفات Binance Spot فقط لحقول streams؛ OFI حسب تعريف Cont؛ النتيجة التجريبية NYSE TAQ/50 سهماً/أبريل 2010 فقط؛ CVD تحويل مشروط؛ لا Kline delta فعال ولا تعميم كريبتو/مشتقات». استبدل وسم «جهة المبادرة» بوسم buyer-is-maker / جهة taker مستنتجة بشروط.",
+          "reason": "البوابة تمنع الاسترجاع خارج السوق والعينة المسجلين، وتمنع التباس الوصف المباشر m بالاستدلال المشروط. ينبغي أن تطابق metadata المكررة نفس التقييد الفعال.",
+          "source_id": "S-P4-07;S-P4-08"
+        },
+        {
+          "claim_disposition": "retain",
+          "current_value": "نص claim يقول إن العلاقة ضمن عينة الأسهم والفترة المدروستين؛ payload يحدد NYSE TAQ؛ evidence_rationale يقول إن تسمية NYSE TAQ والتفاصيل حُذفت لعدم ثبوتها في الملاحظات المحلية.",
+          "evidence_locator": "S-P4-08: Abstract يذكر NYSE TAQ و50 U.S. stocks؛ §3.1 “The trades and quotes (TAQ) data” يحدد شهراً تقويمياً واحداً (April 2010)؛ §§2.2–2.3 و§5؛ footnote 3.",
+          "field": "claims[K-P4-005-C05].text / evidence_rationale / source_claim_payload.claim",
+          "issue": "الحقول الثلاثة غير متوائمة، كما أن rationale أصبح متقادماً: المصدر الأصلي المسجل يذكر صراحة NYSE TAQ و50 سهماً أميركياً، ويحدد §3.1 فترة أبريل 2010. النص الحالي لا يبالغ، لكن الحمولة والرationale لا تعكسان تدقيق المصدر الأصلي.",
+          "proposed_value": "وحّد claim والنص في rationale والحمولة على: «تجد الدراسة علاقة قصيرة الأجل بين OFI وتغير السعر، ومعامل أثر عكسي الارتباط بالعمق، في بيانات NYSE TAQ لـ50 سهماً أميركياً خلال أبريل 2010؛ لا تعميم سببي/كريبتو». حدّث rationale ليقول إن هذا التحديد مدعوم مباشرة من الملخص و§3.1، مع إبقاء حاشية 3 كتحفظ على احتمال التداخل الميكانيكي.",
+          "reason": "النسخة الحالية تحمل نسخة أوسع وأخرى أكثر تحديداً وتقول إن التفصيل غير مثبت، بينما النص الأصلي يثبت العينة والسوق والفترة. توحيد الصياغة يحسن الدقة دون توسيعها خارج المصدر.",
+          "source_id": "S-P4-08"
+        },
+        {
+          "claim_disposition": "suspend",
+          "current_value": "C07 review_disposition=SUSPEND وevidence_strength=INSUFFICIENT؛ rationale يقول إن محتوى المصدر الأولي/الرد الكامل لإثبات حقول Kline والمعادلة غير متاح، بينما retrieval يعرض Kline delta كدعم فعّال.",
+          "evidence_locator": "S-P4-03: GET /api/v3/klines Responses [5],[7],[9],[10]؛ لا صيغة دلتا في وصف الحقول. البطاقة §39؛ record C07 review_disposition وsource_claim_payload؛ phase4.2.2 reference §25.",
+          "field": "claims[K-P4-005-C07].evidence_rationale / source_claim_payload / retrieval linkage",
+          "issue": "الصفحة الأصلية المسجلة أصبحت متاحة للتحقق وتثبت حقول [5],[7],[9],[10]، لذلك سبب التعليق بصيغته الحالية («المصدر غير متاح») متقادم. لكنها لا تنشر صيغة delta؛ والبطاقة نفسها تترك Kline خارج الادعاء وتصرح بعدم إسناد صيغته هنا. لا ينبغي تحويل هذا إلى رفع تلقائي للتعليق.",
+          "proposed_value": "أبقِ C07 معلّقاً في المسار النشط؛ حدّث rationale فقط ليقول: «S-P4-03 يؤكد حقول إجمالي الحجم وحجم taker-buy في Kline، لكنه لا ينشر صيغة delta؛ البطاقة الحالية لا تتبنى هذا الادعاء. يلزم توحيد البطاقة والسجل ومراجعة الاشتقاق كوحدة/نافذة محددة قبل تفعيله». احذف Kline delta من retrieval إلى ذلك الحين.",
+          "reason": "المصدر يثبت المدخلات الخام وليس الصيغة كتصريح مصدر مباشر؛ كما أن حالة السجل والبطاقة هما تعليق/استبعاد. بذلك تُحفظ الحالة التحفظية دون تقديم تعليق سببُه القديم على أنه لا يمكن فتح المصدر.",
+          "source_id": "S-P4-03"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "نص claim: «شموع OHLCV القياسية أو OBV لا تستعيد علامة كل صفقة ولا تعادل CVD/OFI»؛ payload يطلب تضييقها ويعلّق مقارنة OBV؛ review_disposition=NARROW.",
+          "evidence_locator": "S-P4-06: “Calculating OBV”؛ S-P4-07: Trade Streams والحقول p,q,T,m؛ S-P4-08: §2.1؛ البطاقة §20؛ record C08 text وsource_claim_payload.",
+          "field": "claims[K-P4-005-C08].text / source_claim_payload / review_disposition",
+          "issue": "النص النشط لا يعكس الإجراء التحريري المسجل في payload، ويعرض مقارنة OBV باعتبارها حقيقة مركبة رغم أن البطاقة تقول إنها غير مثبتة هنا كمقارنة مصدرية. يمكن إبقاء حد المعلومات في OHLCV/OFI، لكن يجب تمييزه عن نتيجة مصدرية وعن صيغة OBV.",
+          "proposed_value": "«OHLCV غير الموقع وحده لا يحتوي اتجاهات التنفيذ اللازمة للتدفق الموقّع أو أحداث أفضل الأسعار والطوابير اللازمة لـOFI وفق دراسة Cont. ووفق تعريف StockCharts، OBV يجمع حجم الفترة بإشارة مستندة إلى مقارنة الإغلاق بالإغلاق السابق؛ هذا اختلاف في المدخلات والتعريف، لا ادعاء من المصادر بأن OBV يعادل أو يقيس CVD/OFI». عدّل النص وpayload والرationale لتتطابق.",
+          "reason": "مخطط OBV في المصدر المسجل مبني على حجم الفترة واتجاه الإغلاق، بينما S-P4-07 يوثق حقول تداول وS-P4-08 يعرف OFI بأحداث دفتر. يمكن استنتاج اختلاف المدخلات، لكن يجب وسم ذلك تفسيراً لا نصاً مباشراً، كما يقضي rationale الحالي.",
+          "source_id": "S-P4-06;S-P4-07;S-P4-08"
+        }
+      ],
+      "history_preservation_requirements": [
+        "عدم حذف أو استبدال قيم PR8 الأصلية في legacy_payloads أو أي مسار تاريخي؛ سجّل القيمة الفعالة المقترحة والتعديل وسببه ومصدره كتصحيح قابل للتتبع.",
+        "الإبقاء على knowledge_state=DRAFT وapproval_state=PENDING؛ لا اعتماد ولا ترقية.",
+        "الإبقاء على حالة C07 معلّقة في الاسترجاع إلى أن توائم البطاقة والسجل ويُراجع الاشتقاق؛ لا تعِد تقديم القيمة القديمة كحقيقة مثبتة.",
+        "لا تحذف سجل review_history أو نتيجة REVISE السابقة؛ أضف سجل مراجعة جديداً لاحقاً عند تطبيق أي تغيير، دون إعادة كتابة التاريخ."
+      ],
+      "id": "K-P4-005",
+      "notes": "البطاقة والسجل والنسخة المطابقة في canonical_records.jsonl قورنت؛ سجل JSONL يحوي مدخلاً واحداً مطابقاً تماماً للسجل الفردي. تمت مراجعة كل مسارات search_fields وsearch_terms وfield_metadata، مع ملاحظة أن metadata تكرر قيم البحث حرفياً وأن scope_gate=null في جميع الحقول. لم تُعدّل ملفات، ولم تُضف مصادر غير مسجلة؛ S-P4-06 وS-P4-03 موجودان في سجل المصادر. البصمتان SHA-256 محسوبتان على بايتات الملفين المرفقين. الحكم REVISE يعالج تعارضات محددة لا يثبت صحة المحتوى أو صلاحية التداول.",
+      "record_sha256": "0091b110af9eddf2d3880e7e0d5634e4eb0bc142616358814aa641d55b11b628",
+      "scope_alignment": "غير متطابق حالياً في حقول scope: all_assets وspot_or_derivative أوسع من Binance Spot fields ومن عينة الأسهم المحددة للدراسة. applicability_conditions وexclusion_conditions في السجل متوافقة إجمالاً مع متن البطاقة: شرط تحويل m، تمييز aggTrade، متطلبات دفتر OFI، وعدم تعميم الدراسة. تضييق scope وفرض scope_gate مطلوبان كيلا يُعاد تقديم المفاهيم خارج تلك الشروط.",
+      "unresolved_gaps": [
+        "S-P4-07 لا يقدم قاعدة صريحة لتحويل m إلى taker buy/sell؛ التحويل يظل اشتقاقاً يحتاج قاعدة معلنة ومتحققاً منها.",
+        "S-P4-03 يسرد حقول Kline ذات الصلة لكنه لا يذكر صيغة delta؛ لا تُفعّل صيغة Kline في Retrieval على أساس تلك الحقول وحدها.",
+        "المراجع في registry تحمل archive_hash لمذكرة الأدلة المحلية لا لبايتات المصادر الأصلية؛ جرى التحقق هنا من صفحات المصدر المسجلة مباشرة، لكن لا يوجد snapshot أصلي غير قابل للتغيير ضمن الملفات المعطاة."
+      ],
+      "verdict": "REVISE"
+    },
+    {
+      "card_sha256": "103d903b198952afba6985580ada1e7dfe7d0669e1b85ac608e48c19df0fa22e",
+      "claim_source_alignment": "التحقق من S-P4-09 الأصلي يؤيد تجميع MBP للكمية وعدد الأوامر لكل مستوى ضمن أعلى 10 مستويات، وMBO لدى CME للأوامر الفردية وموضع الطابور والعمق الكامل؛ لا يسند خمسة مستويات كحد مصدر ولا تعميم مخطط المنصة. S-P4-08 §2.1 يسند أحداث تغير الطابور وتعدد أسباب انخفاضه؛ §§2.2–2.3 تعرض النماذج والافتراضات؛ §3.1 يفصل قواعد TAQ للـconsolidated quotes عن trades ويحدد نطاق بيانات الأسهم؛ §5 والحاشية 3 يعرضان النتيجة التجريبية وقيدها. ادعاءات C01–C03 وC06 مقيدة على نحو مناسب؛ C04 وC05 وC07 مصنفة تفسيراً/اشتقاقاً/إجراءً مقترحاً مع دعم جزئي؛ C08–C10 معلقة ولا ينبغي إعادتها كحقائق. السجل المجمع يحتوي K-P4-006 مطابقاً بنيوياً ودلالياً للسجل المحدد، لكنه لا يثبت صحة المحتوى.",
+      "field_findings": [
+        {
+          "claim_disposition": "narrow",
+          "current_value": "all_assets",
+          "evidence_locator": "S-P4-09: Background وMBP versus MBO؛ S-P4-08: §3.1 (TAQ، عينة 50 سهماً من S&P 500، أبريل 2010) و§5؛ البطاقة، الأسطر 7 و15 و21.",
+          "field": "scope.asset_or_domain",
+          "issue": "النطاق الفعال أوسع من دلالة المصادر؛ وصف CME خاص بمنتجاتها، ونتائج OFI في S-P4-08 خاصة بعينة أسهم أمريكية، والبطاقة نفسها تمنع التعميم على الكريبتو والمنصات الأخرى.",
+          "proposed_value": "CME products for MBP/MBO description; US equities in the studied sample for empirical OFI results; no cross-asset or cross-venue validation.",
+          "reason": "مذكرة الأدلة المسجلة وتقرير التحقق يقصران وصف MBP/MBO على CME ونتيجة الورقة على بيانات الأسهم المدروسة. احتفظ بـall_assets في الحمولة التاريخية فقط، ولا تجعله نطاقاً نشطاً.",
+          "source_id": "S-P4-08;S-P4-09"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "بيانات MBP تلخص أوامر عند مستويات سعرية؛ بيانات MBO قد تكشف أوامر أكثر تفصيلًا حسب خصائص المنصة. دفتر الأوامر لقطة أو تدفق أوامر قائمة، بينما الصفقات المنفذة سجل تعاملات. قد يتغير الدفتر بإضافة أو إلغاء قبل التنفيذ، لذا السيولة المعروضة ليست سيولة مضمونة.",
+          "evidence_locator": "S-P4-09: Background وMBP versus MBO (MBP أعلى 10 مستويات؛ MBO أوامر فردية لكل المستويات)؛ S-P4-08: §2.1 و§3.1؛ البطاقة، الأسطر 7 و9 و16 و21.",
+          "field": "retrieval.search_definition; retrieval.field_metadata[search_definition]",
+          "issue": "التعريف النشط يعمم مخطط MBP/MBO ويفصل الدفتر عن trades كقاعدة عامة لكل منصة؛ كما يصوغ عدم ضمان السيولة كحقيقة مصدرية، خلاف تقييد البطاقة ووسمها الاستنتاج كحد تفسيري.",
+          "proposed_value": "في CME، يجمع MBP الكمية وعدد الأوامر عند مستوى السعر ضمن أعلى 10 مستويات المبلّغ عنها، ويعرض MBO أوامر فردية عبر مستويات الأسعار وبيانات موضع الطابور. وفي عينة TAQ بدراسة S-P4-08 فُصلت consolidated quotes عن consolidated trades. تفسيراً، تصف لقطة موثقة ما كان معروضاً عند رصدها؛ لا تجعلها وحدها دليلاً على تنفيذ لاحق أو نية.",
+          "reason": "CME تسند تفاصيل MBP/MBO وحدود CME؛ §3.1 يسند فصل مجموعتي البيانات في الدراسة فقط. قابلية تغير الطابور موصوفة في §2.1؛ عبارة السيولة غير المضمونة تفسير وليست قاعدة عامة صريحة من المصدر. النص المقترح يطابق حدود البطاقة ولا يدعي أن عشرة مستويات تنطبق على كل منتج آخر.",
+          "source_id": "S-P4-08;S-P4-09"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "وثق venue، المنتج، وقت اللقطة، عمق المستويات، دقة التحديث، وحدة الكمية، طريقة MBP/MBO ومعدل الفقد. تجنب مقارنة snapshot بصفقات أو بحجم شموع كأنها وحدات واحدة.",
+          "evidence_locator": "البطاقة، الأسطر 17 و21؛ S-P4-09: Background وMBP versus MBO؛ S-P4-08: §3.1. ملاحظات الأدلة المسجلة لـS-P4-08/09 لا تقرر معياراً عاماً لدقة التحديث أو الفقد.",
+          "field": "retrieval.search_application_conditions; retrieval.field_metadata[search_application_conditions]",
+          "issue": "يعرض قائمة تشغيلية مقترحة كشرط عام، ويذكر دقة التحديث ومعدل الفقد رغم أن المصدرين لا يحددان معياراً عاماً لهما. البطاقة تصف القائمة صراحة بأنها إجراء مقترح لا معياراً مصدرياً.",
+          "proposed_value": "اقتراح تشغيلي للقياس، لا قاعدة مصدرية: سجّل المنصة والمنتج ووقت الرصد والعمق والوحدة والحقول والتغطية المتاحة. لتحليل التغير، استخدم تسلسلاً موثقاً من التغذية نفسها. افصل قياسات الكتاب عن trades وأحجام الشموع، ولا تقارنها إلا بعد توحيد الوحدة والنطاق الزمني وتعريف القياس.",
+          "reason": "يحوّل الصياغة من قاعدة مفروضة إلى الاقتراح التحريري الوارد في البطاقة، ويحذف ادعاء وجود معيار منشور لدقة التحديث أو معدل الفقد؛ التمييز بين quote وtrade مدعوم في حالة TAQ المحددة، لا كتعريف شامل لكل موفر.",
+          "source_id": "S-P4-08;S-P4-09"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "لا يثبت دفتر الأوامر تنفيذًا أو نية أو دعمًا مضمونًا. جدار ظاهر وحده لا يثبت أنه سيبقى، ولا يثبت أن مزودًا أو صانع سوق يقصد تحريك السعر.",
+          "evidence_locator": "S-P4-08: §2.1 (انخفاض طابور bid قد ينتج عن بيع سوقي أو إلغاء أمر شراء)؛ S-P4-09: Background وMBP versus MBO؛ البطاقة، الأسطر 9 و16 و21؛ السجل C04 عند الأسطر 126–160 وC10 عند الأسطر 354–388.",
+          "field": "retrieval.search_limitations; retrieval.field_metadata[search_limitations]",
+          "issue": "تعميم نشط بصيغة تقريرية عن كل دفتر وجدار ونية، بينما الادعاءات المناظرة في السجل C04 وC10 تفسيرية/معلقة؛ المصدر لا يختبر الجدران أو نوايا صانعي السوق ولا يثبت قاعدة عامة عن استمرار الأوامر.",
+          "proposed_value": "حد استدلالي للّقطة المنفردة فقط: لا تكشف اللقطة وحدها سبب وجود أمر أو نية صاحبه ولا تثبت تنفيذ الكمية لاحقاً أو بقاءها. لا تعرض ذلك كنتيجة تجريبية أو كحكم عن نية صانع سوق؛ الادعاء الإيجابي بأن جداراً يضمن دعماً أو يثبت نية يبقى معلقاً.",
+          "reason": "الورقة تعرض أكثر من سبب لانخفاض طابور bid، ما يمنع تعيين سبب واحد من ملاحظة الحجم وحدها؛ لكنها لا تتناول نوايا السوق أو الجدران كإشارة. هذا يوافق بطاقة المعرفة وقرار تعليق C10 دون تقديم الادعاء المعلق كحقيقة مسترجعة.",
+          "source_id": "S-P4-08;S-P4-09"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "مثال صالح: وصف كمية معروضة في أفضل خمسة مستويات عند وقت محدد مع توضيح أنها أوامر غير منفذة. مثال مضاد: وصف مستوى بأنه دعم فعلي لأن دفترًا عابرًا أظهر أمرًا كبيرًا.",
+          "evidence_locator": "S-P4-09: Background وMBP versus MBO؛ S-P4-08: §2.1؛ البطاقة، الأسطر 30–31؛ السجل، K-P4-006-PT/CX عند الأسطر 477–495.",
+          "field": "retrieval.search_examples; retrieval.field_metadata[search_examples]",
+          "issue": "لا يوضح المثال النشط أن العدد خمسة اختيار المحلل لا حد المصدر، ولا يقيد مثال الكتاب بمنتج/تغذية موثقة. أما مثال الدعم فيوافق الاستبعاد إذا عرض كتفسير مضاد لا كادعاء مصدر مثبت.",
+          "proposed_value": "مثال توضيحي مشروط: في لقطة موثقة من CME MBP، صف الكمية المجمعة في خمسة مستويات متاحة عند وقت الرصد؛ الخمسة اختيار وصفي للمحلل ضمن عمق المنتج وليست حداً من المصدر، وMBP لدى CME يبلغ عن أعلى 10 مستويات. مثال مضاد: لا تستنتج دعماً مضموناً أو نية من أمر كبير في لقطة منفردة.",
+          "reason": "المصدر يذكر أعلى 10 مستويات لـMBP، لا خمسة؛ البطاقة نفسها تصف الخمسة كاختيار داخل العمق المتاح. مثال النفي يظل استنتاجاً احترازياً محدوداً باللقطة، لا نتيجة عن نية أو جدار.",
+          "source_id": "S-P4-08;S-P4-09"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "scope_gate=null لكل عناصر البحث الستة ونسخ metadata الستة.",
+          "evidence_locator": "السجل، retrieval.search_fields عند الأسطر 509–552 وretrieval.field_metadata عند الأسطر 563–606؛ البطاقة، الأسطر 7 و15 و21؛ S-P4-08: §§3.1 و5؛ S-P4-09: Background وMBP versus MBO.",
+          "field": "retrieval.search_fields[*].scope_gate; retrieval.field_metadata[*].scope_gate",
+          "issue": "لا يوجد حارس نطاق فعّال، فيمكن لمصطلحات عامة مثل liquidity وorder_book وتعريف البحث ذي الصياغة العامة أن يسترجع وصفاً خاصاً بـCME أو نتيجة أسهم كما لو انطبقت على كل الأصول.",
+          "proposed_value": "أضف حارساً موحداً إلى كل مسار ونسخته في metadata: وصف MBP/MBO يخص المنتج/التغذية التي توثقها CME أو مواصفات موفر محدد؛ نتائج OFI تخص عينة الدراسة ونموذجها، ولا يوجد تحقق للكريبتو أو المنصات الأخرى. صنّف الإجراءات بأنها مقترحة والاستنتاج عن النية بأنه حد تفسيري.",
+          "reason": "نص البطاقة يصرح بقيود المنتج والعينة وعدم النقل إلى الكريبتو؛ كما سجل تقرير 4.2.2 أن نجاح فحوص الاتساق لا يثبت صحة المحتوى وأن retrieval لم يُختبر على مستوى السوق. إرفاق scope gates يمنع دلالات أوسع من البطاقة والمصادر.",
+          "source_id": "S-P4-08;S-P4-09"
+        },
+        {
+          "claim_disposition": "retain",
+          "current_value": "لـK-P4-005 وK-P4-012: أُخذت العلاقة من PR #8 related_ids؛ لم يسجل صف الفهرس تعليل العلاقة.",
+          "evidence_locator": "البطاقة، السطر 35؛ السجل، relationships rationale عند الأسطر 459–472؛ أساس التمييز/الحدود: S-P4-08 §3.1 و§2.1، وS-P4-09 Background.",
+          "field": "relationships[*].rationale",
+          "issue": "الرationale النشط يذكر مصدر إنشاء العلاقة فقط ولا يعكس التعليل التحريري المحدد في البطاقة: تمييز معلومات الكتاب عن تدفق الصفقات، وحدود استنتاج التنفيذ والمخاطرة.",
+          "proposed_value": "لـK-P4-005: ذات صلة لتمييز معلومات الكتاب عن تدفق الصفقات. لـK-P4-012: ذات صلة لحدود استنتاج التنفيذ والمخاطرة. أضيف هذا التعليل في المراجعة الحالية بوصفه تحريرياً؛ ويظل أن PR #8 لم يسجل تعليلاً.",
+          "reason": "مواءمة السجل مع التعليل الوارد في البطاقة دون نسبته إلى صف PR8 أو الادعاء بأنه استنتاج مباشر من مصدر؛ يمكن إبقاء ملاحظة الهجرة كجزء من التاريخ.",
+          "source_id": "S-P4-08;S-P4-09"
+        }
+      ],
+      "history_preservation_requirements": [
+        "احتفظ بنسخ search_fields الأصلية وfield_metadata والحمولات الأصلية في legacy_payloads كما هي؛ لا تحذف ولا تستبدل القيم القديمة بصمت.",
+        "وثّق قيمة scope النشطة المقترحة منفصلة عن raw PR8 asset_or_domain=all_assets، واحتفظ بالأصل في السجل التاريخي.",
+        "حافظ على source_claim_payload الأصلي كحمولة مراجعة سابقة؛ سجل أي صياغة فعالة أضيق وسببها وموضع المصدر وsource_id مع بيان retain/narrow/suspend.",
+        "أبقِ claims C08 وC09 وC10 وحالاتها التاريخية ومبررات تعليقها؛ لا تمحها، ولا تُعد عرضها كادعاءات فعالة.",
+        "لا تغير knowledge_state=DRAFT أو approval_state=PENDING؛ لا تحول مراجعة الاتساق أو الاختبارات إلى اعتماد أو إلى إثبات أداء.",
+        "أبقِ rationale الهجرة الأصلي للعلاقات، وأضف تعليل البطاقة المقترح كتحديث قابل للتتبع لا كتعديل صامت للماضي.",
+        "SHA-256 للنسختين اللتين تمت مراجعتهما: البطاقة 103d903b198952afba6985580ada1e7dfe7d0669e1b85ac608e48c19df0fa22e؛ السجل f2256bec5deb811a5df506cc6a956ab127bb0af815d0bceed71062e3f2167787."
+      ],
+      "id": "K-P4-006",
+      "notes": "لا تعديل للملفات. تمت مقارنة البطاقة والسجل وسجل المصادر وملاحظات الأدلة ونسخة canonical؛ سجل K-P4-006 في canonical_records.jsonl مطابق للسجل المحدد. الحكم REVISE بسبب اتساع النطاق وحقول Retrieval، لا بسبب نقص كافٍ يفرض التخمين: تمت مراجعة الأصلين المسجلين مباشرة، لكن لا تتوفر نسخة تاريخية byte-identical. تظل القيم القديمة محفوظة في التاريخ، ولا يوصى بحذفها.",
+      "record_sha256": "f2256bec5deb811a5df506cc6a956ab127bb0af815d0bceed71062e3f2167787",
+      "scope_alignment": "التوافق بين البطاقة والحقول الفعالة جزئي: متن البطاقة يقيّد CME، عينة الدراسة، ويفصل الاقتراحات عن قواعد المصدر، لكن scope.asset_or_domain ما زال all_assets وحقول Retrieval بلا scope_gate. نطاق زمني snapshot_or_event_stream مفهوم فقط إذا قُرئ مع شروط المنتج والتغذية نفسها؛ أوصي بقصر النطاق النشط على وصف CME/التغذية المحددة والنتيجة ضمن عينة أسهم الدراسة. القيم الخام محفوظة تاريخياً ولا ينبغي حذفها.",
+      "unresolved_gaps": [
+        "archive_hash في سجل المصادر موضح بأنه بصمة لمذكرة الأدلة المحلية لا لبايتات المصدر الأصلي؛ لا توجد نسخة مصدر تاريخية مؤرشفة محلياً للتحقق من تطابق نسخة 2026-12-09 حرفياً. أمكن فحص النص الأصلي الحالي للرابطين المسجلين فقط.",
+        "لم تُشغل منظومة استرجاع تنفيذية أو اختبار بيانات سوق؛ المراجعة غطت مسارات الحقول النشطة المسجلة في JSON، لا سلوك أي نظام خارجي غير مرفق."
+      ],
+      "verdict": "REVISE"
+    },
+    {
+      "card_sha256": "75bb8b33cc6956a9184f264d123691ef958c857351132ef16cd9f03fdb2a5e13",
+      "claim_source_alignment": "C01-C04 متوافقة إجمالًا مع توثيق pandas والاشتقاق المشروط. C05 فيه تعارض بين claim وحمولة source_claim_payload، مع أن المصدر الأصلي يسند تفاصيل timezone الإضافية. C06-C08 مصاغة كتفسير/إجراء مشروط. C09 وC10 معلّقان لكن مسارات retrieval تعيد وصفة أو تعميمًا عنهما. راجعت المصدرين المسجلين S-P4-03 وS-P4-04 فقط.",
+      "field_findings": [
+        {
+          "claim_disposition": "narrow",
+          "current_value": "all_assets",
+          "evidence_locator": "K-P4-007.md:7-9,19؛ pandas DataFrame.resample، معاملات closed/label/origin/offset؛ Binance Kline/Candlestick data.",
+          "field": "scope.asset_or_domain",
+          "issue": "النطاق أوسع من البطاقة والأدلة؛ مضمونها هو سلوك pandas، ومعلومات Kline تخص Binance Spot فقط.",
+          "proposed_value": "سلوك pandas.DataFrame.resample؛ وBinance Spot فقط لمعلومات Kline وحقولها.",
+          "reason": "يضيق النطاق الفعال ولا يمحو القيمة الموروثة. لا يسند المصدران تعميمًا على جميع الأصول أو المنصات.",
+          "source_id": "S-P4-04; S-P4-03"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "تحويل سلسلة زمنية إلى شموع أعلى يعتمد على حدود الفترات، والمنطقة الزمنية، وclosed/label/origin/offset في أدوات التجميع. طريقتان بتسميات أو أطراف إغلاق مختلفة قد تنتجان قيم OHLC مختلفة من البيانات الأساسية نفسها. الأطر العليا المتداخلة تشترك في بياناتها، فلا تعد دليلًا مستقلًا تلقائيًا.",
+          "evidence_locator": "K-P4-007.json:586-590,638-642؛ البطاقة:5,13,17,19؛ pandas DataFrame.resample، وصف closed/label، مثال label='right' مقابل closed='right' وقيد Tick تحت origin.",
+          "field": "retrieval.search_definition; retrieval.field_metadata[search_definition]",
+          "issue": "يخلط أثر label بحدود العضوية، ويوحي أن تغيير التسمية قد يغير OHLC؛ كما يعمم تداخل الأطر والاستقلال دون شرط السلسلة والحدود المتوافقة.",
+          "proposed_value": "في pandas، يحدد closed طرف الحاوية المغلق، وlabel وسم الناتج ولا يغير العضوية وحده. في ترددات Tick الثابتة قد تغير origin وoffset المحاذاة والعضوية؛ وقد تتغير OHLC إذا أثرت العضوية المختلفة في قيمها. إذا اشتُقت أطر من السلسلة نفسها وبحدود متداخلة متوافقة فقد تتشارك مشاهدات؛ لا يثبت ذلك استقلالًا أو اعتمادًا إحصائيًا أو أن شموع منصة الإطار الأعلى مشتقة من الأدنى.",
+          "reason": "يفصل الدليل المباشر عن الاستدلال المشروط ويطابق قيود البطاقة بدل إعادة التعميم الموروث.",
+          "source_id": "S-P4-04"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "سجل المنطقة الزمنية، start/end، طريقة إغلاق الشمعة، كيفية التعامل مع شمعة غير مكتملة والبيانات الناقصة. راجع توقيت جلسات الأدوات ذات ساعات تداول محددة.",
+          "evidence_locator": "K-P4-007.json:593-598,645-650؛ البطاقة:7-11,19؛ pandas DataFrame.resample؛ Binance Kline/Candlestick data وtimeZone.",
+          "field": "retrieval.search_application_conditions; retrieval.field_metadata[search_application_conditions]",
+          "issue": "يخلط قائمة توثيق مقترحة بشروط مصدرية ويضيف مراجعة جلسات غير مسندة، ولا يقيد مقارنة Kline بـBinance Spot.",
+          "proposed_value": "عند استعمال pandas، وثّق closed وlabel منفصلين وorigin/offset عند انطباقهما. عند مقارنة مقترحة مع Kline، حدد المصدر والمنتج والفاصل والمنطقة والحدود والإعدادات واختبر عينة محددة؛ قيد معلومة Binance بـSpot. تعامل مع اكتمال الفترة والبيانات المفقودة كبنود تحقق مقترحة لا كشرط مصدر مثبت.",
+          "reason": "يحافظ على إجراء البطاقة المقترح، ويمنع تحويله إلى قاعدة عامة أو توسيعه إلى جلسات وأسواق غير موثقة.",
+          "source_id": "S-P4-04; S-P4-03"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "لا يجوز اعتبار تكرار إشارة 1H في 4H تأكيدًا إحصائيًا مستقلًا؛ ولا افتراض أن شموع المنصة تساوي resample محليًا دون مطابقة الحدود.",
+          "evidence_locator": "K-P4-007.json:600-605,652-657؛ البطاقة:13,19؛ pr8_source_evidence_notes.md:25-29؛ K-P4-007.md:15-16,40.",
+          "field": "retrieval.search_limitations; retrieval.field_metadata[search_limitations]",
+          "issue": "صياغة الاستقلال كتعميم على 1H/4H لا يسندها المصدران؛ المصدران لا يقيسان استقلال الإشارات. عدم افتراض التطابق تحذير إجرائي لا نتيجة مطابقة مثبتة.",
+          "proposed_value": "إذا اشتُقت أطر متعددة من السلسلة نفسها وبحدود متداخلة متوافقة فقد تتكرر مشاهدات؛ لا ينشئ تكرارها تلقائيًا ملاحظة مستقلة، لكنه لا يثبت اعتمادًا إحصائيًا. لا تفترض تطابق شموع منصة وتجميع محلي قبل اختبار محدد.",
+          "reason": "يُبقي التحذير الرياضي مشروطًا دون ادعاء نتيجة سوقية أو استقلال/اعتماد مقاس.",
+          "source_id": "S-P4-04; S-P4-03"
+        },
+        {
+          "claim_disposition": "suspend",
+          "current_value": "مثال صالح: بناء 4H من ticks مع UTC وright-closed boundaries ومطابقة عينة المنصة. مثال مضاد: عدّ نفس موجة السعر التي ظهرت على 1H و4H كدليلين مستقلين.",
+          "evidence_locator": "K-P4-007.json:607-612,346-395,399-434؛ البطاقة:15-19؛ pandas DataFrame.resample، أمثلة 3min لـlabel='right' ثم closed='right'.",
+          "field": "retrieval.search_examples; retrieval.field_metadata[search_examples]",
+          "issue": "المثال الأول يعيد تقديم وصفة المطابقة غير المدعومة والمعلقة في C09 كأنها صالحة؛ والثاني يوحي بحكم غير مشروط حول 1H/4H رغم تعليق C10.",
+          "proposed_value": "مثال مفاهيمي موجب: في pandas غيّر closed مع تثبيت البيانات والإعدادات الأخرى وافحص عضوية نقطة الحد. مثال مضاد: غيّر label وحده؛ يتغير الوسم ولا تتغير العضوية وفق المثال الموثق. لا تعرض إنشاء 4H من ticks أو مطابقة منصة كطريقة أو نتيجة مثبتة.",
+          "reason": "يقتصر على الأمثلة المفاهيمية المدعومة، ويبقي C09 معلّقًا وC10 غير معمّم دون حذف القيم القديمة تاريخيًا.",
+          "source_id": "S-P4-04"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "null في حقول البحث وبيانات field_metadata النشطة.",
+          "evidence_locator": "K-P4-007.json:569-665؛ البطاقة:7-9,13,19؛ pandas DataFrame.resample؛ Binance Kline/Candlestick data.",
+          "field": "retrieval.search_fields[*].scope_gate; retrieval.field_metadata[*].scope_gate",
+          "issue": "انعدام بوابات النطاق يتيح استرجاع نصوص المصدر المحدد خارج نطاق pandas أو Binance Spot، بما فيه ادعاءات مشروطة أو معلقة.",
+          "proposed_value": "ضع بوابة لكل حقل: سلوك resample خاص بـpandas؛ Kline/timeZone خاص بـBinance Spot؛ المقارنة بين المزود والتجميع اختبار مقترح لمصدر/منتج محدد؛ وتداخل الأطر مشروط ببيانات أساسية وحدود متوافقة ولا يمثل قياسًا إحصائيًا.",
+          "reason": "بوابات النطاق تمنع تحويل البحث العام إلى تعميمات سوقية أو استرجاع C09/C10 كحقائق.",
+          "source_id": "S-P4-04; S-P4-03"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "العنوان: تجميع الأطر الزمنية يتطلب توحيد حدود الحاوية؛ الوسوم/المصطلحات تتضمن multi_timeframe وtime_alignment ومحاذاة الأطر الزمنية وإعادة أخذ العينات، بلا بوابة نطاق.",
+          "evidence_locator": "K-P4-007.json:570-584,614-621,622-637,658-664؛ البطاقة:7-9,19؛ مصادر pandas وBinance المسجلة.",
+          "field": "retrieval.search_title; retrieval.search_tags; retrieval.search_terms; field_metadata المقابلة",
+          "issue": "ليست هذه ادعاءات مصدرية بذاتها، لكنها تفتح مسار استرجاع أوسع من دليلي pandas وBinance Spot، ولا تضبطه scope_gate.",
+          "proposed_value": "عنوان: إعدادات حاويات pandas ومقارنة Kline الخاصة بـBinance Spot. اجعل الوسوم والمصطلحات تسمي pandas resample وclosed/label/origin/offset؛ وأضف Binance Spot/Kline لمسار المقارنة فقط، مع scope_gate مطابق.",
+          "reason": "يقلل احتمال عرض البطاقة كقاعدة لكل الأسواق والأطر مع حفظ قيم الاسترجاع القديمة كتاريخ.",
+          "source_id": "S-P4-04; S-P4-03"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "حمولة الادعاء تفسر أثر timeZone وUTC لـstartTime/endTime، بينما نص C05 والبطاقة يقصران المحتوى الفعال على وجود المعامل وحقلي [0]/[6] ويستبعدان التفاصيل غير المحفوظة في الملاحظات.",
+          "evidence_locator": "K-P4-007.json:164-199؛ البطاقة:9؛ Binance Spot REST Market API، قسم Kline/Candlestick data، Query Parameters/Notes ومخطط الاستجابة [0] و[6].",
+          "field": "claims[K-P4-007-C05].source_claim_payload.claim/editorial_action/locator/support_verdict",
+          "issue": "الحمولة لا تطابق الادعاء الفعال والإجراء التحريري. المصدر الرسمي الأصلي يدعم التفاصيل الإضافية، لكن ذلك لا يبرر حمولة أوسع من الصياغة الفعالة الأضيق المختارة في البطاقة.",
+          "proposed_value": "اجعل الحمولة النشطة متوافقة مع C05: الادعاء يسجل وجود timeZone وحقلي الاستجابة [0] Open time و[6] Close time في Binance Spot Kline، دون تفسير تفصيلي للمعامل؛ الإجراء التحريري يقيد العبارة بذلك؛ locator: Kline/Candlestick data، GET /api/v3/klines، ملاحظة timeZone والاستجابة [0]/[6]؛ support_verdict: PARTIAL_SUPPORT_NARROW.",
+          "reason": "الصفحة الأصلية تدعم تفاصيل timezone، لكن البطاقة تختار الادعاء الأضيق بسبب حدود سجل الأدلة؛ يجب مواءمة الحمولة مع النص الفعال. لا حاجة لتغيير DRAFT.",
+          "source_id": "S-P4-03"
+        }
+      ],
+      "history_preservation_requirements": [
+        "لا تحذف legacy_payloads أو قيم PR8؛ احتفظ بقيم retrieval القديمة وسجل القيمة النشطة المصححة وسببها ومرجعها ومآل الادعاء.",
+        "احفظ C09 وC10 وحالتي SUSPEND/UNSUPPORTED_SUSPEND تاريخيًا، ولا تسمح لمسارات البحث النشطة بعرضهما كحقيقتين.",
+        "أبق knowledge_state=DRAFT وapproval_state=PENDING؛ اتساق المخطط أو السجل لا يثبت صحة المحتوى ولا يشكل اعتمادًا.",
+        "احفظ حمولة C05 القديمة في التاريخ، وسجل الحمولة الفعالة الأضيق ومصدرها وموضعها.",
+        "لا تمحُ all_assets تاريخيًا؛ وثق بديل النطاق النشط الأضيق ومبرره."
+      ],
+      "id": "K-P4-007",
+      "notes": "SHA-256 حسب الملفين المحددين. سجل K-P4-007 يطابق canonical_records.jsonl واجتاز JSON Schema؛ هذه فحوص بنية واتساق وليست إثباتًا لصحة المحتوى. لم أعدل أي ملف ولم أغير DRAFT/PENDING.",
+      "record_sha256": "f45599f1af93e2d013614fa5fa343217250514d3a202347ea370f7b05c836cd3",
+      "scope_alignment": "عدم محاذاة جوهري: all_assets وحقول الاسترجاع الفعالة أوسع من نطاق البطاقة (سلوك pandas، وبيانات Kline المحددة بـBinance Spot). يلزم تضييق النطاق وبوابات الاسترجاع؛ بقية شروط التطبيق والاستبعادات مناسبة إذا بقيت ضمن هذا القيد.",
+      "unresolved_gaps": [
+        "لا يثبت المصدران تكوين شموع Binance ذات الفواصل الأعلى من الأدنى أو مطابقة فعلية بين تجميع محلي وبيانات منصة؛ لا توجد نتيجة اختبار مقارنة مسجلة.",
+        "لا يقدم المصدران قياسًا لاستقلال/اعتماد إشارات 1H و4H؛ تداخل المشاهدات يبقى استدلالًا مشروطًا.",
+        "لا يحددان قواعد إغلاق الشموع لجميع المنصات والمنتجات؛ Binance Spot وpandas فقط ضمن المصدرين.",
+        "archive_hash في سجل المصادر بصمة لمذكرة محلية لا لبايتات المصدر الأصلي؛ الفتح المباشر لا ينشئ أرشيفًا تاريخيًا."
+      ],
+      "verdict": "REVISE"
+    },
+    {
+      "card_sha256": "e651752b910e688968ad06973591100b54ba077e9a0eed9029c87e41fab57b88",
+      "claim_source_alignment": "S-P4-10 الأصلي يدعم معلومات HTF غير المؤكدة في realtime ضمن Pine، مثال high وإعادة الرسم بعد reload، وخطر lookahead_on دون offset تاريخي؛ كما يعرض high[1] مع lookahead_on. لا يدعم تعميم تغير كل OHLCV أو الإنذار/الأداء. S-P4-03 الأصلي يدعم مخطط Binance Spot Kline وحقول [0]–[6]، ولا يثبت تغير الشمعة المفتوحة أو نهائية الرد عند الاستلام. C01/C02/C04/C05 ملائمة عند إبقائها في النطاق؛ C06–C08 معلقة بالفعل ومتسقة مع الدليل؛ C09 إجراء مقترح لا حقيقة مصدرية. rationale الخاص بـC03 ينبغي أن يعكس أن صيغة المثال موثقة في المصدر الأصلي، مع إبقاء النص الفعال محافظًا إذا اختير ذلك.",
+      "field_findings": [
+        {
+          "claim_disposition": "narrow",
+          "current_value": "asset_or_domain=all_assets; market=source_specific_market; venues/data_fields فارغة؛ عنوان الاسترجاع «الشمعة الأعلى غير المكتملة قد تتغير» والوسوم تشمل higher timeframe candle؛ scope_gate=null.",
+          "evidence_locator": "S-P4-10: pr8_source_evidence_notes.md §S-P4-10، السطور 61–65؛ المصدر الأصلي: Higher timeframes وAvoiding repainting — Higher-timeframe data وlookahead. S-P4-03: pr8_source_evidence_notes.md §S-P4-03، السطور 19–23؛ المصدر الأصلي: Kline/Candlestick data → GET /api/v3/klines → Responses. البطاقة: النطاق والحدود، السطور 13–16.",
+          "field": "scope.asset_or_domain; scope.market; scope.venues; scope.data_fields; retrieval.search_title/search_tags scope_gate",
+          "issue": "all_assets والعنوان/الوسوم بلا قيد نشط أوسع من الأدلة، ويوحيان بأن سلوك شموع HTF عام لكل الأصول والمصادر. متن البطاقة يقصر سلوك HTF/lookahead على Pine، ووصف Kline على Binance Spot REST.",
+          "proposed_value": "النطاق النشط: سلوك HTF وlookahead في Pine Script وفق TradingView، مع وصف مخطط Kline محصور في Binance Spot REST /api/v3/klines. استبدل العنوان بعنوان يذكر Pine وHTF غير المؤكدة؛ وأضف scope_gate بهذا القيد (وقيد Binance Spot عند ورود Kline). احتفظ بقيم PR8 القديمة في legacy_payloads.",
+          "reason": "S-P4-10 محدد بسلوك HTF/repainting/lookahead في Pine؛ S-P4-03 محدد بمخطط Binance Spot Kline. البطاقة نفسها ترفض التعميم على منصات وحقول أخرى.",
+          "source_id": "S-P4-10;S-P4-03"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "«قيمة OHLC لإطار أعلى خلال تكوينه ليست نهائية: القمة والقاع والإغلاق والحجم قد تتغير حتى انتهاء الفترة»؛ ثم lookahead و«الحدث الظاهر داخل شمعة مفتوحة إنذار مبكر لا تأكيد بإغلاقها». النص مكرر في field_metadata.",
+          "evidence_locator": "S-P4-10: TradingView الأصلية، Avoiding repainting — Higher-timeframe data وlookahead (مثال high، high[1] مع lookahead_on، وسلوك realtime بعد reload). سجل المصدر: pr8_source_evidence_notes.md §S-P4-10، السطر 65. البطاقة: السطور 6 و10–16.",
+          "field": "retrieval.search_fields[search_definition] وretrieval.field_metadata[search_definition]",
+          "issue": "تعميم على كل حقول OHLCV والمصادر؛ المصدر يثبت معلومات HTF غير مؤكدة في realtime ضمن Pine، ويعرض high وإعادة كتابة بعد reload، ولا يثبت أن كل الحقول لدى كل مزود تتغير كذلك. وصف الحدث بأنه إنذار/تأكيد قاعدة عامة يخالف كونها تعريفًا بروتوكوليًا مقترحًا بالبطاقة.",
+          "proposed_value": "في Pine Script قد تحتوي أشرطة الزمن الحقيقي معلومات HTF غير مؤكدة من شموع قيد التطور؛ ويوضح مثال TradingView أن high غير المؤكد يعاد رسمه بعد reload. وقد يكشف request.security مع lookahead_on ودون إزاحة تاريخية مناسبة high HTF النهائي على أشرطة تاريخية قبل توافره. لا يعمم ذلك على كل حقول OHLCV أو المزودين. اعتبار الحدث داخل شمعة مفتوحة غير مؤكد تعريف تشغيلي مشروط ببروتوكول الاختبار، وليس إنذارًا تنبؤيًا مثبتًا. طبّق القيد على النسختين واحتفظ بالقيمة القديمة تاريخيًا.",
+          "reason": "المصدر الأصلي يصف unconfirmed information من developing HTF bars، ومثال high وإعادة الرسم، وخطر lookahead_on دون offset؛ ولا يقدم قاعدة عامة لكل OHLCV أو كل منصة. البطاقة تميز صراحةً الإجراء التشغيلي عن الحقيقة المصدرية.",
+          "source_id": "S-P4-10"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "«عيّن تعريف اكتمال المصدر وتوقيت الاستلام، وأزح بيانات HTF المؤكدة في الاختبارات التاريخية، واحفظ snapshot وقت القرار. قوانين منصة واحدة لا تضمن دلالات منصة أخرى.» مكرر في field_metadata.",
+          "evidence_locator": "S-P4-10: TradingView الأصلية، Higher timeframes وAvoiding repainting — Higher-timeframe data. S-P4-03: Binance الأصلية، Kline/Candlestick data → GET /api/v3/klines → Responses، [0] و[6]. البطاقة: تفسير وإجراء مقترح، السطر 11؛ النطاق والحدود، السطور 15–16.",
+          "field": "retrieval.search_fields[search_application_conditions] وretrieval.field_metadata[search_application_conditions]",
+          "issue": "تعريف الاكتمال وتوقيت الاستلام وsnapshot اقتراحات منهجية لا قواعد تفرضها المصادر. «أزح بيانات HTF» أوسع من نمط Pine المحدد الذي يزيح expression مع lookahead_on. Binance لا يثبت أن Close time يضمن نهائية Kline عند الاستلام.",
+          "proposed_value": "اقتراح بروتوكولي: سجّل قاعدة اكتمال المصدر وتوقيت الاستلام، ويمكن حفظ لقطة القرار؛ لا تعتبر ذلك إثباتًا لنهائية سجل السوق. في نمط Pine الموثق الذي يتطلب HTF سابقة مؤكدة، طبّق الإزاحة على expression مع lookahead_on بحسب التنفيذ المحدد؛ لا تعممها كإجراء باكتيست مستقل عن المنصة. Close time في Binance Spot لا يكفي وحده لإثبات نهائية السجل عند الاستلام. طبّق الصياغة على المسارين مع حفظ النص التاريخي.",
+          "reason": "TradingView يوثق offset على expression مع lookahead_on كنمط Pine، ولا يفرض snapshots أو سياسة استلام عامة. Binance يوثق الحقول والأوقات فقط في موضع Kline؛ البطاقة تصنف snapshot وتوقيت الاستلام اقتراحًا تحوطيًا.",
+          "source_id": "S-P4-10;S-P4-03"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "«لا ينسب إلى الماضي معلومة لم تكن معروفة لحظتها، ولا يسمي لمس مستوى أو ارتفاعًا داخل الشمعة تأكيدًا مكتملًا.» مكرر في field_metadata.",
+          "evidence_locator": "S-P4-10: TradingView الأصلية، lookahead وAvoiding repainting — Higher-timeframe data. S-P4-03: Binance الأصلية، Kline/Candlestick data → Responses، الحقل [6] Close time. البطاقة: السطور 11 و15–16 و20.",
+          "field": "retrieval.search_fields[search_limitations] وretrieval.field_metadata[search_limitations]",
+          "issue": "الأول مبدأ عام غير مسند هنا كمطالبة مصدرية لكل المجالات؛ والثاني قطعي ولا يقيد التأكيد بقاعدة اكتمال المصدر أو بروتوكول الاختبار، بخلاف البطاقة.",
+          "proposed_value": "في Pine، لا تعامل high النهائي المعروض تاريخيًا عبر lookahead_on بلا offset كأنه كان متاحًا قبل وقته. أما الإشارة داخل شمعة مفتوحة فلا توصف بأنها تحقق شرط الإغلاق إلا وفق قاعدة اكتمال المصدر التي يحددها بروتوكول الاختبار؛ وهذا تعريف تفسيري لا نتيجة تنبؤية. طبّق على المسارين مع حفظ النص القديم.",
+          "reason": "S-P4-10 يسند خطر lookahead المحدد في Pine فقط؛ وS-P4-03 لا يثبت نهائية Kline عند الاستلام. لا تثبت المصادر قاعدة عامة لكل سوق.",
+          "source_id": "S-P4-10;S-P4-03"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "مثال موجب: «سعر يخترق نطاقًا في منتصف شمعة 4H كإنذار، ثم انتظار الإغلاق لتأكيد مستقل»؛ ومثال تاريخي يقرأ أعلى/إغلاق اليوم الكامل قبل وقوع القيم. النص مكرر في field_metadata.",
+          "evidence_locator": "S-P4-10: TradingView الأصلية، lookahead وAvoiding repainting — Higher-timeframe data. S-P4-03: Binance الأصلية، Kline/Candlestick data → Responses؛ لا يقرر الموضع تأكيدًا مستقلاً بعد Close time. تقرير البطاقة: الادعاءات المهمة، السطور 17–21.",
+          "field": "retrieval.search_fields[search_examples] وretrieval.field_metadata[search_examples]",
+          "issue": "لا يحدد المصدر نطاق اختراق أو 4H كإشارة، ولا يثبت أن انتظار الإغلاق تأكيد مستقل أو أن الملاحظة إنذار تنبؤي. المثال المقابل أوسع من سياق Pine الموثق.",
+          "proposed_value": "استبدلها بمثال موسوم توضيحيًا وغير تجريبي: في Pine يعرض lookahead_on دون offset قيمة high HTF النهائية على أشرطة تاريخية قبل توافرها؛ ويوضح المصدر high[1] مع lookahead_on لنمط قيمة HTF سابقة مؤكدة. لا تستنتج جودة تنبؤية. طبّق في كلا المسارين واحتفظ بالأمثلة الأصلية في legacy_payloads.",
+          "reason": "TradingView يعرض المثال المحدد high مقابل high[1] ويشرح سلوك realtime/history/reload. لا توجد إشارة سعرية أو قياس أداء في المصدرين، وBinance لا يقرر أن إغلاق 4H تأكيد مستقل.",
+          "source_id": "S-P4-10;S-P4-03"
+        },
+        {
+          "claim_disposition": "retain",
+          "current_value": "الادعاء الفعال يقول إن الإزاحة المناسبة في نمط Pine موثقة ولا يحدد صيغة برمجية؛ rationale يقول إن high[1] غير متحقق من ملخص المصدر المحلي. source_claim_payload المحفوظ لـC03 يسجل high[1] مع lookahead_on، والبطاقة تقول إنها لا تعيد الصيغة لأن الملخص المحلي لا يثبتها.",
+          "evidence_locator": "S-P4-10: TradingView الأصلية، lookahead code example (request.security مع high[1] وbarmerge.lookahead_on) وAvoiding repainting — Higher-timeframe data، فقرة offset على expression. السجل: C03، الأسطر 89–93 و115–123؛ البطاقة: السطر 6.",
+          "field": "claims[K-P4-008-C03].text/evidence_rationale وsource_claim_payload؛ البطاقة §النواة المدعومة",
+          "issue": "صفحة المصدر الأصلية المسجلة تحوي فعلًا مثال high[1] مع lookahead_on؛ لذا سبب عدم ذكر الصيغة باعتباره نقصًا في الملخص لا يعكس التحقق من المصدر الأصلي. وفي المقابل source_claim_payload حمولة سابقة للتصحيح بحسب المخطط، فلا ينبغي ترقيتها بصمت إلى نص فعال أو محوها.",
+          "proposed_value": "أبق الادعاء الفعال بصيغته الأضيق الحالية إن كان ذلك اختيارًا تحريريًا، لكن اجعل rationale يوضح أن TradingView توثق مثال high[1] مع lookahead_on وأن الصيغة لم تكرر في متن البطاقة لاقتصاد الصياغة/ضيق النطاق لا لغياب السند. احتفظ بـsource_claim_payload كما هو بوصفه حمولة تاريخية غير فعالة.",
+          "reason": "المصدر الأصلي يثبت المثال المحدد، بينما الادعاء الفعال يلخصه بصورة أضيق. التوفيق هو توضيح الفرق بين الدليل والادعاء الفعال، لا توسيع الادعاء أو حذف الحمولة السابقة.",
+          "source_id": "S-P4-10"
+        }
+      ],
+      "history_preservation_requirements": [
+        "لم يُعدّل أي ملف في هذه المراجعة؛ عند أي تصحيح لاحق احتفظ بقيم PR8 الأصلية في legacy_payloads ولا تستبدلها أو تمحها.",
+        "اترك source_claim_payloads وreview_history التاريخية دون إعادة كتابة؛ سجل أي تصحيح فعال وسببه ومصدره في إضافة تتبع جديدة.",
+        "لا تغير knowledge_state=DRAFT أو approval_state=PENDING، ولا ترفع claim معلقة أو تحولها إلى حقيقة عبر Retrieval.",
+        "احتفظ بحمولات المصدر التاريخية كما هي، وميزها عن الادعاء الفعال بعد التصحيح.",
+        "لا تعتبر تطابق canonical record أو نجاح schema/consistency دليلاً على صحة المحتوى أو صلاحية تداولية."
+      ],
+      "id": "K-P4-008",
+      "notes": "الحكم REVISE بسبب اتساع Retrieval الفعال والنطاق مقارنة بالبطاقة والأدلة، لا بسبب إخفاق النواة المقيدة. فُحص رابطا المصدرين المسجلين فقط؛ لم أضف مصدرًا أو موضوعًا جديدًا. يذكر سجل المصادر أن archive_hash بصمة لمذكرة أدلة محلية لا لبايتات المصدر upstream. SHA-256 محسوب على بايتات الملفين المحددين. لا تعديل لأي ملف.",
+      "record_sha256": "2239439b7f70755b35e993336cf8796a97ef3fd69a88f575261a7258d12cbc1b",
+      "scope_alignment": "متن البطاقة متوافق إجمالاً مع السجل في قصر النواة على Pine/HTF وlookahead، وقصر تعريف Kline على Binance Spot، ورفض التعميم على كل OHLCV/المزودين ورفض استنتاج finality من Close time. لكن scope.asset_or_domain=all_assets وحقول Retrieval بلا scope_gate توسع المسار الفعال وتحتاج تضييقًا. applicability_conditions وexclusion_conditions متوافقة إلى حد كبير؛ تبقى قاعدة protocol/snapshot مقترحًا لا شرطًا مصدريًا عامًا. canonical_records.jsonl يطابق سجل JSON المحدد تمامًا، بما فيه الحقول المكررة؛ هذا تطابق بنيوي لا يثبت صحة المحتوى.",
+      "unresolved_gaps": [
+        "لم يُشغّل مسار استرجاع فعلي؛ لا يمكن تقرير أثر runtime لكل حقل أو إثبات أن search_fields وfield_metadata يستهلكان معًا. روجعا كلاهما كمسارين محتملين وهما متطابقان نصيًا هنا.",
+        "موضع Binance Spot REST المسجل لا يحدد سياسة اكتمال Kline أو نهائية سجل بعينه عند الاستلام؛ تبقى هذه النقطة غير محسومة ضمن المصادر المسموح بها.",
+        "لا تتضمن المصادر أو البطاقة اختبارًا تجريبيًا لجودة إنذار أو دقة تنبؤية أو ربحية؛ لا يمكن استنتاجها."
+      ],
+      "verdict": "REVISE"
+    },
+    {
+      "card_sha256": "68e36ac1697c970ad64a4c6f60aa44453725795f4ad75b1ab4bf3043e768b748",
+      "claim_source_alignment": "C01 وC02 والاختباران المفاهيميان مدعومة بمواضع S-P4-11؛ وقد تحقق ذلك مباشرة من الدرس 18.3 وExample 18.5 في الرابط الأصلي المسجل. C03 تفسير أضيق من أي ادعاء عن عينة سوقية. C04 فرضية معلقة وموسومة SUSPEND مع دليل غير كافٍ، وهذا ملائم؛ الحمولة فيها تحفظات ولا ينبغي عرضها كحقيقة فعالة. C05 إجراء مقترح وليس قاعدة مصدرية. C06 يلزم قصره على مواضع S-P4-02 المسجلة. حقول Retrieval النشطة (search_fields وfield_metadata وsearch_terms/examples) أوسع أو أقل وضوحاً من هذه الحدود، لذا لا تتسق بالكامل حالياً. source_claim_payload موصوف في المخطط كحمولة المراجع المحفوظة قبل تصحيحات Phase 4.2؛ تبقى تاريخية كما هي ولا تستبدل بصمت عند تحديث النصوص النشطة.",
+      "field_findings": [
+        {
+          "claim_disposition": "narrow",
+          "current_value": "all_assets",
+          "evidence_locator": "S-P4-11، الدرس 18.3: النظرية تصوغ النتيجة لمتغيرين عشوائيين؛ بطاقة K-P4-009.md، الأسطر 19–20 تميز بين القاعدة الرياضية والتطبيق السوقي؛ السجل JSON، الأسطر 252–260.",
+          "field": "scope.asset_or_domain",
+          "issue": "النطاق النشط يوحي بانطباق على جميع الأصول، بينما النواة المدعومة قاعدة احتمالية عامة وليست نتيجة تطبيق أو تحقق تجريبي عبر الأصول. بقية scope (market=research_methodology، timeframe=not_applicable، وحقول venues/data_fields/units الفارغة) لا تعالج هذا الإيحاء وحدها.",
+          "proposed_value": "منهج إحصائي/رياضي محايد للأصل؛ لا نطاق تجريبي لأي أصل أو سوق",
+          "reason": "يقصر السجل على النتيجة الرياضية العامة، ويفصلها عن استنتاجات بيانات السوق. تبقى القيمة القديمة محفوظة في legacy payload ولا تُفسر كدليل تجريبي شامل.",
+          "source_id": "S-P4-11"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "توافق مؤشرات مشتقة من نفس البيانات ليس استقلالاً",
+          "evidence_locator": "S-P4-11، الدرس 18.3 والنظرية وExample 18.5؛ بطاقة K-P4-009.md، الأسطر 13 و21؛ source_evidence_notes.md، السطر 71.",
+          "field": "retrieval.search_title[1].value وretrieval.field_metadata[1].value",
+          "issue": "العنوان يمكن أن يُفهم على أنه يثبت اعتماد المخرجات لمجرد اشتراكها في البيانات؛ الدليل لا يثبت الاستقلال ولا الاعتماد بسبب منشأ مشترك.",
+          "proposed_value": "الارتباط الصفري لا يثبت الاستقلال؛ مشاركة البيانات لا تثبت اعتماد المخرجات",
+          "reason": "يحافظ على موضوع الاسترجاع مع إزالة الإيحاء بأن المشاركة في البيانات تحسم علاقة المخرجات. يجب تطبيق القيمة المصححة في مساري search_fields وfield_metadata النشطين.",
+          "source_id": "S-P4-11"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "evidence_independence; confluence; correlation; statistical independence; correlated evidence; الاستقلال الإحصائي; ترابط الأدلة",
+          "evidence_locator": "S-P4-11، الدرس 18.3 وExample 18.5؛ بطاقة K-P4-009.md، الأسطر 11 و13 و21؛ السجل JSON، الأسطر 372–377 و425–430.",
+          "field": "retrieval.search_tags[2].value / retrieval.search_terms وretrieval.field_metadata[2].value",
+          "issue": "مصطلح correlated evidence قد يوحي بأن ارتباط مخرجات محددة قد ثبت، خلافاً لحدود الادعاء والاختبار المفقود للمؤشرات. هذه العلامات تتكرر في search_terms وfield_metadata كمسارات استرجاع نشطة.",
+          "proposed_value": "evidence_independence; statistical independence; zero correlation; shared-data provenance; الاستقلال الإحصائي; الارتباط الصفري; منشأ البيانات المشترك",
+          "reason": "يبقي مصطلحات النواة الرياضية ومنشأ البيانات، ولا يصف الأدلة أو المخرجات بأنها مترابطة تجريبياً قبل اختبارها.",
+          "source_id": "S-P4-11"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "الاستقلال الإحصائي مفهوم أقوى من عدم الارتباط. في شروط العزوم المعتادة، الاستقلال يستلزم ارتباطًا صفريًا، لكن الارتباط الصفري لا يستلزم الاستقلال. مؤشرات متعددة محسوبة من نفس OHLCV أو أطر متداخلة قد تحمل معلومات متكررة؛ عدد المؤشرات لا يساوي عدد مصادر أدلة مستقلة.",
+          "evidence_locator": "S-P4-11، الدرس 18.3 والنظرية وExample 18.5؛ source_evidence_notes.md، السطر 71؛ بطاقة K-P4-009.md، الأسطر 13 و21 و27.",
+          "field": "retrieval.search_definition[3].value وretrieval.field_metadata[3].value",
+          "issue": "الجملة الأولى تطابق النواة، لكن النصف الثاني يعمم عن تكرار المعلومات وعدد مصادر الأدلة انطلاقاً من OHLCV/أطر متداخلة، وهو غير مختبر ولا يثبت علاقة المخرجات. يفتقد أيضاً وسم أمثلة المؤشرات بأنها افتراضية.",
+          "proposed_value": "الاستقلال يستلزم ارتباطاً صفرياً عند تحقق شروط تعريفه، لكن الارتباط الصفري لا يستلزم الاستقلال (S-P4-11). مشاركة مؤشرات أو أطر زمنية في منشأ بيانات واحد لا تثبت استقلال مخرجاتها ولا اعتمادها أو تكرار معلوماتها؛ وأمثلة RSI/OBV و4H/اليومي افتراضية غير مختبرة.",
+          "reason": "يقصر التعريف على النظرية المسندة ويعرض مشاركة المصدر كسؤال غير محسوم، لا كحكم على اعتماد أو تكرار فعلي. يكرر هذا الحقل في search_fields وfield_metadata، فيلزم تصحيح النسختين النشطتين.",
+          "source_id": "S-P4-11"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "عيّن العينة والمتغيرات والنافذة، وشروط حساب معامل الارتباط. الاستدلال على الاستقلال يحتاج توصيفًا أوسع من معامل واحد.",
+          "evidence_locator": "S-P4-11، الدرس 18.3 وExample 18.5 (تمييز على مستوى المتغيرات/التوزيع، بلا إجراء لعينة سوق)؛ بطاقة K-P4-009.md، الأسطر 11 و15؛ السجل JSON، الأسطر 386–391 و439–444.",
+          "field": "retrieval.search_application_conditions[4].value وretrieval.field_metadata[4].value",
+          "issue": "المحتوى إجراء مقترح مفيد لكنه يظهر في Retrieval كشرط إجرائي عام، مع أن S-P4-11 لا يقدم بروتوكولاً لاختبار عينة سوق أو استقلالها.",
+          "proposed_value": "اقتراح تحريري لا قاعدة اختبار مصدرية: عند تطبيق التمييز على بيانات محددة، عرّف المتغيرات والعينة والفترة والمعامل؛ قيمة ارتباط بيرسون العينية القريبة من الصفر لا تثبت استقلال المتغيرين في المجتمع. لا يقدم S-P4-11 اختباراً سوقياً.",
+          "reason": "يحفظ توجيه البطاقة المقترح مع تعريفه صراحة بأنه إجراء تحريري مشتق، ويفصل ذلك عن النتيجة المباشرة للمصدر.",
+          "source_id": "S-P4-11"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "لا يجوز استنتاج استقلال لأن معامل ارتباط تجريبي قريب من الصفر، أو عدّ إشارات RSI/OBV/موجة 4H/يومي أدلة مستقلة بلا اختبار.",
+          "evidence_locator": "S-P4-11، الدرس 18.3 وExample 18.5؛ source_evidence_notes.md، السطر 71؛ بطاقة K-P4-009.md، الأسطر 11–15 و21–22؛ السجل JSON، الأسطر 393–397 و446–450.",
+          "field": "retrieval.search_limitations[5].value وretrieval.field_metadata[5].value",
+          "issue": "الجزء الأول متسق كتحذير، لكن الأمثلة المحددة قد تُسترجع كتوصيف لبيانات أو إشارات مختبرة؛ المصدر المسجل لا يختبر RSI أو OBV أو أطر 4H/اليومي.",
+          "proposed_value": "لا تثبت قيمة معامل بيرسون العيني القريبة من الصفر استقلال المجتمع. أمثلة RSI/OBV و4H/اليومي في هذه البطاقة افتراضية وغير مختبرة؛ لا يثبت هذا السجل استقلال مخرجاتها أو اعتمادها، ولا يعد اختلاف الأسماء اختباراً لذلك.",
+          "reason": "يحافظ على حد الاستدلال الرياضي ويمنع Retrieval من تحويل أمثلة الفرضية المعلقة إلى نتائج سوقية. طبّق التصحيح في search_fields وfield_metadata.",
+          "source_id": "S-P4-11"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "مثال صالح: ثلاثة مؤشرات سعرية من نفس شموع Bybit توصف كتعبيرات مختلفة عن نفس المصدر. مثال مضاد: اعتبارها ثلاثة مصادر متوافقة لمجرد أن مخرجاتها متقاربة.",
+          "evidence_locator": "S-P4-11، الدرس 18.3 وExample 18.5 (لا يختبران Bybit أو المؤشرات)؛ بطاقة K-P4-009.md، الأسطر 13 و21؛ phase4.2.2_final_verification_report.md، الأسطر 29 و35 و43؛ phase4.2.3 spec، الأسطر 30 و53–58.",
+          "field": "retrieval.search_examples[6].value وretrieval.field_metadata[6].value",
+          "issue": "وسم «مثال صالح» وذكر Bybit دون وسم صريح قد يوحيان بأن حالة سوقية أو بيانات Bybit قد جرى التحقق منها؛ لا يختبر أي من المصدرين هذه الحالة. كما أن تساوي منشأ البيانات لا يثبت اعتماد المخرجات.",
+          "proposed_value": "سيناريو افتراضي غير مختبر: افترض ثلاثة مؤشرات محسوبة من شموع Bybit نفسها؛ اشتراكها في منشأ البيانات لا يجعلها تلقائياً ثلاثة مصادر بيانات خام مستقلة، لكنه لا يثبت استقلال مخرجاتها أو اعتمادها أو مقدار تكرار معلوماتها. لا توجد هنا بيانات Bybit أو نتيجة اختبار.",
+          "reason": "يعالج صراحة ملاحظة Phase 4.2.2 ومطلب Phase 4.2.3 بوسم المثال الافتراضي، ويمنع الاستدلال من منشأ البيانات إلى اعتماد المخرجات. تبقى الصياغة الافتراضية مثالاً تفسيرياً فقط.",
+          "source_id": "S-P4-11"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "معامل بيرسون العيني القريب من الصفر لا يثبت أن متغيرات السوق مستقلة في المجتمع.",
+          "evidence_locator": "S-P4-11، الدرس 18.3 والنظرية وExample 18.5؛ بطاقة K-P4-009.md، الأسطر 11 و20؛ السجل JSON، الأسطر 88–95 و109–122.",
+          "field": "claims[K-P4-009-C03].text",
+          "issue": "السجل يضيف قيد «متغيرات السوق» غير الموجود في الصياغة الأعم بالبطاقة، وقد يوحي بنتيجة خاصة ببيانات سوق. المصدر يشرح علاقة نظرية على مستوى المتغيرات/التوزيع، لا استدلالاً من عينة سوقية.",
+          "proposed_value": "قيمة معامل بيرسون العيني القريبة من الصفر لا تثبت استقلال المتغيرين في المجتمع؛ وهذه ملاحظة استدلالية عامة لا نتيجة عن عينة سوق أو سوق بعينه.",
+          "reason": "يوحد نطاق السجل مع البطاقة ويبين أن الاستدلال بشأن العينة تفسير منهجي لا نتيجة تجريبية مدعومة مباشرة بتحليل عينة في Penn State. لا تستبدل الحمولة التاريخية؛ صحح فقط النص النشط مع توثيق الصياغة الجديدة.",
+          "source_id": "S-P4-11"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "S-P4-02 يتناول تعريف الأنماط الهندسية وكشفها، ولا يقدم دليلاً على استقلال أو اعتماد مخرجات مؤشرات متعددة.",
+          "evidence_locator": "S-P4-02، القسم II “Automating Technical Analysis” (الخطوات الثلاث: تعريف النمط، kernel estimator، تحليل النمط) والقسم II.B “The Identification Algorithm”؛ source_evidence_notes.md، السطر 17؛ بطاقة K-P4-009.md، الأسطر 22 و32؛ السجل JSON، الأسطر 202–224 و229–236.",
+          "field": "claims[K-P4-009-C06].text",
+          "issue": "النفي مصوغ على أنه حكم عن المصدر كله، فيما الإسناد والمواضع المسجلة تخص القسم II والقسم II.B. الدليل المتحقق يبين أن المواضع المستشهد بها عن تعريف الأنماط وخوارزمية كشفها، لا عن اختبار استقلال مؤشرات متعددة؛ لا يلزم تعميم النفي خارج هذه المواضع.",
+          "proposed_value": "المواضع المستشهد بها من S-P4-02 (القسم II والقسم II.B) تشرح تعريف الأنماط الهندسية وخوارزمية كشفها؛ ولا تقدم في هذه المواضع اختباراً أو نتيجة عن استقلال أو اعتماد مخرجات مؤشرات متعددة.",
+          "reason": "يقصر الادعاء السلبي على النطاق الذي جرى تسجيله والتحقق منه، ويحافظ على حد البطاقة بعدم إسناد نتائج استقلال إلى Lo وآخرين. اترك source_claim_payload الحالي محفوظاً بوصفه نسخة تاريخية قبل التصحيح، ولا تعرضه كنص الادعاء النشط.",
+          "source_id": "S-P4-02"
+        }
+      ],
+      "history_preservation_requirements": [
+        "لا تحذف أو تستبدل قيم retrieval الأصلية: أبقها في legacy_payload كما هي، وسجل القيم الفعالة المقترحة وسببها ومصدرها وموضعه كتعديل قابل للتتبع.",
+        "احتفظ بكامل source_claim_payload لكل ادعاء بوصفه الحمولة التاريخية السابقة للتصحيح؛ لا تعدل معناه ولا تعرضه كادعاء نشط إذا تعارض مع النص النشط المصحح.",
+        "احتفظ بالقيمة القديمة scope.asset_or_domain=all_assets في التاريخ والحمولة القديمة عند تضييق scope الفعال.",
+        "لا تغيّر knowledge_state=DRAFT أو approval_state=PENDING، ولا تحذف سجل المراجعة السابق أو نتيجة PASS التاريخية؛ لا تُعامل اجتياز الاختبارين المفاهيميين أو اتساق المخطط كإثبات صحة المحتوى.",
+        "سجل أي مراجعة/تصحيح لاحق بمصدره وموضعه وبصمات النسخ الفعلية التي راجعها المدقق؛ لا تعدل ملفات البطاقة أو السجل ضمن هذا التدقيق."
+      ],
+      "id": "K-P4-009",
+      "notes": "لم يُعدّل أي ملف. صف K-P4-009 في canonical_records.jsonl (السطر 9) مطابق تماماً للسجل المحدد. بصمتا SHA-256 أعلاه محسوبتان للبايتات الحالية للبطاقة والسجل. تمت مراجعة S-P4-11 وS-P4-02 فقط من الروابط المسجلة، دون إضافة مصادر أو موضوعات. تبقى نتيجة المراجعة الأقدم PASS في review_history سجلاً تاريخياً؛ وهي لا تغطي وحدها حقول Retrieval التي خلص تقرير Phase 4.2.2 إلى أنها تستلزم REVISE. لا تثبت هذه المراجعة صحة تطبيق سوقي أو ربحية.",
+      "record_sha256": "edc9cb5d2d093f3ecc2b5a00e64d8f874b905c929387e8c6c01476308bab1e30",
+      "scope_alignment": "النواة الرياضية وبنود applicability/exclusions في البطاقة والسجل متوافقة إجمالاً: استقلال المتغيرين يستلزم ارتباطاً صفرياً عند تحقق شروط العزوم وتعريف الارتباط؛ والارتباط الصفري لا يثبت الاستقلال؛ ولا توجد نتيجة سوقية. اختلاف scope.asset_or_domain=all_assets أوسع من اللازم ويجب تضييقه إلى منهج رياضي/إحصائي محايد للأصل مع نفي النطاق التجريبي. لا يظهر تعارض إضافي في شروط الانطباق أو الاستبعاد؛ تبقى جميع تطبيقات الأصول/المنصات/الأطر مشروطة ببيانات وتعريفات واختبار خاص.",
+      "unresolved_gaps": [
+        "archive_hash في سجل المصادر يخص ملف ملاحظات الأدلة المحلي، لا بايتات المصدر الأصلية؛ لذلك لا يثبت نسخة المصدر كما كانت بتاريخ الاسترجاع 2026-12-09 ولا يتيح إعادة إنتاجها من الأرشيف. أمكن التحقق من الادعاءات المطلوبة من الروابط الأصلية المسجلة وقت هذه المراجعة، لذا لا تمنع هذه الفجوة حكماً REVISE."
+      ],
+      "verdict": "REVISE"
+    },
+    {
+      "card_sha256": "116d4d84f0ee5632d16b01008ed88ae9116e51cc5fcaca5df54181301eb75336",
+      "claim_source_alignment": "تحققت الادعاءات مقابل مصدري السجل الأصليين فقط: S-P4-12، ملخص White و§1 و§2.a–2.b؛ وS-P4-13، التعريفان 2.1–2.2، الخوارزمية 2.3، §3.1 و§6. C01–C04 مدعومة ضمن الصياغة المحدودة ومواقعها؛ C05 (إلزام حقول تكلفة) وC06 (200 حد/توصية) وC08 (صلاحية كريبتو) معلّقة كما ينبغي؛ C07 تفسير محدود يتفق مع المثال الاصطناعي. rationale وsource_claim_payload لهذه التعليقات تحفظ ادعاءاتها التاريخية مع disposition واضح، لكن retrieval الفعال ما زال يكرر أجزاء معلقة/أوسع من البطاقة. source_refs تطابق registry في المصدر والمعرف والنطاق والحالة DRAFT، والـarchive_hash المدوّن موصوف بوضوح بأنه لبصمة مذكرة الأدلة المحلية لا بايتات الورقة.",
+      "field_findings": [
+        {
+          "claim_disposition": "narrow",
+          "current_value": "اختبار عدد كبير من قواعد أو إعدادات ثم اختيار الأفضل على العينة نفسها يخلق تحيز اختيار/تنقيب. White’s Reality Check يختبر أفضل أداء نسبيًا لمعيار ضمن مواصفات البحث وعينة محددة. Bailey وآخرون يصفون CSCV لقياس احتمال فرط المواءمة ضمن نتائج تجارب مجمعة. يلزم حفظ كامل سجل التجارب وخط الأساس.",
+          "evidence_locator": "البطاقة أسطر 7–11؛ السجل retrieval.search_fields أسطر 487–489 وfield_metadata أسطر 539–543. S-P4-12: الملخص و§1، ص 1097 وما يليها، و§2.a، ص 1100–1101. S-P4-13: التعريفان 2.1–2.2، ص 9–10، والخوارزمية 2.3، ص 10–12.",
+          "field": "retrieval.search_definition + retrieval.field_metadata[search_definition]",
+          "issue": "النص الفعال أقوى وأوسع من البطاقة: يجعل «العدد الكبير» سبباً عاماً للتحيز بدلاً من تعريف White لإعادة استخدام البيانات وما يترتب عليه من احتمال أن يكون التفوق المرصود مصادفة؛ ويختزل PBO/CSCV في نتائج مجمعة دون مدخل CSCV المحدد؛ كما يخلط خط الأساس اللازم لمقارنة White مع CSCV الذي يقارن رتب التجارب ولا يشترط baseline مماثلاً.",
+          "proposed_value": "إعادة استخدام مجموعة البيانات للاستدلال أو اختيار النموذج هي data snooping؛ وعند انتقاء الأفضل من بحث مواصفات يبقى احتمال أن يكون التفوق المرصود مصادفة. يختبر White أفضل مرشح من مجموعة البحث مقابل benchmark محدد بإحصاء أعظمي وbootstrap وفق شروط الورقة. ويعرّف Bailey PBO بالنسبة إلى ترتيب المرشح الأمثل IS مقارنة بوسيط ترتيبه OOS، ويقدّره CSCV من مصفوفة أداء T×N متزامنة وتقسيمات IS/OOS متكاملة. baseline جزء من سؤال White، لا شرط عام لـPBO.",
+          "reason": "تطابق البطاقة هذا النطاق المقيد، أما صياغة الاسترجاع القديمة فتطمس الاحتمالية والفروق بين المنهجيتين والمدخلات. لا يدعم المصدر عتبة لعدد التجارب ولا يقرر أن كل بحث متعدد التجارب يؤدي حتماً إلى فرط مواءمة.",
+          "source_id": "S-P4-12;S-P4-13"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "سجّل كل محاولة، الأصول والفترات وتكاليف التداول وطريقة اختيار الاستراتيجية، ثم استخدم إجراءً ملائمًا لتجارب مترابطة وحجم العينة.",
+          "evidence_locator": "البطاقة أسطر 15–18؛ السجل retrieval أسطر 494–498 و546–550؛ K-P4-010-C05 وsource_claim_payload في السجل يقرران تعليق إلزام التكلفة. S-P4-12: الملخص و§2.a–2.b، ص 1100–1101 وما بعدها. S-P4-13: الخوارزمية 2.3، ص 10–12.",
+          "field": "retrieval.search_application_conditions + retrieval.field_metadata[search_application_conditions]",
+          "issue": "يُقدّم توثيق الأصول والفترات والتكاليف، ومعالجة الترابط وحجم العينة، كاشتراطات مصدرية عامة للطريقتين. هذا لا يطابق البطاقة: الورقتان لا تفرضان نموذج تكاليف أو حقول سجل، وbaseline مطلوب لسؤال White وليس CSCV. كما أن C05 في claims وsource_claim_payload معلّق صراحةً، فلا ينبغي أن يُعاد عرض تكلفة التداول كشرط فعال.",
+          "proposed_value": "لـWhite: عرّف مجموعة المرشحين ومقياس الأداء وbenchmark والفروق المقارنة، وطبّق إحصاء الاختبار وbootstrap وفق افتراضات الورقة. لـCSCV/PBO: استخدم مصفوفة T×N لسلاسل أداء متزامنة الصفوف، ومقياسًا يمكن حسابه على الأجزاء وتقسيمات الخوارزمية 2.3. تُوثق الفترة/الأصول/التكاليف فقط بقدر ما يلزم لتعريف الأداء المقصود؛ إدخال صافي التكاليف قرار منهجي للسؤال وليس حقلاً تفرضه الورقتان.",
+          "reason": "تحديد مجموعة المقارنة/المقياس وbenchmark أو مصفوفة الأداء شروط للطريقة المعنية؛ أما الأصول والفترات والتكاليف كسجل معياري والترابط/حجم العينة بهذه الصياغة فلا يسندها موضع المصدر. يحافظ المقترح على ما يلزم لكل اختبار ولا ينسب توصيات توثيقية للمصدر.",
+          "source_id": "S-P4-12;S-P4-13"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "لا يمكن حساب PBO/Reality Check من اختبار تصنيف retrieval أو من عدد أمثلة اصطناعية فقط. لا يضمن مقياس تاريخي النجاح المستقبلي.",
+          "evidence_locator": "البطاقة أسطر 17–18 و27؛ السجل retrieval أسطر 501–505 و553–557. S-P4-13: الخوارزمية 2.3، ص 10–12، لتحديد المصفوفة؛ §6، ص 25، لتطبيق السلسلة السعرية المولدة عشوائياً. S-P4-12: الملخص و§2، لنطاق اختبار المقارنة.",
+          "field": "retrieval.search_limitations + retrieval.field_metadata[search_limitations]",
+          "issue": "الجملة قد تُفهم كاستبعاد فئة مقاييس التصنيف/الاسترجاع أو البيانات الاصطناعية بذاتها؛ البطاقة تنص أن نوع المقياس وحده لا يحسم الصلاحية وأن مثالاً اصطناعياً وارد في Bailey، مع بقاء الناتج خاصاً بإعداده. القيد الصحيح هو عدم كفاية الدرجات أو عدد الأمثلة وحدهما دون تعريف تجارب ومدخلات متوافقة.",
+          "proposed_value": "لا تكفي درجة تصنيف/استرجاع منفردة أو مجرد عدّ أمثلة اصطناعية لحساب أي من الطريقتين؛ يتوقف الانطباق على تعريف مجموعة التجارب والمقياس والمدخلات الملائمة لكل طريقة. لا تُستبعد البيانات الاصطناعية بذاتها إذا توفرت مصفوفة مناسبة، ويقتصر تفسير الناتج حينئذ على إعدادها. لا تمثل نتيجة تاريخية ضماناً للأداء المستقبلي.",
+          "reason": "هذا يطابق تحفظ البطاقة على القياسات غير الملائمة دون منع تطبيق صحيح لمقياس أداء/مصفوفة معرفة، ويحفظ المثال الاصطناعي في المصدر دون تعميمه على سوق حقيقي.",
+          "source_id": "S-P4-12;S-P4-13"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "مثال صالح: 200 استراتيجية على عوائد يومية مع سجل كامل وخط أساس، ثم إجراء مصحح مع نطاق صلاحية. مثال مضاد: اختيار قاعدة فائزة بعد عشرات المحاولات ثم عرض أفضل نتيجة فقط.",
+          "evidence_locator": "البطاقة أسطر 19 و23–27؛ السجل retrieval أسطر 508–512 و560–564؛ claim C06 وsource_claim_payload، locator §6، ص 25. S-P4-13: الخوارزمية 2.3، ص 10–12، و§6، ص 25 (مثال المصدر الاصطناعي؛ لا يحدد حد 200). S-P4-12: §2.a، ص 1100–1101، لمقارنة benchmark.",
+          "field": "retrieval.search_examples + retrieval.field_metadata[search_examples]",
+          "issue": "«200» غير موسوم كمثال افتراضي وقد يُفهم حدّاً أو توصية، وهو ما تنفيه البطاقة ويعلّقه K-P4-010-C06. المثال يخلط baseline المطلوب لـWhite مع CSCV، ولا يذكر مصفوفة T×N أو شروط تقسيمها؛ عبارة «نطاق صلاحية» غير محددة في البطاقة أو المصدرين.",
+          "proposed_value": "مثال توضيحي افتراضي فقط، لا عتبة كفاية: تُحدد مجموعة المرشحين والمقياس وbenchmark عند سؤال White؛ ولـCSCV تُتاح مصفوفة أداء T×N متزامنة قابلة للتقسيم وفق الخوارزمية 2.3. مثال غير كافٍ: إعلان الفائز بعد تجارب دون مجموعة مرشحين/مقياس ومقارنة أو مصفوفة ملائمة للطريقة. لا يُعرض رقم 200 كتوصية أو حد.",
+          "reason": "لا يقرر المصدران أن 200 عدد كافٍ أو موصى به؛ المثال لا يثبت إعداداً صالحاً للطريقتين كما صيغ. إبقاء القيمة القديمة في الحمولة التاريخية ممكن، لكن مسار الاسترجاع الفعال يجب ألا يرفعها إلى حقيقة أو توصية.",
+          "source_id": "S-P4-12;S-P4-13"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "لا تطبق الحسابات على درجات تصنيف/استرجاع أو عدد أمثلة مجردة من دون مصفوفة أداء/عوائد مناسبة.",
+          "evidence_locator": "البطاقة أسطر 17 و27؛ السجل exclusion_conditions[0]، content_tests K-P4-010-CX (أسطر 449–455). S-P4-12: الملخص و§2.a، ص 1100–1101؛ S-P4-13: الخوارزمية 2.3، ص 10–12.",
+          "field": "exclusion_conditions[0]",
+          "issue": "رغم قيد «من دون مصفوفة»، الصياغة تجمع White وCSCV وتوحي بمصفوفة عوائد إلزامية مشتركة؛ White في الورقة اختبار تفوق تنبؤي مقابل benchmark، والبطاقة تمنع فقط الحكم على مقاييس التصنيف/الاسترجاع بذاتها دون تعريف متوافق.",
+          "proposed_value": "لا تكفي درجات تصنيف/استرجاع أو أعداد أمثلة منفردة بذاتها. لا يُحكم على الانطباق إلا بعد تعريف تجربة ومقياس ومدخلات مناسبة للطريقة المحددة: مقارنة مرشحين وbenchmark لـWhite، ومصفوفة أداء T×N متزامنة وتقسيمات CSCV لـPBO.",
+          "reason": "فصل المدخلات المطلوبة يمنع استبعاد المقياس غير العائدي تلقائياً أو فرض مدخل واحد على الاختبارين، كما يطابق الاختبار المفاهيمي المضاد في البطاقة والسجل.",
+          "source_id": "S-P4-12;S-P4-13"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "null لجميع الحقول الستة في كلا المسارين؛ تتضمن القيم الفعالة تعريفاً وشروط تطبيق وحدوداً وأمثلة واسعة بلا بوابة نطاق.",
+          "evidence_locator": "السجل scope أسطر 357–364؛ retrieval.search_fields أسطر 471–513 وfield_metadata أسطر 523–565. S-P4-12: الملخص و§2، لاختبار منهجي مقابل benchmark؛ S-P4-13: §§2.1–2.2، الخوارزمية 2.3، §6، ص 9–12 و25، لمجموعة/مدخلات محددة ومثال اصطناعي لا يحقق سوق الكريبتو.",
+          "field": "retrieval.search_fields[*].scope_gate + retrieval.field_metadata[*].scope_gate",
+          "issue": "غياب بوابة النطاق يسمح باسترجاع النصوص القديمة دون قيد: متطلبات التكلفة/العدد/البيانات الاصطناعية قد تظهر كحقائق أو تطبيقات عامة، مع أن البطاقة تقصر الكلام على منهجيتين وشروط مدخلاتهما ولا تقدم تحققاً سوقياً للكريبتو أو لمنصة بعينها.",
+          "proposed_value": "بوابة فعالة موحدة لكل حقل ذي ادعاء: «منهجية بحثية فقط؛ انطباق مشروط بمدخلات White أو CSCV المحددة؛ لا تدل على تحقق أو صلاحية تجريبية لسوق/أصل/منصة أو إطار بعينه، ولا على ربحية مستقبلية».",
+          "reason": "تمنع البوابة تعميم scope.asset_or_domain=all_assets من أن يُقرأ كتحقق تجريبي عام؛ لا يلزم تغيير scope العام كتصنيف للمنهجية إذا بقيت هذه الحدود ظاهرة في كل مسار فعال.",
+          "source_id": "S-P4-12;S-P4-13"
+        }
+      ],
+      "history_preservation_requirements": [
+        "عدم حذف أو إعادة كتابة أي قيمة legacy_payloads أو حقول الاسترجاع القديمة أو source_claim_payload، بما فيها ادعاء التكلفة الإلزامية ورقم 200؛ تحفظ كما وردت تاريخياً.",
+        "سجل القيم النشطة الأضيق المقترحة وسبب كل تعديل وsource_id والموضع الدقيق مع ربطه بالقيمة السابقة؛ لا تعرض القيم المعلقة في Retrieval كحقائق.",
+        "أبقِ disposition المعلق الحالي لـC05 وC06 وC08 كما هو، ولا تعِد تصنيف payload التاريخي كمحتوى فعال.",
+        "أبقِ knowledge_state=DRAFT وapproval_state=PENDING؛ لا يُستنتج اعتماد من التحقق أو من تطابق canonical JSONL."
+      ],
+      "id": "K-P4-010",
+      "notes": "لم يُعدّل أي ملف. طابقت نسخة السجل المحددة، بعد تحليل JSON، المدخل المقابل لـK-P4-010 في canonical_records.jsonl؛ هذا فحص اتساق لا إثبات صحة المحتوى. فُحصت الورقتان من الرابطين الأصليين المسجلين حصراً. البطاقة والسجل ما زالا DRAFT/PENDING، والحكم REVISE ناتج عن تعارضات فعالة معروفة في retrieval والنطاق، لا عن غياب مصدر للتحقق من الادعاءات الأساسية.",
+      "record_sha256": "6eaf1b53d670dfcbb31b446c7e3f1cb58681931e11d0ac11d72e99c1e38db84e",
+      "scope_alignment": "النواة الحالية للبطاقة والسجل متوافقة في كون المعرفة منهجية: scope.market=research_methodology وtimeframe=strategy_specific مع شرط مدخلات لكل طريقة. يمكن إبقاء asset_or_domain=all_assets بوصفه حياداً لموضوع المنهجية، لا ادعاء صلاحية تجريبية لكل أصل. شروط التطبيق 1–4 متسقة إجمالاً مع البطاقة؛ الاستثناء النحوي في exclusion_conditions[0] عولج أعلاه. retrieval.title وtags وsearch_terms تصف الموضوع ولا يظهر بها تناقض مستقل، لكن null scope_gate على المسارات الفعالة يترك النطاق عرضة للتعميم.",
+      "unresolved_gaps": [
+        "لا توجد مصفوفة تجارب أو نتيجة حسابية أو اختبار سوق كريبتو ضمن المدخلات؛ لذلك لا يمكن إثبات صلاحية تطبيقية أو ربحية أو تحقق افتراضات الطريقة في سوق/منصة بعينها، وهذه ادعاءات معلقة لا استنتاجات لهذا التدقيق."
+      ],
+      "verdict": "REVISE"
+    },
+    {
+      "card_sha256": "b7b65ec2a1f9dcbbf7bd38db6d1f7d0e3f57dc0323ab9133289fb3ca4a5d0202",
+      "claim_source_alignment": "الادعاءات C01–C04 تتفق إجمالاً مع المصادر الأصلية المسجلة بعد حصرها بالمصدر: ALFRED يعرض النسخ الاقتصادية، Databento يحدد الحقول ومعانيها، Carpenter & Smuk يعرّف آليات الفقد وحدود الاستدلال المرصود، وPROV-DM يتيح تمثيل العلاقات دون فرض اكتمالها. C05 مصنف بوضوح إجراءً مقترحاً لا قاعدة مصدرية. C06 مدعوم ببيانات سجل المصادر المحلية فقط لا بالمصدر الخارجي؛ يلزم إزالة الالتباس في rationale. C07 قراءة نطاقية لأربعة مصادر وليست نتيجة تجريبية عامة. النصوص متوافقة مع card، لكن Retrieval يوسع بعضها إلى قواعد لجميع السجلات/الاختبارات ويضم عبارة ملء فجوات غير مسندة.",
+      "field_findings": [
+        {
+          "claim_disposition": "narrow",
+          "current_value": "all_assets؛ scope.market=source_specific؛ venues/data_fields/units فارغة",
+          "evidence_locator": "pr8_source_registry.csv، صفوف S-P4-14 إلى S-P4-17، عمود claim_scope؛ pr8_source_evidence_notes.md، الأسطر 85–107؛ K-P4-011.md، الأسطر 15–18.",
+          "field": "scope.asset_or_domain",
+          "issue": "القيمة النشطة all_assets أوسع من أدلة البطاقة ومتناقضة مع تعريفها بالتطبيق الخاص بالمصادر. source_specific لا يقيّد مجال الأصل بذاته. البطاقتان والبطاقة نفسها تحصران الأمثلة في بيانات ALFRED الاقتصادية، وحقول Databento، والإطار الإحصائي، ونموذج PROV-DM.",
+          "proposed_value": "source_defined_domains_only: بيانات ALFRED الاقتصادية المحددة؛ حقول Databento كما يوثقها المزود؛ مفاهيم آليات الفقد الإحصائية؛ نموذج PROV-DM العام. لا تعميم على جميع الأصول أو مزودي الأسواق.",
+          "reason": "السجل القديم يحتفظ all_assets صراحةً في legacy_payload، لكن إبقاءه في النطاق النشط يوحي بقابلية تعميم غير مسندة. scope.market=source_specific يخفف ولا يعالج اتساع asset_or_domain.",
+          "source_id": "S-P4-14;S-P4-15;S-P4-16;S-P4-17"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "كل سجل يحتاج تمييز وقت الحدث عن وقت النشر أو الاستلام، ونسخة البيانات المتاحة عند القرار. البيانات الاقتصادية قد تنقح؛ كما يمكن تصنيف المفقودات MCAR/MAR/MNAR، ولا تثبت فحوص البيانات المرصودة وحدها أن الفقد MAR. نموذج provenance يربط الكيان بالنشاط والوكيل والاشتقاق. بصمة ملف ملاحظات محلية لا تساوي بصمة المصدر الخارجي.",
+          "evidence_locator": "ALFRED API، الوصف الافتتاحي ومثال معدل بطالة يناير 1990؛ Databento Common Fields, Enums and Types، أقسام Timestamps وts_event وts_in_delta وts_recv؛ Carpenter & Smuk، Missing Data Mechanisms وجدول 1 والملحق A.1؛ W3C PROV-DM، الأقسام 5.1 و5.2.1 و5.3؛ سجل المصادر صف S-P4-14 وعمود quality_notes.",
+          "field": "retrieval.search_definition وretrieval.field_metadata[search_definition]",
+          "issue": "صياغة «كل سجل يحتاج» تعمم قاعدة موحدة للبيانات الاقتصادية والسوقية، وتجمع في عبارة واحدة أوقات ALFRED وحقول Databento المختلفة. «يربط» قد توحي بأن كل سجل PROV-DM يحتوي فعلياً على جميع الروابط؛ كما أن hash هنا يتعلق ببيانات سجل محلية لا بمفهوم عام لكل source hash.",
+          "proposed_value": "تعرض وثائق ALFRED فترات الإتاحة/النسخ لقيم اقتصادية محددة؛ وتوثق Databento حقول ts_event وts_in_delta وts_recv بمعانيها الخاصة، لا وقت استلام العميل. تصنيفات MCAR/MAR/MNAR مشروطة بمتغيرات وآلية الفقد، ولا تثبتها الفحوص المرصودة وحدها. يتيح PROV-DM تمثيل الكيانات والأنشطة والوكلاء والاشتقاق، دون ضمان اكتمال سجل بعينه. سجل المصادر المحلي يصف بصمته بأنها لمذكرة الأدلة لا لبايتات الصفحات.",
+          "reason": "يحصر كل مفهوم بمصدره، ويستبدل القاعدة الشاملة بوصف المصادر المحددة؛ يدعم PROV-DM تمثيل العلاقات ولا يجعل اكتمالها إلزامياً، كما أن ALFRED لا يثبت نمط تنقيح عام للسوق.",
+          "source_id": "S-P4-14;S-P4-15;S-P4-16;S-P4-17"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "لكل اختبار point-in-time، احفظ نسخة الملف أو معرف artifact، وtimestamp event/retrieval، المنطقة الزمنية، حالة المفقود، وطريقة الاشتقاق. عند غياب الأرشيف الأصلي سمِّ البصمة بصمة للملاحظات المحلية.",
+          "evidence_locator": "K-P4-011.md، الأسطر 11–17؛ ALFRED API، الوصف الافتتاحي والمثال؛ Databento، Timestamps وحقول ts_event/ts_in_delta/ts_recv؛ Carpenter & Smuk، Missing Data Mechanisms؛ PROV-DM، 5.2.1.",
+          "field": "retrieval.search_application_conditions وretrieval.field_metadata[search_application_conditions]",
+          "issue": "يحوّل إجراء الحفظ إلى أمر لكل اختبار، ويفرض مجموعة حقول موحدة لا تقدمها المراجع على كل مصدر. البطاقة تصنف هذه الخطوات صراحةً كاحتياط تحريري/هندسي مقترح لا كمتطلب مصدر أو ضمان.",
+          "proposed_value": "احتياط تحريري مقترح عند بناء تحليل point-in-time: عرّف مصدر الحقيقة ووقت القرار ومعرّف النسخة المتاحة إن وجد، وسجّل أوقات المصدر والاستلام المحلي كلٌّ بمعناه، ووثّق افتراضات الفقد والاشتقاق. لا تنسب هذا الإجراء إلى المصادر كمتطلب عام أو ضمان. إذا لم يتوفر أرشيف موثوق، فاذكر ذلك بدلاً من ادعاء إعادة بناء النسخة التاريخية.",
+          "reason": "هذا يطابق حدود الإجراء المقترح في البطاقة، ويفصل بين دلالات ALFRED وDatabento وبين احتياط الكاتب؛ المصادر المسجلة لا تعرّف مجموعة حقول ملزمة لكل اختبار.",
+          "source_id": "S-P4-14;S-P4-15;S-P4-16;S-P4-17"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "لا تستخدم بيانات منقحة وكأنها كانت متاحة تاريخيًا، ولا تُملأ فجوات سوقية دون تسجيل طريقة الاستكمال، ولا تسمِّ hash لمذكرة بحثية بصمة للصفحة الأصلية.",
+          "evidence_locator": "ALFRED API، الوصف الافتتاحي ومثال January 1990 (5.3% ثم 5.4%)؛ pr8_source_registry.csv، صف S-P4-14، حقلا archive_hash وquality_notes؛ pr8_source_evidence_notes.md، الأسطر 3 و85–89.",
+          "field": "retrieval.search_limitations وretrieval.field_metadata[search_limitations] — تنقيح القيم وhash",
+          "issue": "الأول توجيه احترازي استنتاجي مستمد من مثال ALFRED، وليس قاعدة موحدة صادرة من المصدر؛ والثالث يعمم وصف hash خارج مذكرة الأدلة المحلية المحددة. ينبغي تقييدهما وإبقاء طابعهما التحريري واضحاً.",
+          "proposed_value": "احتياط point-in-time: لا تعامل نسخة اقتصادية منقحة في ALFRED على أنها النسخة التاريخية السابقة؛ لا تعمم ذلك على أسعار السوق. ووفق سجل المصادر المحلي، hash المدرج يصف مذكرة الأدلة المحلية لا بايتات المصدر الخارجي.",
+          "reason": "ALFRED يعرض فترات واقعية ومثال تنقيح واحداً في بيانات اقتصادية محددة؛ وquality_notes في السجل تقصر hash على المذكرة المحلية. لا تثبت المصادر قاعدة عامة لكل البيانات أو صفحات المصدر.",
+          "source_id": "S-P4-14"
+        },
+        {
+          "claim_disposition": "exclude",
+          "current_value": "لا تُملأ فجوات سوقية دون تسجيل طريقة الاستكمال.",
+          "evidence_locator": "Carpenter & Smuk، قسم Missing Data Mechanisms وجدول 1 والملحق A.1؛ pr8_source_evidence_notes.md، الأسطر 97–101؛ K-P4-011.md، الأسطر 8 و11–17.",
+          "field": "retrieval.search_limitations — استكمال الفجوات السوقية",
+          "issue": "هذه قاعدة إجرائية تخص استكمال فجوات السوق وليست ضمن claim_scope لمصدر MCAR/MAR/MNAR المسجل، الذي يدعم تعريف الآليات وحدود التشخيص المرصود لا بروتوكول استكمال بيانات سوقية. لا تظهر كادعاء في متن البطاقة.",
+          "proposed_value": "استبعاد هذه الجملة من القيمة النشطة لـsearch_limitations؛ مع إبقاء النص الأصلي محفوظاً في legacy_payload وعدم حذف أو إعادة كتابة التاريخ.",
+          "reason": "المصدر المسجل يناقش آليات الفقد في إطار إحصائي، لكنه لا يسند هذا الأمر السوقي العام؛ إبقاؤه في Retrieval يعيد إدخال موضوع إجرائي أوسع من البطاقة والدليل.",
+          "source_id": "S-P4-16"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "مثال صالح: تقرير ماكرو يستخدم نسخة ALFRED المتاحة في يوم القرار، ويحتفظ بالقيم المنقحة منفصلة. مثال مضاد: اختبار تاريخي يعيد استخدام القيمة المنقحة المتاحة الآن دون تسجيلها.",
+          "evidence_locator": "ALFRED API، المقدمة ومثال US unemployment rate لشهر January 1990 وتاريخي 1990-02-02 و1996-03-08.",
+          "field": "retrieval.search_examples وretrieval.field_metadata[search_examples]",
+          "issue": "المصدر يعرض مثالاً على اختلاف إصدار اقتصادي عبر الزمن، لكنه لا يقرر أن المثال اختبار point-in-time صالحاً وفق كل تعريف، ولا يفرض طريقة الاحتفاظ بالقيم، ولا يختبر استراتيجية تاريخية. المثال المضاد استنتاج توضيحي لا نتيجة تجربة مصدرية.",
+          "proposed_value": "مثال توضيحي محدود: تعرض صفحة ALFRED قيمة البطالة لشهر يناير 1990 بوصفها 5.3% في إصدار 2 فبراير 1990، ثم قيمة منقحة 5.4% في 8 مارس 1996. يُستخدم المثال لشرح اختلاف النسخ الاقتصادية فقط؛ ليس دليلاً على بيانات سوق/كريبتو أو أداء اختبار.",
+          "reason": "الصياغة المقترحة لا تحول مثال المصدر إلى حكم معياري على صلاحية اختبار أو إلى نتيجة تجريبية، وتحافظ على الدلالة التاريخية الموثقة فقط.",
+          "source_id": "S-P4-14"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "العنوان والوسوم/المصطلحات نشطة بصيغ عامة، بما فيها data_quality وmissingness وprovenance وpoint-in-time data؛ scope_gate=null في الحقول الستة.",
+          "evidence_locator": "K-P4-011.json، السطور 531–628 (search_fields وsearch_terms وfield_metadata؛ scope_gate=null)؛ pr8_source_evidence_notes.md، الأسطر 89 و95 و101 و107 و123؛ K-P4-011.md، الأسطر 15–23.",
+          "field": "retrieval.search_title/search_tags/search_terms وfield_metadata المقابلة؛ scope_gate",
+          "issue": "المفردات تصلح للفهرسة، لكن انعدام أي scope_gate مع نطاق موضوعي عام قد يجعل الاسترجاع يعرض البطاقة كقاعدة عامة لكل الأصول أو كريبتو؛ وهذا يتعارض مع حدود المصادر والبطاقة. لم يُعرّف المخطط تصفية تشغيلية أخرى في الملفات المقدمة.",
+          "proposed_value": "الإبقاء على العنوان والوسوم للفهرسة، مع إضافة scope_gate موحد لكل حقل بحثي: «عرض بوصفه مادة مصدرية محدودة بالمصادر المسماة؛ لا تعميم على مزودي السوق/الكريبتو ولا استنتاج أداء». تطبيق القيد على search_title وsearch_tags وsearch_definition وsearch_application_conditions وsearch_limitations وsearch_examples، وعلى search_terms إن كان المسار التشغيلي يستهلكه.",
+          "reason": "تسمية المفاهيم لا تمثل بذاتها خطأ، لكن ضوابط Retrieval يجب أن تمنع قراءة الكلمات المفتاحية العامة كقابلية تطبيق عامة. التسجيل الحالي يترك جميع scope_gate فارغة.",
+          "source_id": "S-P4-14;S-P4-15;S-P4-16;S-P4-17"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "مراجعة المصدر: DIRECT_SUPPORT_WITHIN_SCOPE؛ source_ref S-P4-14؛ claim_locator يوجه إلى صف سجل PR8 وحقلي archive_hash وquality_notes.",
+          "evidence_locator": "pr8_source_registry.csv، صف S-P4-14، الحقل quality_notes بجوار archive_hash؛ source_registry_snapshot.json، الصف S-P4-14 والـhash_note؛ K-P4-011.md، السطر 19.",
+          "field": "claims[K-P4-011-C06].evidence_rationale/reviewer_support_verdict وsource_claim_payload.locator",
+          "issue": "العبارة قد توحي بأن المصدر الخارجي ALFRED يثبت نطاق hash، مع أن الادعاء يتعلق ببيانات سجل محلي لا بصفحة ALFRED. نص quality_notes المحلي يسند فقط ما يصرح به سجل المصدر؛ ولا يتحقق بذلك من بايتات upstream أو من الملف المستهدف للبصمة.",
+          "proposed_value": "تقييد rationale/support_verdict إلى: «مدعوم ببيانات سجل المصادر المحلية فقط: hash المدوّن يغطي مذكرة الأدلة لا بايتات المصدر الخارجي؛ لم يثبت ذلك من صفحة ALFRED ولا يُعد تحققاً من hash للصفحة». إبقاء نص source_claim_payload التاريخي كما هو، وإضافة التصحيح النشط دون محوه.",
+          "reason": "المصدر الأصلي ALFRED لا يتناول hash. سجل PR8 يذكر صراحةً أن hash للمذكرة المحلية؛ لذلك الدليل metadata محلي، لا DIRECT_SOURCE_STATEMENT من المصدر الخارجي.",
+          "source_id": "S-P4-14"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "صياغة منضبطة تربط كل مفهوم بمصدره وتفصل الإجراء المقترح عن الحقيقة، مع اختبار صالح لقصور بيانات point-in-time.",
+          "evidence_locator": "K-P4-011.json، content_tests K-P4-011-PT وK-P4-011-CX، الأسطر 499–517؛ phase4.2.2_final_verification_report.md، الأسطر 58–60؛ ALFRED API، المثال الافتتاحي.",
+          "field": "candidate_assessment.rationale",
+          "issue": "وصف الاختبار بأنه «صالح» دون تقييد قد يُقرأ كتصديق لمحتوى البطاقة أو لنتيجة أداء؛ الاختباران المسجلان مفاهيميان: أحدهما مثال ALFRED والآخر رفض إعادة بناء تاريخ كريبتو بلا أرشيف، ولا يثبتان صحة سوقية أو أداءً.",
+          "proposed_value": "صياغة منضبطة تربط المفاهيم بمصادرها وتفصل الإجراء المقترح عن الحقيقة المصدرية. الاختباران حالتان مفاهيميتان محدودتان بمثال ALFRED ونقص الأرشيف التاريخي، وليسا إثباتاً لصحة المحتوى أو الأداء.",
+          "reason": "يحافظ على التقييم التحريري دون مساواة النجاح الاتساقي أو صلاحية المثال المفاهيمي بالتحقق من صحة المحتوى أو فعاليته.",
+          "source_id": "S-P4-14"
+        }
+      ],
+      "history_preservation_requirements": [
+        "عدم تعديل أو حذف أي قيمة قديمة من legacy_payload أو source_claim_payload؛ الاحتفاظ بها بصيغتها المسجلة.",
+        "إضافة القيمة النشطة المصححة وسببها وموضع المصدر وتاريخها كتصحيح قابل للتتبع، مع بيان ضيق/استبعاد كل بند نشط أعلاه.",
+        "عدم تغيير knowledge_state=DRAFT أو approval_state=PENDING، وعدم اعتبار schema validation أو الاتساق النصي دليلاً على صحة المحتوى أو الأداء."
+      ],
+      "id": "K-P4-011",
+      "notes": "حسبت SHA-256 من بايتات الملفين المحددين. سجل K-P4-011 في canonical_records.jsonl يطابق سجل JSON المحدد تماماً في التمثيل المحمّل، وتطابق claims وscope وapplicability_conditions وexclusion_conditions وretrieval. فُحصت جميع قيم search_fields وsearch_terms وfield_metadata؛ لم أغيّر أي ملف. تحقق المصادر اقتصر على الروابط الأصلية المسجلة S-P4-14 إلى S-P4-17، ولم يُجر استرجاع حي أو backtest. لا توصي هذه المراجعة بتعديل التاريخ أو الحالات.",
+      "record_sha256": "fb9db2b4e8fd52b3153e346222bb1fa4d411961018fa694588ab91b9d2b9681d",
+      "scope_alignment": "متن البطاقة يحدد التطبيقات بالمصادر والمفاهيم الموثقة، ويؤكد عدم النقل التلقائي إلى أسواق الكريبتو؛ السجل يطابق معظم applicability_conditions وexclusion_conditions، لكن scope.asset_or_domain=all_assets النشط أوسع من الدليل. تحفظ القيمة القديمة في legacy_payload، ويُقترح تضييق الحقل النشط فقط.",
+      "unresolved_gaps": [],
+      "verdict": "REVISE"
+    },
+    {
+      "card_sha256": "85dd3643e74a2f0c932e90ced5892f694d0d417b7911b54d7b97fb31f3eab861",
+      "claim_source_alignment": "تحققت مباشرة من المصدرين المسجلين فقط. FINRA يدعم انتقال أمر وقف السهم إلى market order عند بلوغ الوقف، واحتمال اختلاف سعر التنفيذ بوضوح، واحتمال عدم تنفيذ stop-limit؛ لا يدعم إجراء سيناريو عام أو معادلة خسارة شاملة أو R:R. ورقة Kelly تدعم تعريف G بأساس log₂ والمثال الثنائي والاشتقاق العام والقيود المذكورة؛ لا تسند نسبة مخاطرة عامة أو معايرة سوق كريبتو أو نتيجة تداول تجريبية. معظم نص البطاقة المدعوم متسق مع نطاق المصدرين؛ التناقض الرئيسي في retrieval وC04 payload. الأرشيف هاشه المسجل يحيل إلى مذكرة الأدلة المحلية وليس بايتات المصدر الأصلي.",
+      "field_findings": [
+        {
+          "claim_disposition": "narrow",
+          "current_value": "asset_or_domain=all_assets; market=venue_and_instrument_specific; timeframe=scenario_horizon",
+          "evidence_locator": "البطاقة K-P4-012.md الأسطر 7–8 و18–22؛ FINRA: المقدمة وفقرة تعريف أمر الوقف وفقرة “A stop order becomes a market order”; Kelly: الصفحات المطبوعة 919–920 (رهان متكرر) و925–926 (متطلبات النظرية).",
+          "field": "scope.asset_or_domain / scope.market / scope.timeframe",
+          "issue": "النطاق الفعال يوحي بأن المادة تشمل كل الأصول، وأنها كلها مرتبطة بسوق/منصة وأفق سيناريو؛ لكن البطاقة تفصل بين آلية FINRA للأسهم الأمريكية ونموذج Kelly الرياضي للرهان المتكرر، لا قاعدة مخاطرة صالحة لكل الأسواق أو أفق سيناريو عام.",
+          "proposed_value": "asset_or_domain=آليات أوامر أسهم أمريكية ضمن وصف FINRA؛ نموذج رياضي للرهان المتكرر لدى Kelly، غير خاص بأصل سوقي. market=أوامر أسهم أمريكية كما يصفها FINRA؛ نموذج رهانات متكررة كما في الورقة. timeframe=حدث بلوغ سعر الوقف/التنفيذ في سياق FINRA؛ رهانات متكررة في نموذج Kelly، بلا أفق تداول عام. اجعل شروط الانطباق/الاستثناء بوابات نطاق للمسارين المنفصلين.",
+          "reason": "هذه أضيق صياغة تجمع الموضوعين دون توسيع Kelly إلى أسواق أو منتجات مالية، ودون إيحاء بأن أمر FINRA صالح للكريبتو. البطاقة نفسها تقصر آلية FINRA على الأسهم الأمريكية وتفصلها عن نموذج Kelly.",
+          "source_id": "S-P4-18;S-P4-19"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "العنوان النشط: «الإبطال والمخاطرة مشروطان بآلية التنفيذ». الوسوم/المصطلحات تشمل risk; invalidation; scenario; execution; execution slippage; scenario invalidation؛ ولا توجد بوابات نطاق (scope_gate=null) في حقول الاسترجاع أو metadata المكررة.",
+          "evidence_locator": "السجل K-P4-012.json الأسطر 567–582 و622–636؛ البطاقة الأسطر 10–14 و18–24؛ حدود المصدرين في المصدرين المسجلين: FINRA فقرتا آلية الوقف وstop-limit؛ Kelly الصفحات المطبوعة 919–926.",
+          "field": "retrieval.search_fields / retrieval.field_metadata (scope_gate)؛ retrieval.search_title / search_tags / search_terms",
+          "issue": "العنوان والوسوم والمصطلحات تجعل مفاهيم السيناريو والإبطال والانزلاق موضوعات مسترجعة كأنها نواة المادة المصدرية، وتسمح البوابات الخالية باسترجاعها خارج مساري الدليل. البطاقة تصف إجراء السيناريو المقترح صراحة بأنه غير مثبت بهذين المصدرين.",
+          "proposed_value": "العنوان: «آلية أوامر الوقف للأسهم الأمريكية ونموذج Kelly للرهان المتكرر». وسوم ومصطلحات مقترحة: FINRA stop order؛ stop-limit؛ U.S. equities؛ execution price؛ Kelly؛ logarithmic growth؛ repeated wagers؛ log₂. اضبط scope_gate لكل حقل أمريكي على «آليات أوامر الأسهم الأمريكية التي يصفها FINRA»، ولكل حقل Kelly على «نموذج الرهان المتكرر في ورقة Kelly فقط»؛ لا تستخدم scenario/invalidation/slippage كوسوم ادعاء مثبت. طبّق القيمة والبوابة نفسيهما في field_metadata.",
+          "reason": "قصر الاسترجاع على مفردات المفاهيم التي تسندها المصادر يمنع الميتاداتا النشطة من الإيحاء بقاعدة عامة لمخاطرة أو وصفة سيناريو، مع إبقاء الموضوعين المسجلين دون حذف قيم PR8 القديمة.",
+          "source_id": "S-P4-18;S-P4-19"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "«السيناريو القابل للتكذيب يحدد شرط تفعيل وشرط إبطال وأفقًا وبيانات لازمة. خسارة المركز الممكنة تعتمد على فرق سعر الدخول والخروج، حجم المركز، والرسوم والانزلاق والتنفيذ؛ أمر الوقف لا يضمن سعر التنفيذ. صيغة Kelly لتعظيم النمو اللوغاريتمي تعتمد نموذج رهان واحتمالات ومكاسب معلومة نسبيًا، ولا تعطي نسبة عامة دون تقدير صالح.»",
+          "evidence_locator": "FINRA: “A stop order becomes a market order”، “Stop Prices Aren’t Guaranteed Execution Prices”، وفقرة “Placing a ‘Limit Price’ on a Stop Order Might Help Manage Some of These Risks”. Kelly: الصفحة المطبوعة 919 لتعريف G وأساس اللوغاريتم 2؛ الصفحتان 919–920 للمثال الثنائي؛ الصفحات 921–922 للمعادلة العامة (1)؛ 925–926 للقيود والافتراضات.",
+          "field": "retrieval.search_definition / retrieval.field_metadata[search_definition]",
+          "issue": "المسار النشط يقدّم شرط السيناريو وصيغة خسارة المركز الشاملة كتعريفات، مع أن البطاقة تصفها كإجراء غير مثبت/تحذر من نسبة عامة؛ كما أن تعريف Kelly لا يذكر بوضوح الرهان المتكرر وأساس log₂، وعبارة «مكاسب معلومة نسبيًا» لا تضبط فرضية النموذج.",
+          "proposed_value": "«ضمن سياق الأسهم الأمريكية الذي يصفه FINRA، يتحول أمر الوقف إلى أمر سوق عند بلوغ سعر الوقف، وقد يختلف سعر التنفيذ عنه؛ وأمر stop-limit يقيّد سعر التنفيذ لكنه قد لا يُنفذ. في نموذج Kelly للرهان المتكرر، يعرّف G معدل النمو الأسي برأساس لوغاريتم 2؛ وفي المثال الثنائي G=q log₂(1+ℓ)+p log₂(1−ℓ)، ويُعظّم وفق احتمالات النموذج ومضاعفات الرهان وافتراضاته. لا يمثل أي من ذلك وصفة عامة أو معايرة لسوق/أصل بعينه.» طبّق النص نفسه على metadata، مع scope_gate مطابق لكل جزء.",
+          "reason": "الصياغة الجديدة لا تتجاوز الادعاءات المباشرة أو الاشتقاق المقيّد في المرجعين، وتستبعد الادعاءات الإجرائية وحساب الخسارة العام اللذين لا تسندهما المصادر المسجلة.",
+          "source_id": "S-P4-18;S-P4-19"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "«افصل الأصل عن التنفيذ؛ استخدم سيولة ورسوم وانزلاق وساعات سوق وأمر المنصة المحددة. افصح عن فجوة التنفيذ أو احتمال عدم الامتلاء، واحتفظ بنطاقات بدل دقة زائفة.»",
+          "evidence_locator": "البطاقة الأسطر 10–18؛ FINRA: مقدمة الصفحة وأقسام آلية أمر الوقف/عدم ضمان التنفيذ؛ Kelly: الصفحات المطبوعة 919–922 و925–926.",
+          "field": "retrieval.search_application_conditions / retrieval.field_metadata[search_application_conditions]",
+          "issue": "تعليمات التطبيق تعمم عناصر سيولة ورسوم وانزلاق وساعات سوق ونطاقات على كل مادة؛ لا يقرر أي من المصدرين هذا الإجراء العام. البطاقة تصرح بأن التوثيق/الاختبار المقترح ليس قاعدة يثبتها FINRA أو Kelly.",
+          "proposed_value": "«ينطبق وصف FINRA على آليات أوامر الأسهم الأمريكية التي يعرضها المصدر فقط؛ لا يُنقل إلى سوق كريبتو أو منصة/منتج آخر اعتمادًا على هذا المصدر. ينطبق اشتقاق Kelly على نموذج الرهان المتكرر وافتراضاته كما في الورقة؛ لا يثبت صلاحية معايرة احتمالات أو تنفيذ لتداول أصل بعينه.» ضَع scope_gate للأسهم الأمريكية وKelly كلًّا على حدة.",
+          "reason": "تستبدل الصياغة تعليمات سوقية غير مسندة بحدود انطباق مثبتة ومذكورة في البطاقة، مع إبقاء أي اقتراح توثيق مستقل موسومًا كاقتراح لا كقاعدة مصدرية.",
+          "source_id": "S-P4-18;S-P4-19"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "«لا يجيز استعمال وقف سعري كضمان خسارة قصوى، ولا اعتماد نسبة مخاطرة ثابتة مستنتجة من Kelly بلا معايرة احتمالات وشروط النموذج، ولا استنتاج ربحية من جودة رسم السيناريو.»",
+          "evidence_locator": "FINRA: “Stop Prices Aren’t Guaranteed Execution Prices” وفقرة stop-limit بشأن عدم ضمان التنفيذ. Kelly: الصفحات المطبوعة 919–922 و925–926. البطاقة الأسطر 8 و12 و18.",
+          "field": "retrieval.search_limitations / retrieval.field_metadata[search_limitations]",
+          "issue": "التحذيرات من ضمان التنفيذ ومن نسبة مخاطرة عامة متفقة إجمالًا مع البطاقة، لكن الصياغة النشطة تمزج حد المصدر بتوصية المعايرة وبحد السيناريو دون بيان أن المصدرين لا يقدمان اختبار ربحية تداول.",
+          "proposed_value": "«FINRA لا يضمن أن يساوي سعر التنفيذ سعر الوقف، وstop-limit قد لا ينفذ. اشتقاق Kelly في الورقة خاص بنموذج رهان متكرر واحتمالات/مضاعفات وافتراضات محددة، ولا يحدد نسبة مخاطرة عامة مستقلة عنها. لا تعرض الورقة ولا إرشاد FINRA نتيجة تجريبية عن ربحية سيناريو تداول.»",
+          "reason": "تبقي التحذيرات المتوافقة مع متن البطاقة، لكنها تصوغ حدود المصدرين على أنها حدود دليل لا نتيجة أداء أو معيار معايرة مستقل.",
+          "source_id": "S-P4-18;S-P4-19"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "«مثال صالح: اختبار استراتيجية مع سعر دخول وخروج قابلين للتنفيذ، رسوم وانزلاق وحد فشل محدد. مثال مضاد: R:R محسوب من إغلاق مثالي دون فحص هل لامس الهدف قبل الإبطال أو هل كان الحد قابلًا للتعبئة.»",
+          "evidence_locator": "FINRA: فقرة “A stop order becomes a market order” (مثال أرضية 50 دولارًا) وفقرة stop-limit عن سعر الحد وعدم ضمان التنفيذ. Kelly: الصفحتان المطبوعتان 919–920.",
+          "field": "retrieval.search_examples / retrieval.field_metadata[search_examples]",
+          "issue": "المثال يصف اختبار استراتيجية وتكاليف وقواعد R:R غير موجودة في المصدرين، ويحوّل الإجراء المقترح إلى مسار استرجاع عملي. البطاقة تقر صراحة بعدم وجود سند لهذين الإجراءين من S-P4-18/19.",
+          "proposed_value": "«مثال FINRA: أمر بيع stop لسهم عند 50 دولارًا يتحول إلى أمر سوق عند بلوغ الوقف؛ وفي سوق سريع قد يكون التنفيذ بأقل من 50 دولارًا. مثال stop-limit: لا يُنفذ إذا لم يتوفر سعر الحد أو أفضل. مثال Kelly: المثال الثنائي للرهان المتكرر في الصفحتين 919–920؛ ليس مثال تداول أصل بعينه.»",
+          "reason": "الأمثلة المقترحة وصفية ومطابقة لمواضع مسجلة، ولا تدعي استراتيجية مختبرة أو نتيجة R:R أو ربحية.",
+          "source_id": "S-P4-18;S-P4-19"
+        },
+        {
+          "claim_disposition": "retain",
+          "current_value": "الادعاء النصي في السجل يورد log₂، لكن source_claim_payload يقول «G = q log(1+ℓ) + p log(1−ℓ)» دون أساس اللوغاريتم؛ وlocator يقتصر على المثال ومعادلة النمو.",
+          "evidence_locator": "Kelly، الصفحة المطبوعة 919: تعريف G وجملة «the logarithm is to the base two»؛ 919–920: المثال الثنائي ومعادلة G وتعظيمها. السجل الأسطر 126–160؛ البطاقة السطر 8.",
+          "field": "claims[K-P4-012-C04].source_claim_payload.claim / locator",
+          "issue": "حمولة الادعاء المصدرية لا تطابق ادعاء السجل/البطاقة بشأن أساس اللوغاريتم، مع أن الورقة تعرّف log في G صراحة بأنه أساسه 2. هذا تناقض داخلي قابل للتصحيح دون تغيير حالة الادعاء.",
+          "proposed_value": "source_claim_payload.claim: «في المثال الثنائي للرهان المتكرر، يعبّر Kelly عن النمو اللوغاريتمي بـ G=q log₂(1+ℓ)+p log₂(1−ℓ)، ويختار ℓ بتعظيم G وفق مدخلات النموذج». locator: «الصفحة المطبوعة 919 لتعريف G وأن اللوغاريتم أساسه 2؛ الصفحتان 919–920 للمثال الثنائي والمعادلة وتعظيمها». أبقِ source_id S-P4-19 وقرار الادعاء المدعوم ضمن نطاق النموذج.",
+          "reason": "تطابق الحمولة مع نص البطاقة والادعاء القانوني يمنع إسقاط معلومة أساس اللوغاريتم عند الاسترجاع؛ أصل الورقة يذكر الأساس صراحة.",
+          "source_id": "S-P4-19"
+        },
+        {
+          "claim_disposition": "suspend",
+          "current_value": "C07: «ينبغي لكل سيناريو قابل للتكذيب أن يحدد شرط تفعيل وشرط إبطال وأفقًا وبيانات لازمة»؛ الحمولة نفسها تقريبًا، مع review_disposition=SUSPEND. البطاقة لا تقررها قاعدة، بل تقول إنه يمكن لأغراض التوثيق والاختبار فقط تسجيل فرضية السيناريو وما يلزم، كاقتراح تنظيمي غير مثبت بهذين المصدرين.",
+          "evidence_locator": "البطاقة الأسطر 10–14؛ السجل الأسطر 240–289 (النص، disposition، rationale، payload). لا يوجد موضع داعم لهذه القاعدة في FINRA sections “A stop order becomes a market order” وما يليها، أو Kelly الصفحات المطبوعة 919–926.",
+          "field": "claims[K-P4-012-C07].text / source_claim_payload / rationale مقابل متن البطاقة",
+          "issue": "صياغة السجل إلزامية وعامة، خلافًا لصياغة البطاقة الاختيارية والمقيدة؛ السجل نفسه يقر بعدم الدعم ويعلّق الادعاء، لكن النص/الحمولة قد يظلان قابلين للاسترجاع خارج هذا التعليق.",
+          "proposed_value": "أبقِ النص القديم محفوظًا وسجّل أن C07 معلّق لا حقيقة قابلة للاسترجاع. إن عُرضت صياغة نشطة مستقبلًا، فلتكن: «اقتراح تنظيمي غير مثبت بـS-P4-18/19: لأغراض التوثيق والاختبار فقط يمكن تسجيل فرضية السيناريو وشرط التفعيل والإبطال والأفق والبيانات وافتراضات الأمر والتنفيذ». لا ترفع review_disposition من SUSPEND دون سند/قرار مستقل.",
+          "reason": "الورقة وFINRA لا يقرران قاعدة عامة لبناء السيناريو؛ والبطاقة تفصل الاقتراح التنظيمي عن النواة المدعومة. لذلك يلزم منع retrieval من عرض الادعاء المعلّق باعتباره حقيقة، مع عدم حذفه من التاريخ.",
+          "source_id": "S-P4-18;S-P4-19"
+        }
+      ],
+      "history_preservation_requirements": [
+        "عدم حذف أو استبدال أي قيمة PR8/legacy قديمة؛ حفظها حرفيًا في الحمولة التاريخية والسجل السابق.",
+        "لكل قيمة نشطة مصححة، تسجيل القيمة القديمة والجديدة وسببها وlocator وsource_id والقرار (narrow/suspend) في سجل تغييرات قابل للتدقيق.",
+        "عدم حذف C07 أو إعادة كتابة تاريخه؛ إبقاء disposition المعلّق، ومنع عرضه في Retrieval كحقيقة مثبتة.",
+        "عدم تغيير knowledge_state=DRAFT أو approval_state=PENDING، وعدم اعتبار PASS للاختبار المفاهيمي أو تطابق canonical دليلًا لصحة المحتوى."
+      ],
+      "id": "K-P4-012",
+      "notes": "الحكم REVISE بسبب تجاوز مسارات الاسترجاع النشطة لنطاق البطاقة/المصادر، وتعارض C04 source_claim_payload بشأن أساس log، وصياغة C07 الإلزامية رغم تعليقه. لا أوصي بحذف تاريخي أو إضافة مصادر/موضوعات؛ التوصيات تضييق القيم النشطة فقط. لم أعدّل أي ملف.",
+      "record_sha256": "40caed752fc408427639daff90fcaeeb7dce3c5ae3e0cc117b973d72775e5d1f",
+      "scope_alignment": "متن البطاقة يحدد آلية FINRA للأسهم الأمريكية فقط، ويقصر Kelly على نموذج رهان متكرر وافتراضاته، ويستبعد نقل آلية FINRA إلى الكريبتو وادعاء الربحية. شروط التطبيق والاستبعاد في السجل تتفق إجمالًا مع ذلك، لكن scope.asset_or_domain=all_assets وmarket/timeframe العامّة أوسع من الأدلة، كما أن retrieval يتخطى حدود التطبيق المقيدة. وجد تطابق تام بين كائن السجل المحدد وسجله في canonical_records.jsonl؛ هذا يثبت الاتساق بين النسختين لا صحة المحتوى.",
+      "unresolved_gaps": [
+        "قيم archive_hash المسجلة تغطي ملاحظة الأدلة المحلية لا بايتات FINRA/Kelly الأصلية؛ أمكن التحقق من النص المنشور حاليًا عند الرابطين المسجلين، لكن لا يمكن من الملفات المقدمة إثبات تطابق النسخة الأصلية المنشورة في تاريخ الاسترجاع 2026-12-09 بايتًا ببايت."
+      ],
+      "verdict": "REVISE"
+    },
+    {
+      "card_sha256": "b1fa328d50b25caa0b46e5aaa3f82ae69e573e90bfba770a69ab4280c2cdcc6f",
+      "claim_source_alignment": "تحققت مباشرة من S-P4-03 وS-P4-07 المسجلين فقط. أسماء [5]/[7]/[9]/[10] متفقة مع C01 والبطاقة. صيغة 2B−V اشتقاق مشروط وليست منشورة من Binance. Trade Streams تصف معلومات تداول خامة وحقول p/q/T/m؛ Aggregate Trade Streams مجمعة لأمر taker واحد، بما يساند C05/C06. الادعاءات C03/C04/C07 حدود تفسيرية أو فحوص مقترحة وليست اقتباسات مباشرة؛ C08 لا يدعي فائدة تنبؤية. source_claim_payload وevidence_rationale متوافقان إجمالًا مع البطاقة، مع بقاء وصف نطاق S-P4-03 في السجل ملتبسًا كما في finding الأول. archive_hash المسجل يخص مذكرة الأدلة المحلية لا بايتات المصدر الأصلي.",
+      "field_findings": [
+        {
+          "claim_disposition": "narrow",
+          "current_value": "إذا وثق Kline إجمالي حجم الأصل الأساسي V_base وحجم شراء taker الأساسي B_base، فدلتا الشمعة المجمعة هي 2 × B_base − V_base. وبالمثل، على وحدة عملة التسعير، 2 × B_quote − V_quote. الاشتقاق يفترض أن الحقلين متطابقان في السوق والفترة والوحدة، وأن إجمالي الحجم مقسوم بين شراء taker وبيع taker وفق دلالة المزود. جمع دلتا الشموع ينتج مسارًا تراكميًا مجمعًا على مستوى الشموع، لا ترتيبًا زمنيًا للتنفيذ داخل كل شمعة. نطاق المصدر المسجل يذكر bar-level delta formula and limitations.",
+          "evidence_locator": "S-P4-03: GET /api/v3/klines، Kline/Candlestick data › Responses، tuple[12]، الحقول [5] Volume و[7] Quote asset volume و[9] Taker buy base asset volume و[10] Taker buy quote asset volume. البطاقة §§7–10؛ record retrieval lines 479–483 و532–537؛ source registry CSV صف S-P4-03.",
+          "field": "retrieval.search_fields[search_definition] وretrieval.field_metadata[search_definition]؛ source_refs/record_sources.registry_claim_scope لـS-P4-03",
+          "issue": "مسار الاسترجاع يسمي [5] إجمالي حجم الأصل الأساسي دون تحفظ، ويوحي أن قسمة V إلى B وS مستمدة من دلالة المزود، كما يضيف مسارًا تراكميًا لا تسنده البطاقة أو مواضع المصادر الأصلية. ووصف نطاق S-P4-03 قد يوحي أن Binance توثق الصيغة.",
+          "proposed_value": "في Binance Spot GET /api/v3/klines، [5] موسوم Volume فقط، و[7] Quote asset volume، و[9] Taker buy base asset volume، و[10] Taker buy quote asset volume. إذا عُرّفت Δ=B−S وافترض المستهلك صراحةً، للحقول المتناظرة وفي الرمز والفترة والتغطية والوحدة نفسها، أن V=B+S، ينتج جبريًا Δ_base=2×[9]−[5] وΔ_quote=2×[10]−[7]. هذا اشتقاق مشروط لا معادلة منشورة من Binance؛ لا يثبت المصدر فرضية V=B+S. احذف من القيمة الفعالة ادعاء المسار التراكمي. ضيّق registry_claim_scope إلى مخطط Kline وحقول الحجم وtaker-buy الموثقة، مع التنبيه أن صيغة الدلتا اشتقاق مشروط لا بيان مباشر من المصدر.",
+          "reason": "صفحة Binance تسرد أسماء الحقول، لكنها لا تنشر 2B−V ولا تصرح بفرضية V=B+S. البطاقة تقرر ذلك صراحة، وتقرير 4.2.2 يحدد مبالغة الاسترجاع في وصف [5] وإضافة تراكم الدلتا. مذكرة الأدلة المحلية ليست بديلًا عن نص الصفحة الأصلية.",
+          "source_id": "S-P4-03"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "إذا كان إجمالي الحجم الأساسي 10 وحدات وحجم شراء taker الأساسي 6، فالدلتا المجمعة 2 وحدة أساس؛ وإذا كان إجمالي الحجم 10 ولا يوجد حقل شراء taker، فلا يمكن حساب دلتا موقع من OHLCV وحده. المثال المضاد هو وصف هذه النتيجة بأنها CVD trade-level أو استنتاج تسلسل التنفيذ داخل الشمعة.",
+          "evidence_locator": "S-P4-03: GET /api/v3/klines، Responses [5] و[9]؛ بطاقة K-P4-013 §§7–11 و21–24؛ record retrieval lines 553–557.",
+          "field": "retrieval.search_fields[search_examples] وretrieval.field_metadata[search_examples]",
+          "issue": "يسمي المثال [5] حجمًا أساسيًا كما لو كان ذلك اسم Binance الحرفي، ولا يعيد ذكر فرض V=B+S في صياغة المثال؛ وقد يسترجع كحقيقة سوقية لا كمثال افتراضي مشروط.",
+          "proposed_value": "مثال حسابي افتراضي فقط: إذا فُسّر [5] ضمن الزوج المناظر للوحدة نفسها مع [9]، وافترض المستهلك V=B+S وعرّف Δ=B−S، فإن V=10 وB=6 يعطيان 2 من وحدة المدخلات. ليست الأرقام قياسًا أو ضمانًا من Binance. إذا لم يتوفر حقل taker-buy موثق في OHLCV، فلا تتوفر B اللازمة للاشتقاق؛ ولا تسمّ ناتج Kline تسلسل CVD على مستوى التنفيذ.",
+          "reason": "في المصدر الأصلي اسم [5] هو Volume فقط. البطاقة تسمح بمثال رياضي افتراضي، لكنها تشترط إعلان فرضية التقسيم وتطابق الوحدة والنطاق، وتفصل المثال عن القيمة المصدرية أو النتيجة التجريبية.",
+          "source_id": "S-P4-03"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "يلزم تحديد الرمز والزوج وSpot والـendpoint والإطار والمنطقة الزمنية ووقت الاستلام والوحدة وآخر شمعة مكتملة. استبعد الشمعة المفتوحة من التأكيد؛ تحقق من عدم سلبية القيم ومن 0 ≤ B ≤ V. عند غياب الحقل أو اختلاف تغطيته، صرّح بأن الدلتا غير متاحة. لا تخلط وحدة الأصل بوحدة التسعير.",
+          "evidence_locator": "S-P4-03: GET /api/v3/klines، Query Parameters interval/timeZone وResponses [0] و[6] وحقول الحجم؛ بطاقة K-P4-013 §17؛ record retrieval lines 486–490 و539–543.",
+          "field": "retrieval.search_fields[search_application_conditions] وretrieval.field_metadata[search_application_conditions]",
+          "issue": "الصياغة الآمرة قد تسترجع اكتمال الشمعة وفحوص عدم السلبية و0≤B≤V كأنها شروط أو ضمانات مصدرية عامة؛ البطاقة تصنفها بوابات جودة يحددها المستهلك وتقول إن المصدر لا يحدد الاكتمال أو تغطية الاستلام ولا يضمن الثوابت.",
+          "proposed_value": "استخدم Binance Spot GET /api/v3/klines وحدد الرمز أو السوق والفترة والمنطقة الزمنية وحقول الحجم المتناظرة والوحدة والتغطية. إذا اشترط المستهلك شمعة مكتملة، فعليه تعريف معيار الاكتمال ووقت الالتقاط بنفسه؛ الصفحة لا توثق قاعدة اكتمال أو تغطية استلام العميل. فحوص عدم السلبية و0≤B≤V بوابات جودة مقترحة بعد توحيد الوحدة والنطاق، وليست ضمانات Binance؛ عند الفشل أو الغموض علّق تفسير الناتج كدلتا.",
+          "reason": "يحافظ هذا على إجراءات البطاقة بصفتها إجراءات للمستهلك، ولا يحول عدم الضمان إلى قاعدة موثقة.",
+          "source_id": "S-P4-03"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "all_assets",
+          "evidence_locator": "S-P4-03: GET /api/v3/klines، Request Parameters: symbol؛ بطاقة K-P4-013 §15؛ record scope lines 343–351؛ phase4.2.2 report §19 (K-P4-013).",
+          "field": "scope.asset_or_domain",
+          "issue": "القيمة الفعالة أوسع من نطاق الدليل؛ المصدر خاص بـBinance Spot Kline ولا يغطي جميع الأصول أو الأسواق والمزودين.",
+          "proposed_value": "رموز وأسواق Binance Spot المدعومة في GET /api/v3/klines فقط؛ دون تعميم خارجها.",
+          "reason": "المصدر والبطاقة يقصران المجال على Binance Spot. احتفظ بالقيمة التاريخية في الحمولة القديمة دون محو.",
+          "source_id": "S-P4-03"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "completed_source_defined_candle",
+          "evidence_locator": "S-P4-03: GET /api/v3/klines، Query Parameters interval/timeZone وResponses [0] Open time و[6] Close time؛ بطاقة K-P4-013 §17؛ record scope lines 343–351 والتطبيق lines 352–358.",
+          "field": "scope.timeframe",
+          "issue": "قد توحي القيمة أن المصدر يحدد متى تكون الشمعة مكتملة. المصدر يصف الفترات ووقت الفتح والإغلاق، لكنه لا يقرر وقت استلام المستهلك أو معيار اكتمال بياناته.",
+          "proposed_value": "فترة Kline معرفة من Binance؛ معيار اعتبار الشمعة مكتملة ووقت الاستلام يحددهما المستهلك ولا يضمنهما المصدر المستشهد به.",
+          "reason": "البطاقة تجعل اكتمال الشمعة ووقت الالتقاط معيارًا يحدده المستهلك، لا تعريفًا صادرًا عن Binance.",
+          "source_id": "S-P4-03"
+        },
+        {
+          "claim_disposition": "narrow",
+          "current_value": "data_fields=[]؛ units=[]؛ scope_origin يوضح أن الفراغ يعني غير محدد لا شاملًا.",
+          "evidence_locator": "S-P4-03: GET /api/v3/klines، Responses [5], [7], [9], [10]؛ بطاقة K-P4-013 §§7–17؛ record scope lines 343–351.",
+          "field": "scope.data_fields وscope.units",
+          "issue": "النطاق الفعال لا يصرح بالحقول أو وحدات المدخلات التي تنطبق عليها البطاقة؛ وهذا يضعف بوابة نطاق الاسترجاع رغم أن البطاقة تحدد الحقول والاقترانات.",
+          "proposed_value": "data_fields: [5] Volume مع التنبيه أن اسم الحقل لا يصرح بلفظ base، [7] Quote asset volume، [9] Taker buy base asset volume، [10] Taker buy quote asset volume. units: [5]/[9] فقط كزوج متطابق بوحدة الأصل ضمن الرمز والنطاق نفسيهما؛ [7]/[10] فقط كزوج متطابق بوحدة quote؛ لا خلط بين الزوجين.",
+          "reason": "يتيح المصدر تحديد الأزواج، مع بقاء تسمية [5] حرفيًا Volume فقط. إدراج الاقترانات المشروطة يمنع التعميم إلى حقول أو وحدات أخرى.",
+          "source_id": "S-P4-03"
+        }
+      ],
+      "history_preservation_requirements": [
+        "لا تحذف أو تستبدل أي قيمة تاريخية من PR8؛ احفظ القيم الأصلية كما هي في legacy_payloads وأي سجل تغييرات لاحق.",
+        "سجل لكل تضييق القيمة القديمة والقيمة النشطة المقترحة والسبب ومرجع ملاحظة Phase 4.2.2 وموضع المصدر.",
+        "أبق source_claim_payload التاريخي محفوظًا؛ وثق الصياغة الفعالة المصححة كقيمة جديدة لا بتحرير الحمولة بصمت.",
+        "لا تغير knowledge_state=DRAFT أو approval_state=PENDING، ولا تعتبر اختبار الاتساق أو هذه المراجعة اعتمادًا أو إثباتًا للأداء.",
+        "لم أعدل أي ملف."
+      ],
+      "id": "K-P4-013",
+      "notes": "الحكم REVISE لأن مسارات الاسترجاع الفعالة والنطاق لا تزال أقل دقة من البطاقة والدليل. تطابق سجل K-P4-013 مع السطر 13 من canonical_records.jsonl تحقق، لكنه لا يثبت صحة المحتوى. روجعت حقول search_fields الستة ونظائرها في field_metadata: العنوان والوسوم والقيود لا تضيف ادعاءً أوسع؛ الحقول المتعارضة موضحة أعلاه. المصدران الأصليان المسجلان أمكن فتحهما، لذا لا توجد فجوة تمنع حكم REVISE. بصمة البطاقة SHA-256: b1fa328d50b25caa0b46e5aaa3f82ae69e573e90bfba770a69ab4280c2cdcc6f؛ بصمة السجل SHA-256: b59f34dedfe5b166d0e0401f2d774367917a69f1a32e4472d6c3858d317358d2.",
+      "record_sha256": "b59f34dedfe5b166d0e0401f2d774367917a69f1a32e4472d6c3858d317358d2",
+      "scope_alignment": "قيمة market في السجل متفقة مع البطاقة (Binance Spot فقط)، لكن asset_or_domain=all_assets وtimeframe=completed_source_defined_candle وحقول/وحدات النطاق الفارغة لا تعكس القيد بدقة. شروط التطبيق والاستبعاد في متن السجل والبطاقة متقاربة: لا Futures أو منصات أخرى، ولا OHLCV بلا taker-buy، ولا خلط وحدات أو ادعاء تنبؤي. ينبغي إبقاء اكتمال الشمعة وفحوص البيانات بوصفها شروطًا يحددها المستهلك لا ضمانات مصدرية.",
+      "unresolved_gaps": [
+        "صفحة Kline لا تصرح بأن [5] أو [7] مقسوم حصريًا إلى taker-buy وtaker-sell، ولا تقرر invariant لـ0≤B≤V؛ تظل الصيغة اشتقاقًا مشروطًا.",
+        "المصدر لا يحدد معيار اكتمال بيانات Kline عند المستهلك أو تغطية الاستلام؛ يظل ذلك شرطًا إجرائيًا للمستهلك.",
+        "لا يختبر S-P4-03 أو S-P4-07 أثرًا سعريًا أو قدرة تنبؤية أو ربحية.",
+        "مبررات علاقات RELATED_TO وCONFLICTS_WITH مأخوذة من فهرس PR8 وموسومة MIGRATION_NOTE؛ تبقى روابط مفتوحة ولا تعامل كدليل أو حسم موضوعي."
+      ],
+      "verdict": "REVISE"
+    }
+  ],
+  "provenance": {
+    "job_id": "6d2c50e72950",
+    "reviewed_at_utc": "2026-12-14T08:12:29.726Z/2026-12-14T08:17:17.867Z",
+    "review_type": "independent initial per-card review before Phase 4.2.3 edits",
+    "source": "/home/ubuntu/.manus-jobs/6d2c50e72950/output.txt",
+    "file_hashes_verified_against_local_worktree": true,
+    "files_modified_by_reviewers": false
+  }
+}
