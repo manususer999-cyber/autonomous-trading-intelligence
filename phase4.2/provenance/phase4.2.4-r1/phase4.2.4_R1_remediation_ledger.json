@@ -3028,9 +3028,11 @@
     "pr14_state": "OPEN_DRAFT_UNMERGED",
     "pr14_head_sha": "bddfa980a6d0d5cec5f32d28324f19df60d37a7c",
     "main_sha": "7cd2c09840a898d75aa5b3da7550eba292be50a7",
-    "working_tree": "BATCH_02_CHANGES_UNCOMMITTED_AT_CHECKPOINT_RECORDING"
+    "working_tree": "Batch 02 committed; only nonessential untracked temporary validation outputs removed; fresh independent review remains pending.",
+    "checkpoint_commit_sha": "81824ff",
+    "head_after_batch02_checkpoint_commit": "81824ff"
   },
-  "next_safe_action": "Commit the Batch 02 checkpoint on the existing R1 branch only after confirming the live PR target remains unchanged; then continue Batch 03 on the remaining reopened cards without changing main or PR #14.",
+  "next_safe_action": "Reverify live main and PR14/PR15 targets, push the Batch 02 checkpoint to the existing PR15 head without changing its base, then continue Batch 03 on the remaining reopened cards.",
   "checkpoint_history": [
     {
       "branch": "phase4.2.4-r1/targeted-remediation-20261216",
@@ -3294,6 +3296,8 @@
       },
       "target_unchanged_and_safe_to_checkpoint": true
     },
-    "ledger_hash_note": "The ledger is excluded from this snapshot because it embeds this snapshot hash and is updated during checkpoint registration; its post-commit hash is recorded in the commit/checkpoint follow-up."
+    "ledger_hash_note": "The ledger is excluded from this snapshot because it embeds this snapshot hash and is updated during checkpoint registration; its post-commit hash is recorded in the commit/checkpoint follow-up.",
+    "checkpoint_commit_sha": "81824ff",
+    "checkpoint_commit_note": "Full commit: 81824ff, created on the authorized R1 branch after live verification of main, PR14, and PR15. Detailed SHA is in the local git object and will be checked again before push."
   }
 }
