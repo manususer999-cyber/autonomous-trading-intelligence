@@ -3019,12 +3019,281 @@
   },
   "checkpoint": {
     "branch": "phase4.2.4-r1/targeted-remediation-20261216",
-    "head_before_checkpoint_commit": "a2dccd28020aabf30cdbe447e6aae1c37090f23b",
+    "head_before_checkpoint_commit": "0a01b4d01d4cdee1331650e7f5a799695bb672e9",
     "pr_number": 15,
     "pr_state": "OPEN_DRAFT",
+    "pr_head_before_checkpoint": "0a01b4d01d4cdee1331650e7f5a799695bb672e9",
     "pr_base_branch": "phase4.2.4/review-corrections-20261216",
+    "pr_base_sha": "bddfa980a6d0d5cec5f32d28324f19df60d37a7c",
     "pr14_state": "OPEN_DRAFT_UNMERGED",
-    "main_sha": "7cd2c09840a898d75aa5b3da7550eba292be50a7"
+    "pr14_head_sha": "bddfa980a6d0d5cec5f32d28324f19df60d37a7c",
+    "main_sha": "7cd2c09840a898d75aa5b3da7550eba292be50a7",
+    "working_tree": "BATCH_02_CHANGES_UNCOMMITTED_AT_CHECKPOINT_RECORDING"
   },
-  "next_safe_action": "Complete batch 02 on K-P4-004 through K-P4-007, preserve all lifecycle statuses, rerun affected checks, then create its own checkpoint commit. Retrieval runtime remains a later isolated phase."
+  "next_safe_action": "Commit the Batch 02 checkpoint on the existing R1 branch only after confirming the live PR target remains unchanged; then continue Batch 03 on the remaining reopened cards without changing main or PR #14.",
+  "checkpoint_history": [
+    {
+      "branch": "phase4.2.4-r1/targeted-remediation-20261216",
+      "head_before_checkpoint_commit": "a2dccd28020aabf30cdbe447e6aae1c37090f23b",
+      "pr_number": 15,
+      "pr_state": "OPEN_DRAFT",
+      "pr_base_branch": "phase4.2.4/review-corrections-20261216",
+      "pr14_state": "OPEN_DRAFT_UNMERGED",
+      "main_sha": "7cd2c09840a898d75aa5b3da7550eba292be50a7"
+    }
+  ],
+  "modified_cards_batch02": [
+    "K-P4-004",
+    "K-P4-005",
+    "K-P4-006",
+    "K-P4-007"
+  ],
+  "batch02_checkpoint": {
+    "status": "AUTHOR_REMEDIATION_RECORDED_FRESH_REVIEW_PENDING",
+    "source_commit_before_checkpoint": "0a01b4d01d4cdee1331650e7f5a799695bb672e9",
+    "before_snapshot": "phase4.2/provenance/phase4.2.4-r1/batches/02_before_snapshot.json",
+    "after_snapshot": "phase4.2/provenance/phase4.2.4-r1/batches/02_after_snapshot.json",
+    "after_snapshot_sha256": "8cf16270dc26379361793a0df5c64af3a502101a1a8ac474783a1adf2c0ee98a",
+    "cards": {
+      "K-P4-004": {
+        "status": "AUTHOR_REMEDIATION_RECORDED_FRESH_REVIEW_PENDING",
+        "changes": [
+          "Restored directly extracted StockCharts first-value example, displayed-thousands scale, absolute-value statement, and volume-spike settling caveat.",
+          "Marked completed-close metadata as an editorial reproducibility procedure rather than a StockCharts source requirement."
+        ],
+        "lifecycle": "DRAFT/PENDING"
+      },
+      "K-P4-005": {
+        "status": "AUTHOR_REMEDIATION_RECORDED_FRESH_REVIEW_PENDING",
+        "changes": [
+          "Kept K-P4-005-C07 formula suspended; direct Binance REST extraction verifies field labels only and does not publish the candle-delta formula.",
+          "Narrowed C08 to documented input requirements and distinguished WebSocket trade fields from a direct taker-flow formula."
+        ],
+        "lifecycle": "DRAFT/PENDING"
+      },
+      "K-P4-006": {
+        "status": "AUTHOR_REMEDIATION_RECORDED_FRESH_REVIEW_PENDING",
+        "changes": [
+          "Corrected Cont §3.2 footnote 3 locator and retained study sample/scope limitations.",
+          "Kept C08–C10 suspended; no market-wide or crypto extrapolation activated."
+        ],
+        "lifecycle": "DRAFT/PENDING"
+      },
+      "K-P4-007": {
+        "status": "AUTHOR_REMEDIATION_RECORDED_FRESH_REVIEW_PENDING",
+        "changes": [
+          "Narrowed the effective C05 claim to Binance Spot Kline timeZone parameter and response fields [0]/[6].",
+          "Preserved broader historical source_claim_payload as non-effective historical data."
+        ],
+        "lifecycle": "DRAFT/PENDING"
+      }
+    },
+    "original_findings_in_scope": {
+      "K-P4-004": [
+        "K-P4-004-F01"
+      ],
+      "K-P4-005": [
+        "K-P4-005-F01",
+        "K-P4-005-F02"
+      ],
+      "K-P4-006": [
+        "K-P4-006-F01",
+        "K-P4-006-F02",
+        "K-P4-006-F03"
+      ],
+      "K-P4-007": [
+        "K-P4-007-F01"
+      ]
+    },
+    "validation": {
+      "json_schema": {
+        "status": "PASS",
+        "records_checked": 13,
+        "artifact": "phase4.2/provenance/phase4.2.4-r1/batches/02_validation/schema_rerun3.json"
+      },
+      "semantic": {
+        "status": "FAIL",
+        "errors": 255,
+        "baseline_errors": 255,
+        "exact_error_set_match": true,
+        "negative_tests": "8/9; same failed case: synthetic_valid_owner_approval_protocol",
+        "artifact": "phase4.2/provenance/phase4.2.4-r1/batches/02_validation/semantic_final.json"
+      },
+      "source_to_claim": {
+        "status": "PASS",
+        "checks": "21/21",
+        "negative_tests": "4/4",
+        "prior_failed_run_preserved": "phase4.2/provenance/phase4.2.4-r1/batches/02_validation/source_claim_final.json",
+        "corrected_run": "phase4.2/provenance/phase4.2.4-r1/batches/02_validation/source_claim_rerun3.json",
+        "note": "The lone earlier failure was a line-break-sensitive match across extracted WebSocket text; whitespace normalization fixed the test without changing source text or claims."
+      },
+      "canonical_consistency": {
+        "status": "FAIL",
+        "errors": 50,
+        "baseline_errors": 50,
+        "exact_error_set_match": true,
+        "negative_tests": "7/7",
+        "artifact": "phase4.2/provenance/phase4.2.4-r1/batches/02_validation/canonical_consistency_final.json"
+      },
+      "migration": {
+        "status": "PASS_WITH_SCOPE_LIMIT",
+        "records_roundtripped": 13,
+        "source_links": 137,
+        "field_mappings": 92,
+        "PR2_rows_tested": 0,
+        "PR7_rows_tested": 0,
+        "PR2_PR7_status": "INCOMPLETE",
+        "artifact": "phase4.2/provenance/phase4.2.4-r1/batches/02_validation/migration_rerun2.json"
+      },
+      "retrieval_runtime": "NOT_RUN_BLOCKED",
+      "lifecycle_protection": "NOT_RUN_BLOCKED",
+      "independent_content_review": "PENDING; no fresh review after Batch 02 edits; subagent review is not external human review."
+    },
+    "evidence_gaps": [
+      "Retained direct page extractions are Markdown text, not publisher-signed or raw publisher bytes.",
+      "PR #2 and PR #7 have no original record rows available; migration remains INCOMPLETE.",
+      "The semantic and canonical legacy validators remain FAIL and must not be described as passing.",
+      "Actual Retrieval Runtime and lifecycle protection have not been executed."
+    ],
+    "file_hashes": {
+      "phase4.2/cards/K-P4-004.md": {
+        "sha256": "0a03c40db061c6abbbe0ee5fffad13c8a060c242945c9a942bf0a1c94a3097ca",
+        "bytes": 5711
+      },
+      "phase4.2/cards/K-P4-005.md": {
+        "sha256": "f3c023210ce5cfd14d2fb90e005152eab19ab8f75f254fc6547562feb4ab6903",
+        "bytes": 8939
+      },
+      "phase4.2/cards/K-P4-006.md": {
+        "sha256": "f7e449f03ff08babe666cbaf22620368a96d84f0ce4be1e9d399fcd4f5a34642",
+        "bytes": 6560
+      },
+      "phase4.2/cards/K-P4-007.md": {
+        "sha256": "c36618d3475a791dcfb254358be7736023f9698c4cfdbfdef9bded72fcbe65e9",
+        "bytes": 5940
+      },
+      "phase4.2/migration/records/K-P4-004.json": {
+        "sha256": "e0b4f2fedaa1c4ed255cd24eda5c34e681248fc15d5fcfa7b2e767d6bac30480",
+        "bytes": 49366
+      },
+      "phase4.2/migration/records/K-P4-005.json": {
+        "sha256": "2ede73b7b07fd5584ba87b3c1d53e0f8900377ced9b0011ac661d416e7cf0c49",
+        "bytes": 56764
+      },
+      "phase4.2/migration/records/K-P4-006.json": {
+        "sha256": "3d637debfadd73771e05f5b679f53ba240766018dc0b287ad2054b35e150e51a",
+        "bytes": 54634
+      },
+      "phase4.2/migration/records/K-P4-007.json": {
+        "sha256": "e0d64831355f37c77c22c2305d1e075ca4de696871a27c7925e17a86d1a63d64",
+        "bytes": 58066
+      },
+      "phase4.2/migration/canonical_records.jsonl": {
+        "sha256": "1cdd56e13fbd2010ab13aa630467fd849feb8a4b38d0641f2fb711fb02a12474",
+        "bytes": 593504
+      },
+      "phase4.2/migration/migration_report.json": {
+        "sha256": "1141f4eb11da594019bb3147780070a3916354013b71c00c87d3eacc69f65030",
+        "bytes": 6469
+      },
+      "phase4.2/schema/knowledge-record.schema.json": {
+        "sha256": "8aa1bca9d698ff5f761625205ad28cbc24f92f370e4cdfc4ca85d8597c77f99c",
+        "bytes": 12675
+      },
+      "phase4.2/provenance/phase4.2.4-r1/source_registry_r1_overlay.json": {
+        "sha256": "da5e67cc01be0e02de04852b018592b9238b2426f28f0aa2a909e0d729acb926",
+        "bytes": 9323
+      },
+      "phase4.2/provenance/phase4.2.4-r1/batches/02_before_snapshot.json": {
+        "sha256": "7e32ae9d1f2fc5aadd072b642be81f0d881e5461cd1d9926ed11b748e8981be6",
+        "bytes": 35465
+      },
+      "phase4.2/provenance/phase4.2.4-r1/batches/02_direct_source_passages.md": {
+        "sha256": "c4fd329b962d7b921562ee649cde303c1dc40060d473010445f0d615bed3bfc3",
+        "bytes": 6857
+      },
+      "phase4.2/provenance/phase4.2.4-r1/batches/02_validate_source_claims.py": {
+        "sha256": "61543ce629da9672020dd8b321cae988a1fc04b06b9cf82df7d15c2dde1c80ef",
+        "bytes": 14572
+      },
+      "phase4.2/provenance/phase4.2.4-r1/batches/02_validation/schema_rerun2.json": {
+        "sha256": "74ad8289af8822e0955254d5b8b04d80eb1de5ad1bc73507a7e74c49abd273cb",
+        "bytes": 401
+      },
+      "phase4.2/provenance/phase4.2.4-r1/batches/02_validation/migration_rerun2.json": {
+        "sha256": "b8aa9e15ada770a7ddbfe35bf8c4aab94daee6e49241ef530cfaaa8f5d27e213",
+        "bytes": 911
+      },
+      "phase4.2/provenance/phase4.2.4-r1/batches/02_validation/semantic_final.json": {
+        "sha256": "46372bf961c19e6a87ac32182d133adf6aefd7de9f42e77c00fe1b9db955fcea",
+        "bytes": 33357
+      },
+      "phase4.2/provenance/phase4.2.4-r1/batches/02_validation/canonical_consistency_final.json": {
+        "sha256": "cc94c37b34380317ff527c5c44239cb38106635ead7e35f52320e3a16dd4040a",
+        "bytes": 6942
+      },
+      "phase4.2/provenance/phase4.2.4-r1/batches/02_validation/legacy_baseline_comparison.json": {
+        "sha256": "d88ac676bdc2bf07d8e498fefe0e3daadc472099bb6295a3f4552dc1554eb5db",
+        "bytes": 811
+      },
+      "phase4.2/provenance/phase4.2.4-r1/batches/02_validation/source_claim_final.json": {
+        "sha256": "e57888e7447363a51e6f49e8c49fce82b50ec2c80a5f060cdeeee5a241f967fb",
+        "bytes": 6706
+      },
+      "phase4.2/provenance/phase4.2.4-r1/batches/02_validation/source_claim_rerun3.json": {
+        "sha256": "c49decfb5873c62f17a1a7e135aa0434a7b09cdce8688396c8d1511cdb1b4448",
+        "bytes": 6706
+      },
+      "phase4.2/provenance/phase4.2.4/source_captures/batch02/S-P4-03.direct-20261217.md": {
+        "sha256": "0e633dac5fa53ce82cde87534426c9d789d1f2eeda0427561a02348a66950c14",
+        "bytes": 35708
+      },
+      "phase4.2/provenance/phase4.2.4/source_captures/batch02/S-P4-04.direct-20261217.md": {
+        "sha256": "a314fc8877e92f276145f20867506353896b69cbbc4d60affbe87055ad1a1794",
+        "bytes": 12284
+      },
+      "phase4.2/provenance/phase4.2.4/source_captures/batch02/S-P4-06.direct-20261217.md": {
+        "sha256": "719fd5d6c137bfbb536ef868283771f318bc71f1e31bae722ca1e235fba21e29",
+        "bytes": 18143
+      },
+      "phase4.2/provenance/phase4.2.4/source_captures/batch02/S-P4-07.direct-20261217.md": {
+        "sha256": "ff57e959e310a72e1df41116018c328bac5337488dd48164e2b32c542ecf89be",
+        "bytes": 40724
+      },
+      "phase4.2/provenance/phase4.2.4/source_captures/batch02/batch02_direct_extractions_manifest.json": {
+        "sha256": "55b0799e4374a9a803b165ba6be3fa85e32302e7780b5dba07afc763dcff01c8",
+        "bytes": 2214
+      },
+      "phase4.2/provenance/phase4.2.4-r1/batches/02_validation/schema_rerun3.json": {
+        "sha256": "74ad8289af8822e0955254d5b8b04d80eb1de5ad1bc73507a7e74c49abd273cb",
+        "bytes": 401
+      },
+      "phase4.2/provenance/phase4.2.4-r1/batches/02_validation/source_claim_rerun2.json": {
+        "sha256": "f76a495de90c58e323580ad054ae5bc3039e129f368cf7e8672fe59ee933f1aa",
+        "bytes": 5286
+      }
+    },
+    "live_github_precommit_check": {
+      "checked_at_utc": "2026-12-17T08:30:27Z",
+      "main_sha": "7cd2c09840a898d75aa5b3da7550eba292be50a7",
+      "pr14": {
+        "state": "open",
+        "draft": true,
+        "head_ref": "phase4.2.4/review-corrections-20261216",
+        "head_sha": "bddfa980a6d0d5cec5f32d28324f19df60d37a7c",
+        "base_ref": "phase4.2.3/record-retrieval-alignment-20261214",
+        "base_sha": "3235f37e03ddedf5279160e673552d688a1ea06e"
+      },
+      "pr15": {
+        "state": "open",
+        "draft": true,
+        "head_ref": "phase4.2.4-r1/targeted-remediation-20261216",
+        "head_sha": "0a01b4d01d4cdee1331650e7f5a799695bb672e9",
+        "base_ref": "phase4.2.4/review-corrections-20261216",
+        "base_sha": "bddfa980a6d0d5cec5f32d28324f19df60d37a7c"
+      },
+      "target_unchanged_and_safe_to_checkpoint": true
+    },
+    "ledger_hash_note": "The ledger is excluded from this snapshot because it embeds this snapshot hash and is updated during checkpoint registration; its post-commit hash is recorded in the commit/checkpoint follow-up."
+  }
 }

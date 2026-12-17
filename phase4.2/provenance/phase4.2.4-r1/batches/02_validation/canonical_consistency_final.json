@@ -1,0 +1,142 @@
+{
+  "validator": "Phase 4.2.3 cross-artifact/retrieval consistency; separate from JSON Schema, legacy semantic, and migration validators",
+  "positive_dataset_status": "FAIL",
+  "positive_errors": [
+    "K-P4-001/K-P4-001-C01: registry mismatch S-P4-01.archive_hash",
+    "K-P4-001/K-P4-001-C02: registry mismatch S-P4-01.archive_hash",
+    "K-P4-001/K-P4-001-C03: registry mismatch S-P4-02.archive_hash",
+    "K-P4-001/K-P4-001-C04: registry mismatch S-P4-02.archive_hash",
+    "K-P4-001/K-P4-001-C05: registry mismatch S-P4-01.archive_hash",
+    "K-P4-001/K-P4-001-C05: registry mismatch S-P4-02.archive_hash",
+    "K-P4-001/K-P4-001-C06: registry mismatch S-P4-02.archive_hash",
+    "K-P4-001/K-P4-001-C07: registry mismatch S-P4-02.archive_hash",
+    "K-P4-002/K-P4-002-C01: registry mismatch S-P4-01.archive_hash",
+    "K-P4-002/K-P4-002-C02: registry mismatch S-P4-03.archive_hash",
+    "K-P4-002/K-P4-002-C03: registry mismatch S-P4-01.archive_hash",
+    "K-P4-002/K-P4-002-C03: registry mismatch S-P4-03.archive_hash",
+    "K-P4-002/K-P4-002-C04: registry mismatch S-P4-03.archive_hash",
+    "K-P4-002/K-P4-002-C05: registry mismatch S-P4-03.archive_hash",
+    "K-P4-002/K-P4-002-C06: registry mismatch S-P4-03.archive_hash",
+    "K-P4-003/K-P4-003-C01: registry mismatch S-P4-05.archive_hash",
+    "K-P4-003/K-P4-003-C02: registry mismatch S-P4-05.archive_hash",
+    "K-P4-003/K-P4-003-C03: registry mismatch S-P4-03.archive_hash",
+    "K-P4-003/K-P4-003-C04: registry mismatch S-P4-05.archive_hash",
+    "K-P4-003/K-P4-003-C08: registry mismatch S-P4-03.archive_hash",
+    "K-P4-003/K-P4-003-C08: registry mismatch S-P4-05.archive_hash",
+    "K-P4-004/K-P4-004-C01: registry mismatch S-P4-06.archive_hash",
+    "K-P4-004/K-P4-004-C02: registry mismatch S-P4-06.archive_hash",
+    "K-P4-004/K-P4-004-C03: registry mismatch S-P4-06.archive_hash",
+    "K-P4-004/K-P4-004-C05: registry mismatch S-P4-06.archive_hash",
+    "K-P4-004/K-P4-004-C06: registry mismatch S-P4-06.archive_hash",
+    "K-P4-005/K-P4-005-C01: registry mismatch S-P4-07.archive_hash",
+    "K-P4-005/K-P4-005-C02: registry mismatch S-P4-07.archive_hash",
+    "K-P4-005/K-P4-005-C03: registry mismatch S-P4-07.archive_hash",
+    "K-P4-005/K-P4-005-C04: registry mismatch S-P4-08.archive_hash",
+    "K-P4-005/K-P4-005-C05: registry mismatch S-P4-08.archive_hash",
+    "K-P4-005/K-P4-005-C06: registry mismatch S-P4-08.archive_hash",
+    "K-P4-005/K-P4-005-C08: registry mismatch S-P4-03.archive_hash",
+    "K-P4-005/K-P4-005-C08: registry mismatch S-P4-07.archive_hash",
+    "K-P4-005/K-P4-005-C08: registry mismatch S-P4-08.archive_hash",
+    "K-P4-005/K-P4-005-C09: registry mismatch S-P4-07.archive_hash",
+    "K-P4-006/K-P4-006-C01: registry mismatch S-P4-09.archive_hash",
+    "K-P4-006/K-P4-006-C02: registry mismatch S-P4-08.archive_hash",
+    "K-P4-006/K-P4-006-C03: registry mismatch S-P4-08.archive_hash",
+    "K-P4-006/K-P4-006-C04: registry mismatch S-P4-08.archive_hash",
+    "K-P4-006/K-P4-006-C05: registry mismatch S-P4-08.archive_hash",
+    "K-P4-006/K-P4-006-C06: registry mismatch S-P4-08.archive_hash",
+    "K-P4-006/K-P4-006-C07: registry mismatch S-P4-09.archive_hash",
+    "K-P4-007/K-P4-007-C01: registry mismatch S-P4-04.archive_hash",
+    "K-P4-007/K-P4-007-C02: registry mismatch S-P4-04.archive_hash",
+    "K-P4-007/K-P4-007-C03: registry mismatch S-P4-04.archive_hash",
+    "K-P4-007/K-P4-007-C04: registry mismatch S-P4-04.archive_hash",
+    "K-P4-007/K-P4-007-C05: registry mismatch S-P4-03.archive_hash",
+    "K-P4-007/K-P4-007-C06: registry mismatch S-P4-04.archive_hash",
+    "K-P4-007/K-P4-007-C06: registry mismatch S-P4-03.archive_hash"
+  ],
+  "negative_tests": {
+    "passed": 7,
+    "total": 7,
+    "cases": [
+      {
+        "name": "01 retrieval field missing scope gate",
+        "expected": "REJECT",
+        "result": "PASS",
+        "detected_errors": [
+          "K-P4-001: missing/out-of-scope gate for search_title",
+          "K-P4-001/K-P4-001-C01: registry mismatch S-P4-01.archive_hash",
+          "K-P4-001/K-P4-001-C02: registry mismatch S-P4-01.archive_hash"
+        ]
+      },
+      {
+        "name": "02 active claim without attribution",
+        "expected": "REJECT",
+        "result": "PASS",
+        "detected_errors": [
+          "K-P4-001/K-P4-001-C01: active claim has no source refs",
+          "K-P4-001/K-P4-001-C02: registry mismatch S-P4-01.archive_hash",
+          "K-P4-001/K-P4-001-C03: registry mismatch S-P4-02.archive_hash"
+        ]
+      },
+      {
+        "name": "03 suspended claim promoted into retrieval",
+        "expected": "REJECT",
+        "result": "PASS",
+        "detected_errors": [
+          "K-P4-001/K-P4-001-C01: registry mismatch S-P4-01.archive_hash",
+          "K-P4-001/K-P4-001-C02: registry mismatch S-P4-01.archive_hash",
+          "K-P4-001/K-P4-001-C03: registry mismatch S-P4-02.archive_hash"
+        ]
+      },
+      {
+        "name": "04 card/record scope mismatch",
+        "expected": "REJECT",
+        "result": "PASS",
+        "detected_errors": [
+          "K-P4-001/K-P4-001-C01: registry mismatch S-P4-01.archive_hash",
+          "K-P4-001/K-P4-001-C02: registry mismatch S-P4-01.archive_hash",
+          "K-P4-001/K-P4-001-C03: registry mismatch S-P4-02.archive_hash"
+        ]
+      },
+      {
+        "name": "05 hypothetical market example unlabelled",
+        "expected": "REJECT",
+        "result": "PASS",
+        "detected_errors": [
+          "K-P4-001/K-P4-001-C01: registry mismatch S-P4-01.archive_hash",
+          "K-P4-001/K-P4-001-C02: registry mismatch S-P4-01.archive_hash",
+          "K-P4-001/K-P4-001-C03: registry mismatch S-P4-02.archive_hash"
+        ]
+      },
+      {
+        "name": "06 duplicate retrieval path",
+        "expected": "REJECT",
+        "result": "PASS",
+        "detected_errors": [
+          "K-P4-001: duplicate/unjustified legacy retrieval path remains active",
+          "K-P4-001/K-P4-001-C01: registry mismatch S-P4-01.archive_hash",
+          "K-P4-001/K-P4-001-C02: registry mismatch S-P4-01.archive_hash"
+        ]
+      },
+      {
+        "name": "07 missing before/change history",
+        "expected": "REJECT",
+        "result": "PASS",
+        "detected_errors": [
+          "K-P4-001/K-P4-001-C01: registry mismatch S-P4-01.archive_hash",
+          "K-P4-001/K-P4-001-C02: registry mismatch S-P4-01.archive_hash",
+          "K-P4-001/K-P4-001-C03: registry mismatch S-P4-02.archive_hash"
+        ]
+      }
+    ]
+  },
+  "checks": {
+    "retrieval_scope_gates": "covered",
+    "active_claim_attribution": "covered",
+    "suspended_rejected_retrieval": "covered",
+    "card_record_scope_alignment": "covered",
+    "hypothetical_example_labels": "covered",
+    "duplicate_retrieval": "covered",
+    "history_and_provenance": "covered"
+  },
+  "interpretation_limit": "Passing these consistency checks does not establish source truth, conceptual correctness, predictive ability, or trading performance."
+}

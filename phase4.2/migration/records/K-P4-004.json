@@ -44,15 +44,16 @@
         "locator": "قسم “Calculating OBV”، معادلات Current OBV عند higher/lower/equal close.",
         "source_id": "S-P4-06",
         "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
-      }
+      },
+      "source_claim_payload_status": "HISTORICAL_NON_EFFECTIVE"
     },
     {
       "claim_id": "K-P4-004-C02",
-      "text": "The locally preserved S-P4-06 evidence note supports the OBV add/subtract/hold calculation and identifies its calculation section. The exact first-value example (8200), absolute-value wording, and volume-spike/stabilization passage are not preserved in this package and remain NEEDS SOURCE; they are not active source claims here.",
+      "text": "In StockCharts’ worked example, the first OBV value equals the first period’s positive or negative volume; the displayed 8,200 is in thousands. The source says OBV’s absolute value is not important and warns that a volume spike can cause a sharp move requiring a settling period. These are source-specific explanatory statements, not a pivot rule or a performance result.",
       "claim_type": "INTERPRETATION",
-      "evidence_type": "NOT_ASSESSED",
+      "evidence_type": "DIRECT_SOURCE_STATEMENT",
       "evidence_strength": "NOT_ASSESSED",
-      "evidence_rationale": "Effective wording is narrowed to a statement about the preserved evidence package. The source_claim_payload is retained unchanged as the historical pre-correction claim; it does not establish the effective wording. Original S-P4-06 bytes are not archived, so the listed details require direct source recovery.",
+      "evidence_rationale": "Direct StockCharts ChartSchool text in “Calculating OBV” identifies the first example value as the first period’s positive/negative volume and explains that displayed volume is in thousands; “Interpreting OBV” says the absolute value is not important and warns that volume spikes may require a settling period. The page is an educational source; no crypto-market or predictive-performance validation is claimed.",
       "review_disposition": "NARROW",
       "reviewer_support_verdict": "BOUNDED_EVIDENCE_GAP_NEEDS_SOURCE",
       "source_refs": [
@@ -68,16 +69,15 @@
           "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
-          "claim_locator": "Context only: primary source pointer for future verification; this claim describes the local evidence note and does not attribute the unresolved details to the source.",
-          "support_verdict": "CONTEXT_ONLY_NOT_SUPPORT"
+          "claim_locator": "“Calculating OBV”: first-value worked example and volume scale; “Interpreting OBV”: absolute value and volume-spike/settling-period statements.",
+          "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
         }
       ],
-      "unresolved_source_labels": [
-        "S-P4-06: original text for the 8200 example, absolute-value statement, and volume-spike stabilization caveat must be recovered and checked."
-      ],
+      "unresolved_source_labels": [],
       "internal_refs": [
         "phase4.2/provenance/pr8_source_evidence_notes.md",
-        "phase4.2/provenance/K-P4-004.md"
+        "phase4.2/provenance/K-P4-004.md",
+        "phase4.2/provenance/phase4.2.4-r1/batches/02_direct_source_passages.md"
       ],
       "source_claim_payload": {
         "claim": "OBV مجموع تراكمي، وقيمة البدء مرتبطة بحجم الفترة الأولى بإشارته؛ والقيمة المطلقة ليست موضع التركيز في تفسير المصدر.",
@@ -87,7 +87,8 @@
         "locator": "“Calculating OBV” لعبارة running total وinitial value؛ “Interpreting OBV” لعبارة absolute value is not important.",
         "source_id": "S-P4-06",
         "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
-      }
+      },
+      "source_claim_payload_status": "HISTORICAL_NON_EFFECTIVE"
     },
     {
       "claim_id": "K-P4-004-C03",
@@ -125,7 +126,8 @@
         "locator": "“Interpreting OBV” و“Divergences”؛ التعريفات الوصفية للتباعد وتنبيه احتمال انعكاس.",
         "source_id": "S-P4-06",
         "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
-      }
+      },
+      "source_claim_payload_status": "HISTORICAL_NON_EFFECTIVE"
     },
     {
       "claim_id": "K-P4-004-C04",
@@ -163,7 +165,8 @@
         "locator": "“Calculating OBV”؛ لا يوجد موضع يعرّف CVD أو taker. المعادلة توقّع حجم الفترة بحسب مقارنة الإغلاق فقط.",
         "source_id": "S-P4-06",
         "support_verdict": "UNSUPPORTED_SUSPEND"
-      }
+      },
+      "source_claim_payload_status": "HISTORICAL_NON_EFFECTIVE"
     },
     {
       "claim_id": "K-P4-004-C05",
@@ -201,15 +204,16 @@
         "locator": "“Calculating OBV” لوحدة الحجم التراكمية و“Interpreting OBV” لخصائص خط OBV؛ لا يوجد نص حرفي يقرر قاعدة عن دعم السعر.",
         "source_id": "S-P4-06",
         "support_verdict": "PARTIAL_SUPPORT_NARROW"
-      }
+      },
+      "source_claim_payload_status": "HISTORICAL_NON_EFFECTIVE"
     },
     {
       "claim_id": "K-P4-004-C06",
-      "text": "اشتراط منصة/سوق/إطار ومصدر ووحدة حجم وبداية ثابتة، ومحاور معرفة ومتزامنة، وإغلاق مكتمل، هو بروتوكول مقترح لقابلية التكرار.",
+      "text": "For reproducible OBV comparison, record the input series, platform/source, volume unit, interval, initialization convention, and time-aligned pivots. Use completed-period closes and matching period volumes when the analysis requires a stable completed-bar reading. The completed-close condition is an editorial procedure, not a StockCharts requirement.",
       "claim_type": "PROCEDURE",
       "evidence_type": "PROPOSED_PROCEDURE",
       "evidence_strength": "NOT_ASSESSED",
-      "evidence_rationale": "مراجعة المصدر: PARTIAL_SUPPORT_NARROW. إجراء التحرير: الإبقاء كضوابط تحريرية معلّمة بأنها مقترحة، لا نسبتها إلى StockCharts كمتطلبات منشورة.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "evidence_rationale": "Editorial reproducibility proposal, not source-mandated protocol. StockCharts describes close-to-close comparison and period volume but does not prescribe venue/unit metadata, pivot algorithms, or completed-bar filtering. The completed-close requirement is explicitly an added procedure for stable snapshots.",
       "review_disposition": "NARROW",
       "reviewer_support_verdict": "PARTIAL_SUPPORT_NARROW",
       "source_refs": [
@@ -225,12 +229,14 @@
           "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
-          "claim_locator": "“Calculating OBV” يسند الحاجة إلى الإغلاق والحجم والفترة؛ لا يحدد المصدر اشتراطات المنصة والوحدة أو المحاور والتزامن أو حالة اكتمال الشمعة.",
+          "claim_locator": "“Calculating OBV” uses current/prior closes and period volume. The source does not prescribe a completed-close requirement or a reproducibility checklist.",
           "support_verdict": "PARTIAL_SUPPORT_NARROW"
         }
       ],
       "unresolved_source_labels": [],
-      "internal_refs": [],
+      "internal_refs": [
+        "phase4.2/provenance/phase4.2.4-r1/batches/02_direct_source_passages.md"
+      ],
       "source_claim_payload": {
         "claim": "اشتراط منصة/سوق/إطار ومصدر ووحدة حجم وبداية ثابتة، ومحاور معرفة ومتزامنة، وإغلاق مكتمل، هو بروتوكول مقترح لقابلية التكرار.",
         "claim_type": "PROCEDURE",
@@ -239,7 +245,8 @@
         "locator": "“Calculating OBV” يسند الحاجة إلى الإغلاق والحجم والفترة؛ لا يحدد المصدر اشتراطات المنصة والوحدة أو المحاور والتزامن أو حالة اكتمال الشمعة.",
         "source_id": "S-P4-06",
         "support_verdict": "PARTIAL_SUPPORT_NARROW"
-      }
+      },
+      "source_claim_payload_status": "HISTORICAL_NON_EFFECTIVE"
     },
     {
       "claim_id": "K-P4-004-C07",
@@ -277,7 +284,8 @@
         "locator": "“Divergences” يصف التباعد الهابط بارتفاع السعر/قمة أعلى مقابل ضعف OBV؛ لا يحدد معيار قمتين متقاربتين أو خوارزمية محاور.",
         "source_id": "S-P4-06",
         "support_verdict": "UNSUPPORTED_SUSPEND"
-      }
+      },
+      "source_claim_payload_status": "HISTORICAL_NON_EFFECTIVE"
     },
     {
       "claim_id": "K-P4-004-C08",
@@ -315,7 +323,8 @@
         "locator": "الأقسام “Calculating OBV”، “Interpreting OBV”، “Divergences”؛ لا يوجد موضع يختبر كريبتو أو يثبت انتقال النتائج للمنصات والمنتجات المختلفة.",
         "source_id": "S-P4-06",
         "support_verdict": "UNSUPPORTED_SUSPEND"
-      }
+      },
+      "source_claim_payload_status": "HISTORICAL_NON_EFFECTIVE"
     },
     {
       "claim_id": "K-P4-004-C09",
@@ -353,7 +362,8 @@
         "locator": "“Divergences” يعرض تنبيهاً لاحتمال انعكاس وأمثلة تفسيرية؛ لا يوجد اختبار مستقل أو تقدير دقة/عائد أو قاعدة تنفيذ.",
         "source_id": "S-P4-06",
         "support_verdict": "UNSUPPORTED_SUSPEND"
-      }
+      },
+      "source_claim_payload_status": "HISTORICAL_NON_EFFECTIVE"
     }
   ],
   "knowledge_state": "DRAFT",
@@ -516,15 +526,15 @@
       },
       {
         "field": "search_definition",
-        "value": "The preserved S-P4-06 note summarizes the OBV rule: add period volume when the close is above the previous close, subtract when below, and hold when equal. It does not preserve the original text for the first-value example, absolute-value wording, or volume-spike/stabilization caveat; those details remain NEEDS SOURCE, not established facts.",
-        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
+        "value": "StockCharts’ worked example initializes the first OBV value to the first period’s positive or negative volume; the example displays volumes in thousands, so 8,200 means 8,200,000 shares. The source says absolute OBV value is not important and warns that a volume spike may require a settling period.",
+        "origin": "Phase 4.2.4-R1 batch 02; aligned to direct StockCharts extraction and explicitly marked editorial where not source-mandated.",
         "weight": null,
         "scope_gate": "Source S-P4-06 only for OBV calculation/interpretation. CVD/taker distinctions are mathematical implications of the formula, not direct StockCharts statements; no crypto transfer or performance validation."
       },
       {
         "field": "search_application_conditions",
-        "value": "Editorial reproducibility proposal, not a StockCharts requirement: record close and period-volume series, source/unit, and initialization convention. When comparing price and OBV trends, state the pivot rule and time alignment; S-P4-06 specifies no pivot algorithm, equal-high tolerance, or recommended moving average.",
-        "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
+        "value": "Editorial procedure, not a StockCharts requirement: align close and period-volume data; record source, unit, interval, initialization, and time-aligned pivots. Use completed-period closes only when a stable completed-bar reading is required. StockCharts prescribes no pivot algorithm or completed-close filter.",
+        "origin": "Phase 4.2.4-R1 batch 02; aligned to direct StockCharts extraction and explicitly marked editorial where not source-mandated.",
         "weight": null,
         "scope_gate": "Source S-P4-06 only for OBV calculation/interpretation. CVD/taker distinctions are mathematical implications of the formula, not direct StockCharts statements; no crypto transfer or performance validation."
       },
@@ -653,7 +663,8 @@
     "Record-level source_ids are not assigned to claims; only reviewer claim-level source references are linked to claims.",
     "Approval state PENDING is a project-policy mapping; no owner approval exists and knowledge_state remains DRAFT.",
     "Candidate ranking is qualitative review only and does not approve or activate the record.",
-    "Phase 4.2.4 remediation: legacy source_claim_payload values remain preserved as historical pre-correction payloads; effective claim text/disposition is the current claims[].text/review_disposition and the field-level batch log. No owner approval or independent review is recorded by this entry."
+    "Phase 4.2.4 remediation: legacy source_claim_payload values remain preserved as historical pre-correction payloads; effective claim text/disposition is the current claims[].text/review_disposition and the field-level batch log. No owner approval or independent review is recorded by this entry.",
+    "R1 batch 02: every claims[].source_claim_payload in this record is explicitly HISTORICAL_NON_EFFECTIVE. Effective content remains in claims[].text, evidence_rationale, and current source_refs. Retrieval status enforcement is not runtime-verified."
   ],
   "candidate_assessment": {
     "shortlist_rank": null,

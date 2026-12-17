@@ -44,7 +44,8 @@
         "locator": "Spot WebSocket Market Streams: القسمان Trade Streams وAggregate Trade Streams؛ الحقول p,q,T,m ووصف m في تعريف الحدث.",
         "source_id": "S-P4-07",
         "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
-      }
+      },
+      "source_claim_payload_status": "HISTORICAL_NON_EFFECTIVE"
     },
     {
       "claim_id": "K-P4-005-C02",
@@ -82,7 +83,8 @@
         "locator": "Spot WebSocket Market Streams: قسم Aggregate Trade Streams، تعريف التجميع؛ مقابلة قسم Trade Streams.",
         "source_id": "S-P4-07",
         "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
-      }
+      },
+      "source_claim_payload_status": "HISTORICAL_NON_EFFECTIVE"
     },
     {
       "claim_id": "K-P4-005-C03",
@@ -120,7 +122,8 @@
         "locator": "Spot WebSocket Market Streams: قسم Trade Streams، وصف m بأنه هل المشتري market maker؛ المصدر لا يعطي تحويلاً صريحاً إلى taker buy/sell ولا صيغة CVD.",
         "source_id": "S-P4-07",
         "support_verdict": "PARTIAL_SUPPORT_NARROW"
-      }
+      },
+      "source_claim_payload_status": "HISTORICAL_NON_EFFECTIVE"
     },
     {
       "claim_id": "K-P4-005-C04",
@@ -140,9 +143,9 @@
           "source_type": "academic_paper",
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
-          "registry_claim_scope": "§§2.1–2.3 and 5: OFI definition, study-specific result and caveat; §3.1: April 2010 TAQ sample of 50 randomly selected S&P 500 stocks, with separate consolidated quotes and consolidated trades databases.",
+          "registry_claim_scope": "§2.1–2.3: OFI/event definition and model; §3.1: April 2010 TAQ sample; §3.2: empirical findings and footnote 3 caveat; §5: conclusion. Footnote 3 is located in §3.2, not §5.",
           "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
-          "quality_notes": "Rechecked 2026-12-15T11:52:36Z using the retained arXiv PDF response as received by curl (741640 bytes; sha256:40d1d5f0baf7944a1b9f4c12d3644038e657acf4a3dfb500b2057c2269edd25f) and extracted text (sha256:6701dfbffcc25d088c57aad4c1ebe6add17073eef5600038fa4bfc75fc995651). §3.1 sample, TAQ databases, and quote/trade field distinction checked. archive_hash continues to identify the older local evidence note. Claims remain DRAFT.",
+          "quality_notes": "Rechecked against the retained arXiv PDF response and layout-preserving text extraction; response sha256:40d1d5f0baf7944a1b9f4c12d3644038e657acf4a3dfb500b2057c2269edd25f, text sha256:6701dfbffcc25d088c57aad4c1ebe6add17073eef5600038fa4bfc75fc995651. The current tool-returned extraction hash is recorded in the batch-02 source note and is not a publisher-signed digest. §3.2 contains footnote 3; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "The Price Impact of Order Book Events، القسم 2.1: تعريف مساهمة الحدث e_n وتجميعها لتكوين OFI.",
           "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
@@ -158,7 +161,8 @@
         "locator": "The Price Impact of Order Book Events، القسم 2.1: تعريف مساهمة الحدث e_n وتجميعها لتكوين OFI.",
         "source_id": "S-P4-08",
         "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
-      }
+      },
+      "source_claim_payload_status": "HISTORICAL_NON_EFFECTIVE"
     },
     {
       "claim_id": "K-P4-005-C05",
@@ -178,9 +182,9 @@
           "source_type": "academic_paper",
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
-          "registry_claim_scope": "§§2.1–2.3 and 5: OFI definition, study-specific result and caveat; §3.1: April 2010 TAQ sample of 50 randomly selected S&P 500 stocks, with separate consolidated quotes and consolidated trades databases.",
+          "registry_claim_scope": "§2.1–2.3: OFI/event definition and model; §3.1: April 2010 TAQ sample; §3.2: empirical findings and footnote 3 caveat; §5: conclusion. Footnote 3 is located in §3.2, not §5.",
           "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
-          "quality_notes": "Rechecked 2026-12-15T11:52:36Z using the retained arXiv PDF response as received by curl (741640 bytes; sha256:40d1d5f0baf7944a1b9f4c12d3644038e657acf4a3dfb500b2057c2269edd25f) and extracted text (sha256:6701dfbffcc25d088c57aad4c1ebe6add17073eef5600038fa4bfc75fc995651). §3.1 sample, TAQ databases, and quote/trade field distinction checked. archive_hash continues to identify the older local evidence note. Claims remain DRAFT.",
+          "quality_notes": "Rechecked against the retained arXiv PDF response and layout-preserving text extraction; response sha256:40d1d5f0baf7944a1b9f4c12d3644038e657acf4a3dfb500b2057c2269edd25f, text sha256:6701dfbffcc25d088c57aad4c1ebe6add17073eef5600038fa4bfc75fc995651. The current tool-returned extraction hash is recorded in the batch-02 source note and is not a publisher-signed digest. §3.2 contains footnote 3; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "Cont, Kukanov & Stoikov, abstract; §3.1 for April 2010 / 50-stock random S&P 500 sample and separate TAQ consolidated quotes/trades databases; §§2.2–2.3, §5 and footnote 3 for result/caveat.",
           "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
@@ -196,7 +200,8 @@
         "locator": "الملخص؛ الأقسام 2.2–2.3 والمعادلات (1)–(3)؛ القسم 5 والخاتمة؛ الحاشية 3.",
         "source_id": "S-P4-08",
         "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
-      }
+      },
+      "source_claim_payload_status": "HISTORICAL_NON_EFFECTIVE"
     },
     {
       "claim_id": "K-P4-005-C06",
@@ -216,16 +221,18 @@
           "source_type": "academic_paper",
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
-          "registry_claim_scope": "§§2.1–2.3 and 5: OFI definition, study-specific result and caveat; §3.1: April 2010 TAQ sample of 50 randomly selected S&P 500 stocks, with separate consolidated quotes and consolidated trades databases.",
+          "registry_claim_scope": "§2.1–2.3: OFI/event definition and model; §3.1: April 2010 TAQ sample; §3.2: empirical findings and footnote 3 caveat; §5: conclusion. Footnote 3 is located in §3.2, not §5.",
           "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
-          "quality_notes": "Rechecked 2026-12-15T11:52:36Z using the retained arXiv PDF response as received by curl (741640 bytes; sha256:40d1d5f0baf7944a1b9f4c12d3644038e657acf4a3dfb500b2057c2269edd25f) and extracted text (sha256:6701dfbffcc25d088c57aad4c1ebe6add17073eef5600038fa4bfc75fc995651). §3.1 sample, TAQ databases, and quote/trade field distinction checked. archive_hash continues to identify the older local evidence note. Claims remain DRAFT.",
+          "quality_notes": "Rechecked against the retained arXiv PDF response and layout-preserving text extraction; response sha256:40d1d5f0baf7944a1b9f4c12d3644038e657acf4a3dfb500b2057c2269edd25f, text sha256:6701dfbffcc25d088c57aad4c1ebe6add17073eef5600038fa4bfc75fc995651. The current tool-returned extraction hash is recorded in the batch-02 source note and is not a publisher-signed digest. §3.2 contains footnote 3; claims remain DRAFT.",
           "registry_status": "DRAFT",
-          "claim_locator": "القسم 5 وخاتمة الدراسة يقيّدان النتائج بالعينة/البيانات؛ الحاشية 3 تناقش التداخل في انحدار الأثر. لا يوجد موضع يقدم نتيجة كريبتو أو ربحية.",
+          "claim_locator": "Abstract; §§2.2–2.3; §3.1 sample; §3.2 empirical findings and footnote 3 caveat; §5 conclusion. Footnote 3 is in §3.2.",
           "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
         }
       ],
       "unresolved_source_labels": [],
-      "internal_refs": [],
+      "internal_refs": [
+        "phase4.2/provenance/phase4.2.4-r1/batches/02_direct_source_passages.md"
+      ],
       "source_claim_payload": {
         "claim": "نتيجة OFI لا تثبت بذاتها انتقالاً إلى الكريبتو أو منصة أخرى أو ربحية استراتيجية.",
         "claim_type": "INTERPRETATION",
@@ -234,7 +241,8 @@
         "locator": "القسم 5 وخاتمة الدراسة يقيّدان النتائج بالعينة/البيانات؛ الحاشية 3 تناقش التداخل في انحدار الأثر. لا يوجد موضع يقدم نتيجة كريبتو أو ربحية.",
         "source_id": "S-P4-08",
         "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
-      }
+      },
+      "source_claim_payload_status": "HISTORICAL_NON_EFFECTIVE"
     },
     {
       "claim_id": "K-P4-005-C07",
@@ -264,7 +272,8 @@
       ],
       "unresolved_source_labels": [],
       "internal_refs": [
-        "phase4.2/provenance/phase4.2.4/batches/02_source_verification.md"
+        "phase4.2/provenance/phase4.2.4/batches/02_source_verification.md",
+        "phase4.2/provenance/phase4.2.4-r1/batches/02_direct_source_passages.md"
       ],
       "source_claim_payload": {
         "claim": "تسمح حقول taker-buy في Kline بتقدير دلتا شمعة وفق معادلة معينة.",
@@ -274,7 +283,8 @@
         "locator": "السجل يحدد GET /api/v3/klines والاستجابة [0]–[11]، لكن محتوى المصدر الأولي/الرد الكامل الذي يثبت الحقول والمعادلة غير متاح ضمن مواضع المصدر التي اعتمدتها هذه المراجعة؛ لا أستطيع تأكيد هذا الموضع هنا.",
         "source_id": "S-P4-03",
         "support_verdict": "UNSUPPORTED_SUSPEND"
-      }
+      },
+      "source_claim_payload_status": "HISTORICAL_NON_EFFECTIVE"
     },
     {
       "claim_id": "K-P4-005-C08",
@@ -324,16 +334,18 @@
           "source_type": "academic_paper",
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
-          "registry_claim_scope": "§§2.1–2.3 and 5: OFI definition, study-specific result and caveat; §3.1: April 2010 TAQ sample of 50 randomly selected S&P 500 stocks, with separate consolidated quotes and consolidated trades databases.",
+          "registry_claim_scope": "§2.1–2.3: OFI/event definition and model; §3.1: April 2010 TAQ sample; §3.2: empirical findings and footnote 3 caveat; §5: conclusion. Footnote 3 is located in §3.2, not §5.",
           "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
-          "quality_notes": "Rechecked 2026-12-15T11:52:36Z using the retained arXiv PDF response as received by curl (741640 bytes; sha256:40d1d5f0baf7944a1b9f4c12d3644038e657acf4a3dfb500b2057c2269edd25f) and extracted text (sha256:6701dfbffcc25d088c57aad4c1ebe6add17073eef5600038fa4bfc75fc995651). §3.1 sample, TAQ databases, and quote/trade field distinction checked. archive_hash continues to identify the older local evidence note. Claims remain DRAFT.",
+          "quality_notes": "Rechecked against the retained arXiv PDF response and layout-preserving text extraction; response sha256:40d1d5f0baf7944a1b9f4c12d3644038e657acf4a3dfb500b2057c2269edd25f, text sha256:6701dfbffcc25d088c57aad4c1ebe6add17073eef5600038fa4bfc75fc995651. The current tool-returned extraction hash is recorded in the batch-02 source note and is not a publisher-signed digest. §3.2 contains footnote 3; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "Cont, Kukanov & Stoikov, §2.1: event contribution e_n and OFI constructed from best bid/ask prices and queue quantities.",
           "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
         }
       ],
       "unresolved_source_labels": [],
-      "internal_refs": [],
+      "internal_refs": [
+        "phase4.2/provenance/phase4.2.4-r1/batches/02_direct_source_passages.md"
+      ],
       "source_claim_payload": {
         "claim": "شموع OHLCV القياسية أو OBV لا تستعيد علامة كل صفقة ولا تعادل CVD/OFI.",
         "claim_type": "INTERPRETATION",
@@ -342,7 +354,8 @@
         "locator": "S-P4-07 يوثق streams وحقولها لكنه لا يقدم مقارنة مباشرة مع OHLCV أو OBV؛ لا يوجد موضع محدد في S-P4-07 أو S-P4-08 يثبت دعوى OBV.",
         "source_id": "S-P4-07",
         "support_verdict": "PARTIAL_SUPPORT_NARROW"
-      }
+      },
+      "source_claim_payload_status": "HISTORICAL_NON_EFFECTIVE"
     },
     {
       "claim_id": "K-P4-005-C09",
@@ -380,7 +393,8 @@
         "locator": "Trade Streams/Aggregate Trade Streams توثق الحقول؛ لا يفرض المصدر إجراء التسجيل الكامل الوارد في الادعاء.",
         "source_id": "S-P4-07",
         "support_verdict": "PARTIAL_SUPPORT_NARROW"
-      }
+      },
+      "source_claim_payload_status": "HISTORICAL_NON_EFFECTIVE"
     }
   ],
   "knowledge_state": "DRAFT",
@@ -449,9 +463,9 @@
       "source_type": "academic_paper",
       "published_at_utc": "",
       "retrieved_at_utc": "2026-12-09",
-      "registry_claim_scope": "§§2.1–2.3 and 5: OFI definition, study-specific result and caveat; §3.1: April 2010 TAQ sample of 50 randomly selected S&P 500 stocks, with separate consolidated quotes and consolidated trades databases.",
+      "registry_claim_scope": "§2.1–2.3: OFI/event definition and model; §3.1: April 2010 TAQ sample; §3.2: empirical findings and footnote 3 caveat; §5: conclusion. Footnote 3 is located in §3.2, not §5.",
       "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
-      "quality_notes": "Rechecked 2026-12-15T11:52:36Z using the retained arXiv PDF response as received by curl (741640 bytes; sha256:40d1d5f0baf7944a1b9f4c12d3644038e657acf4a3dfb500b2057c2269edd25f) and extracted text (sha256:6701dfbffcc25d088c57aad4c1ebe6add17073eef5600038fa4bfc75fc995651). §3.1 sample, TAQ databases, and quote/trade field distinction checked. archive_hash continues to identify the older local evidence note. Claims remain DRAFT.",
+      "quality_notes": "Rechecked against the retained arXiv PDF response and layout-preserving text extraction; response sha256:40d1d5f0baf7944a1b9f4c12d3644038e657acf4a3dfb500b2057c2269edd25f, text sha256:6701dfbffcc25d088c57aad4c1ebe6add17073eef5600038fa4bfc75fc995651. The current tool-returned extraction hash is recorded in the batch-02 source note and is not a publisher-signed digest. §3.2 contains footnote 3; claims remain DRAFT.",
       "registry_status": "DRAFT",
       "claim_locator": "RECORD_LEVEL_ONLY: PR8 source_ids; not assigned to an individual claim",
       "support_verdict": "UNASSIGNED_RECORD_LEVEL_SOURCE"
@@ -721,7 +735,8 @@
     "Record-level source_ids are not assigned to claims; only reviewer claim-level source references are linked to claims.",
     "Approval state PENDING is a project-policy mapping; no owner approval exists and knowledge_state remains DRAFT.",
     "Candidate ranking is qualitative review only and does not approve or activate the record.",
-    "Correction batch 05 (2026-12-16): effective C08 was narrowed to source-specific trade-stream/Kline/OFI inputs and the unsupported OBV comparison was removed. The original reviewer source_claim_payload object remains unchanged as historical data; the effective claim and its S-P4-03/S-P4-07/S-P4-08 links are current. The before/after record preserves both states."
+    "Correction batch 05 (2026-12-16): effective C08 was narrowed to source-specific trade-stream/Kline/OFI inputs and the unsupported OBV comparison was removed. The original reviewer source_claim_payload object remains unchanged as historical data; the effective claim and its S-P4-03/S-P4-07/S-P4-08 links are current. The before/after record preserves both states.",
+    "R1 batch 02: every claims[].source_claim_payload in this record is explicitly HISTORICAL_NON_EFFECTIVE. Effective content remains in claims[].text, evidence_rationale, and current source_refs. Retrieval status enforcement is not runtime-verified."
   ],
   "candidate_assessment": {
     "shortlist_rank": null,

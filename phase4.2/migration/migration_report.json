@@ -35,7 +35,7 @@
   "schema_validation": "PASS_DRAFT_2020_12_AND_FORMAT_CHECKER",
   "legacy_pr8_row_exact_roundtrips": 13,
   "source_registry_exact_roundtrip_rows": 19,
-  "source_reference_links_claim_level": 134,
+  "source_reference_links_claim_level": 137,
   "unresolved_claim_source_labels": 0,
   "state_or_layer_silent_changes": 0,
   "all_knowledge_states_remain_DRAFT": true,
@@ -145,5 +145,14 @@
     "The eight corrected cards were not independently reviewed a second time after edits; the five shortlisted cards were not among those eight corrections.",
     "Candidate content tests are conceptual cases; the 10 cases were judged valid by the independent reviewer, but no market outcome or model-performance test was run.",
     "Knowledge schema, cards and shortlist remain proposed; successful code checks do not approve content."
+  ],
+  "r1_corrections": [
+    {
+      "field": "source_reference_links_claim_level",
+      "before": 134,
+      "after": 137,
+      "corrected_at_utc": "2026-12-17T08:19:00Z",
+      "reason": "Recomputed from the 13 preserved canonical record files; count is individual claim-to-source edges, not claim count. No source references were added or removed by batch 02. The prior report value did not match the pre-R1 working records."
+    }
   ]
 }

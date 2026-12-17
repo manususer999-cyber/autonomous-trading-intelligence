@@ -124,7 +124,8 @@
         "source_refs": {"type": "array", "items": {"$ref": "#/$defs/source_ref"}},
         "unresolved_source_labels": {"type": "array", "items": {"type": "string"}},
         "internal_refs": {"type": "array", "items": {"type": "string"}},
-        "source_claim_payload": {"type": "object", "description": "Exact preserved reviewer claim object before Phase 4.2 post-review corrections."}
+        "source_claim_payload": {"type": "object", "description": "Exact preserved reviewer claim object before Phase 4.2 post-review corrections."},
+        "source_claim_payload_status": {"type": "string", "enum": ["HISTORICAL_NON_EFFECTIVE"], "description": "Explicitly marks the preserved source_claim_payload object as historical provenance, never as the effective claim. Effective claim content is claims[].text with current evidence_rationale and source_refs."}
       }
     },
     "source_ref": {

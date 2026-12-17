@@ -1,0 +1,25 @@
+{
+  "baseline_commit": "0a01b4d01d4cdee1331650e7f5a799695bb672e9",
+  "semantic": {
+    "baseline_error_count": 255,
+    "current_error_count": 255,
+    "exact_error_set_match": true,
+    "baseline_negative_passed": 8,
+    "baseline_negative_total": 9,
+    "current_negative_passed": 8,
+    "current_negative_total": 9,
+    "current_failed_case_names": [
+      "synthetic_valid_owner_approval_protocol"
+    ]
+  },
+  "canonical_consistency": {
+    "baseline_positive_error_count": 50,
+    "current_positive_error_count": 50,
+    "exact_error_set_match": true,
+    "baseline_negative_passed": 7,
+    "baseline_negative_total": 7,
+    "current_negative_passed": 7,
+    "current_negative_total": 7
+  },
+  "scope_note": "Same errors as baseline; these legacy validators remain FAIL and are not reported as passes."
+}
