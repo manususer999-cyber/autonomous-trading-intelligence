@@ -3028,11 +3028,12 @@
     "pr14_state": "OPEN_DRAFT_UNMERGED",
     "pr14_head_sha": "bddfa980a6d0d5cec5f32d28324f19df60d37a7c",
     "main_sha": "7cd2c09840a898d75aa5b3da7550eba292be50a7",
-    "working_tree": "Batch 02 committed; only nonessential untracked temporary validation outputs removed; fresh independent review remains pending.",
-    "checkpoint_commit_sha": "81824ff",
-    "head_after_batch02_checkpoint_commit": "81824ff"
+    "working_tree": "Batch 02 content and ledger follow-up committed and pushed to PR #15; PR #14, its base and main were unchanged; independent review remains pending.",
+    "checkpoint_commit_sha": "81824ffcb19f1ce81e1d1200a416119d6cd0a597",
+    "head_after_batch02_checkpoint_commit": "5640fd77af40f47ccb3d7ceed48173ae5f8a2677",
+    "verified_remote_head_at_recording": "5640fd77af40f47ccb3d7ceed48173ae5f8a2677"
   },
-  "next_safe_action": "Reverify live main and PR14/PR15 targets, push the Batch 02 checkpoint to the existing PR15 head without changing its base, then continue Batch 03 on the remaining reopened cards.",
+  "next_safe_action": "Continue Batch 03 on the remaining reopened cards K-P4-009, K-P4-011, K-P4-012, and K-P4-013; preserve DRAFT/PENDING and save the next checkpoint before moving to isolated Retrieval Runtime work.",
   "checkpoint_history": [
     {
       "branch": "phase4.2.4-r1/targeted-remediation-20261216",
@@ -3297,7 +3298,16 @@
       "target_unchanged_and_safe_to_checkpoint": true
     },
     "ledger_hash_note": "The ledger is excluded from this snapshot because it embeds this snapshot hash and is updated during checkpoint registration; its post-commit hash is recorded in the commit/checkpoint follow-up.",
-    "checkpoint_commit_sha": "81824ff",
-    "checkpoint_commit_note": "Full commit: 81824ff, created on the authorized R1 branch after live verification of main, PR14, and PR15. Detailed SHA is in the local git object and will be checked again before push."
+    "checkpoint_commit_sha": "81824ffcb19f1ce81e1d1200a416119d6cd0a597",
+    "checkpoint_commit_note": "Batch 02 content checkpoint commit: 81824ffcb19f1ce81e1d1200a416119d6cd0a597. Ledger follow-up update was committed and pushed as 5640fd77af40f47ccb3d7ceed48173ae5f8a2677; PR #15 base remained the verified PR #14 head.",
+    "live_github_postpush_verification": {
+      "main_sha": "7cd2c09840a898d75aa5b3da7550eba292be50a7",
+      "pr14_head_sha": "bddfa980a6d0d5cec5f32d28324f19df60d37a7c",
+      "pr14_state": "open_draft_unmerged",
+      "pr15_head_sha": "5640fd77af40f47ccb3d7ceed48173ae5f8a2677",
+      "pr15_base_ref": "phase4.2.4/review-corrections-20261216",
+      "pr15_base_sha": "bddfa980a6d0d5cec5f32d28324f19df60d37a7c",
+      "pr15_state": "open_draft"
+    }
   }
 }
