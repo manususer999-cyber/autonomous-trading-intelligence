@@ -90,7 +90,7 @@
       "claim_type": "INTERPRETATION",
       "evidence_type": "TECHNICAL_OR_MATHEMATICAL_DERIVATION",
       "evidence_strength": "NOT_ASSESSED",
-      "evidence_rationale": "Interpretive implication of Penn State Lesson 18.3 and Example 18.5: the converse of independence implying zero correlation does not hold. This is not a source-reported market or sample result.",
+      "evidence_rationale": "Interpretive implication of Penn State STAT 414 Lesson 18.3 and Example 18.5: zero correlation does not imply independence. This is not a source-reported result about any sample or market.",
       "review_disposition": "NARROW",
       "reviewer_support_verdict": "PARTIAL_SUPPORT_NARROW",
       "source_refs": [
@@ -106,7 +106,7 @@
           "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
-          "claim_locator": "Penn State STAT 414, Lesson 18.3 “Understanding Rho,” Example 18.5; retrieved source passage in phase4.2/provenance/phase4.2.4/source_captures/batch03/verified_source_passages.md.",
+          "claim_locator": "Penn State STAT 414, Lesson 18.3 “Understanding Rho,” Example 18.5; retrieved source passage in phase4.2/provenance/phase4.2.4/source_captures/batch03/verified_source_passages.md. The passage identifies failure of the converse; it does not report a market-sample inference.",
           "support_verdict": "PARTIAL_SUPPORT_NARROW"
         }
       ],
@@ -120,7 +120,8 @@
         "locator": "الدرس 18.3 وExample 18.5؛ المصدر يعرض تمييزاً على مستوى التوزيع/المجتمع، لا إجراء استدلال لعينة سوقية.",
         "source_id": "S-P4-11",
         "support_verdict": "PARTIAL_SUPPORT_NARROW"
-      }
+      },
+      "source_claim_payload_status": "HISTORICAL_NON_EFFECTIVE"
     },
     {
       "claim_id": "K-P4-009-C04",
@@ -528,7 +529,8 @@
     "Record-level source_ids are not assigned to claims; only reviewer claim-level source references are linked to claims.",
     "Approval state PENDING is a project-policy mapping; no owner approval exists and knowledge_state remains DRAFT.",
     "Candidate ranking is qualitative review only and does not approve or activate the record.",
-    "Correction batch 05 (2026-12-16): the reviewer-reported C03 payload/text mismatch was absent at frozen commit 7090f37528423a43d6ce8706fa434cc06f3cd167; the original source_claim_payload is preserved and its claim equals the effective claim text. Editorial scope is explicit. Historical source-capture/hash limitations remain separately documented."
+    "Correction batch 05 (2026-12-16): the reviewer-reported C03 payload/text mismatch was absent at frozen commit 7090f37528423a43d6ce8706fa434cc06f3cd167; the original source_claim_payload is preserved and its claim equals the effective claim text. Editorial scope is explicit. Historical source-capture/hash limitations remain separately documented.",
+    "R1 Batch 03 (2026-12-18): K-P4-009-C03 effective wording is aligned to the card. The original market-oriented source_claim_payload is preserved verbatim and marked HISTORICAL_NON_EFFECTIVE; do not treat it as current claim text."
   ],
   "candidate_assessment": {
     "shortlist_rank": 3,

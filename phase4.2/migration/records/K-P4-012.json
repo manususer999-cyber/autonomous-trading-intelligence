@@ -158,7 +158,8 @@
         "locator": "الصفحات المطبوعة 919–920؛ المثال الثنائي ومعادلة النمو وتعظيمها.",
         "source_id": "S-P4-19",
         "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
-      }
+      },
+      "source_claim_payload_status": "HISTORICAL_NON_EFFECTIVE"
     },
     {
       "claim_id": "K-P4-012-C05",
@@ -621,7 +622,7 @@
       },
       {
         "field": "search_examples",
-        "value": "FINRA example: a U.S. equity sell stop at $50 becomes a market order when triggered and may execute below $50; a stop-limit may remain unfilled. Kelly example: the binary repeated-wager model on printed pp. 919–920, not an asset trade.",
+        "value": "FINRA excerpt: once the stop price is reached, a stop order becomes a market order; execution may differ from the stop price; a stop-limit order may remain unfilled. Kelly example: binary repeated-wager model, printed pp. 919–920; not an asset trade.",
         "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
         "scope_gate": "Sources S-P4-18/S-P4-19: FINRA example scoped to U.S. equities; Kelly example scoped to the repeated-wager model. Examples are source descriptions, not market tests."

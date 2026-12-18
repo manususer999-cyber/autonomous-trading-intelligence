@@ -1,0 +1,18 @@
+{
+  "recorded_at_utc": "2026-12-18T09:00:00Z",
+  "finding_id": "R1-B03-IR-K-P4-012-SEARCH-EXAMPLE-01",
+  "trigger": "Fresh independent review on the frozen Batch 03 candidate identified an unsupported $50 execution example in retrieval.search_examples.",
+  "files": {
+    "record": "phase4.2/migration/records/K-P4-012.json",
+    "record_sha256": "dd3d2edd1d178cbf304ff7cd52da161a05059d4473ebe23d56de03c40c29d1b6",
+    "canonical": "phase4.2/migration/canonical_records.jsonl",
+    "canonical_sha256": "54fb6fda0a90de4ee26a2bcf86097b00087924c85acec10e0946e6bb38e5605f"
+  },
+  "before": "FINRA example: a U.S. equity sell stop at $50 becomes a market order when triggered and may execute below $50; a stop-limit may remain unfilled. Kelly example: the binary repeated-wager model on printed pp. 919–920, not an asset trade.",
+  "after": "FINRA excerpt: once the stop price is reached, a stop order becomes a market order; execution may differ from the stop price; a stop-limit order may remain unfilled. Kelly example: binary repeated-wager model, printed pp. 919–920; not an asset trade.",
+  "source_basis": "S-P4-18.fetch_excerpt.md lines 8-14; no price-specific $50 example in captured excerpt.",
+  "source_claim_payload_preserved": true,
+  "knowledge_state": "DRAFT",
+  "approval_state": "PENDING",
+  "author_status": "CORRECTED_PENDING_FRESH_INDEPENDENT_RECHECK"
+}

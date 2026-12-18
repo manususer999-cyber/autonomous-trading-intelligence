@@ -291,11 +291,11 @@
     },
     {
       "claim_id": "K-P4-013-C08",
-      "text": "لا يثبت المصدران المسجلان صلاحية تنبؤية أو أثرًا سعريًا أو ربحية لصيغة الدلتا.",
-      "claim_type": "HYPOTHESIS",
-      "evidence_type": "EMPIRICAL_RESULT",
-      "evidence_strength": "INSUFFICIENT",
-      "evidence_rationale": "مراجعة المصدر: UNSUPPORTED_SUSPEND. إجراء التحرير: تعليق أي ادعاء إيجابي بالتنبؤ أو الأداء؛ الاقتصار على القول إن المصادر المسجلة لا تختبره.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "text": "المراجع المسجلة S-P4-03 وS-P4-07 توثق مخطط Binance Spot وحقول التداول، ولا تعرض اختباراً تجريبياً لصلاحية صيغة دلتا الشمعة أو أثرها السعري أو ربحيتها. هذه ملاحظة عن نطاق المرجعين، لا نتيجة أداء ولا دليلاً على انعدام الأثر.",
+      "claim_type": "INTERPRETATION",
+      "evidence_type": "INTERPRETIVE_GUIDANCE",
+      "evidence_strength": "NOT_ASSESSED",
+      "evidence_rationale": "ملاحظة نطاقية عن محتوى وثائق API المسجلة، لا نتيجة تجريبية. تبقى معلّقة لأن الوثائق لا تختبر الأداء؛ ولا يُستنتج منها نجاح الصيغة أو فشلها في السوق.",
       "review_disposition": "SUSPEND",
       "reviewer_support_verdict": "UNSUPPORTED_SUSPEND",
       "source_refs": [
@@ -311,7 +311,7 @@
           "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Rechecked 2026-12-15T11:53:54Z from the retained public-page extraction S-P4-03.extract.md (sha256:625411dde05fe0d99101dff25744954dd41ad62a54925ad4d5e8f52fc7f49e20); raw HTTP capture failed. [5] is Volume; [9] is Taker buy base asset volume; [10] is Taker buy quote asset volume; the documented timeZone notes were checked. The source does not state the proposed candle-delta formula. archive_hash continues to identify the older local evidence note, not upstream response bytes. Claims remain DRAFT.",
           "registry_status": "DRAFT",
-          "claim_locator": "S-P4-03: GET /api/v3/klines، وصف المخطط والحقول؛ S-P4-07: Trade Streams وAggregate Trade Streams، وصف الرسائل والحقول. لا تعرض المواضع اختبار أداء أو نتيجة تداول؛ وغياب الاختبار هنا لا يثبت عدم وجود أثر في السوق.",
+          "claim_locator": "Binance Spot REST API, GET /api/v3/klines, response schema and fields [5], [7], [9], [10]; this is an API-schema locator, not a performance-test result.",
           "support_verdict": "UNSUPPORTED_SUSPEND"
         },
         {
@@ -326,7 +326,7 @@
           "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
-          "claim_locator": "S-P4-03: GET /api/v3/klines، وصف المخطط والحقول؛ S-P4-07: Trade Streams وAggregate Trade Streams، وصف الرسائل والحقول. لا تعرض المواضع اختبار أداء أو نتيجة تداول؛ وغياب الاختبار هنا لا يثبت عدم وجود أثر في السوق.",
+          "claim_locator": "Binance Spot WebSocket Market Streams, “Trade Streams” and “Aggregate Trade Streams”; these are stream-schema descriptions, not a test of predictive effect or profitability.",
           "support_verdict": "UNSUPPORTED_SUSPEND"
         }
       ],
@@ -340,7 +340,8 @@
         "locator": "S-P4-03: GET /api/v3/klines، وصف المخطط والحقول؛ S-P4-07: Trade Streams وAggregate Trade Streams، وصف الرسائل والحقول. لا تعرض المواضع اختبار أداء أو نتيجة تداول؛ وغياب الاختبار هنا لا يثبت عدم وجود أثر في السوق.",
         "source_id": "S-P4-03; S-P4-07",
         "support_verdict": "UNSUPPORTED_SUSPEND"
-      }
+      },
+      "source_claim_payload_status": "HISTORICAL_NON_EFFECTIVE"
     }
   ],
   "knowledge_state": "DRAFT",

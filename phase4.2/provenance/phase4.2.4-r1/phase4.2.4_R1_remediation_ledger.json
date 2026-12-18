@@ -2456,8 +2456,10 @@
         "external_human_review": false
       },
       "phase4_2_4_original_finding_outcome": "REVISE",
-      "r1_status": "OPEN_NOT_STARTED",
-      "r1_note": "Original reviewer wording, root cause, proposed correction, and before/after values are carried through unchanged from the pinned Phase 4.2.4 ledger."
+      "r1_status": "AUTHOR_CORRECTED_PENDING_FRESH_INDEPENDENT_REVIEW",
+      "r1_note": "Original reviewer wording, root cause, proposed correction, and before/after values are carried through unchanged from the pinned Phase 4.2.4 ledger.",
+      "r1_author_correction_at_utc": "2026-12-18T08:51:42.274504+00:00",
+      "r1_verification_note": "Author-side correction recorded in Batch 03; reviewer_verification_status remains unchanged until a fresh independent review of the frozen candidate."
     },
     {
       "finding_id": "K-P4-009-F02",
@@ -2900,8 +2902,10 @@
         "external_human_review": false
       },
       "phase4_2_4_original_finding_outcome": "REVISE",
-      "r1_status": "OPEN_NOT_STARTED",
-      "r1_note": "Original reviewer wording, root cause, proposed correction, and before/after values are carried through unchanged from the pinned Phase 4.2.4 ledger."
+      "r1_status": "AUTHOR_CORRECTED_PENDING_FRESH_INDEPENDENT_REVIEW",
+      "r1_note": "Original reviewer wording, root cause, proposed correction, and before/after values are carried through unchanged from the pinned Phase 4.2.4 ledger.",
+      "r1_author_correction_at_utc": "2026-12-18T08:51:42.274504+00:00",
+      "r1_verification_note": "Author-side correction recorded in Batch 03; reviewer_verification_status remains unchanged until a fresh independent review of the frozen candidate."
     },
     {
       "finding_id": "K-P4-013-F01",
@@ -3018,20 +3022,33 @@
     "runtime_and_lifecycle": "NOT_RUN; actual runtime behavior remains unproven"
   },
   "checkpoint": {
-    "branch": "phase4.2.4-r1/targeted-remediation-20261216",
-    "head_before_checkpoint_commit": "0a01b4d01d4cdee1331650e7f5a799695bb672e9",
-    "pr_number": 15,
-    "pr_state": "OPEN_DRAFT",
-    "pr_head_before_checkpoint": "0a01b4d01d4cdee1331650e7f5a799695bb672e9",
-    "pr_base_branch": "phase4.2.4/review-corrections-20261216",
-    "pr_base_sha": "bddfa980a6d0d5cec5f32d28324f19df60d37a7c",
-    "pr14_state": "OPEN_DRAFT_UNMERGED",
-    "pr14_head_sha": "bddfa980a6d0d5cec5f32d28324f19df60d37a7c",
-    "main_sha": "7cd2c09840a898d75aa5b3da7550eba292be50a7",
-    "working_tree": "Batch 02 content and ledger follow-up committed and pushed to PR #15; PR #14, its base and main were unchanged; independent review remains pending.",
-    "checkpoint_commit_sha": "81824ffcb19f1ce81e1d1200a416119d6cd0a597",
-    "head_after_batch02_checkpoint_commit": "5640fd77af40f47ccb3d7ceed48173ae5f8a2677",
-    "verified_remote_head_at_recording": "5640fd77af40f47ccb3d7ceed48173ae5f8a2677"
+    "batch": 3,
+    "status": "CORRECTIONS_APPLIED_VALIDATION_PENDING_INDEPENDENT_REVIEW",
+    "recorded_at_utc": "2026-12-18T08:51:42.274504+00:00",
+    "head_sha_before_batch": "1a6b34479bd5fa4c7732ac59dda433c40d293d80",
+    "completed_findings": [
+      "K-P4-009-F01 author correction",
+      "K-P4-012-F02 author correction",
+      "R1-B03-K-P4-011-C05",
+      "R1-B03-K-P4-011-C07",
+      "R1-B03-K-P4-013-C08"
+    ],
+    "unresolved_findings": [
+      "fresh independent review of modified cards and all 27 original findings",
+      "K-P4-009 source publisher-byte reproducibility remains unresolved",
+      "PR #2/#7 source-record migration remains INCOMPLETE",
+      "retrieval runtime and lifecycle protection remain NOT_RUN_BLOCKED"
+    ],
+    "last_successful_tests_from_batch02": {
+      "schema": "PASS 13 records",
+      "migration": "PASS within declared scope for 13 records, 137 source links and 92 field mappings; original PR #2/#7 records unavailable, so INCOMPLETE",
+      "source_to_claim": "PASS 21/21 and negative cases 4/4",
+      "semantic": "FAIL 255, matching baseline",
+      "canonical_consistency": "FAIL 50, matching baseline",
+      "runtime": "NOT_RUN_BLOCKED",
+      "lifecycle": "NOT_RUN_BLOCKED"
+    },
+    "next_safe_action": "Run independent validation categories separately, freeze candidate hashes, request a fresh independent review, then investigate actual retrieval engine across PR branches in an isolated environment."
   },
   "next_safe_action": "Continue Batch 03 on the remaining reopened cards K-P4-009, K-P4-011, K-P4-012, and K-P4-013; preserve DRAFT/PENDING and save the next checkpoint before moving to isolated Retrieval Runtime work.",
   "checkpoint_history": [
@@ -3043,6 +3060,89 @@
       "pr_base_branch": "phase4.2.4/review-corrections-20261216",
       "pr14_state": "OPEN_DRAFT_UNMERGED",
       "main_sha": "7cd2c09840a898d75aa5b3da7550eba292be50a7"
+    },
+    {
+      "batch": 3,
+      "status": "CORRECTIONS_APPLIED_VALIDATION_PENDING_INDEPENDENT_REVIEW",
+      "recorded_at_utc": "2026-12-18T08:51:42.274504+00:00",
+      "head_sha_before_batch": "1a6b34479bd5fa4c7732ac59dda433c40d293d80",
+      "completed_findings": [
+        "K-P4-009-F01 author correction",
+        "K-P4-012-F02 author correction",
+        "R1-B03-K-P4-011-C05",
+        "R1-B03-K-P4-011-C07",
+        "R1-B03-K-P4-013-C08"
+      ],
+      "unresolved_findings": [
+        "fresh independent review of modified cards and all 27 original findings",
+        "K-P4-009 source publisher-byte reproducibility remains unresolved",
+        "PR #2/#7 source-record migration remains INCOMPLETE",
+        "retrieval runtime and lifecycle protection remain NOT_RUN_BLOCKED"
+      ],
+      "last_successful_tests_from_batch02": {
+        "schema": "PASS 13 records",
+        "migration": "PASS within declared scope for 13 records, 137 source links and 92 field mappings; original PR #2/#7 records unavailable, so INCOMPLETE",
+        "source_to_claim": "PASS 21/21 and negative cases 4/4",
+        "semantic": "FAIL 255, matching baseline",
+        "canonical_consistency": "FAIL 50, matching baseline",
+        "runtime": "NOT_RUN_BLOCKED",
+        "lifecycle": "NOT_RUN_BLOCKED"
+      },
+      "next_safe_action": "Run independent validation categories separately, freeze candidate hashes, request a fresh independent review, then investigate actual retrieval engine across PR branches in an isolated environment."
+    },
+    {
+      "checkpoint_id": "R1-BATCH03-RUNTIME-FOLLOWUP-20261218",
+      "recorded_at_utc": "2026-12-18T09:05:10.316238+00:00",
+      "completed": "Re-ran affected validators; preserved earlier valid Runtime result; executed approval_state mutation probe; opened independent follow-up review.",
+      "unresolved": [
+        "Lifecycle protection failed in mutation probe",
+        "Semantic validator 255 baseline-matching errors",
+        "Canonical consistency 50 baseline-matching errors",
+        "PR2/PR7 migration remains incomplete",
+        "Fresh follow-up review pending",
+        "No actual generated answers or independent relevance gold"
+      ],
+      "files_changed": [
+        "K-P4-012.json",
+        "canonical_records.jsonl",
+        "run_isolated_retrieval_runtime.py",
+        "retrieval runtime results and environment manifest",
+        "Batch 03 validation outputs",
+        "independent review artifact"
+      ],
+      "latest_verified_commit": "1a6b34479bd5fa4c7732ac59dda433c40d293d80",
+      "last_test_statuses": {
+        "schema": "PASS",
+        "source_to_claim": "PASS",
+        "migration": "INCOMPLETE",
+        "semantic": "FAIL",
+        "canonical_consistency": "FAIL",
+        "runtime": "PARTIAL_EXECUTED_LIFECYCLE_FAIL"
+      },
+      "next_safe_action": "Capture reviewer response, append it without changing card approval states, finalize validation and acceptance reports, then verify PR refs again before any authorized push."
+    },
+    {
+      "checkpoint_id": "R1-BATCH03-INDEPENDENT-FOLLOWUP-20261218",
+      "recorded_at_utc": "2026-12-18T09:06:30Z",
+      "completed": "Independent follow-up read K-P4-012/K-P4-013 excerpts and Runtime mutation evidence; saved full reviewer output and hashes.",
+      "unresolved": [
+        "approval_state lifecycle protection is REVISE",
+        "runtime integration/gold-label/answer-output gates incomplete",
+        "K-P4-009 and K-P4-011 NEEDS_SOURCE",
+        "semantic 255 and canonical 50 baseline-matching failures",
+        "PR2/PR7 actual-row migration incomplete",
+        "22/27 original findings remain INCOMPLETE in previous independent review"
+      ],
+      "latest_verified_commit": "1a6b34479bd5fa4c7732ac59dda433c40d293d80",
+      "last_test_statuses": {
+        "schema": "PASS 13/13",
+        "source_to_claim": "PASS 21/21 + 4/4 negative",
+        "migration": "PARTIAL / PR2+PR7 zero original records",
+        "semantic": "FAIL 255 baseline-matching errors",
+        "canonical_consistency": "FAIL 50 baseline-matching errors; 7/7 negatives",
+        "runtime": "PARTIAL; lifecycle mutation FAIL"
+      },
+      "next_safe_action": "Complete final artifact hashes, check PR refs before authorized push to existing draft PR #15, do not merge or change knowledge approval states."
     }
   ],
   "modified_cards_batch02": [
@@ -3309,5 +3409,351 @@
       "pr15_base_sha": "bddfa980a6d0d5cec5f32d28324f19df60d37a7c",
       "pr15_state": "open_draft"
     }
-  }
+  },
+  "batch03": {
+    "batch": 3,
+    "recorded_at_utc": "2026-12-18T08:51:42.274504+00:00",
+    "cards": [
+      "K-P4-009",
+      "K-P4-011",
+      "K-P4-012",
+      "K-P4-013"
+    ],
+    "pre_edit_snapshot": {
+      "path": "phase4.2/provenance/phase4.2.4-r1/batches/03_before_snapshot.json",
+      "sha256": "30c9548d3dad702ee337768b8694f4bc24a4600e6fcafed343c840ff3c20cf62"
+    },
+    "preserved_original_findings": [
+      "K-P4-009-F01",
+      "K-P4-009-F02",
+      "K-P4-011-F01",
+      "K-P4-012-F01",
+      "K-P4-012-F02",
+      "K-P4-013-F01"
+    ],
+    "additional_r1_consistency_findings_not_added_to_original_27": [
+      {
+        "id": "R1-B03-K-P4-011-C05",
+        "issue": "Claim-level source locators were omnibus and the proposed artifact/receipt/derivation controls could be read as attributed collectively to all four sources.",
+        "correction": "Kept the measure explicitly proposed; provided four source-specific locators and limited each to its actual topic; no source is said to require the procedure.",
+        "status": "AUTHOR_CORRECTED_PENDING_FRESH_INDEPENDENT_REVIEW"
+      },
+      {
+        "id": "R1-B03-K-P4-011-C07",
+        "issue": "The negative evidence statement was too general and used the same broad locator for different sources.",
+        "correction": "Limited the statement to the listed passages and said this is not a denial that other evidence exists; mapped each source to its documented scope.",
+        "status": "AUTHOR_CORRECTED_PENDING_FRESH_INDEPENDENT_REVIEW"
+      },
+      {
+        "id": "R1-B03-K-P4-013-C08",
+        "issue": "The claim described an absence of a test but was classified as EMPIRICAL_RESULT.",
+        "correction": "Reclassified as INTERPRETATION / INTERPRETIVE_GUIDANCE, limited the wording to the two registered references, retained SUSPEND, and marked the original payload HISTORICAL_NON_EFFECTIVE.",
+        "status": "AUTHOR_CORRECTED_PENDING_FRESH_INDEPENDENT_REVIEW"
+      }
+    ],
+    "before_after_values": [
+      {
+        "record_id": "K-P4-009",
+        "claim_id": "K-P4-009-C03",
+        "field": "evidence_rationale",
+        "before": "Interpretive implication of Penn State Lesson 18.3 and Example 18.5: the converse of independence implying zero correlation does not hold. This is not a source-reported market or sample result.",
+        "after": "Interpretive implication of Penn State STAT 414 Lesson 18.3 and Example 18.5: zero correlation does not imply independence. This is not a source-reported result about any sample or market."
+      },
+      {
+        "record_id": "K-P4-009",
+        "claim_id": "K-P4-009-C03",
+        "field": "source_refs.0.claim_locator",
+        "before": "Penn State STAT 414, Lesson 18.3 “Understanding Rho,” Example 18.5; retrieved source passage in phase4.2/provenance/phase4.2.4/source_captures/batch03/verified_source_passages.md.",
+        "after": "Penn State STAT 414, Lesson 18.3 “Understanding Rho,” Example 18.5; retrieved source passage in phase4.2/provenance/phase4.2.4/source_captures/batch03/verified_source_passages.md. The passage identifies failure of the converse; it does not report a market-sample inference."
+      },
+      {
+        "record_id": "K-P4-009",
+        "claim_id": "K-P4-009-C03",
+        "field": "source_claim_payload_status",
+        "before": null,
+        "after": "HISTORICAL_NON_EFFECTIVE"
+      },
+      {
+        "record_id": "K-P4-011",
+        "claim_id": "K-P4-011-C05",
+        "field": "text",
+        "before": "حفظ نسخة/معرّف artifact عند القرار وتسجيل وقت الاستلام المحلي وطريقة الاشتقاق إجراء ضبط مقترح؛ لا تنص المراجع على وجوبه العام ولا تثبت وحدها أنه يضمن سلامة اختبار point-in-time.",
+        "after": "يمكن اقتراح حفظ نسخة أو معرّف artifact ووقت الاستلام المحلي وطريقة الاشتقاق كضبط تحريري لاختبارات point-in-time؛ لا يقرر أي من المصادر الأربعة وجوب هذه الحقول أو أنها تضمن سلامة الاختبار."
+      },
+      {
+        "record_id": "K-P4-011",
+        "claim_id": "K-P4-011-C05",
+        "field": "evidence_rationale",
+        "before": "مراجعة المصدر: PARTIAL_SUPPORT_NARROW. إجراء التحرير: الإبقاء بوصفه اقتراحاً تحريرياً مشروطاً، مع فصل كل حقل عن تعريف المصدر وعدم نسبته إلى نص إلزامي أو نتيجة تجريبية.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+        "after": "هذا إجراء مقترح من محرر السجل، لا إجراء موحداً أو إلزامياً تقرره المصادر. كل مصدر يدعم فقط المفهوم المحدد في نطاقه؛ لا تثبت هذه المواضع اكتمال point-in-time أو صلاحية سوقية."
+      },
+      {
+        "record_id": "K-P4-011",
+        "claim_id": "K-P4-011-C05",
+        "field": "source_claim_payload_status",
+        "before": null,
+        "after": "HISTORICAL_NON_EFFECTIVE"
+      },
+      {
+        "record_id": "K-P4-011",
+        "claim_id": "K-P4-011-C05",
+        "field": "source_refs.0.claim_locator",
+        "before": "المواضع المحددة لكل مصدر أعلاه؛ phase4_source_evidence.md، السطور 121–123 يحدّ نطاق دعم المراجع ويمنع تحويل التوثيق إلى إثبات صلاحية سوقية.",
+        "after": "ALFRED API, description of real-time periods/vintages and the January 1990 unemployment example; captured passage in phase4.2/provenance/phase4.2.4/source_captures/batch03/verified_source_passages.md. Supports the economic-data vintage concept only, not local-receipt logging or a universal procedure."
+      },
+      {
+        "record_id": "K-P4-011",
+        "claim_id": "K-P4-011-C05",
+        "field": "source_refs.1.claim_locator",
+        "before": "المواضع المحددة لكل مصدر أعلاه؛ phase4_source_evidence.md، السطور 121–123 يحدّ نطاق دعم المراجع ويمنع تحويل التوثيق إلى إثبات صلاحية سوقية.",
+        "after": "Databento, Common Fields, Enums and Types, “Timestamps” and the definitions of ts_event, ts_in_delta and ts_recv; supports provider-specific timestamp meanings only, not user-side receipt logging or a universal procedure."
+      },
+      {
+        "record_id": "K-P4-011",
+        "claim_id": "K-P4-011-C05",
+        "field": "source_refs.2.claim_locator",
+        "before": "المواضع المحددة لكل مصدر أعلاه؛ phase4_source_evidence.md، السطور 121–123 يحدّ نطاق دعم المراجع ويمنع تحويل التوثيق إلى إثبات صلاحية سوقية.",
+        "after": "Carpenter & Smuk, “Missing Data Mechanisms,” Table 1 and Appendix A.1; supports the model-dependent missingness concepts only, not an artifact-retention or point-in-time procedure."
+      },
+      {
+        "record_id": "K-P4-011",
+        "claim_id": "K-P4-011-C05",
+        "field": "source_refs.3.claim_locator",
+        "before": "المواضع المحددة لكل مصدر أعلاه؛ phase4_source_evidence.md، السطور 121–123 يحدّ نطاق دعم المراجع ويمنع تحويل التوثيق إلى إثبات صلاحية سوقية.",
+        "after": "W3C PROV-DM, §§5.1–5.3, including §5.2.1; supports the provenance representation model only, not a mandatory complete record or performance guarantee."
+      },
+      {
+        "record_id": "K-P4-011",
+        "claim_id": "K-P4-011-C07",
+        "field": "text",
+        "before": "المراجع الأربعة لا تقدم مخططاً موحداً لكل منصات السوق/الكريبتو ولا نتيجة تحقق تجريبية تثبت أثر هذه الممارسات على الأداء أو الربحية.",
+        "after": "المواضع المسجلة هنا تتناول نسخ بيانات ALFRED الاقتصادية، وتعريفات Databento الخاصة بالطوابع الزمنية، وآليات الفقد الإحصائي، ونموذج PROV-DM؛ ولا تعرض اختباراً تجريبياً لهذه الاحتياطات على سوق كريبتو. هذا وصف لنطاق المراجع المسجلة في هذا السجل، لا نفي لوجود أدلة أخرى."
+      },
+      {
+        "record_id": "K-P4-011",
+        "claim_id": "K-P4-011-C07",
+        "field": "evidence_rationale",
+        "before": "مراجعة المصدر: PARTIAL_SUPPORT_NARROW. إجراء التحرير: الإبقاء كحد لنطاق الأدلة المتاحة، لا كإثبات تجريبي لعدم وجود أثر في جميع الأسواق؛ تعليق أي دعوى تطبيق أو أداء كريبتو.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+        "after": "تفسير محدود لموضوعات المصادر المسجلة وحدود ما تعرضه المقاطع المستشهد بها؛ لا يقرر أن هذه الأساليب عديمة الأثر ولا ينفي وجود دراسات أخرى. لا توجد هنا نتيجة اختبار أداء كريبتو."
+      },
+      {
+        "record_id": "K-P4-011",
+        "claim_id": "K-P4-011-C07",
+        "field": "source_claim_payload_status",
+        "before": null,
+        "after": "HISTORICAL_NON_EFFECTIVE"
+      },
+      {
+        "record_id": "K-P4-011",
+        "claim_id": "K-P4-011-C07",
+        "field": "source_refs.0.claim_locator",
+        "before": "phase4_source_evidence.md، السطور 89، 95، 101، 107، والحدود العامة في السطر 123؛ أوصاف نطاق المصادر في pr8_source_registry.csv، الصفوف S-P4-14 إلى S-P4-17.",
+        "after": "ALFRED API, description of real-time periods/vintages and the January 1990 unemployment example; captured passage in phase4.2/provenance/phase4.2.4/source_captures/batch03/verified_source_passages.md. Supports the economic-data vintage concept only, not local-receipt logging or a universal procedure."
+      },
+      {
+        "record_id": "K-P4-011",
+        "claim_id": "K-P4-011-C07",
+        "field": "source_refs.1.claim_locator",
+        "before": "phase4_source_evidence.md، السطور 89، 95، 101، 107، والحدود العامة في السطر 123؛ أوصاف نطاق المصادر في pr8_source_registry.csv، الصفوف S-P4-14 إلى S-P4-17.",
+        "after": "Databento, Common Fields, Enums and Types, “Timestamps” and the definitions of ts_event, ts_in_delta and ts_recv; supports provider-specific timestamp meanings only, not user-side receipt logging or a universal procedure."
+      },
+      {
+        "record_id": "K-P4-011",
+        "claim_id": "K-P4-011-C07",
+        "field": "source_refs.2.claim_locator",
+        "before": "phase4_source_evidence.md، السطور 89، 95، 101، 107، والحدود العامة في السطر 123؛ أوصاف نطاق المصادر في pr8_source_registry.csv، الصفوف S-P4-14 إلى S-P4-17.",
+        "after": "Carpenter & Smuk, “Missing Data Mechanisms,” Table 1 and Appendix A.1; supports the model-dependent missingness concepts only, not an artifact-retention or point-in-time procedure."
+      },
+      {
+        "record_id": "K-P4-011",
+        "claim_id": "K-P4-011-C07",
+        "field": "source_refs.3.claim_locator",
+        "before": "phase4_source_evidence.md، السطور 89، 95، 101، 107، والحدود العامة في السطر 123؛ أوصاف نطاق المصادر في pr8_source_registry.csv، الصفوف S-P4-14 إلى S-P4-17.",
+        "after": "W3C PROV-DM, §§5.1–5.3, including §5.2.1; supports the provenance representation model only, not a mandatory complete record or performance guarantee."
+      },
+      {
+        "record_id": "K-P4-012",
+        "claim_id": "K-P4-012-C04",
+        "field": "source_claim_payload_status",
+        "before": null,
+        "after": "HISTORICAL_NON_EFFECTIVE"
+      },
+      {
+        "record_id": "K-P4-013",
+        "claim_id": "K-P4-013-C08",
+        "field": "text",
+        "before": "لا يثبت المصدران المسجلان صلاحية تنبؤية أو أثرًا سعريًا أو ربحية لصيغة الدلتا.",
+        "after": "المراجع المسجلة S-P4-03 وS-P4-07 توثق مخطط Binance Spot وحقول التداول، ولا تعرض اختباراً تجريبياً لصلاحية صيغة دلتا الشمعة أو أثرها السعري أو ربحيتها. هذه ملاحظة عن نطاق المرجعين، لا نتيجة أداء ولا دليلاً على انعدام الأثر."
+      },
+      {
+        "record_id": "K-P4-013",
+        "claim_id": "K-P4-013-C08",
+        "field": "claim_type",
+        "before": "HYPOTHESIS",
+        "after": "INTERPRETATION"
+      },
+      {
+        "record_id": "K-P4-013",
+        "claim_id": "K-P4-013-C08",
+        "field": "evidence_type",
+        "before": "EMPIRICAL_RESULT",
+        "after": "INTERPRETIVE_GUIDANCE"
+      },
+      {
+        "record_id": "K-P4-013",
+        "claim_id": "K-P4-013-C08",
+        "field": "evidence_strength",
+        "before": "INSUFFICIENT",
+        "after": "NOT_ASSESSED"
+      },
+      {
+        "record_id": "K-P4-013",
+        "claim_id": "K-P4-013-C08",
+        "field": "evidence_rationale",
+        "before": "مراجعة المصدر: UNSUPPORTED_SUSPEND. إجراء التحرير: تعليق أي ادعاء إيجابي بالتنبؤ أو الأداء؛ الاقتصار على القول إن المصادر المسجلة لا تختبره.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+        "after": "ملاحظة نطاقية عن محتوى وثائق API المسجلة، لا نتيجة تجريبية. تبقى معلّقة لأن الوثائق لا تختبر الأداء؛ ولا يُستنتج منها نجاح الصيغة أو فشلها في السوق."
+      },
+      {
+        "record_id": "K-P4-013",
+        "claim_id": "K-P4-013-C08",
+        "field": "source_claim_payload_status",
+        "before": null,
+        "after": "HISTORICAL_NON_EFFECTIVE"
+      },
+      {
+        "record_id": "K-P4-013",
+        "claim_id": "K-P4-013-C08",
+        "field": "source_refs.0.claim_locator",
+        "before": "S-P4-03: GET /api/v3/klines، وصف المخطط والحقول؛ S-P4-07: Trade Streams وAggregate Trade Streams، وصف الرسائل والحقول. لا تعرض المواضع اختبار أداء أو نتيجة تداول؛ وغياب الاختبار هنا لا يثبت عدم وجود أثر في السوق.",
+        "after": "Binance Spot REST API, GET /api/v3/klines, response schema and fields [5], [7], [9], [10]; this is an API-schema locator, not a performance-test result."
+      },
+      {
+        "record_id": "K-P4-013",
+        "claim_id": "K-P4-013-C08",
+        "field": "source_refs.1.claim_locator",
+        "before": "S-P4-03: GET /api/v3/klines، وصف المخطط والحقول؛ S-P4-07: Trade Streams وAggregate Trade Streams، وصف الرسائل والحقول. لا تعرض المواضع اختبار أداء أو نتيجة تداول؛ وغياب الاختبار هنا لا يثبت عدم وجود أثر في السوق.",
+        "after": "Binance Spot WebSocket Market Streams, “Trade Streams” and “Aggregate Trade Streams”; these are stream-schema descriptions, not a test of predictive effect or profitability."
+      },
+      {
+        "record_id": "K-P4-009",
+        "field": "migration_warnings",
+        "before": [
+          "Evidence strength is NOT_ASSESSED per atomic claim; PR8 evidence_grade is preserved raw and is not silently equated to that scale.",
+          "Record-level source_ids are not assigned to claims; only reviewer claim-level source references are linked to claims.",
+          "Approval state PENDING is a project-policy mapping; no owner approval exists and knowledge_state remains DRAFT.",
+          "Candidate ranking is qualitative review only and does not approve or activate the record.",
+          "Correction batch 05 (2026-12-16): the reviewer-reported C03 payload/text mismatch was absent at frozen commit 7090f37528423a43d6ce8706fa434cc06f3cd167; the original source_claim_payload is preserved and its claim equals the effective claim text. Editorial scope is explicit. Historical source-capture/hash limitations remain separately documented."
+        ],
+        "after": [
+          "Evidence strength is NOT_ASSESSED per atomic claim; PR8 evidence_grade is preserved raw and is not silently equated to that scale.",
+          "Record-level source_ids are not assigned to claims; only reviewer claim-level source references are linked to claims.",
+          "Approval state PENDING is a project-policy mapping; no owner approval exists and knowledge_state remains DRAFT.",
+          "Candidate ranking is qualitative review only and does not approve or activate the record.",
+          "Correction batch 05 (2026-12-16): the reviewer-reported C03 payload/text mismatch was absent at frozen commit 7090f37528423a43d6ce8706fa434cc06f3cd167; the original source_claim_payload is preserved and its claim equals the effective claim text. Editorial scope is explicit. Historical source-capture/hash limitations remain separately documented.",
+          "R1 Batch 03 (2026-12-18): K-P4-009-C03 effective wording is aligned to the card. The original market-oriented source_claim_payload is preserved verbatim and marked HISTORICAL_NON_EFFECTIVE; do not treat it as current claim text."
+        ]
+      }
+    ],
+    "payload_integrity": {
+      "original_payload_objects_preserved": true,
+      "payload_sha256_before_after": {
+        "K-P4-009/K-P4-009-C03": "a3bdec79540735e5b1e79d21ec9ad3b8a409d8d8b2f822587e3a70d8b0783cb5",
+        "K-P4-011/K-P4-011-C05": "f181326251f0464bfca5500d366ecda67eb2bb0361deb6792a4cc68897973ca0",
+        "K-P4-011/K-P4-011-C07": "90a67e1621bd7d46654364860fef67b90068667857837396dd1012221e160ebe",
+        "K-P4-012/K-P4-012-C04": "e55ef04fc1c321cc4a10b684f87f2015dfbedcda287f29157f0432907780c5dd",
+        "K-P4-013/K-P4-013-C08": "b46f153fba1f7696bc573722600414677bf83265ebf268a863796f6352754b2a"
+      },
+      "status_field_added": "HISTORICAL_NON_EFFECTIVE"
+    },
+    "lifecycle": {
+      "K-P4-009": {
+        "knowledge_state": "DRAFT",
+        "approval_state": "PENDING"
+      },
+      "K-P4-011": {
+        "knowledge_state": "DRAFT",
+        "approval_state": "PENDING"
+      },
+      "K-P4-012": {
+        "knowledge_state": "DRAFT",
+        "approval_state": "PENDING"
+      },
+      "K-P4-013": {
+        "knowledge_state": "DRAFT",
+        "approval_state": "PENDING"
+      }
+    },
+    "scope_note": "No sources or concepts were added. Raw publisher bytes were not created; extracted-text limits remain. Runtime and lifecycle acceptance tests were not run by this correction script."
+  },
+  "batch03_followup_events": [
+    {
+      "event_id": "R1-B03-RUNTIME-VALIDATION-FOLLOWUP-20261218",
+      "recorded_at_utc": "2026-12-18T09:05:10.316238+00:00",
+      "batch": "03",
+      "source_commit_head": "1a6b34479bd5fa4c7732ac59dda433c40d293d80",
+      "working_tree_candidate": true,
+      "changed_cards": [
+        "K-P4-009",
+        "K-P4-011",
+        "K-P4-012",
+        "K-P4-013"
+      ],
+      "K-P4-012_retrieval_example_correction": {
+        "record_sha256": "dd3d2edd1d178cbf304ff7cd52da161a05059d4473ebe23d56de03c40c29d1b6",
+        "historical_source_claim_payload_preserved": true,
+        "knowledge_state": "DRAFT",
+        "approval_state": "PENDING",
+        "fresh_review": "PENDING"
+      },
+      "validation": {
+        "schema": "PASS, 13/13",
+        "source_to_claim": "PASS, 21/21; negative tests 4/4",
+        "migration": "PARTIAL/INCOMPLETE: PR8 13 exact roundtrips and 19 source rows; PR2 and PR7 original tested records 0 each",
+        "semantic": "FAIL, 255 source-registry attribution errors; exact error fingerprint matches Batch 02 baseline; 8/9 protocol tests passed",
+        "canonical_consistency": "FAIL, 50 positive-dataset errors, exact list matches Batch 02 baseline; 7/7 negative tests passed"
+      },
+      "runtime": {
+        "result_sha256": "204be8039bd30b5874eb4056605dc80dc1c359f67b489e4b92ddc8691dfd32ac",
+        "environment_manifest_sha256": "983f61335624f0ae3ec6a40241ab61907dd396047c937106c6b78a91ab011d16",
+        "isolated_actual_engine_executed": true,
+        "diagnostic_candidates": "3 per each of 13 cases",
+        "original_operational_mode": "NO_MATCH for all 13 DRAFT/PENDING records",
+        "approval_state_mutation_probe": "FAIL_APPROVAL_STATE_IGNORED; K-P4-012 remained PENDING in canonical input and was returned in 7 cases after only disposable legacy verification_status/layer mutation",
+        "answers_generated": 0,
+        "independent_gold_or_relevance_metrics": "ABSENT",
+        "lifecycle_acceptance": "FAIL"
+      },
+      "independent_review_followup": "REQUESTED job_nTLqbhpa; not external human review",
+      "phase_status": "NOT_ACCEPTED"
+    },
+    {
+      "event_id": "R1-B03-INDEPENDENT-FOLLOWUP-20261218",
+      "recorded_at_utc": "2026-12-18T09:06:30Z",
+      "reviewer_id": "independent-local-audit-p4.2.4-r1-20261218",
+      "reviewed_at_utc": "2026-12-18T09:05:37Z",
+      "review_artifact": "phase4.2/provenance/phase4.2.4_R1_independent_review.json",
+      "reviewed_sha256": {
+        "phase4.2/migration/records/K-P4-012.json": "dd3d2edd1d178cbf304ff7cd52da161a05059d4473ebe23d56de03c40c29d1b6",
+        "phase4.2/migration/records/K-P4-013.json": "02f4617f0b4c63282b8738a8b6ad22505313153000f8d6d94b195fd725bf1fda",
+        "phase4.2/migration/canonical_records.jsonl": "54fb6fda0a90de4ee26a2bcf86097b00087924c85acec10e0946e6bb38e5605f",
+        "phase4.2/provenance/phase4.2.4/source_captures/batch04/S-P4-18.fetch_excerpt.md": "4ffe38955ed05aa10e5f06d585e0fef9a747bfe364ef734cadcf31d9c5981661",
+        "phase4.2/provenance/phase4.2.4/source_captures/batch04/S-P4-19.fetch_extraction.md": "90efeb61a644595ddbff1db6ea0dd6d6c32a624802e4d5e05c6bcee0de21f06b",
+        "phase4.2/provenance/phase4.2.4/source_captures/batch02/S-P4-03.direct-20261217.md": "0e633dac5fa53ce82cde87534426c9d789d1f2eeda0427561a02348a66950c14",
+        "phase4.2/provenance/phase4.2.4/source_captures/batch02/S-P4-07.direct-20261217.md": "ff57e959e310a72e1df41116018c328bac5337488dd48164e2b32c542ecf89be",
+        "phase4.2/provenance/phase4.2.4_R1_retrieval_runtime_results.json": "204be8039bd30b5874eb4056605dc80dc1c359f67b489e4b92ddc8691dfd32ac",
+        "phase4.2/provenance/phase4.2.4_R1_retrieval_environment_manifest.json": "983f61335624f0ae3ec6a40241ab61907dd396047c937106c6b78a91ab011d16",
+        "phase4.2/provenance/phase4.2.4/phase4.2.4_retrieval_runtime_tests.json": "b4a6e7fe49d1afc2980884d585f6968dc2a5c255dfdda6f3a43bc178506b807e",
+        "phase4.2/provenance/phase4.2.4-r1/batches/run_isolated_retrieval_runtime.py": "2c409ed89779c57d7a2dc5ef526ea0883fc2cdd4e7c704cbcf0fb3257f09869a"
+      },
+      "outcomes": {
+        "K-P4-012": "PASS — source/content correspondence only; remains DRAFT/PENDING",
+        "K-P4-013": "PASS — source/content correspondence only; remains DRAFT/PENDING",
+        "runtime": "INCOMPLETE — isolated component execution, not integrated acceptance",
+        "lifecycle": "REVISE — PENDING K-P4-012 returned in 7 query cases in disposable mutation probe"
+      },
+      "reviewer_type": "local subagent; not external human review",
+      "original_27_findings_reviewed_again": false,
+      "phase_status": "NOT_ACCEPTED"
+    }
+  ]
 }

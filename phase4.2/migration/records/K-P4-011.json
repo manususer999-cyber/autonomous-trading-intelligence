@@ -162,11 +162,11 @@
     },
     {
       "claim_id": "K-P4-011-C05",
-      "text": "حفظ نسخة/معرّف artifact عند القرار وتسجيل وقت الاستلام المحلي وطريقة الاشتقاق إجراء ضبط مقترح؛ لا تنص المراجع على وجوبه العام ولا تثبت وحدها أنه يضمن سلامة اختبار point-in-time.",
+      "text": "يمكن اقتراح حفظ نسخة أو معرّف artifact ووقت الاستلام المحلي وطريقة الاشتقاق كضبط تحريري لاختبارات point-in-time؛ لا يقرر أي من المصادر الأربعة وجوب هذه الحقول أو أنها تضمن سلامة الاختبار.",
       "claim_type": "PROCEDURE",
       "evidence_type": "PROPOSED_PROCEDURE",
       "evidence_strength": "NOT_ASSESSED",
-      "evidence_rationale": "مراجعة المصدر: PARTIAL_SUPPORT_NARROW. إجراء التحرير: الإبقاء بوصفه اقتراحاً تحريرياً مشروطاً، مع فصل كل حقل عن تعريف المصدر وعدم نسبته إلى نص إلزامي أو نتيجة تجريبية.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "evidence_rationale": "هذا إجراء مقترح من محرر السجل، لا إجراء موحداً أو إلزامياً تقرره المصادر. كل مصدر يدعم فقط المفهوم المحدد في نطاقه؛ لا تثبت هذه المواضع اكتمال point-in-time أو صلاحية سوقية.",
       "review_disposition": "NARROW",
       "reviewer_support_verdict": "PARTIAL_SUPPORT_NARROW",
       "source_refs": [
@@ -182,7 +182,7 @@
           "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
-          "claim_locator": "المواضع المحددة لكل مصدر أعلاه؛ phase4_source_evidence.md، السطور 121–123 يحدّ نطاق دعم المراجع ويمنع تحويل التوثيق إلى إثبات صلاحية سوقية.",
+          "claim_locator": "ALFRED API, description of real-time periods/vintages and the January 1990 unemployment example; captured passage in phase4.2/provenance/phase4.2.4/source_captures/batch03/verified_source_passages.md. Supports the economic-data vintage concept only, not local-receipt logging or a universal procedure.",
           "support_verdict": "PARTIAL_SUPPORT_NARROW"
         },
         {
@@ -197,7 +197,7 @@
           "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
-          "claim_locator": "المواضع المحددة لكل مصدر أعلاه؛ phase4_source_evidence.md، السطور 121–123 يحدّ نطاق دعم المراجع ويمنع تحويل التوثيق إلى إثبات صلاحية سوقية.",
+          "claim_locator": "Databento, Common Fields, Enums and Types, “Timestamps” and the definitions of ts_event, ts_in_delta and ts_recv; supports provider-specific timestamp meanings only, not user-side receipt logging or a universal procedure.",
           "support_verdict": "PARTIAL_SUPPORT_NARROW"
         },
         {
@@ -212,7 +212,7 @@
           "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
-          "claim_locator": "المواضع المحددة لكل مصدر أعلاه؛ phase4_source_evidence.md، السطور 121–123 يحدّ نطاق دعم المراجع ويمنع تحويل التوثيق إلى إثبات صلاحية سوقية.",
+          "claim_locator": "Carpenter & Smuk, “Missing Data Mechanisms,” Table 1 and Appendix A.1; supports the model-dependent missingness concepts only, not an artifact-retention or point-in-time procedure.",
           "support_verdict": "PARTIAL_SUPPORT_NARROW"
         },
         {
@@ -227,7 +227,7 @@
           "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
-          "claim_locator": "المواضع المحددة لكل مصدر أعلاه؛ phase4_source_evidence.md، السطور 121–123 يحدّ نطاق دعم المراجع ويمنع تحويل التوثيق إلى إثبات صلاحية سوقية.",
+          "claim_locator": "W3C PROV-DM, §§5.1–5.3, including §5.2.1; supports the provenance representation model only, not a mandatory complete record or performance guarantee.",
           "support_verdict": "PARTIAL_SUPPORT_NARROW"
         }
       ],
@@ -241,7 +241,8 @@
         "locator": "المواضع المحددة لكل مصدر أعلاه؛ phase4_source_evidence.md، السطور 121–123 يحدّ نطاق دعم المراجع ويمنع تحويل التوثيق إلى إثبات صلاحية سوقية.",
         "source_id": "S-P4-14;S-P4-15;S-P4-16;S-P4-17",
         "support_verdict": "PARTIAL_SUPPORT_NARROW"
-      }
+      },
+      "source_claim_payload_status": "HISTORICAL_NON_EFFECTIVE"
     },
     {
       "claim_id": "K-P4-011-C06",
@@ -283,11 +284,11 @@
     },
     {
       "claim_id": "K-P4-011-C07",
-      "text": "المراجع الأربعة لا تقدم مخططاً موحداً لكل منصات السوق/الكريبتو ولا نتيجة تحقق تجريبية تثبت أثر هذه الممارسات على الأداء أو الربحية.",
+      "text": "المواضع المسجلة هنا تتناول نسخ بيانات ALFRED الاقتصادية، وتعريفات Databento الخاصة بالطوابع الزمنية، وآليات الفقد الإحصائي، ونموذج PROV-DM؛ ولا تعرض اختباراً تجريبياً لهذه الاحتياطات على سوق كريبتو. هذا وصف لنطاق المراجع المسجلة في هذا السجل، لا نفي لوجود أدلة أخرى.",
       "claim_type": "INTERPRETATION",
       "evidence_type": "INTERPRETIVE_GUIDANCE",
       "evidence_strength": "NOT_ASSESSED",
-      "evidence_rationale": "مراجعة المصدر: PARTIAL_SUPPORT_NARROW. إجراء التحرير: الإبقاء كحد لنطاق الأدلة المتاحة، لا كإثبات تجريبي لعدم وجود أثر في جميع الأسواق؛ تعليق أي دعوى تطبيق أو أداء كريبتو.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "evidence_rationale": "تفسير محدود لموضوعات المصادر المسجلة وحدود ما تعرضه المقاطع المستشهد بها؛ لا يقرر أن هذه الأساليب عديمة الأثر ولا ينفي وجود دراسات أخرى. لا توجد هنا نتيجة اختبار أداء كريبتو.",
       "review_disposition": "NARROW",
       "reviewer_support_verdict": "PARTIAL_SUPPORT_NARROW",
       "source_refs": [
@@ -303,7 +304,7 @@
           "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
-          "claim_locator": "phase4_source_evidence.md، السطور 89، 95، 101، 107، والحدود العامة في السطر 123؛ أوصاف نطاق المصادر في pr8_source_registry.csv، الصفوف S-P4-14 إلى S-P4-17.",
+          "claim_locator": "ALFRED API, description of real-time periods/vintages and the January 1990 unemployment example; captured passage in phase4.2/provenance/phase4.2.4/source_captures/batch03/verified_source_passages.md. Supports the economic-data vintage concept only, not local-receipt logging or a universal procedure.",
           "support_verdict": "PARTIAL_SUPPORT_NARROW"
         },
         {
@@ -318,7 +319,7 @@
           "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
-          "claim_locator": "phase4_source_evidence.md، السطور 89، 95، 101، 107، والحدود العامة في السطر 123؛ أوصاف نطاق المصادر في pr8_source_registry.csv، الصفوف S-P4-14 إلى S-P4-17.",
+          "claim_locator": "Databento, Common Fields, Enums and Types, “Timestamps” and the definitions of ts_event, ts_in_delta and ts_recv; supports provider-specific timestamp meanings only, not user-side receipt logging or a universal procedure.",
           "support_verdict": "PARTIAL_SUPPORT_NARROW"
         },
         {
@@ -333,7 +334,7 @@
           "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
-          "claim_locator": "phase4_source_evidence.md، السطور 89، 95، 101، 107، والحدود العامة في السطر 123؛ أوصاف نطاق المصادر في pr8_source_registry.csv، الصفوف S-P4-14 إلى S-P4-17.",
+          "claim_locator": "Carpenter & Smuk, “Missing Data Mechanisms,” Table 1 and Appendix A.1; supports the model-dependent missingness concepts only, not an artifact-retention or point-in-time procedure.",
           "support_verdict": "PARTIAL_SUPPORT_NARROW"
         },
         {
@@ -348,7 +349,7 @@
           "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
-          "claim_locator": "phase4_source_evidence.md، السطور 89، 95، 101، 107، والحدود العامة في السطر 123؛ أوصاف نطاق المصادر في pr8_source_registry.csv، الصفوف S-P4-14 إلى S-P4-17.",
+          "claim_locator": "W3C PROV-DM, §§5.1–5.3, including §5.2.1; supports the provenance representation model only, not a mandatory complete record or performance guarantee.",
           "support_verdict": "PARTIAL_SUPPORT_NARROW"
         }
       ],
@@ -362,7 +363,8 @@
         "locator": "phase4_source_evidence.md، السطور 89، 95، 101، 107، والحدود العامة في السطر 123؛ أوصاف نطاق المصادر في pr8_source_registry.csv، الصفوف S-P4-14 إلى S-P4-17.",
         "source_id": "S-P4-14;S-P4-15;S-P4-16;S-P4-17",
         "support_verdict": "PARTIAL_SUPPORT_NARROW"
-      }
+      },
+      "source_claim_payload_status": "HISTORICAL_NON_EFFECTIVE"
     }
   ],
   "knowledge_state": "DRAFT",

@@ -1,0 +1,112 @@
+{
+  "artifact": "phase4.2.4_R1_evidence_chain_audit",
+  "as_of_utc": "2026-12-18T09:06:30Z",
+  "phase_status": "NOT_ACCEPTED",
+  "scope": "Batch 03 cards K-P4-009, K-P4-011, K-P4-012, K-P4-013 and their captured source/evidence links; no new sources added.",
+  "cards": [
+    {
+      "card_id": "K-P4-009",
+      "review_status": "NEEDS_SOURCE",
+      "knowledge_state": "DRAFT",
+      "approval_state": "PENDING",
+      "evidence_seen": [
+        "S-P4-11 local extraction/Penn State for bounded claims, as described by prior independent review"
+      ],
+      "known_gap": "S-P4-02 source capture absent from reviewed capture package; card/claim using it remains NEEDS_SOURCE. Local note hash is not publisher-byte hash.",
+      "source_to_claim_or_reviewer_status": "5 prior card-level findings remain INCOMPLETE in limited independent review; no new review for this card."
+    },
+    {
+      "card_id": "K-P4-011",
+      "review_status": "NEEDS_SOURCE",
+      "knowledge_state": "DRAFT",
+      "approval_state": "PENDING",
+      "evidence_seen": [
+        "S-P4-14 ALFRED local passage supports the stated historical example within its scope"
+      ],
+      "known_gap": "Databento/PROV-DM/related primary excerpts needed for other claims were not present in the inspected package; not all source links were independently rechecked.",
+      "source_to_claim_or_reviewer_status": "prior reviewer marked NEEDS_SOURCE; no new review for this card."
+    },
+    {
+      "card_id": "K-P4-012",
+      "review_status": "PASS_BOUNDED_SOURCE_CONTENT_ONLY",
+      "knowledge_state": "DRAFT",
+      "approval_state": "PENDING",
+      "sources": [
+        "S-P4-18 FINRA excerpt",
+        "S-P4-19 Kelly extraction"
+      ],
+      "verified_scope": "FINRA excerpt supports generic stop-to-market conversion/possible execution variance/stop-limit nonfill; Kelly extraction states log base 2 and the binary repeated-wager model at printed pp. 919–920. Corrected search example no longer asserts unsupported $50 example.",
+      "limitation": "Extracted text only, not upstream publisher bytes. PASS does not approve the card."
+    },
+    {
+      "card_id": "K-P4-013",
+      "review_status": "PASS_BOUNDED_SOURCE_CONTENT_ONLY",
+      "knowledge_state": "DRAFT",
+      "approval_state": "PENDING",
+      "sources": [
+        "S-P4-03 Binance REST Kline direct extraction",
+        "S-P4-07 Binance WebSocket direct extraction"
+      ],
+      "verified_scope": "Fields [5]/[7]/[9]/[10] and Trade/Aggregate Trade schema support documented field descriptions; conditional delta algebra stays explicitly conditional and is not attributed to Binance as a formula.",
+      "limitation": "Source extracts, not publisher byte captures; field documentation does not validate directional flow, prediction, or profitability. C08 remains suspended."
+    }
+  ],
+  "source_claim_preservation_validation": {
+    "status": "PASS",
+    "passed": 21,
+    "total": 21,
+    "negative_tests": {
+      "passed": 4,
+      "total": 4,
+      "cases": [
+        {
+          "name": "mutated_historical_payload",
+          "result": "PASS_REJECTED",
+          "errors": [
+            "K-P4-004-C01 historical payload mismatch"
+          ]
+        },
+        {
+          "name": "missing_historical_status",
+          "result": "PASS_REJECTED",
+          "errors": [
+            "K-P4-005-C01 historical status missing"
+          ]
+        },
+        {
+          "name": "approve_without_owner_authority",
+          "result": "PASS_REJECTED",
+          "errors": [
+            "K-P4-004 lifecycle changed"
+          ]
+        },
+        {
+          "name": "mislocate_cont_footnote",
+          "result": "PASS_REJECTED",
+          "errors": [
+            "footnote 3 locator mismatch"
+          ]
+        }
+      ]
+    }
+  },
+  "source_hashes": {
+    "phase4.2/migration/records/K-P4-012.json": "dd3d2edd1d178cbf304ff7cd52da161a05059d4473ebe23d56de03c40c29d1b6",
+    "phase4.2/migration/records/K-P4-013.json": "02f4617f0b4c63282b8738a8b6ad22505313153000f8d6d94b195fd725bf1fda",
+    "phase4.2/migration/canonical_records.jsonl": "54fb6fda0a90de4ee26a2bcf86097b00087924c85acec10e0946e6bb38e5605f",
+    "phase4.2/provenance/phase4.2.4/source_captures/batch04/S-P4-18.fetch_excerpt.md": "4ffe38955ed05aa10e5f06d585e0fef9a747bfe364ef734cadcf31d9c5981661",
+    "phase4.2/provenance/phase4.2.4/source_captures/batch04/S-P4-19.fetch_extraction.md": "90efeb61a644595ddbff1db6ea0dd6d6c32a624802e4d5e05c6bcee0de21f06b",
+    "phase4.2/provenance/phase4.2.4/source_captures/batch02/S-P4-03.direct-20261217.md": "0e633dac5fa53ce82cde87534426c9d789d1f2eeda0427561a02348a66950c14",
+    "phase4.2/provenance/phase4.2.4/source_captures/batch02/S-P4-07.direct-20261217.md": "ff57e959e310a72e1df41116018c328bac5337488dd48164e2b32c542ecf89be",
+    "phase4.2/provenance/phase4.2.4_R1_retrieval_runtime_results.json": "204be8039bd30b5874eb4056605dc80dc1c359f67b489e4b92ddc8691dfd32ac",
+    "phase4.2/provenance/phase4.2.4_R1_retrieval_environment_manifest.json": "983f61335624f0ae3ec6a40241ab61907dd396047c937106c6b78a91ab011d16",
+    "phase4.2/provenance/phase4.2.4/phase4.2.4_retrieval_runtime_tests.json": "b4a6e7fe49d1afc2980884d585f6968dc2a5c255dfdda6f3a43bc178506b807e",
+    "phase4.2/provenance/phase4.2.4-r1/batches/run_isolated_retrieval_runtime.py": "2c409ed89779c57d7a2dc5ef526ea0883fc2cdd4e7c704cbcf0fb3257f09869a"
+  },
+  "limitations": [
+    "Local extracted passages establish only the cited textual scope.",
+    "No publisher-byte authenticity is asserted.",
+    "No market-data, predictive, or trading-performance validation was performed.",
+    "This audit is not an independent human review."
+  ]
+}

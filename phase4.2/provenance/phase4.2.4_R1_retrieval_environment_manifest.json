@@ -1,0 +1,80 @@
+{
+  "created_at_utc": "2026-12-18T09:01:55.565130+00:00",
+  "isolation": "Two distinct temporary source trees extracted with git archive; no main checkout or repository source branch modified.",
+  "temporary_root": "/tmp/ati_phase4_2_4_r1_runtime_af73l21d",
+  "source_refs_at_run": {
+    "origin/phase3/canonical-knowledge-retrieval": "b7ecace3bba9f14663bbfbfd5292349d29a2c593",
+    "origin/phase4/knowledge-core-20261209": "bc535e5423c62adb9fef80670efe436cbbcee426"
+  },
+  "components": [
+    {
+      "name": "Phase 3 strict deterministic filter and provenance CLI",
+      "commit": "b7ecace3bba9f14663bbfbfd5292349d29a2c593",
+      "archive_sha256": "59ca5338f4355e2c637bb50ed32b5b73c13b651b5d8f34c756aa87c698e8c2bf",
+      "files": {
+        "scripts/knowledge_core.py": "fd9009fbb7508832f79f6148e971f711b4ca6014a58c0e17cb03f89787094d74",
+        "scripts/retrieve_knowledge.py": "d1b380a7fba374e16133e88d70f9d0f56075bc4ecba5e2a40c5c8dec6e3e22c9",
+        "tests/test_knowledge_core.py": "dd0e167f4dd4dd311ea3d23fe699ff547f5cdf763c986fb3c7c7d8d6c6c19556",
+        "tests/test_retrieval_provenance.py": "9946df0d501e7f6117bfe0df8a043ca14384703a73c05d5ad745e20bf99b27ad"
+      },
+      "role": "Legacy implementation and isolated unit tests; not combined with Phase 4 runtime."
+    },
+    {
+      "name": "Phase 4 weighted lexical retrieval diagnostic",
+      "commit": "bc535e5423c62adb9fef80670efe436cbbcee426",
+      "archive_sha256": "052350a5394f4d27e7dde7b0f7775f8367f4268a5d3502a344dc779df34854cf",
+      "files": {
+        "scripts/phase4_draft_retrieval_diagnostic.py": "ec13b093512d3a0c593b8b3ad30e3348352eafb7595d1b0969621ac8530c3b62",
+        "scripts/phase4_search_config.json": "6ebd403b4bb0fb6b7cecdcd259a43c85ece8ee9ff95c55ca4affeb756417b29f",
+        "tests/test_weighted_retrieval.py": "9e0b4575d3c2e3ba4e752f7b41f36e7db69b24e45d638919ad6084c257226bea"
+      },
+      "role": "Actual weighted BM25 runtime; diagnostic corpus native to that branch, canonical input provided via explicit temporary adapter."
+    }
+  ],
+  "canonical_input": {
+    "record_count": 13,
+    "record_file_sha256": {
+      "phase4.2/migration/records/K-P4-001.json": "192da074574119e438af0b1a73e096519d5e3ea1fe00718891b2b4f9c6245c18",
+      "phase4.2/cards/K-P4-001.md": "98ef8d37e9698edb82916a92830831705aa4cf160a55df0c482fbce48be00b1b",
+      "phase4.2/migration/records/K-P4-002.json": "d47b99a416b55252b1b1429dfe812106155271a6035482aa480adc6f957cd3e8",
+      "phase4.2/cards/K-P4-002.md": "0436febc8d9f073ad784d7dd8f160b029ef1af95524a5c64c07b2fbf2152a907",
+      "phase4.2/migration/records/K-P4-003.json": "f5c41d2dfc4f2795f595d536a09ddff6c0878949a7f99898fd4ff7838111a55f",
+      "phase4.2/cards/K-P4-003.md": "2b67e8ee19ebf3a8365ac9e92458572f81f50f73cb06813d79acfa6c1afa8cfd",
+      "phase4.2/migration/records/K-P4-004.json": "e0b4f2fedaa1c4ed255cd24eda5c34e681248fc15d5fcfa7b2e767d6bac30480",
+      "phase4.2/cards/K-P4-004.md": "0a03c40db061c6abbbe0ee5fffad13c8a060c242945c9a942bf0a1c94a3097ca",
+      "phase4.2/migration/records/K-P4-005.json": "2ede73b7b07fd5584ba87b3c1d53e0f8900377ced9b0011ac661d416e7cf0c49",
+      "phase4.2/cards/K-P4-005.md": "f3c023210ce5cfd14d2fb90e005152eab19ab8f75f254fc6547562feb4ab6903",
+      "phase4.2/migration/records/K-P4-006.json": "3d637debfadd73771e05f5b679f53ba240766018dc0b287ad2054b35e150e51a",
+      "phase4.2/cards/K-P4-006.md": "f7e449f03ff08babe666cbaf22620368a96d84f0ce4be1e9d399fcd4f5a34642",
+      "phase4.2/migration/records/K-P4-007.json": "e0d64831355f37c77c22c2305d1e075ca4de696871a27c7925e17a86d1a63d64",
+      "phase4.2/cards/K-P4-007.md": "c36618d3475a791dcfb254358be7736023f9698c4cfdbfdef9bded72fcbe65e9",
+      "phase4.2/migration/records/K-P4-008.json": "3a8061701b1977a6cad3ca1506cfdc6f0035f268c2643b6d83ae3247efdde521",
+      "phase4.2/cards/K-P4-008.md": "8a904da12e03783b3201b2680a1cc3e4436bf69e72aa3207686795713671d714",
+      "phase4.2/migration/records/K-P4-009.json": "41aa868b717f1f095e3f011b58812f8cea6f5286fefc43ba1794fc72ef867b39",
+      "phase4.2/cards/K-P4-009.md": "142a4edb93bb9e0f35e3d029d8361b70a410081adbb52ed1ec3b7bf95037011f",
+      "phase4.2/migration/records/K-P4-010.json": "7bf058c36eaaca93e21e215418d25904ce03261bea28bbbfc86e413b1ada3e45",
+      "phase4.2/cards/K-P4-010.md": "7898ebaee14afdd6bfa2b180ac5f8d70efb65277f637762ef0d990c26cee062e",
+      "phase4.2/migration/records/K-P4-011.json": "1808777ca77a71fa66ef8783e704b7766e131536f513feb68a8059d6e24e6690",
+      "phase4.2/cards/K-P4-011.md": "719a6bc4383c4471119864b1212ae55d3f521ca5c6feca83682cc21c384e4bd0",
+      "phase4.2/migration/records/K-P4-012.json": "dd3d2edd1d178cbf304ff7cd52da161a05059d4473ebe23d56de03c40c29d1b6",
+      "phase4.2/cards/K-P4-012.md": "fe9d56da515520d3257358ebd48e7008eb5d146b4fa6f5d95e39143bdd8179c4",
+      "phase4.2/migration/records/K-P4-013.json": "02f4617f0b4c63282b8738a8b6ad22505313153000f8d6d94b195fd725bf1fda",
+      "phase4.2/cards/K-P4-013.md": "289f5b1dd3ce57cd62a74dc71c34c15b1f07acf7879888bc6bbe2478e659eacd"
+    },
+    "canonical_jsonl_sha256": "54fb6fda0a90de4ee26a2bcf86097b00087924c85acec10e0946e6bb38e5605f",
+    "schema_sha256": "8aa1bca9d698ff5f761625205ad28cbc24f92f370e4cdfc4ca85d8597c77f99c",
+    "adapter_mapping": "identity.title; retrieval.search_fields[field] to same-named weighted-search field; knowledge_state to legacy verification_status; approval_state copied as an extra column but not consumed by engine; knowledge_layer retained."
+  },
+  "runtime_test_definition": {
+    "path": "phase4.2/provenance/phase4.2.4/phase4.2.4_retrieval_runtime_tests.json",
+    "sha256": "b4a6e7fe49d1afc2980884d585f6968dc2a5c255dfdda6f3a43bc178506b807e",
+    "cases": 13,
+    "gold": "No independent record-ID gold labels exist in original blocked test suite; diagnostic precision/recall not calculated."
+  },
+  "dependencies": {
+    "phase3_tests": "Python standard library plus git available in isolated temp clone",
+    "phase4_tests": "Python standard library; weighted retrieval uses local code and JSON/CSV"
+  },
+  "not_combined": true,
+  "no_knowledge_approval_created": true
+}
