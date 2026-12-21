@@ -1,0 +1,63 @@
+{
+  "created_at_utc": "2026-12-18T08:52:53.425031+00:00",
+  "branch": "phase4.2.4-r1/targeted-remediation-20261216",
+  "head_sha": "1a6b34479bd5fa4c7732ac59dda433c40d293d80",
+  "files": {
+    "phase4.2/cards/K-P4-009.md": {
+      "sha256": "142a4edb93bb9e0f35e3d029d8361b70a410081adbb52ed1ec3b7bf95037011f",
+      "bytes": 6320
+    },
+    "phase4.2/cards/K-P4-011.md": {
+      "sha256": "719a6bc4383c4471119864b1212ae55d3f521ca5c6feca83682cc21c384e4bd0",
+      "bytes": 4649
+    },
+    "phase4.2/cards/K-P4-012.md": {
+      "sha256": "fe9d56da515520d3257358ebd48e7008eb5d146b4fa6f5d95e39143bdd8179c4",
+      "bytes": 5582
+    },
+    "phase4.2/cards/K-P4-013.md": {
+      "sha256": "289f5b1dd3ce57cd62a74dc71c34c15b1f07acf7879888bc6bbe2478e659eacd",
+      "bytes": 6047
+    },
+    "phase4.2/migration/records/K-P4-009.json": {
+      "sha256": "41aa868b717f1f095e3f011b58812f8cea6f5286fefc43ba1794fc72ef867b39",
+      "bytes": 36642
+    },
+    "phase4.2/migration/records/K-P4-011.json": {
+      "sha256": "1808777ca77a71fa66ef8783e704b7766e131536f513feb68a8059d6e24e6690",
+      "bytes": 52835
+    },
+    "phase4.2/migration/records/K-P4-012.json": {
+      "sha256": "84ca0f44614327190c996e8c2e8f699395d10111e7b897177ed90250e66e8f28",
+      "bytes": 51620
+    },
+    "phase4.2/migration/records/K-P4-013.json": {
+      "sha256": "02f4617f0b4c63282b8738a8b6ad22505313153000f8d6d94b195fd725bf1fda",
+      "bytes": 52696
+    },
+    "phase4.2/migration/canonical_records.jsonl": {
+      "sha256": "a621db87558f1c0a02c0f3315dee75dc2e7f5ebebb940a3f1d216f3b24f6c5a9",
+      "bytes": 593860
+    },
+    "phase4.2/schema/knowledge-record.schema.json": {
+      "sha256": "8aa1bca9d698ff5f761625205ad28cbc24f92f370e4cdfc4ca85d8597c77f99c",
+      "bytes": 12675
+    },
+    "phase4.2/provenance/phase4.2.4-r1/phase4.2.4_R1_remediation_ledger.json": {
+      "sha256": "33ed3d2e791a4e14440078bf644d98079cd87a475612052dcf8e0ab592b533e3",
+      "bytes": 310186
+    },
+    "phase4.2/provenance/phase4.2.4/source_captures/batch03/verified_source_passages.md": {
+      "sha256": "57c0f6046356c3ad8321dd586ec560058ac5d22ee43a4009a6aefa5b9e36366f",
+      "bytes": 3162
+    },
+    "phase4.2/provenance/phase4.2.4/source_captures/batch04/S-P4-18.fetch_excerpt.md": {
+      "sha256": "4ffe38955ed05aa10e5f06d585e0fef9a747bfe364ef734cadcf31d9c5981661",
+      "bytes": 1373
+    },
+    "phase4.2/provenance/phase4.2.4/source_captures/batch04/S-P4-19.fetch_extraction.md": {
+      "sha256": "90efeb61a644595ddbff1db6ea0dd6d6c32a624802e4d5e05c6bcee0de21f06b",
+      "bytes": 19806
+    }
+  }
+}

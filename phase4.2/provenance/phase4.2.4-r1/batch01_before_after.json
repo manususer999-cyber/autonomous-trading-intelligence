@@ -1,0 +1,576 @@
+{
+  "artifact": "phase4.2.4_R1_batch01_before_after",
+  "recorded_at_utc": "2026-12-16T13:57:04.952323Z",
+  "baseline_r1_commit": "a2dccd28020aabf30cdbe447e6aae1c37090f23b",
+  "frozen_candidate_commit": "55516004a607821eb7d65852dd24c21bdea0ae0c",
+  "baseline_identity_note": "before/after diffs use the R1 pre-remediation tree at a2dccd28020aabf30cdbe447e6aae1c37090f23b; frozen candidate 555 is a distinct local object and is not substituted as the diff base.",
+  "source_capture_bundle_path": "phase4.2/provenance/phase4.2.4-r1/source_captures/batch01_primary_source_passages.md",
+  "source_capture_bundle_sha256": "3d033c228c846312dc18129a3aa3b9cb4590c774428eff0cd75eac52b5df8170",
+  "source_registry_overlay_path": "phase4.2/provenance/phase4.2.4-r1/source_registry_r1_overlay.json",
+  "source_registry_overlay_sha256": "b282aeeb4bf94e1e22162951d1d4e19c16e719dcfeb09f095e6446d6af31e3cf",
+  "review_artifacts": [
+    "phase4.2/provenance/phase4.2.4-r1/independent_reviews/batch01/K-P4-001_review.md",
+    "phase4.2/provenance/phase4.2.4-r1/independent_reviews/batch01/K-P4-002_review.md",
+    "phase4.2/provenance/phase4.2.4-r1/independent_reviews/batch01/K-P4-003_review.md"
+  ],
+  "review_artifact_sha256": {
+    "phase4.2/provenance/phase4.2.4-r1/independent_reviews/batch01/K-P4-001_review.md": "5ca9d8f62372a965132d59e7b3a7f6dbc478015fee68937acf3197b46d6af1e8",
+    "phase4.2/provenance/phase4.2.4-r1/independent_reviews/batch01/K-P4-002_review.md": "3c4ba87be85478408f5fda66c042528ee28dd490ce685395b90b8d0162a55309",
+    "phase4.2/provenance/phase4.2.4-r1/independent_reviews/batch01/K-P4-003_review.md": "9208d2daeebe3e071d02b9ae6ed8df174e98312f6150b9e3ddf4504dbc0db64d"
+  },
+  "historical_payload_retention_checks": {
+    "C04": {
+      "before_sha256": "2b551c3d16045d94b8464521a3078a81580021db8732254eee530e661a59d1e3",
+      "after_sha256": "2b551c3d16045d94b8464521a3078a81580021db8732254eee530e661a59d1e3",
+      "unchanged_as_json_value": true
+    },
+    "C08": {
+      "before_sha256": "4a70a2c7a73f17e2dcbf2515b632a73d67a1b14880c55d8c6cad4cb7cb85da24",
+      "after_sha256": "4a70a2c7a73f17e2dcbf2515b632a73d67a1b14880c55d8c6cad4cb7cb85da24",
+      "unchanged_as_json_value": true
+    }
+  },
+  "before_state_source": "Git tree at baseline_r1_commit; exact review candidate 555 is separately pinned and not conflated with the R1 branch baseline.",
+  "record_field_diffs": {
+    "phase4.2/migration/records/K-P4-001.json": [
+      {
+        "pointer": "/claims/3/evidence_rationale",
+        "before": "Directly checked against Lo, Mamaysky & Wang, §II.B: d is the post-completion delay before pattern detection, measured in trading days in the paper’s procedure; the example uses l=35 and d=3. This statement is limited to the paper’s algorithm and sample. The source does not define a general OHLC pivot, BOS/CHoCH rule, or crypto trading trigger. No raw publisher PDF bytes were archived in this batch; the direct §II.B verification is documented in phase4.2/provenance/phase4.2.4/batches/05_source_verification_addendum.md, and the source hash covers only the local note.",
+        "after": "Verified against the retained public extraction of Lo, Mamaysky & Wang, §II.B: d is the number of days following pattern completion that must pass before the pattern is detected; the paper states trading-day units in the window context and uses l=35, d=3 (38 trading days) in its Section III example. This is narrow support for the paper-specific algorithm only, not a universal raw-OHLC pivot, BOS/CHoCH, or crypto trigger. The local excerpt/extraction hash is not a publisher-PDF hash; direct raw-byte download returned HTTP 403. Evidence strength remains NOT_ASSESSED; no approval or performance claim is implied."
+      },
+      {
+        "pointer": "/claims/3/evidence_strength",
+        "before": "INSUFFICIENT",
+        "after": "NOT_ASSESSED"
+      },
+      {
+        "pointer": "/claims/3/internal_refs/0",
+        "before": null,
+        "after": "phase4.2/provenance/phase4.2.4-r1/source_captures/batch01_primary_source_passages.md"
+      },
+      {
+        "pointer": "/claims/3/source_refs/0/claim_locator",
+        "before": "S-P4-02, §II.B, the moving-window/delay paragraph defining d and the example with l=35 and d=3; trading-day unit is stated in the paper’s procedure.",
+        "after": "S-P4-02, §II.B moving-window/delay paragraph defining d; Section III example l=35, d=3 and a 38-trading-day window; exact passage retained in phase4.2/provenance/phase4.2.4-r1/source_captures/batch01_primary_source_passages.md"
+      },
+      {
+        "pointer": "/claims/3/source_refs/0/quality_notes",
+        "before": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+        "after": "R1 primary-source passages are preserved at phase4.2/provenance/phase4.2.4-r1/source_captures/batch01_primary_source_passages.md (local excerpt-bundle SHA-256 3d033c228c846312dc18129a3aa3b9cb4590c774428eff0cd75eac52b5df8170); this is a hash of locally retained excerpts/extracted Markdown, not publisher bytes. The NBER raw-PDF download attempt returned HTTP 403; no publisher PDF bytes were captured. Claims remain DRAFT."
+      },
+      {
+        "pointer": "/claims/3/source_refs/0/registry_claim_scope",
+        "before": "Section II; automated geometric pattern definitions and detection limits",
+        "after": "Section II.B paper-specific moving-window detection procedure: d is the number of days after pattern completion before detection; Section III example uses l=35 and d=3 in a 38-trading-day window. Not a universal pivot or crypto rule."
+      },
+      {
+        "pointer": "/claims/3/source_refs/0/retrieved_at_utc",
+        "before": "2026-12-09",
+        "after": "2026-12-16T13:29:35Z"
+      },
+      {
+        "pointer": "/migration_warnings/6",
+        "before": null,
+        "after": "R1 Batch 1: K-P4-001-C04 was checked against a retained §II.B excerpt. The excerpt hash identifies local extracted text, not publisher PDF bytes; raw NBER download returned HTTP 403. Evidence strength remains NOT_ASSESSED; record lifecycle remains DRAFT/PENDING."
+      },
+      {
+        "pointer": "/retrieval/search_fields/2/value",
+        "before": "S-P4-01 describes OHLC fields per bar and time-based or trade-count-based boundaries. S-P4-02 describes a specific geometric-pattern procedure, including extrema and algorithmic detection. The local evidence note identifies Section II.B as concerning window length, smoothing, and pattern-completion delay, but does not preserve the exact definition or unit of d. No general raw-OHLC pivot, universal BOS/CHoCH rule, or crypto-market performance is established.",
+        "after": "S-P4-01 describes OHLC fields per bar and time-based or trade-count-based boundaries. S-P4-02 describes a paper-specific geometric-pattern procedure. In §II.B, d is the number of days after pattern completion before detection; the paper states trading-day units in context and gives l=35, d=3 in a 38-trading-day Section III example. This does not define a universal raw-OHLC pivot, BOS/CHoCH rule, or crypto-market performance."
+      },
+      {
+        "pointer": "/retrieval/search_fields/5/value",
+        "before": "No source example establishes a universal raw-OHLC pivot or crypto-platform candle timing. Any pivot example is hypothetical and conditional on an explicitly stated rule; the paper's d applies only to its own detection procedure.",
+        "after": "Source-scoped example: explain d only as the post-completion delay in the named paper-specific procedure and identify the Section III l=35, d=3 example. Counterexample: do not apply d=3 as a universal pivot delay or crypto trigger."
+      }
+    ],
+    "phase4.2/migration/records/K-P4-002.json": [
+      {
+        "pointer": "/claims/1/source_refs/0/quality_notes",
+        "before": "Rechecked 2026-12-15T11:53:54Z from the retained public-page extraction S-P4-03.extract.md (sha256:625411dde05fe0d99101dff25744954dd41ad62a54925ad4d5e8f52fc7f49e20); raw HTTP capture failed. [5] is Volume; [9] is Taker buy base asset volume; [10] is Taker buy quote asset volume; the documented timeZone notes were checked. The source does not state the proposed candle-delta formula. archive_hash continues to identify the older local evidence note, not upstream response bytes. Claims remain DRAFT.",
+        "after": "R1 primary-source passages are preserved at phase4.2/provenance/phase4.2.4-r1/source_captures/batch01_primary_source_passages.md (local excerpt-bundle SHA-256 3d033c228c846312dc18129a3aa3b9cb4590c774428eff0cd75eac52b5df8170); this is a hash of locally retained excerpts/extracted Markdown, not publisher bytes. Claims remain DRAFT."
+      },
+      {
+        "pointer": "/claims/1/source_refs/0/registry_claim_scope",
+        "before": "Binance Spot REST Kline schema and documented response field names only; no Binance-published candle-delta formula. Any consumer derivation Δ=2B−V is conditional on the consumer-defined Δ=B−S and explicit assumption V=B+S for matched fields, units, symbol, interval, and coverage.",
+        "after": "Binance Spot GET /api/v3/klines response field names [5] Volume, [7] Quote asset volume, [9] Taker buy base asset volume, and [10] Taker buy quote asset volume. The source does not establish the unit of [5] or publish candle-delta formulas/volume-partition assumptions; any base- or quote-unit expression is a conditional consumer derivation."
+      },
+      {
+        "pointer": "/claims/1/source_refs/0/retrieved_at_utc",
+        "before": "2026-12-09",
+        "after": "2026-12-16T13:29:39Z"
+      },
+      {
+        "pointer": "/claims/2/source_refs/1/quality_notes",
+        "before": "Rechecked 2026-12-15T11:53:54Z from the retained public-page extraction S-P4-03.extract.md (sha256:625411dde05fe0d99101dff25744954dd41ad62a54925ad4d5e8f52fc7f49e20); raw HTTP capture failed. [5] is Volume; [9] is Taker buy base asset volume; [10] is Taker buy quote asset volume; the documented timeZone notes were checked. The source does not state the proposed candle-delta formula. archive_hash continues to identify the older local evidence note, not upstream response bytes. Claims remain DRAFT.",
+        "after": "R1 primary-source passages are preserved at phase4.2/provenance/phase4.2.4-r1/source_captures/batch01_primary_source_passages.md (local excerpt-bundle SHA-256 3d033c228c846312dc18129a3aa3b9cb4590c774428eff0cd75eac52b5df8170); this is a hash of locally retained excerpts/extracted Markdown, not publisher bytes. Claims remain DRAFT."
+      },
+      {
+        "pointer": "/claims/2/source_refs/1/registry_claim_scope",
+        "before": "Binance Spot REST Kline schema and documented response field names only; no Binance-published candle-delta formula. Any consumer derivation Δ=2B−V is conditional on the consumer-defined Δ=B−S and explicit assumption V=B+S for matched fields, units, symbol, interval, and coverage.",
+        "after": "Binance Spot GET /api/v3/klines response field names [5] Volume, [7] Quote asset volume, [9] Taker buy base asset volume, and [10] Taker buy quote asset volume. The source does not establish the unit of [5] or publish candle-delta formulas/volume-partition assumptions; any base- or quote-unit expression is a conditional consumer derivation."
+      },
+      {
+        "pointer": "/claims/2/source_refs/1/retrieved_at_utc",
+        "before": "2026-12-09",
+        "after": "2026-12-16T13:29:39Z"
+      },
+      {
+        "pointer": "/claims/3/source_refs/0/quality_notes",
+        "before": "Rechecked 2026-12-15T11:53:54Z from the retained public-page extraction S-P4-03.extract.md (sha256:625411dde05fe0d99101dff25744954dd41ad62a54925ad4d5e8f52fc7f49e20); raw HTTP capture failed. [5] is Volume; [9] is Taker buy base asset volume; [10] is Taker buy quote asset volume; the documented timeZone notes were checked. The source does not state the proposed candle-delta formula. archive_hash continues to identify the older local evidence note, not upstream response bytes. Claims remain DRAFT.",
+        "after": "R1 primary-source passages are preserved at phase4.2/provenance/phase4.2.4-r1/source_captures/batch01_primary_source_passages.md (local excerpt-bundle SHA-256 3d033c228c846312dc18129a3aa3b9cb4590c774428eff0cd75eac52b5df8170); this is a hash of locally retained excerpts/extracted Markdown, not publisher bytes. Claims remain DRAFT."
+      },
+      {
+        "pointer": "/claims/3/source_refs/0/registry_claim_scope",
+        "before": "Binance Spot REST Kline schema and documented response field names only; no Binance-published candle-delta formula. Any consumer derivation Δ=2B−V is conditional on the consumer-defined Δ=B−S and explicit assumption V=B+S for matched fields, units, symbol, interval, and coverage.",
+        "after": "Binance Spot GET /api/v3/klines response field names [5] Volume, [7] Quote asset volume, [9] Taker buy base asset volume, and [10] Taker buy quote asset volume. The source does not establish the unit of [5] or publish candle-delta formulas/volume-partition assumptions; any base- or quote-unit expression is a conditional consumer derivation."
+      },
+      {
+        "pointer": "/claims/3/source_refs/0/retrieved_at_utc",
+        "before": "2026-12-09",
+        "after": "2026-12-16T13:29:39Z"
+      },
+      {
+        "pointer": "/claims/4/source_refs/0/quality_notes",
+        "before": "Rechecked 2026-12-15T11:53:54Z from the retained public-page extraction S-P4-03.extract.md (sha256:625411dde05fe0d99101dff25744954dd41ad62a54925ad4d5e8f52fc7f49e20); raw HTTP capture failed. [5] is Volume; [9] is Taker buy base asset volume; [10] is Taker buy quote asset volume; the documented timeZone notes were checked. The source does not state the proposed candle-delta formula. archive_hash continues to identify the older local evidence note, not upstream response bytes. Claims remain DRAFT.",
+        "after": "R1 primary-source passages are preserved at phase4.2/provenance/phase4.2.4-r1/source_captures/batch01_primary_source_passages.md (local excerpt-bundle SHA-256 3d033c228c846312dc18129a3aa3b9cb4590c774428eff0cd75eac52b5df8170); this is a hash of locally retained excerpts/extracted Markdown, not publisher bytes. Claims remain DRAFT."
+      },
+      {
+        "pointer": "/claims/4/source_refs/0/registry_claim_scope",
+        "before": "Binance Spot REST Kline schema and documented response field names only; no Binance-published candle-delta formula. Any consumer derivation Δ=2B−V is conditional on the consumer-defined Δ=B−S and explicit assumption V=B+S for matched fields, units, symbol, interval, and coverage.",
+        "after": "Binance Spot GET /api/v3/klines response field names [5] Volume, [7] Quote asset volume, [9] Taker buy base asset volume, and [10] Taker buy quote asset volume. The source does not establish the unit of [5] or publish candle-delta formulas/volume-partition assumptions; any base- or quote-unit expression is a conditional consumer derivation."
+      },
+      {
+        "pointer": "/claims/4/source_refs/0/retrieved_at_utc",
+        "before": "2026-12-09",
+        "after": "2026-12-16T13:29:39Z"
+      },
+      {
+        "pointer": "/claims/5/source_refs/0/quality_notes",
+        "before": "Rechecked 2026-12-15T11:53:54Z from the retained public-page extraction S-P4-03.extract.md (sha256:625411dde05fe0d99101dff25744954dd41ad62a54925ad4d5e8f52fc7f49e20); raw HTTP capture failed. [5] is Volume; [9] is Taker buy base asset volume; [10] is Taker buy quote asset volume; the documented timeZone notes were checked. The source does not state the proposed candle-delta formula. archive_hash continues to identify the older local evidence note, not upstream response bytes. Claims remain DRAFT.",
+        "after": "R1 primary-source passages are preserved at phase4.2/provenance/phase4.2.4-r1/source_captures/batch01_primary_source_passages.md (local excerpt-bundle SHA-256 3d033c228c846312dc18129a3aa3b9cb4590c774428eff0cd75eac52b5df8170); this is a hash of locally retained excerpts/extracted Markdown, not publisher bytes. Claims remain DRAFT."
+      },
+      {
+        "pointer": "/claims/5/source_refs/0/registry_claim_scope",
+        "before": "Binance Spot REST Kline schema and documented response field names only; no Binance-published candle-delta formula. Any consumer derivation Δ=2B−V is conditional on the consumer-defined Δ=B−S and explicit assumption V=B+S for matched fields, units, symbol, interval, and coverage.",
+        "after": "Binance Spot GET /api/v3/klines response field names [5] Volume, [7] Quote asset volume, [9] Taker buy base asset volume, and [10] Taker buy quote asset volume. The source does not establish the unit of [5] or publish candle-delta formulas/volume-partition assumptions; any base- or quote-unit expression is a conditional consumer derivation."
+      },
+      {
+        "pointer": "/claims/5/source_refs/0/retrieved_at_utc",
+        "before": "2026-12-09",
+        "after": "2026-12-16T13:29:39Z"
+      },
+      {
+        "pointer": "/claims/6/source_refs/0/quality_notes",
+        "before": "Rechecked 2026-12-15T11:53:54Z from the retained public-page extraction S-P4-03.extract.md (sha256:625411dde05fe0d99101dff25744954dd41ad62a54925ad4d5e8f52fc7f49e20); raw HTTP capture failed. [5] is Volume; [9] is Taker buy base asset volume; [10] is Taker buy quote asset volume; the documented timeZone notes were checked. The source does not state the proposed candle-delta formula. archive_hash continues to identify the older local evidence note, not upstream response bytes. Claims remain DRAFT.",
+        "after": "R1 primary-source passages are preserved at phase4.2/provenance/phase4.2.4-r1/source_captures/batch01_primary_source_passages.md (local excerpt-bundle SHA-256 3d033c228c846312dc18129a3aa3b9cb4590c774428eff0cd75eac52b5df8170); this is a hash of locally retained excerpts/extracted Markdown, not publisher bytes. Claims remain DRAFT."
+      },
+      {
+        "pointer": "/claims/6/source_refs/0/registry_claim_scope",
+        "before": "Binance Spot REST Kline schema and documented response field names only; no Binance-published candle-delta formula. Any consumer derivation Δ=2B−V is conditional on the consumer-defined Δ=B−S and explicit assumption V=B+S for matched fields, units, symbol, interval, and coverage.",
+        "after": "Binance Spot GET /api/v3/klines response field names [5] Volume, [7] Quote asset volume, [9] Taker buy base asset volume, and [10] Taker buy quote asset volume. The source does not establish the unit of [5] or publish candle-delta formulas/volume-partition assumptions; any base- or quote-unit expression is a conditional consumer derivation."
+      },
+      {
+        "pointer": "/claims/6/source_refs/0/retrieved_at_utc",
+        "before": "2026-12-09",
+        "after": "2026-12-16T13:29:39Z"
+      },
+      {
+        "pointer": "/record_sources/1/quality_notes",
+        "before": "Rechecked 2026-12-15T11:53:54Z from the retained public-page extraction S-P4-03.extract.md (sha256:625411dde05fe0d99101dff25744954dd41ad62a54925ad4d5e8f52fc7f49e20); raw HTTP capture failed. [5] is Volume; [9] is Taker buy base asset volume; [10] is Taker buy quote asset volume; the documented timeZone notes were checked. The source does not state the proposed candle-delta formula. archive_hash continues to identify the older local evidence note, not upstream response bytes. Claims remain DRAFT.",
+        "after": "R1 primary-source passages are preserved at phase4.2/provenance/phase4.2.4-r1/source_captures/batch01_primary_source_passages.md (local excerpt-bundle SHA-256 3d033c228c846312dc18129a3aa3b9cb4590c774428eff0cd75eac52b5df8170); this is a hash of locally retained excerpts/extracted Markdown, not publisher bytes. Claims remain DRAFT."
+      },
+      {
+        "pointer": "/record_sources/1/registry_claim_scope",
+        "before": "Binance Spot REST Kline schema and documented response field names only; no Binance-published candle-delta formula. Any consumer derivation Δ=2B−V is conditional on the consumer-defined Δ=B−S and explicit assumption V=B+S for matched fields, units, symbol, interval, and coverage.",
+        "after": "Binance Spot GET /api/v3/klines response field names [5] Volume, [7] Quote asset volume, [9] Taker buy base asset volume, and [10] Taker buy quote asset volume. The source does not establish the unit of [5] or publish candle-delta formulas/volume-partition assumptions; any base- or quote-unit expression is a conditional consumer derivation."
+      },
+      {
+        "pointer": "/record_sources/1/retrieved_at_utc",
+        "before": "2026-12-09",
+        "after": "2026-12-16T13:29:39Z"
+      },
+      {
+        "pointer": "/retrieval/search_fields/0/scope_gate",
+        "before": "Sources S-P4-01/S-P4-03 only: CME chart description and Binance Spot REST GET /api/v3/klines. No universal OHLCV/OBV claim; delta is a consumer derivation with explicit matching assumptions.",
+        "after": "Sources S-P4-01/S-P4-03 only. CME chart-description passages and Binance Spot REST GET /api/v3/klines response labels; no universal schema. The source does not establish the unit of [5] or publish either formula. Any base-unit Δ=2B−V requires consumer-defined Δ=B−S, the explicit assumption V=B+S, and verified matching fields/units/symbol/market/interval/coverage; any quote-unit Δq=2Bq−Vq separately requires Δq=Bq−Sq, Vq=Bq+Sq, and the same checks for [7]/[10]."
+      },
+      {
+        "pointer": "/retrieval/search_fields/1/scope_gate",
+        "before": "Sources S-P4-01/S-P4-03 only: CME chart description and Binance Spot REST GET /api/v3/klines. No universal OHLCV/OBV claim; delta is a consumer derivation with explicit matching assumptions.",
+        "after": "Sources S-P4-01/S-P4-03 only. CME chart-description passages and Binance Spot REST GET /api/v3/klines response labels; no universal schema. The source does not establish the unit of [5] or publish either formula. Any base-unit Δ=2B−V requires consumer-defined Δ=B−S, the explicit assumption V=B+S, and verified matching fields/units/symbol/market/interval/coverage; any quote-unit Δq=2Bq−Vq separately requires Δq=Bq−Sq, Vq=Bq+Sq, and the same checks for [7]/[10]."
+      },
+      {
+        "pointer": "/retrieval/search_fields/2/scope_gate",
+        "before": "Sources S-P4-01/S-P4-03 only: CME chart description and Binance Spot REST GET /api/v3/klines. No universal OHLCV/OBV claim; delta is a consumer derivation with explicit matching assumptions.",
+        "after": "Sources S-P4-01/S-P4-03 only. CME chart-description passages and Binance Spot REST GET /api/v3/klines response labels; no universal schema. The source does not establish the unit of [5] or publish either formula. Any base-unit Δ=2B−V requires consumer-defined Δ=B−S, the explicit assumption V=B+S, and verified matching fields/units/symbol/market/interval/coverage; any quote-unit Δq=2Bq−Vq separately requires Δq=Bq−Sq, Vq=Bq+Sq, and the same checks for [7]/[10]."
+      },
+      {
+        "pointer": "/retrieval/search_fields/2/value",
+        "before": "CME describes OHLC fields per bar and time- or trade-count-based boundaries. Binance Spot GET /api/v3/klines documents response fields including [5] Volume and the taker-buy fields [9] and [10]. These aggregates are not an ordered execution list; any bar-delta formula is a conditional derivation, not a formula published by Binance.",
+        "after": "CME describes OHLC fields per bar and time- or trade-count-based boundaries. Binance Spot GET /api/v3/klines names [5] Volume, [7] Quote asset volume, [9] Taker buy base asset volume, and [10] Taker buy quote asset volume. The source does not establish [5] units or publish delta equations. Conditional consumer derivations are Δ=2B−V only with Δ=B−S and V=B+S for matched base fields, or Δq=2Bq−Vq only with Δq=Bq−Sq and Vq=Bq+Sq for matched quote fields; both require verified units and matching symbol, market, interval, and coverage."
+      },
+      {
+        "pointer": "/retrieval/search_fields/3/scope_gate",
+        "before": "Sources S-P4-01/S-P4-03 only: CME chart description and Binance Spot REST GET /api/v3/klines. No universal OHLCV/OBV claim; delta is a consumer derivation with explicit matching assumptions.",
+        "after": "Sources S-P4-01/S-P4-03 only. CME chart-description passages and Binance Spot REST GET /api/v3/klines response labels; no universal schema. The source does not establish the unit of [5] or publish either formula. Any base-unit Δ=2B−V requires consumer-defined Δ=B−S, the explicit assumption V=B+S, and verified matching fields/units/symbol/market/interval/coverage; any quote-unit Δq=2Bq−Vq separately requires Δq=Bq−Sq, Vq=Bq+Sq, and the same checks for [7]/[10]."
+      },
+      {
+        "pointer": "/retrieval/search_fields/3/value",
+        "before": "Proposed documentation checklist only: for a Binance Spot derivation, identify endpoint, symbol, interval, field pair, units, time settings, coverage, and the consumer's completion rule. This is not a source-imposed requirement. Keep the CME description separate from Binance endpoint semantics.",
+        "after": "Record endpoint, Spot market, symbol, interval, quote/base field pair, units, coverage, timezone, and completion rule. Treat either equation only as a conditional consumer derivation after checking matching units and explicitly declaring its signed-quantity definition and partition assumption; the source does not state these formulas or prove the partition."
+      },
+      {
+        "pointer": "/retrieval/search_fields/4/scope_gate",
+        "before": "Sources S-P4-01/S-P4-03 only: CME chart description and Binance Spot REST GET /api/v3/klines. No universal OHLCV/OBV claim; delta is a consumer derivation with explicit matching assumptions.",
+        "after": "Sources S-P4-01/S-P4-03 only. CME chart-description passages and Binance Spot REST GET /api/v3/klines response labels; no universal schema. The source does not establish the unit of [5] or publish either formula. Any base-unit Δ=2B−V requires consumer-defined Δ=B−S, the explicit assumption V=B+S, and verified matching fields/units/symbol/market/interval/coverage; any quote-unit Δq=2Bq−Vq separately requires Δq=Bq−Sq, Vq=Bq+Sq, and the same checks for [7]/[10]."
+      },
+      {
+        "pointer": "/retrieval/search_fields/4/value",
+        "before": "Do not treat Binance Spot Kline aggregates as ordered executions or as reconstructing individual trade direction/timing. No transfer to other schemas or products is established without their own documented fields.",
+        "after": "Do not infer the unit of [5] from its label, attribute either conditional equation to Binance, or treat candle aggregates as an ordered execution list, per-trade CVD, or a source-verified volume partition. No transfer to another schema/product is established."
+      },
+      {
+        "pointer": "/retrieval/search_fields/5/scope_gate",
+        "before": "Sources S-P4-01/S-P4-03 only: CME chart description and Binance Spot REST GET /api/v3/klines. No universal OHLCV/OBV claim; delta is a consumer derivation with explicit matching assumptions.",
+        "after": "Sources S-P4-01/S-P4-03 only. CME chart-description passages and Binance Spot REST GET /api/v3/klines response labels; no universal schema. The source does not establish the unit of [5] or publish either formula. Any base-unit Δ=2B−V requires consumer-defined Δ=B−S, the explicit assumption V=B+S, and verified matching fields/units/symbol/market/interval/coverage; any quote-unit Δq=2Bq−Vq separately requires Δq=Bq−Sq, Vq=Bq+Sq, and the same checks for [7]/[10]."
+      },
+      {
+        "pointer": "/retrieval/search_fields/5/value",
+        "before": "Hypothetical conditional example: use [5] Volume and [9] Taker buy base asset volume only if units, symbol, interval, coverage, and V=B+S assumptions are verified; do not call the result per-trade CVD. Counterexample: candle color does not identify each execution's taker side or timing.",
+        "after": "Positive source-scoped example: name [5], [7], [9], and [10] exactly as Binance Spot Kline response fields. Conditional example only: calculate a base or quote expression if the consumer independently verifies matching units/coverage and states the corresponding Δ and V-partition assumptions. Counterexample: call [5] base-asset volume or treat either expression as a Binance-published formula."
+      }
+    ],
+    "phase4.2/migration/records/K-P4-003.json": [
+      {
+        "pointer": "/claims/0/source_refs/0/quality_notes",
+        "before": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+        "after": "R1 primary-source passages are preserved at phase4.2/provenance/phase4.2.4-r1/source_captures/batch01_primary_source_passages.md (local excerpt-bundle SHA-256 3d033c228c846312dc18129a3aa3b9cb4590c774428eff0cd75eac52b5df8170); this is a hash of locally retained excerpts/extracted Markdown, not publisher bytes. Claims remain DRAFT."
+      },
+      {
+        "pointer": "/claims/0/source_refs/0/registry_claim_scope",
+        "before": "Volume definition and its limits for identifying trader direction",
+        "after": "CME futures education: contract-volume definition and the limitation that volume alone does not show buying/selling or opening/closing; under Active Periods, CME associates higher-volume times with more traders actively interested in buying and selling. Does not count unique participants, identify net direction/aggressor, or generalize across venues/products."
+      },
+      {
+        "pointer": "/claims/0/source_refs/0/retrieved_at_utc",
+        "before": "2026-12-09",
+        "after": "2026-12-16T13:29:35Z"
+      },
+      {
+        "pointer": "/claims/1/source_refs/0/quality_notes",
+        "before": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+        "after": "R1 primary-source passages are preserved at phase4.2/provenance/phase4.2.4-r1/source_captures/batch01_primary_source_passages.md (local excerpt-bundle SHA-256 3d033c228c846312dc18129a3aa3b9cb4590c774428eff0cd75eac52b5df8170); this is a hash of locally retained excerpts/extracted Markdown, not publisher bytes. Claims remain DRAFT."
+      },
+      {
+        "pointer": "/claims/1/source_refs/0/registry_claim_scope",
+        "before": "Volume definition and its limits for identifying trader direction",
+        "after": "CME futures education: contract-volume definition and the limitation that volume alone does not show buying/selling or opening/closing; under Active Periods, CME associates higher-volume times with more traders actively interested in buying and selling. Does not count unique participants, identify net direction/aggressor, or generalize across venues/products."
+      },
+      {
+        "pointer": "/claims/1/source_refs/0/retrieved_at_utc",
+        "before": "2026-12-09",
+        "after": "2026-12-16T13:29:35Z"
+      },
+      {
+        "pointer": "/claims/2/source_refs/0/quality_notes",
+        "before": "Rechecked 2026-12-15T11:53:54Z from the retained public-page extraction S-P4-03.extract.md (sha256:625411dde05fe0d99101dff25744954dd41ad62a54925ad4d5e8f52fc7f49e20); raw HTTP capture failed. [5] is Volume; [9] is Taker buy base asset volume; [10] is Taker buy quote asset volume; the documented timeZone notes were checked. The source does not state the proposed candle-delta formula. archive_hash continues to identify the older local evidence note, not upstream response bytes. Claims remain DRAFT.",
+        "after": "R1 primary-source passages are preserved at phase4.2/provenance/phase4.2.4-r1/source_captures/batch01_primary_source_passages.md (local excerpt-bundle SHA-256 3d033c228c846312dc18129a3aa3b9cb4590c774428eff0cd75eac52b5df8170); this is a hash of locally retained excerpts/extracted Markdown, not publisher bytes. Claims remain DRAFT."
+      },
+      {
+        "pointer": "/claims/2/source_refs/0/registry_claim_scope",
+        "before": "Binance Spot REST Kline schema and documented response field names only; no Binance-published candle-delta formula. Any consumer derivation Δ=2B−V is conditional on the consumer-defined Δ=B−S and explicit assumption V=B+S for matched fields, units, symbol, interval, and coverage.",
+        "after": "Binance Spot GET /api/v3/klines response field names [5] Volume, [7] Quote asset volume, [9] Taker buy base asset volume, and [10] Taker buy quote asset volume. The source does not establish the unit of [5] or publish candle-delta formulas/volume-partition assumptions; any base- or quote-unit expression is a conditional consumer derivation."
+      },
+      {
+        "pointer": "/claims/2/source_refs/0/retrieved_at_utc",
+        "before": "2026-12-09",
+        "after": "2026-12-16T13:29:39Z"
+      },
+      {
+        "pointer": "/claims/3/evidence_rationale",
+        "before": "The current evidence package does not preserve the direct “Active Periods” passage needed to verify this activity/interest interpretation. The existing local source note summarizes only the CME volume definition and limits; the audit memo is not a substitute for the original source text.",
+        "after": "The retained CME “Active Periods” passage directly states that higher-volume times mean more traders are actively interested in buying and selling. That supports the limited activity/interest interpretation only. CME’s “Summary” separately says volume cannot show whether traders are buying or selling, or opening or closing a position. Neither passage counts unique participants, identifies net direction/aggressor, or transfers the statement outside the CME futures-education context. The exact excerpts, URL, headings, and UTC extraction time are stored in phase4.2/provenance/phase4.2.4-r1/source_captures/batch01_primary_source_passages.md; its hash covers a local excerpt bundle, not publisher bytes."
+      },
+      {
+        "pointer": "/claims/3/evidence_strength",
+        "before": "INSUFFICIENT",
+        "after": "NOT_ASSESSED"
+      },
+      {
+        "pointer": "/claims/3/internal_refs/0",
+        "before": null,
+        "after": "phase4.2/provenance/phase4.2.4-r1/source_captures/batch01_primary_source_passages.md"
+      },
+      {
+        "pointer": "/claims/3/review_disposition",
+        "before": "SUSPEND",
+        "after": "NARROW"
+      },
+      {
+        "pointer": "/claims/3/reviewer_support_verdict",
+        "before": "NEEDS_SOURCE_DIRECT_LOCATOR",
+        "after": "PARTIAL_SUPPORT_NARROW"
+      },
+      {
+        "pointer": "/claims/3/source_refs/0/claim_locator",
+        "before": "NEEDS SOURCE: original S-P4-05 “Active Periods” passage is not preserved in the evidence package; existing local note identifies “What is Volume?” and “Summary” only.",
+        "after": "CME, What Is Volume? → “Active Periods” (activity/interest wording) and “Summary” (buy/sell and open/close limitation); exact excerpts in phase4.2/provenance/phase4.2.4-r1/source_captures/batch01_primary_source_passages.md"
+      },
+      {
+        "pointer": "/claims/3/source_refs/0/quality_notes",
+        "before": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+        "after": "R1 primary-source passages are preserved at phase4.2/provenance/phase4.2.4-r1/source_captures/batch01_primary_source_passages.md (local excerpt-bundle SHA-256 3d033c228c846312dc18129a3aa3b9cb4590c774428eff0cd75eac52b5df8170); this is a hash of locally retained excerpts/extracted Markdown, not publisher bytes. Claims remain DRAFT."
+      },
+      {
+        "pointer": "/claims/3/source_refs/0/registry_claim_scope",
+        "before": "Volume definition and its limits for identifying trader direction",
+        "after": "CME futures education: contract-volume definition and the limitation that volume alone does not show buying/selling or opening/closing; under Active Periods, CME associates higher-volume times with more traders actively interested in buying and selling. Does not count unique participants, identify net direction/aggressor, or generalize across venues/products."
+      },
+      {
+        "pointer": "/claims/3/source_refs/0/retrieved_at_utc",
+        "before": "2026-12-09",
+        "after": "2026-12-16T13:29:35Z"
+      },
+      {
+        "pointer": "/claims/3/text",
+        "before": "CME volume as a proxy for trading activity/interest is a candidate interpretation attributed to “Active Periods”, but that original passage is not preserved in the current evidence package; the interpretation is suspended pending direct source verification. The locally preserved source note supports only the contract-count definition and direction/position inference limits.",
+        "after": "In CME’s futures education page, the “Active Periods” passage says traders typically prefer higher-volume trading times because more traders are actively interested in buying and selling. This supports only a narrow activity/interest interpretation in that page’s futures context; it does not count unique participants, establish net direction or aggressor, or generalize to other products or venues."
+      },
+      {
+        "pointer": "/claims/3/unresolved_source_labels/0",
+        "before": "S-P4-05: original “Active Periods” text and a directly auditable locator are needed.",
+        "after": null
+      },
+      {
+        "pointer": "/claims/4/source_refs/0/quality_notes",
+        "before": "Rechecked 2026-12-15T11:53:54Z from the retained public-page extraction S-P4-03.extract.md (sha256:625411dde05fe0d99101dff25744954dd41ad62a54925ad4d5e8f52fc7f49e20); raw HTTP capture failed. [5] is Volume; [9] is Taker buy base asset volume; [10] is Taker buy quote asset volume; the documented timeZone notes were checked. The source does not state the proposed candle-delta formula. archive_hash continues to identify the older local evidence note, not upstream response bytes. Claims remain DRAFT.",
+        "after": "R1 primary-source passages are preserved at phase4.2/provenance/phase4.2.4-r1/source_captures/batch01_primary_source_passages.md (local excerpt-bundle SHA-256 3d033c228c846312dc18129a3aa3b9cb4590c774428eff0cd75eac52b5df8170); this is a hash of locally retained excerpts/extracted Markdown, not publisher bytes. Claims remain DRAFT."
+      },
+      {
+        "pointer": "/claims/4/source_refs/0/registry_claim_scope",
+        "before": "Binance Spot REST Kline schema and documented response field names only; no Binance-published candle-delta formula. Any consumer derivation Δ=2B−V is conditional on the consumer-defined Δ=B−S and explicit assumption V=B+S for matched fields, units, symbol, interval, and coverage.",
+        "after": "Binance Spot GET /api/v3/klines response field names [5] Volume, [7] Quote asset volume, [9] Taker buy base asset volume, and [10] Taker buy quote asset volume. The source does not establish the unit of [5] or publish candle-delta formulas/volume-partition assumptions; any base- or quote-unit expression is a conditional consumer derivation."
+      },
+      {
+        "pointer": "/claims/4/source_refs/0/retrieved_at_utc",
+        "before": "2026-12-09",
+        "after": "2026-12-16T13:29:39Z"
+      },
+      {
+        "pointer": "/claims/4/source_refs/1/quality_notes",
+        "before": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+        "after": "R1 primary-source passages are preserved at phase4.2/provenance/phase4.2.4-r1/source_captures/batch01_primary_source_passages.md (local excerpt-bundle SHA-256 3d033c228c846312dc18129a3aa3b9cb4590c774428eff0cd75eac52b5df8170); this is a hash of locally retained excerpts/extracted Markdown, not publisher bytes. Claims remain DRAFT."
+      },
+      {
+        "pointer": "/claims/4/source_refs/1/registry_claim_scope",
+        "before": "Volume definition and its limits for identifying trader direction",
+        "after": "CME futures education: contract-volume definition and the limitation that volume alone does not show buying/selling or opening/closing; under Active Periods, CME associates higher-volume times with more traders actively interested in buying and selling. Does not count unique participants, identify net direction/aggressor, or generalize across venues/products."
+      },
+      {
+        "pointer": "/claims/4/source_refs/1/retrieved_at_utc",
+        "before": "2026-12-09",
+        "after": "2026-12-16T13:29:35Z"
+      },
+      {
+        "pointer": "/claims/5/source_refs/0/quality_notes",
+        "before": "Rechecked 2026-12-15T11:53:54Z from the retained public-page extraction S-P4-03.extract.md (sha256:625411dde05fe0d99101dff25744954dd41ad62a54925ad4d5e8f52fc7f49e20); raw HTTP capture failed. [5] is Volume; [9] is Taker buy base asset volume; [10] is Taker buy quote asset volume; the documented timeZone notes were checked. The source does not state the proposed candle-delta formula. archive_hash continues to identify the older local evidence note, not upstream response bytes. Claims remain DRAFT.",
+        "after": "R1 primary-source passages are preserved at phase4.2/provenance/phase4.2.4-r1/source_captures/batch01_primary_source_passages.md (local excerpt-bundle SHA-256 3d033c228c846312dc18129a3aa3b9cb4590c774428eff0cd75eac52b5df8170); this is a hash of locally retained excerpts/extracted Markdown, not publisher bytes. Claims remain DRAFT."
+      },
+      {
+        "pointer": "/claims/5/source_refs/0/registry_claim_scope",
+        "before": "Binance Spot REST Kline schema and documented response field names only; no Binance-published candle-delta formula. Any consumer derivation Δ=2B−V is conditional on the consumer-defined Δ=B−S and explicit assumption V=B+S for matched fields, units, symbol, interval, and coverage.",
+        "after": "Binance Spot GET /api/v3/klines response field names [5] Volume, [7] Quote asset volume, [9] Taker buy base asset volume, and [10] Taker buy quote asset volume. The source does not establish the unit of [5] or publish candle-delta formulas/volume-partition assumptions; any base- or quote-unit expression is a conditional consumer derivation."
+      },
+      {
+        "pointer": "/claims/5/source_refs/0/retrieved_at_utc",
+        "before": "2026-12-09",
+        "after": "2026-12-16T13:29:39Z"
+      },
+      {
+        "pointer": "/claims/5/source_refs/1/quality_notes",
+        "before": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+        "after": "R1 primary-source passages are preserved at phase4.2/provenance/phase4.2.4-r1/source_captures/batch01_primary_source_passages.md (local excerpt-bundle SHA-256 3d033c228c846312dc18129a3aa3b9cb4590c774428eff0cd75eac52b5df8170); this is a hash of locally retained excerpts/extracted Markdown, not publisher bytes. Claims remain DRAFT."
+      },
+      {
+        "pointer": "/claims/5/source_refs/1/registry_claim_scope",
+        "before": "Volume definition and its limits for identifying trader direction",
+        "after": "CME futures education: contract-volume definition and the limitation that volume alone does not show buying/selling or opening/closing; under Active Periods, CME associates higher-volume times with more traders actively interested in buying and selling. Does not count unique participants, identify net direction/aggressor, or generalize across venues/products."
+      },
+      {
+        "pointer": "/claims/5/source_refs/1/retrieved_at_utc",
+        "before": "2026-12-09",
+        "after": "2026-12-16T13:29:35Z"
+      },
+      {
+        "pointer": "/claims/6/source_refs/0/quality_notes",
+        "before": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+        "after": "R1 primary-source passages are preserved at phase4.2/provenance/phase4.2.4-r1/source_captures/batch01_primary_source_passages.md (local excerpt-bundle SHA-256 3d033c228c846312dc18129a3aa3b9cb4590c774428eff0cd75eac52b5df8170); this is a hash of locally retained excerpts/extracted Markdown, not publisher bytes. Claims remain DRAFT."
+      },
+      {
+        "pointer": "/claims/6/source_refs/0/registry_claim_scope",
+        "before": "Volume definition and its limits for identifying trader direction",
+        "after": "CME futures education: contract-volume definition and the limitation that volume alone does not show buying/selling or opening/closing; under Active Periods, CME associates higher-volume times with more traders actively interested in buying and selling. Does not count unique participants, identify net direction/aggressor, or generalize across venues/products."
+      },
+      {
+        "pointer": "/claims/6/source_refs/0/retrieved_at_utc",
+        "before": "2026-12-09",
+        "after": "2026-12-16T13:29:35Z"
+      },
+      {
+        "pointer": "/claims/7/evidence_rationale",
+        "before": "This statement describes only what is and is not recorded in the local Phase 4 source note, lines 19–35; it is not an empirical result or a direct claim about the full primary source documents.",
+        "after": "This claim reports coverage of the named local artifacts only: phase4.2/provenance/pr8_source_evidence_notes.md and phase4.2/provenance/phase4.2.4-r1/source_captures/batch01_primary_source_passages.md. These artifacts document source definitions/fields but contain no RVOL, breakout-prediction, or crypto/Bybit performance test result. It is not an empirical market result and does not establish that the complete external publications or all outside studies contain no such tests; no performance test was run in this correction."
+      },
+      {
+        "pointer": "/claims/7/internal_refs/0",
+        "before": "phase4.2/provenance/pr8_source_evidence_notes.md",
+        "after": "phase4.2/provenance/phase4.2.4-r1/source_captures/batch01_primary_source_passages.md"
+      },
+      {
+        "pointer": "/claims/7/internal_refs/1",
+        "before": null,
+        "after": "phase4.2/provenance/pr8_source_evidence_notes.md"
+      },
+      {
+        "pointer": "/claims/7/source_refs/0/claim_locator",
+        "before": "Context only: this claim concerns what is recorded in the repository evidence note, not what the complete primary source does or does not contain.",
+        "after": "Context only: this claim concerns the inspected local evidence package, not the complete external source."
+      },
+      {
+        "pointer": "/claims/7/source_refs/0/quality_notes",
+        "before": "Rechecked 2026-12-15T11:53:54Z from the retained public-page extraction S-P4-03.extract.md (sha256:625411dde05fe0d99101dff25744954dd41ad62a54925ad4d5e8f52fc7f49e20); raw HTTP capture failed. [5] is Volume; [9] is Taker buy base asset volume; [10] is Taker buy quote asset volume; the documented timeZone notes were checked. The source does not state the proposed candle-delta formula. archive_hash continues to identify the older local evidence note, not upstream response bytes. Claims remain DRAFT.",
+        "after": "R1 primary-source passages are preserved at phase4.2/provenance/phase4.2.4-r1/source_captures/batch01_primary_source_passages.md (local excerpt-bundle SHA-256 3d033c228c846312dc18129a3aa3b9cb4590c774428eff0cd75eac52b5df8170); this is a hash of locally retained excerpts/extracted Markdown, not publisher bytes. Claims remain DRAFT."
+      },
+      {
+        "pointer": "/claims/7/source_refs/0/registry_claim_scope",
+        "before": "Binance Spot REST Kline schema and documented response field names only; no Binance-published candle-delta formula. Any consumer derivation Δ=2B−V is conditional on the consumer-defined Δ=B−S and explicit assumption V=B+S for matched fields, units, symbol, interval, and coverage.",
+        "after": "Binance Spot GET /api/v3/klines response field names [5] Volume, [7] Quote asset volume, [9] Taker buy base asset volume, and [10] Taker buy quote asset volume. The source does not establish the unit of [5] or publish candle-delta formulas/volume-partition assumptions; any base- or quote-unit expression is a conditional consumer derivation."
+      },
+      {
+        "pointer": "/claims/7/source_refs/0/retrieved_at_utc",
+        "before": "2026-12-09",
+        "after": "2026-12-16T13:29:39Z"
+      },
+      {
+        "pointer": "/claims/7/source_refs/1/claim_locator",
+        "before": "Context only: this claim concerns what is recorded in the repository evidence note, not what the complete primary source does or does not contain.",
+        "after": "Context only: this claim concerns the inspected local evidence package, not the complete external source."
+      },
+      {
+        "pointer": "/claims/7/source_refs/1/quality_notes",
+        "before": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+        "after": "R1 primary-source passages are preserved at phase4.2/provenance/phase4.2.4-r1/source_captures/batch01_primary_source_passages.md (local excerpt-bundle SHA-256 3d033c228c846312dc18129a3aa3b9cb4590c774428eff0cd75eac52b5df8170); this is a hash of locally retained excerpts/extracted Markdown, not publisher bytes. Claims remain DRAFT."
+      },
+      {
+        "pointer": "/claims/7/source_refs/1/registry_claim_scope",
+        "before": "Volume definition and its limits for identifying trader direction",
+        "after": "CME futures education: contract-volume definition and the limitation that volume alone does not show buying/selling or opening/closing; under Active Periods, CME associates higher-volume times with more traders actively interested in buying and selling. Does not count unique participants, identify net direction/aggressor, or generalize across venues/products."
+      },
+      {
+        "pointer": "/claims/7/source_refs/1/retrieved_at_utc",
+        "before": "2026-12-09",
+        "after": "2026-12-16T13:29:35Z"
+      },
+      {
+        "pointer": "/claims/7/text",
+        "before": "The currently preserved repository evidence package contains no documented test result for RVOL, breakout prediction, or crypto/Bybit performance in the inspected notes. This is a bounded evidence-coverage observation, not a claim that the complete original publications contain no such results.",
+        "after": "The inspected Phase 4 evidence note and R1 Batch 1 excerpt package contain no documented test result for RVOL, breakout prediction, or crypto/Bybit performance. This is a bounded observation about the named local artifacts, not a claim about the full original publications or all external studies."
+      },
+      {
+        "pointer": "/claims/7/unresolved_source_labels/0",
+        "before": "S-P4-03 and S-P4-05 original bytes are not archived here; do not infer complete-source absence or market performance.",
+        "after": null
+      },
+      {
+        "pointer": "/migration_warnings/4",
+        "before": "Phase 4.2.4 remediation: legacy source_claim_payload values remain preserved as historical pre-correction payloads; effective claim text/disposition is the current claims[].text/review_disposition and the field-level batch log. No owner approval or independent review is recorded by this entry.",
+        "after": "R1 Batch 1: K-P4-003-C04 and C08 effective claim fields were corrected against the retained evidence boundary. Their source_claim_payload JSON values are preserved unchanged from the pre-remediation reviewer payloads and are historical only; consumers must use the effective top-level claim fields, not source_claim_payload. C05-C07 remain suspended. No owner approval or fresh independent acceptance review is recorded."
+      },
+      {
+        "pointer": "/record_sources/0/quality_notes",
+        "before": "Rechecked 2026-12-15T11:53:54Z from the retained public-page extraction S-P4-03.extract.md (sha256:625411dde05fe0d99101dff25744954dd41ad62a54925ad4d5e8f52fc7f49e20); raw HTTP capture failed. [5] is Volume; [9] is Taker buy base asset volume; [10] is Taker buy quote asset volume; the documented timeZone notes were checked. The source does not state the proposed candle-delta formula. archive_hash continues to identify the older local evidence note, not upstream response bytes. Claims remain DRAFT.",
+        "after": "R1 primary-source passages are preserved at phase4.2/provenance/phase4.2.4-r1/source_captures/batch01_primary_source_passages.md (local excerpt-bundle SHA-256 3d033c228c846312dc18129a3aa3b9cb4590c774428eff0cd75eac52b5df8170); this is a hash of locally retained excerpts/extracted Markdown, not publisher bytes. Claims remain DRAFT."
+      },
+      {
+        "pointer": "/record_sources/0/registry_claim_scope",
+        "before": "Binance Spot REST Kline schema and documented response field names only; no Binance-published candle-delta formula. Any consumer derivation Δ=2B−V is conditional on the consumer-defined Δ=B−S and explicit assumption V=B+S for matched fields, units, symbol, interval, and coverage.",
+        "after": "Binance Spot GET /api/v3/klines response field names [5] Volume, [7] Quote asset volume, [9] Taker buy base asset volume, and [10] Taker buy quote asset volume. The source does not establish the unit of [5] or publish candle-delta formulas/volume-partition assumptions; any base- or quote-unit expression is a conditional consumer derivation."
+      },
+      {
+        "pointer": "/record_sources/0/retrieved_at_utc",
+        "before": "2026-12-09",
+        "after": "2026-12-16T13:29:39Z"
+      },
+      {
+        "pointer": "/record_sources/1/quality_notes",
+        "before": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+        "after": "R1 primary-source passages are preserved at phase4.2/provenance/phase4.2.4-r1/source_captures/batch01_primary_source_passages.md (local excerpt-bundle SHA-256 3d033c228c846312dc18129a3aa3b9cb4590c774428eff0cd75eac52b5df8170); this is a hash of locally retained excerpts/extracted Markdown, not publisher bytes. Claims remain DRAFT."
+      },
+      {
+        "pointer": "/record_sources/1/registry_claim_scope",
+        "before": "Volume definition and its limits for identifying trader direction",
+        "after": "CME futures education: contract-volume definition and the limitation that volume alone does not show buying/selling or opening/closing; under Active Periods, CME associates higher-volume times with more traders actively interested in buying and selling. Does not count unique participants, identify net direction/aggressor, or generalize across venues/products."
+      },
+      {
+        "pointer": "/record_sources/1/retrieved_at_utc",
+        "before": "2026-12-09",
+        "after": "2026-12-16T13:29:35Z"
+      },
+      {
+        "pointer": "/retrieval/search_fields/0/value",
+        "before": "CME futures contract volume and Binance Spot Kline fields",
+        "after": "CME futures volume limits and Binance Spot Kline fields (source-bounded)"
+      },
+      {
+        "pointer": "/retrieval/search_fields/1/value",
+        "before": "CME futures volume; contract count; Binance Spot Kline; Volume; Quote asset volume; Taker buy base/quote asset volume",
+        "after": "CME futures volume; contract count; activity/interest wording; volume direction limit; Binance Spot Kline; Volume; Quote asset volume; Taker buy base/quote asset volume"
+      },
+      {
+        "pointer": "/retrieval/search_fields/2/value",
+        "before": "For CME futures in S-P4-05, volume counts contracts traded during a period; volume alone does not identify whether participants are buying or selling, or opening or closing positions. Separately, Binance Spot Kline names fields [5] Volume, [7] Quote asset volume, [9] Taker buy base asset volume, and [10] Taker buy quote asset volume. These sources do not define a universal volume unit or aggressor field.",
+        "after": "For CME futures, S-P4-05 says volume counts contracts traded in a period; its “Active Periods” passage associates higher-volume times with traders’ activity/interest in buying and selling, while “Summary” says volume alone cannot show buying/selling or opening/closing. Separately, Binance Spot Kline names fields [5], [7], [9], and [10]; [5] units and candle-delta equations are not established by the source."
+      },
+      {
+        "pointer": "/retrieval/search_fields/4/value",
+        "before": "The preserved repository notes do not document RVOL, breakout, or crypto/Bybit performance tests; this is a coverage statement about the local notes only, not a claim about complete original sources. CME contract-volume limits and Binance Spot Kline field names do not establish those results.",
+        "after": "The named local Phase 4/R1 evidence artifacts contain no documented RVOL, breakout-prediction, or crypto/Bybit performance test; this is local evidence coverage only, not a finding about complete publications or all studies. CME wording does not count unique participants or identify net direction/aggressor; no Binance field here proves [5] units or a volume partition."
+      },
+      {
+        "pointer": "/retrieval/search_fields/5/value",
+        "before": "Positive source-scoped example: ask what CME futures contract volume counts; answer: contracts traded in the period. Hypothetical, untested counterexample: infer from volume alone whether participants bought/sold or opened/closed positions. Unsupported platform-specific and indicator examples are outside the evidence and not test results.",
+        "after": "Positive: describe CME’s bounded higher-volume activity/interest wording without turning it into participant counts or net direction. Counterexample: infer buying versus selling, opening versus closing, unique participant count, or crypto/Bybit performance from the cited source statements."
+      }
+    ]
+  },
+  "card_file_diffs": {
+    "phase4.2/cards/K-P4-001.md": {
+      "before_sha256": "04a289c27d6ed1a2b4d9ae8dc10fca08ec1e95b4ee04974876db75058a2a4dd1",
+      "after_sha256": "98ef8d37e9698edb82916a92830831705aa4cf160a55df0c482fbce48be00b1b",
+      "unified_diff": "--- R1-pre-remediation/phase4.2/cards/K-P4-001.md\n+++ R1-batch01/phase4.2/cards/K-P4-001.md\n@@ -4,7 +4,7 @@\n \n **الادعاء المحفوظ:** يوثق مخطط الـbar قيم الافتتاح والأعلى والأدنى والإغلاق لكل فترة/حاوية، وقد تكون الحاوية زمنية أو مبنية على عدد الصفقات. أما تسمية نمط أو محور فهي تصنيف تحليلي: تعرض ورقة Lo وMamaysky وWang إجراءً يعرّف الأنماط هندسياً، بما في ذلك extrema، ثم يستخرجها بخوارزمية محددة. لا يجعل ذلك اصطلاحاً عاماً لمحاور السعر أو تعريفاً لـBOS/CHoCH.\n \n-**التوقيت والتطبيق:** في إجراء الورقة المحدد، يرمز `d` إلى عدد أيام التداول التي تمر بعد اكتمال النمط قبل كشفه؛ ويستخدم المثال `l=35` و`d=3` ضمن نافذة من 38 يوم تداول. هذا الوصف خاص بخوارزمية الورقة وعينتها، ولا يعرّف تأكيد pivot عامًّا أو قاعدة توقيت للكريبتو. جرى فحص الموضع مباشرةً في المصدر الأصلي، §II.B، ضمن المراجعة المستقلة المؤرخة 2026-12-16؛ لم تحفظ بايتات الناشر في المستودع.\n+**التوقيت والتطبيق:** في إجراء الورقة المحدد، يرمز `d` إلى عدد أيام التداول التي تمر بعد اكتمال النمط قبل كشفه؛ ويستخدم المثال `l=35` و`d=3` ضمن نافذة من 38 يوم تداول. هذا الوصف خاص بخوارزمية الورقة وعينتها، ولا يعرّف تأكيد pivot عامًّا أو قاعدة توقيت للكريبتو. حُفظ مقتطف §II.B ومرجعه وزمن استخراجه في phase4.2/provenance/phase4.2.4-r1/source_captures/batch01_primary_source_passages.md (SHA-256 للمقتطف المحلي، لا لبايتات الناشر)؛ تعذر تنزيل بايتات PDF مباشرةً (HTTP 403).\n \n **حدود الدليل:** لا يثبت المصدران قاعدة pivot من OHLC الخام، نافذة متناظرة، فض التعادلات، تعريفات BOS/CHoCH، تدفقاً أو نية مؤسسية، أو صلاحية تنبؤية/ربحية. لا تنقل نتائج الدراسة على عينة الأسهم الأمريكية التاريخية إلى الكريبتو، أو بين Spot والعقود الدائمة، أو بين المنصات ومخططات الزمن/عدد الصفقات. يلزم توثيق الزوج/المنتج والمنصة ومصدر البيانات ونوع الـbar والإطار والمنطقة الزمنية وحالة اكتمال الشموع قبل اختبار قاعدة خاصة؛ لا تتوافر هنا نتيجة اختبار كريبتو.\n \n@@ -12,4 +12,4 @@\n \n **العلاقات:** K-P4-002، K-P4-007، K-P4-008؛ تداخل موضوعي لا يثبت تطابق الادعاءات.\n \n-<!-- ATI_SCOPE_V1 {\"asset_or_domain\":\"CME chart-description context; Lo, Mamaysky & Wang method and historical study sample only\",\"data_fields\":[\"OHLC per bar in S-P4-01\",\"paper-specific kernel-smoothed price/extrema procedure and d in S-P4-02\"],\"market\":\"CME educational chart context; source-specific academic method/sample; no crypto transfer validated\",\"scope_origin\":\"Phase 4.2.3 source-limited alignment; prior PR8 scope preserved in legacy payload and before snapshot.\",\"timeframe\":\"source-defined bars; exact definition and unit of paper-specific d are unverified\",\"units\":[\"OHLC price fields\",\"d unit not verified; primary-source recovery required\"],\"venues\":[\"CME Group documentation\",\"Lo, Mamaysky & Wang study\"]} -->\n+<!-- ATI_SCOPE_V1 {\"asset_or_domain\":\"CME chart-description context; Lo, Mamaysky & Wang method and historical study sample only\",\"data_fields\":[\"OHLC per bar in S-P4-01\",\"paper-specific kernel-smoothed price/extrema procedure and d in S-P4-02\"],\"market\":\"CME educational chart context; source-specific academic method/sample; no crypto transfer validated\",\"scope_origin\":\"Phase 4.2.3 source-limited alignment; prior PR8 scope preserved in legacy payload and before snapshot.\",\"timeframe\":\"source-defined bars; for K-P4-001-C04 only, l=35 and d=3 in the Section III example, giving a 38-trading-day window; d is the paper-specific post-completion detection delay\",\"units\":[\"OHLC price fields\",\"For K-P4-001-C04 only, d is measured in trading days in the named paper-specific procedure.\"],\"venues\":[\"CME Group documentation\",\"Lo, Mamaysky & Wang study\"]} -->"
+    },
+    "phase4.2/cards/K-P4-002.md": {
+      "before_sha256": "355989fd557b409924a2a8c4e160a8bdf0e178da355cacc4587c11a8a0f6edbd",
+      "after_sha256": "0436febc8d9f073ad784d7dd8f160b029ef1af95524a5c64c07b2fbf2152a907",
+      "unified_diff": "--- R1-pre-remediation/phase4.2/cards/K-P4-002.md\n+++ R1-batch01/phase4.2/cards/K-P4-002.md\n@@ -7,7 +7,7 @@\n - في Binance Spot REST `GET /api/v3/klines` تسرد الاستجابة [0]–[11] أوقات الفتح والإغلاق، أسعار OHLC، `Volume` [5]، `Quote asset volume` [7]، عدد الصفقات [8]، وحجم شراء taker بوحدتي الأصل [9] والتسعير [10]؛ [11] حقل `Ignore`. لا تضيف هذه البطاقة تفسيراً تفصيلياً لمعنى `timeZone` أو توقيت `startTime` و`endTime`؛ لم يُحسم ذلك في ملف الأدلة المحلي. **المصدر:** S-P4-03، “Kline/Candlestick data” > “Responses” [0]–[11].\n \n ### اشتقاق رياضي — ليس نصًا حرفيًا من المصدر\n-قيم OHLC ومجاميع الحجم لا تحفظ ترتيب الحركة أو ترتيب/توقيت الصفقات داخل الفترة: يمكن لمسارات مختلفة أن تنتج ملخص OHLC نفسه. وبالاستدلال نفسه، حقلا حجم taker في Kline هما مجاميع للفترة، لا سجل صفقات مرتبًا. ولشمعة Binance Spot مكتملة فقط، يمكن اشتقاق دلتا مجمعة بوحدة الأصل `2B−V` (حيث `B=[9]` و`V=[5]`)، أو بوحدة التسعير `2Bq−Vq` (حيث `Bq=[10]` و`Vq=[7]`) بشرط تطابق الزوج والفترة والنطاق والوحدة، وبافتراض أن الإجمالي ينقسم إلى شراء taker وباقي حجم مقابل للبيع. Binance يوثق الحقول، لا يورد هذه المعادلة في موضع الاستجابة ولا يثبت افتراض التقسيم أو سلامة عينة فعلية.\n+قيم OHLC ومجاميع الحجم لا تحفظ ترتيب الحركة أو ترتيب/توقيت الصفقات داخل الفترة: يمكن لمسارات مختلفة أن تنتج ملخص OHLC نفسه. وبالاستدلال نفسه، حقلا حجم taker في Kline هما مجاميع للفترة، لا سجل صفقات مرتبًا. لا يثبت اسم `[5] Volume` وحده أن وحدته هي وحدة الأصل. ولشمعة Binance Spot مكتملة فقط، إذا تحقّق المستهلك مستقلاً من تطابق وحدة `[5]` مع `[9]` وعرّف `Δ=B−S` وافترض `V=B+S`، أمكن اشتقاق `Δ=2B−V`؛ وبالمثل لاشتقاق quote-unit `Δq=2Bq−Vq` يجب التحقق من تطابق `[7]` و`[10]`، وتعريف `Δq=Bq−Sq`، وافتراض `Vq=Bq+Sq`. يجب تطابق الزوج والفترة والسوق والتغطية والوحدات. Binance يوثق أسماء الحقول، لا هذه المعادلات أو افتراضات التقسيم أو صلاحية عينة فعلية.\n \n ### تفسير وتوجيه إجرائي — لا نتيجة تجريبية\n لا تستخرج جهة taker لكل صفقة أو تسلسلها/توقيتها من ملخص الشمعة؛ ولا تسمِّ الدلتا المجمعة إعادة بناء لتدفق صفقات داخل الشمعة. ميّز بين حجم الأصل وحجم عملة التسعير. قبل أي حساب، سجّل endpoint والمنتج/السوق والزوج والفترة والوحدة والمنطقة الزمنية وحالة اكتمال الشمعة، وتحقق من مخطط المصدر. هذه توصيات توثيقية وليست صيغة أو إجراء اختُبر تجريبيًا. لا تتضمن البطاقة نتيجة أداء أو ادعاء ربحية أو صلاحية إشارة.\n@@ -16,6 +16,6 @@\n \n **العلاقات:** مرتبطة مفاهيميًا بـK-P4-003 وK-P4-004 وK-P4-005 وK-P4-013 كما في فهرس PR #8؛ لا تعني العلاقة أن ادعاءات تلك البطاقات مثبتة هنا.\n \n-**مواضع المصادر:** العناوين والأقسام ومواضع الحقول أعلاه هي محددات الموضع المسجلة؛ لا يتوفر في السجل رقم صفحة أو سطر أدق، فلا يُفترض. سجل المصادر يذكر أن بصمته تغطي ملاحظة محلية لا بايتات المصدر الأصلي. لا يُستشهد بتقرير Phase 4.1 كدليل أولي.\n+**مواضع المصادر:** العناوين والأقسام ومواضع الحقول أعلاه هي محددات الموضع المسجلة؛ لا يتوفر في السجل رقم صفحة أو سطر أدق، فلا يُفترض. سجل المصادر يذكر أن البصمات المحلية ليست بايتات الناشر؛ مقتطف Binance محفوظ في phase4.2/provenance/phase4.2.4-r1/source_captures/batch01_primary_source_passages.md. لا يُستشهد بتقرير Phase 4.1 كدليل أولي.\n \n <!-- ATI_SCOPE_V1 {\"asset_or_domain\": \"CME chart-description context and Binance Spot Kline symbols only\", \"data_fields\": [\"CME OHLC bar fields\", \"Binance Kline [5] Volume, [7] Quote asset volume, [9] Taker buy base asset volume, [10] Taker buy quote asset volume\"], \"market\": \"CME educational OHLC/bar description; Binance Spot REST GET /api/v3/klines schema and conditional field derivation\", \"scope_origin\": \"Phase 4.2.3 source-limited alignment; prior PR8 scope preserved in legacy payload and before snapshot.\", \"timeframe\": \"source-defined bar period or Binance Kline interval\", \"units\": [\"As named/documented by the applicable source; verify compatibility before deriving a delta\"], \"venues\": [\"CME Group documentation\", \"Binance Spot REST\"]} -->"
+    },
+    "phase4.2/cards/K-P4-003.md": {
+      "before_sha256": "dbd9b3bb388527ea24577136b850e3140cb206f5f4a2cbf8d9cb63d23c3b2649",
+      "after_sha256": "2b67e8ee19ebf3a8365ac9e92458572f81f50f73cb06813d79acfa6c1afa8cfd",
+      "unified_diff": "--- R1-pre-remediation/phase4.2/cards/K-P4-003.md\n+++ R1-batch01/phase4.2/cards/K-P4-003.md\n@@ -11,7 +11,7 @@\n \n ## التفسير والحدود\n \n-تسند حزمة الأدلة المحلية تعريف حجم عقود CME وحدود استنتاج الشراء/البيع وفتح/إغلاق المراكز؛ لكنها لا تحفظ نص موضع “Active Periods” الذي يدعم تفسير الحجم كقرينة على النشاط/الاهتمام. لذلك عُلّق هذا التفسير في C04 إلى أن يُراجع النص الأصلي وموضعه مباشرةً، ولا يُعرض هنا كادعاء مدعوم. وجود حقل موسوم `Taker buy` في مخطط Binance لا يجيز استنتاج جهة المبادرة من إجمالي الحجم، ولا يعرّف جهة المبادرة في الأسواق الأخرى. والملاحظة عن غياب اختبار تجريبي في هذا الفرع تصف حزمة الأدلة المحفوظة فقط، لا كامل محتوى الصفحات الأصلية ولا نتيجة سوقية.\n+تقول CME تحت “Active Periods”: “Traders typically prefer higher volume times to trade, as it means that more traders are actively interested in buying and selling.” يدعم ذلك تفسيرًا ضيقًا لنشاط/اهتمام التداول ضمن سياق صفحة CME التعليمية عن العقود الآجلة فقط؛ لا يعدّ المشاركين الفريدين ولا يحدد صافي الاتجاه أو جهة المبادرة، وتقول “Summary” إن الحجم لا يوضح هل المتداولون يشترون أم يبيعون أو يفتحون أم يغلقون مركزًا. المقتطفان محفوظان مع URL والعنوان وزمن الاستخراج في `phase4.2/provenance/phase4.2.4-r1/source_captures/batch01_primary_source_passages.md`؛ البصمة للمقتطف المحلي لا لبايتات الناشر. لا يجيز حقل Binance الموسوم `Taker buy` استنتاج جهة المبادرة من إجمالي الحجم أو نقله إلى سوق آخر. وملاحظة غياب الاختبار التجريبي مقيدة بملفات الأدلة المحلية التي فُحصت، ولا تصف كامل المنشورات الأصلية أو نتيجة سوقية.\n \n ## إجراء مقترح، لا حقيقة مصدرية\n "
+    }
+  },
+  "lifecycle_status_guard": {
+    "knowledge_state_before_after": "DRAFT",
+    "approval_state_before_after": "PENDING",
+    "knowledge_layer_before_after": "ORGANIZED_KNOWLEDGE",
+    "states_changed": false,
+    "knowledge_approval_granted": false
+  },
+  "unresolved_review_discrepancy": {
+    "finding": "K-P4-002 reviewer F01 states the frozen source note line 23 calls [5] total base volume; the currently pinned R1 source note line 23 instead labels [5] Volume and explicitly treats formulas as conditional.",
+    "disposition": "NOT_REPRODUCED_AGAINST_PINNED_SOURCE_NOTE; no edit was made to the historical note; preserve as an unresolved reviewer-artifact/version discrepancy for fresh review."
+  },
+  "fresh_independent_review_after_r1": "PENDING; these modifications have not yet been independently accepted."
+}

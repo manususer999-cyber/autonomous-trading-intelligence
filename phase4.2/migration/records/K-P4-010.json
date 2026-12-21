@@ -27,7 +27,7 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Specification search adjustment and scope assumptions",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "الملخص و§1، ص 1097 وما يليها بحسب موضع المصدر المسجل في مذكرة تدقيق Phase 4.1.",
@@ -65,10 +65,10 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Specification search adjustment and scope assumptions",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
-          "claim_locator": "§2.a، ص 1100–1101، للـbenchmark والفرضية والمقارنة؛ §2.b لإجراء bootstrap، وفق تحديد مذكرة التدقيق.",
+          "claim_locator": "White (2000), §2.a “The Basic Framework” and §2.b “Basic Theory”; retrieved primary-source passage in phase4.2/provenance/phase4.2.4/source_captures/batch03/verified_source_passages.md.",
           "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
         }
       ],
@@ -103,10 +103,10 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "PBO definitions and CSCV procedure",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
-          "claim_locator": "التعريفان 2.1–2.2، ص 9–10؛ §3.1، ص 13.",
+          "claim_locator": "Bailey et al., Definitions 2.1–2.2 and §3.1; retrieved primary-source passage in phase4.2/provenance/phase4.2.4/source_captures/batch03/verified_source_passages.md.",
           "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
         }
       ],
@@ -141,10 +141,10 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "PBO definitions and CSCV procedure",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
-          "claim_locator": "الخوارزمية 2.3، ص 10–12.",
+          "claim_locator": "Bailey et al., Algorithm 2.3, pp. 10–12: T×N matrix, synchronous rows, subsample-estimable metric, even S equal-dimension row blocks; retrieved primary-source passage in phase4.2/provenance/phase4.2.4/source_captures/batch03/verified_source_passages.md.",
           "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
         }
       ],
@@ -179,7 +179,7 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Specification search adjustment and scope assumptions",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "لا يحدد المصدران نموذج تكلفة أو حقول سجل إلزامية؛ S-P4-12 §2 وS-P4-13 الخوارزمية 2.3 هي مواضع الطرق، ولا تسند هذا الإلزام.",
@@ -194,7 +194,7 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "PBO definitions and CSCV procedure",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "لا يحدد المصدران نموذج تكلفة أو حقول سجل إلزامية؛ S-P4-12 §2 وS-P4-13 الخوارزمية 2.3 هي مواضع الطرق، ولا تسند هذا الإلزام.",
@@ -232,7 +232,7 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "PBO definitions and CSCV procedure",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "لا يوجد موضع يقرر 200 حداً؛ §6، ص 25، يورد مثالاً آخر ولا يثبت عتبة كفاية عامة.",
@@ -270,10 +270,10 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "PBO definitions and CSCV procedure",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
-          "claim_locator": "§6، ص 25، تطبيق على سلسلة أسعار مولّدة عشوائياً؛ قصر نطاق النتيجة على المثال هو تفسير حدود التطبيق.",
+          "claim_locator": "Bailey et al., §6, p. 25, practical application using a random-walk-generated daily price series; retrieved primary-source passage in phase4.2/provenance/phase4.2.4/source_captures/batch03/verified_source_passages.md.",
           "support_verdict": "PARTIAL_SUPPORT_NARROW"
         }
       ],
@@ -308,7 +308,7 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Specification search adjustment and scope assumptions",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "لا يوجد موضع محدد في المصدرين يثبت صلاحية سوق/منصة كريبتو؛ النطاق المسجل في المصدرين هو طريقة إحصائية/مصفوفة تجارب لا تحقق كريبتو خاص.",
@@ -323,7 +323,7 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "PBO definitions and CSCV procedure",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "لا يوجد موضع محدد في المصدرين يثبت صلاحية سوق/منصة كريبتو؛ النطاق المسجل في المصدرين هو طريقة إحصائية/مصفوفة تجارب لا تحقق كريبتو خاص.",
@@ -375,10 +375,11 @@
     "إذا كانت السلاسل اصطناعية، يقتصر تفسير الناتج على مجموعة البيانات والآلية المولّدة المستخدمة."
   ],
   "exclusion_conditions": [
-    "لا تطبق الحسابات على درجات تصنيف/استرجاع أو عدد أمثلة مجردة من دون مصفوفة أداء/عوائد مناسبة.",
-    "لا تساوِ Reality Check بـCSCV/PBO: للأول benchmark واختبار فرضية التفوق؛ والثاني تقدير رتبي عبر تقسيمات IS/OOS.",
-    "لا تفسر PBO كاحتمال عام لفشل استراتيجية حية أو كضمان/تنبؤ للنجاح المستقبلي.",
-    "لا تعمم على كريبتو أو منصة أو إطار زمني بعينه دون بيانات واختبار يحقق شروط التطبيق."
+    "For White Reality Check, do not infer applicability from a score alone: the candidate set, performance comparison, benchmark, and method assumptions must be defined.",
+    "For CSCV/PBO, a label such as classification or retrieval does not itself determine applicability. The method needs compatible per-trial performance series in a T×N matrix with synchronous rows and a metric estimable on subsamples; a standalone score or example count is insufficient.",
+    "Do not equate Reality Check with CSCV/PBO: White tests a best-candidate comparison against a defined benchmark; CSCV estimates PBO from IS/OOS rank comparisons across partitions.",
+    "Do not interpret PBO as a general probability that a live strategy will fail or as a guarantee/prediction of future success.",
+    "Do not generalize to crypto, a particular venue, or timeframe without data and a test satisfying the method-specific conditions."
   ],
   "invalidation_conditions": [],
   "record_sources": [
@@ -391,7 +392,7 @@
       "published_at_utc": "",
       "retrieved_at_utc": "2026-12-09",
       "registry_claim_scope": "Specification search adjustment and scope assumptions",
-      "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+      "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
       "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
       "registry_status": "DRAFT",
       "claim_locator": "RECORD_LEVEL_ONLY: PR8 source_ids; not assigned to an individual claim",
@@ -406,7 +407,7 @@
       "published_at_utc": "",
       "retrieved_at_utc": "2026-12-09",
       "registry_claim_scope": "PBO definitions and CSCV procedure",
-      "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+      "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
       "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
       "registry_status": "DRAFT",
       "claim_locator": "RECORD_LEVEL_ONLY: PR8 source_ids; not assigned to an individual claim",
@@ -453,10 +454,10 @@
     {
       "test_id": "K-P4-010-CX",
       "kind": "COUNTEREXAMPLE",
-      "setup": "لا تتوفر طريقة مقارنة متوافقة مع White أو مدخلات أداء صالحة للتقسيم وفق CSCV/PBO؛ توجد أرقام تصنيف/استرجاع فقط من دون تعريف تجربة ومقياس ومصفوفة مناسبة.",
+      "setup": "لا تتوفر لـWhite مجموعة مرشحين ومقياس مقارنة وbenchmark معرّف؛ أو لا تتوفر لـCSCV مصفوفة أداء T×N ذات صفوف متزامنة ومقياس قابل للتقدير على الأجزاء. وجود درجة تصنيف/استرجاع منفردة أو عدد أمثلة وحده لا يكفي، ولا يُرفض المقياس لمجرد اسمه.",
       "expected": "INSUFFICIENT_DATA",
       "rationale": "نوع الأرقام وحده لا يجعل الاختبارين صالحين أو غير صالحين؛ الحكم يتوقف على بنية المدخلات المحددة لكل طريقة.",
-      "evidence_anchor": "S-P4-12 وS-P4-13 ضمن نطاق المنهجيتين كما لخصته ملاحظات PR #9.",
+      "evidence_anchor": "S-P4-12 abstract/§1 and §§2.a–2.b; S-P4-13 Algorithm 2.3; retrieved passages in phase4.2/provenance/phase4.2.4/source_captures/batch03/verified_source_passages.md. PR #9 notes are not used as an evidence anchor.",
       "independent_validity": "REVISED_AFTER_REVIEW"
     }
   ],
@@ -514,7 +515,7 @@
       },
       {
         "field": "search_limitations",
-        "value": "A single retrieval/classification score or a count of synthetic examples alone is insufficient; applicability depends on method-compatible experiments and inputs. Synthetic inputs are not excluded by themselves, but results apply to that setup. No future-performance guarantee follows.",
+        "value": "A standalone classification/retrieval score or example count is insufficient without method-compatible inputs. For White, define candidates, metric, and benchmark; for CSCV/PBO, provide a synchronized T×N performance matrix and apply the stated partition method. Synthetic inputs are not excluded by label, but conclusions remain limited to that setup. No future-performance guarantee follows.",
         "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
         "scope_gate": "Sources S-P4-12/S-P4-13 only: research-method definitions and procedure-specific inputs. No crypto/venue performance validation or universal experiment-count threshold."
@@ -636,7 +637,8 @@
     "Evidence strength is NOT_ASSESSED per atomic claim; PR8 evidence_grade is preserved raw and is not silently equated to that scale.",
     "Record-level source_ids are not assigned to claims; only reviewer claim-level source references are linked to claims.",
     "Approval state PENDING is a project-policy mapping; no owner approval exists and knowledge_state remains DRAFT.",
-    "Candidate ranking is qualitative review only and does not approve or activate the record."
+    "Candidate ranking is qualitative review only and does not approve or activate the record.",
+    "Phase 4.2.4 batch 06 historical-payload restoration: source_claim_payload restored exactly from the original reviewer artifact. Effective current wording remains in claims[].text/evidence_rationale/source_refs; prior edits and values are retained in batches 02-04 snapshots and change logs. No approval state or active card text changed."
   ],
   "candidate_assessment": {
     "shortlist_rank": null,

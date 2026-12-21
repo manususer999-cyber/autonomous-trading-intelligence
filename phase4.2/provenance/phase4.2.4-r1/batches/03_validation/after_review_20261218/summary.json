@@ -1,0 +1,161 @@
+{
+  "created_at_utc": "2026-12-18T09:02:11.261382+00:00",
+  "records_sha256": "54fb6fda0a90de4ee26a2bcf86097b00087924c85acec10e0946e6bb38e5605f",
+  "tests": {
+    "schema": {
+      "exit_code": 0,
+      "process_status": "PASS",
+      "artifact": "phase4.2/provenance/phase4.2.4-r1/batches/03_validation/after_review_20261218/schema.json",
+      "parsed_status": "PASS",
+      "counts": {
+        "records_checked": 13,
+        "status": "PASS"
+      }
+    },
+    "semantic": {
+      "exit_code": 1,
+      "process_status": "FAIL",
+      "artifact": "phase4.2/provenance/phase4.2.4-r1/batches/03_validation/after_review_20261218/semantic.json",
+      "parsed_status": "FAIL",
+      "counts": {
+        "status": "FAIL"
+      }
+    },
+    "migration": {
+      "exit_code": 0,
+      "process_status": "PASS",
+      "artifact": "phase4.2/provenance/phase4.2.4-r1/batches/03_validation/after_review_20261218/migration.json",
+      "parsed_status": null,
+      "counts": {
+        "result": "PASS_MIGRATION_ROUNDTRIP_AND_CANONICAL_CONSISTENCY"
+      }
+    },
+    "canonical_consistency": {
+      "exit_code": 1,
+      "process_status": "FAIL",
+      "artifact": "phase4.2/provenance/phase4.2.4-r1/batches/03_validation/after_review_20261218/canonical_consistency.json",
+      "parsed_status": null,
+      "counts": {
+        "negative_tests": {
+          "passed": 7,
+          "total": 7,
+          "cases": [
+            {
+              "name": "01 retrieval field missing scope gate",
+              "expected": "REJECT",
+              "result": "PASS",
+              "detected_errors": [
+                "K-P4-001: missing/out-of-scope gate for search_title",
+                "K-P4-001/K-P4-001-C01: registry mismatch S-P4-01.archive_hash",
+                "K-P4-001/K-P4-001-C02: registry mismatch S-P4-01.archive_hash"
+              ]
+            },
+            {
+              "name": "02 active claim without attribution",
+              "expected": "REJECT",
+              "result": "PASS",
+              "detected_errors": [
+                "K-P4-001/K-P4-001-C01: active claim has no source refs",
+                "K-P4-001/K-P4-001-C02: registry mismatch S-P4-01.archive_hash",
+                "K-P4-001/K-P4-001-C03: registry mismatch S-P4-02.archive_hash"
+              ]
+            },
+            {
+              "name": "03 suspended claim promoted into retrieval",
+              "expected": "REJECT",
+              "result": "PASS",
+              "detected_errors": [
+                "K-P4-001/K-P4-001-C01: registry mismatch S-P4-01.archive_hash",
+                "K-P4-001/K-P4-001-C02: registry mismatch S-P4-01.archive_hash",
+                "K-P4-001/K-P4-001-C03: registry mismatch S-P4-02.archive_hash"
+              ]
+            },
+            {
+              "name": "04 card/record scope mismatch",
+              "expected": "REJECT",
+              "result": "PASS",
+              "detected_errors": [
+                "K-P4-001/K-P4-001-C01: registry mismatch S-P4-01.archive_hash",
+                "K-P4-001/K-P4-001-C02: registry mismatch S-P4-01.archive_hash",
+                "K-P4-001/K-P4-001-C03: registry mismatch S-P4-02.archive_hash"
+              ]
+            },
+            {
+              "name": "05 hypothetical market example unlabelled",
+              "expected": "REJECT",
+              "result": "PASS",
+              "detected_errors": [
+                "K-P4-001/K-P4-001-C01: registry mismatch S-P4-01.archive_hash",
+                "K-P4-001/K-P4-001-C02: registry mismatch S-P4-01.archive_hash",
+                "K-P4-001/K-P4-001-C03: registry mismatch S-P4-02.archive_hash"
+              ]
+            },
+            {
+              "name": "06 duplicate retrieval path",
+              "expected": "REJECT",
+              "result": "PASS",
+              "detected_errors": [
+                "K-P4-001: duplicate/unjustified legacy retrieval path remains active",
+                "K-P4-001/K-P4-001-C01: registry mismatch S-P4-01.archive_hash",
+                "K-P4-001/K-P4-001-C02: registry mismatch S-P4-01.archive_hash"
+              ]
+            },
+            {
+              "name": "07 missing before/change history",
+              "expected": "REJECT",
+              "result": "PASS",
+              "detected_errors": [
+                "K-P4-001/K-P4-001-C01: registry mismatch S-P4-01.archive_hash",
+                "K-P4-001/K-P4-001-C02: registry mismatch S-P4-01.archive_hash",
+                "K-P4-001/K-P4-001-C03: registry mismatch S-P4-02.archive_hash"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "source_to_claim_preservation": {
+      "exit_code": 0,
+      "process_status": "PASS",
+      "artifact": "phase4.2/provenance/phase4.2.4-r1/batches/03_validation/after_review_20261218/source_to_claim_preservation.json",
+      "parsed_status": "PASS",
+      "counts": {
+        "status": "PASS",
+        "negative_tests": {
+          "passed": 4,
+          "total": 4,
+          "cases": [
+            {
+              "name": "mutated_historical_payload",
+              "result": "PASS_REJECTED",
+              "errors": [
+                "K-P4-004-C01 historical payload mismatch"
+              ]
+            },
+            {
+              "name": "missing_historical_status",
+              "result": "PASS_REJECTED",
+              "errors": [
+                "K-P4-005-C01 historical status missing"
+              ]
+            },
+            {
+              "name": "approve_without_owner_authority",
+              "result": "PASS_REJECTED",
+              "errors": [
+                "K-P4-004 lifecycle changed"
+              ]
+            },
+            {
+              "name": "mislocate_cont_footnote",
+              "result": "PASS_REJECTED",
+              "errors": [
+                "footnote 3 locator mismatch"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

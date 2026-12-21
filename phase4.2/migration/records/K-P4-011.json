@@ -27,10 +27,10 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Real-time periods and revised economic-data vintages",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
-          "claim_locator": "phase4_source_evidence.md، S-P4-14، السطور 85–89: وصف الأرشيف ومثال مراجعة قيمة يناير 1990؛ سجل المصدر: pr8_source_registry.csv، صف S-P4-14، claim_scope.",
+          "claim_locator": "ALFRED API documentation, example paragraph under ALFRED: January 1990 US unemployment rate reported as 5.3% on 1990-02-02 and revised to 5.4% on 1996-03-08; retrieved primary-page passage in phase4.2/provenance/phase4.2.4/source_captures/batch03/verified_source_passages.md.",
           "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
         }
       ],
@@ -65,7 +65,7 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Event/send/receive timestamps and provider-specific guarantees",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "phase4_source_evidence.md، S-P4-15، السطور 91–95: “Timestamps” وحقول ts_event وts_in_delta وts_recv؛ تقرير Phase 4.1، السطور 39–40 يحدد مواضع الحقول دون أن يحل محل المرجع.",
@@ -103,7 +103,7 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "MCAR/MAR/MNAR definitions and limits of observed-data diagnostics",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "phase4_source_evidence.md، S-P4-16، السطور 97–101: “Missing Data Mechanisms”، الجدول 1 والملحق A.1؛ تقرير Phase 4.1، السطور 40–41 يحدد الفقرة الخاصة بحدود التشخيص المرصود.",
@@ -141,7 +141,7 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Entities, activities, agents and derivations in provenance",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "phase4_source_evidence.md، S-P4-17، السطور 103–107؛ الأقسام 5.1–5.2 من PROV-DM، و5.2.1 و5.3 كما حددها تقرير Phase 4.1، السطر 42.",
@@ -162,11 +162,11 @@
     },
     {
       "claim_id": "K-P4-011-C05",
-      "text": "حفظ نسخة/معرّف artifact عند القرار وتسجيل وقت الاستلام المحلي وطريقة الاشتقاق إجراء ضبط مقترح؛ لا تنص المراجع على وجوبه العام ولا تثبت وحدها أنه يضمن سلامة اختبار point-in-time.",
+      "text": "يمكن اقتراح حفظ نسخة أو معرّف artifact ووقت الاستلام المحلي وطريقة الاشتقاق كضبط تحريري لاختبارات point-in-time؛ لا يقرر أي من المصادر الأربعة وجوب هذه الحقول أو أنها تضمن سلامة الاختبار.",
       "claim_type": "PROCEDURE",
       "evidence_type": "PROPOSED_PROCEDURE",
       "evidence_strength": "NOT_ASSESSED",
-      "evidence_rationale": "مراجعة المصدر: PARTIAL_SUPPORT_NARROW. إجراء التحرير: الإبقاء بوصفه اقتراحاً تحريرياً مشروطاً، مع فصل كل حقل عن تعريف المصدر وعدم نسبته إلى نص إلزامي أو نتيجة تجريبية.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "evidence_rationale": "هذا إجراء مقترح من محرر السجل، لا إجراء موحداً أو إلزامياً تقرره المصادر. كل مصدر يدعم فقط المفهوم المحدد في نطاقه؛ لا تثبت هذه المواضع اكتمال point-in-time أو صلاحية سوقية.",
       "review_disposition": "NARROW",
       "reviewer_support_verdict": "PARTIAL_SUPPORT_NARROW",
       "source_refs": [
@@ -179,10 +179,10 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Real-time periods and revised economic-data vintages",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
-          "claim_locator": "المواضع المحددة لكل مصدر أعلاه؛ phase4_source_evidence.md، السطور 121–123 يحدّ نطاق دعم المراجع ويمنع تحويل التوثيق إلى إثبات صلاحية سوقية.",
+          "claim_locator": "ALFRED API, description of real-time periods/vintages and the January 1990 unemployment example; captured passage in phase4.2/provenance/phase4.2.4/source_captures/batch03/verified_source_passages.md. Supports the economic-data vintage concept only, not local-receipt logging or a universal procedure.",
           "support_verdict": "PARTIAL_SUPPORT_NARROW"
         },
         {
@@ -194,10 +194,10 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Event/send/receive timestamps and provider-specific guarantees",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
-          "claim_locator": "المواضع المحددة لكل مصدر أعلاه؛ phase4_source_evidence.md، السطور 121–123 يحدّ نطاق دعم المراجع ويمنع تحويل التوثيق إلى إثبات صلاحية سوقية.",
+          "claim_locator": "Databento, Common Fields, Enums and Types, “Timestamps” and the definitions of ts_event, ts_in_delta and ts_recv; supports provider-specific timestamp meanings only, not user-side receipt logging or a universal procedure.",
           "support_verdict": "PARTIAL_SUPPORT_NARROW"
         },
         {
@@ -209,10 +209,10 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "MCAR/MAR/MNAR definitions and limits of observed-data diagnostics",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
-          "claim_locator": "المواضع المحددة لكل مصدر أعلاه؛ phase4_source_evidence.md، السطور 121–123 يحدّ نطاق دعم المراجع ويمنع تحويل التوثيق إلى إثبات صلاحية سوقية.",
+          "claim_locator": "Carpenter & Smuk, “Missing Data Mechanisms,” Table 1 and Appendix A.1; supports the model-dependent missingness concepts only, not an artifact-retention or point-in-time procedure.",
           "support_verdict": "PARTIAL_SUPPORT_NARROW"
         },
         {
@@ -224,10 +224,10 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Entities, activities, agents and derivations in provenance",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
-          "claim_locator": "المواضع المحددة لكل مصدر أعلاه؛ phase4_source_evidence.md، السطور 121–123 يحدّ نطاق دعم المراجع ويمنع تحويل التوثيق إلى إثبات صلاحية سوقية.",
+          "claim_locator": "W3C PROV-DM, §§5.1–5.3, including §5.2.1; supports the provenance representation model only, not a mandatory complete record or performance guarantee.",
           "support_verdict": "PARTIAL_SUPPORT_NARROW"
         }
       ],
@@ -241,7 +241,8 @@
         "locator": "المواضع المحددة لكل مصدر أعلاه؛ phase4_source_evidence.md، السطور 121–123 يحدّ نطاق دعم المراجع ويمنع تحويل التوثيق إلى إثبات صلاحية سوقية.",
         "source_id": "S-P4-14;S-P4-15;S-P4-16;S-P4-17",
         "support_verdict": "PARTIAL_SUPPORT_NARROW"
-      }
+      },
+      "source_claim_payload_status": "HISTORICAL_NON_EFFECTIVE"
     },
     {
       "claim_id": "K-P4-011-C06",
@@ -262,7 +263,7 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Real-time periods and revised economic-data vintages",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "pr8_source_registry.csv، صف S-P4-14، حقلا archive_hash وquality_notes؛ ويكرر سجل الأدلة المحلي هذا التحذير في السطر 3.",
@@ -283,11 +284,11 @@
     },
     {
       "claim_id": "K-P4-011-C07",
-      "text": "المراجع الأربعة لا تقدم مخططاً موحداً لكل منصات السوق/الكريبتو ولا نتيجة تحقق تجريبية تثبت أثر هذه الممارسات على الأداء أو الربحية.",
+      "text": "المواضع المسجلة هنا تتناول نسخ بيانات ALFRED الاقتصادية، وتعريفات Databento الخاصة بالطوابع الزمنية، وآليات الفقد الإحصائي، ونموذج PROV-DM؛ ولا تعرض اختباراً تجريبياً لهذه الاحتياطات على سوق كريبتو. هذا وصف لنطاق المراجع المسجلة في هذا السجل، لا نفي لوجود أدلة أخرى.",
       "claim_type": "INTERPRETATION",
       "evidence_type": "INTERPRETIVE_GUIDANCE",
       "evidence_strength": "NOT_ASSESSED",
-      "evidence_rationale": "مراجعة المصدر: PARTIAL_SUPPORT_NARROW. إجراء التحرير: الإبقاء كحد لنطاق الأدلة المتاحة، لا كإثبات تجريبي لعدم وجود أثر في جميع الأسواق؛ تعليق أي دعوى تطبيق أو أداء كريبتو.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "evidence_rationale": "تفسير محدود لموضوعات المصادر المسجلة وحدود ما تعرضه المقاطع المستشهد بها؛ لا يقرر أن هذه الأساليب عديمة الأثر ولا ينفي وجود دراسات أخرى. لا توجد هنا نتيجة اختبار أداء كريبتو.",
       "review_disposition": "NARROW",
       "reviewer_support_verdict": "PARTIAL_SUPPORT_NARROW",
       "source_refs": [
@@ -300,10 +301,10 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Real-time periods and revised economic-data vintages",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
-          "claim_locator": "phase4_source_evidence.md، السطور 89، 95، 101، 107، والحدود العامة في السطر 123؛ أوصاف نطاق المصادر في pr8_source_registry.csv، الصفوف S-P4-14 إلى S-P4-17.",
+          "claim_locator": "ALFRED API, description of real-time periods/vintages and the January 1990 unemployment example; captured passage in phase4.2/provenance/phase4.2.4/source_captures/batch03/verified_source_passages.md. Supports the economic-data vintage concept only, not local-receipt logging or a universal procedure.",
           "support_verdict": "PARTIAL_SUPPORT_NARROW"
         },
         {
@@ -315,10 +316,10 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Event/send/receive timestamps and provider-specific guarantees",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
-          "claim_locator": "phase4_source_evidence.md، السطور 89، 95، 101، 107، والحدود العامة في السطر 123؛ أوصاف نطاق المصادر في pr8_source_registry.csv، الصفوف S-P4-14 إلى S-P4-17.",
+          "claim_locator": "Databento, Common Fields, Enums and Types, “Timestamps” and the definitions of ts_event, ts_in_delta and ts_recv; supports provider-specific timestamp meanings only, not user-side receipt logging or a universal procedure.",
           "support_verdict": "PARTIAL_SUPPORT_NARROW"
         },
         {
@@ -330,10 +331,10 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "MCAR/MAR/MNAR definitions and limits of observed-data diagnostics",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
-          "claim_locator": "phase4_source_evidence.md، السطور 89، 95، 101، 107، والحدود العامة في السطر 123؛ أوصاف نطاق المصادر في pr8_source_registry.csv، الصفوف S-P4-14 إلى S-P4-17.",
+          "claim_locator": "Carpenter & Smuk, “Missing Data Mechanisms,” Table 1 and Appendix A.1; supports the model-dependent missingness concepts only, not an artifact-retention or point-in-time procedure.",
           "support_verdict": "PARTIAL_SUPPORT_NARROW"
         },
         {
@@ -345,10 +346,10 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Entities, activities, agents and derivations in provenance",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
-          "claim_locator": "phase4_source_evidence.md، السطور 89، 95، 101، 107، والحدود العامة في السطر 123؛ أوصاف نطاق المصادر في pr8_source_registry.csv، الصفوف S-P4-14 إلى S-P4-17.",
+          "claim_locator": "W3C PROV-DM, §§5.1–5.3, including §5.2.1; supports the provenance representation model only, not a mandatory complete record or performance guarantee.",
           "support_verdict": "PARTIAL_SUPPORT_NARROW"
         }
       ],
@@ -362,7 +363,8 @@
         "locator": "phase4_source_evidence.md، السطور 89، 95، 101، 107، والحدود العامة في السطر 123؛ أوصاف نطاق المصادر في pr8_source_registry.csv، الصفوف S-P4-14 إلى S-P4-17.",
         "source_id": "S-P4-14;S-P4-15;S-P4-16;S-P4-17",
         "support_verdict": "PARTIAL_SUPPORT_NARROW"
-      }
+      },
+      "source_claim_payload_status": "HISTORICAL_NON_EFFECTIVE"
     }
   ],
   "knowledge_state": "DRAFT",
@@ -424,7 +426,7 @@
       "published_at_utc": "",
       "retrieved_at_utc": "2026-12-09",
       "registry_claim_scope": "Real-time periods and revised economic-data vintages",
-      "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+      "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
       "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
       "registry_status": "DRAFT",
       "claim_locator": "RECORD_LEVEL_ONLY: PR8 source_ids; not assigned to an individual claim",
@@ -439,7 +441,7 @@
       "published_at_utc": "",
       "retrieved_at_utc": "2026-12-09",
       "registry_claim_scope": "Event/send/receive timestamps and provider-specific guarantees",
-      "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+      "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
       "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
       "registry_status": "DRAFT",
       "claim_locator": "RECORD_LEVEL_ONLY: PR8 source_ids; not assigned to an individual claim",
@@ -454,7 +456,7 @@
       "published_at_utc": "",
       "retrieved_at_utc": "2026-12-09",
       "registry_claim_scope": "MCAR/MAR/MNAR definitions and limits of observed-data diagnostics",
-      "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+      "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
       "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
       "registry_status": "DRAFT",
       "claim_locator": "RECORD_LEVEL_ONLY: PR8 source_ids; not assigned to an individual claim",
@@ -469,7 +471,7 @@
       "published_at_utc": "",
       "retrieved_at_utc": "2026-12-09",
       "registry_claim_scope": "Entities, activities, agents and derivations in provenance",
-      "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+      "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
       "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
       "registry_status": "DRAFT",
       "claim_locator": "RECORD_LEVEL_ONLY: PR8 source_ids; not assigned to an individual claim",
@@ -515,7 +517,7 @@
       "setup": "في تحليل مؤشر اقتصادي، يحتفظ الباحث بنسخة ALFRED المتاحة عند تاريخ القرار وبنسخة منقحة لاحقاً منفصلة، ويسجل الفترة المرجعية لكل منهما.",
       "expected": "APPLIES",
       "rationale": "هذا يطابق ما يوضحه ALFRED عن الفترات/النسخ الواقعية ومثال القيمة الاقتصادية التي نُشرت ثم نُقحت، دون تعميمه على أسعار السوق.",
-      "evidence_anchor": "S-P4-14، phase4_source_evidence.md، السطور 85–89: وصف أرشيف ALFRED ومثال مراجعة يناير 1990.",
+      "evidence_anchor": "S-P4-14, ALFRED API documentation, example paragraph: 5.3% on 1990-02-02 and 5.4% on 1996-03-08 for January 1990; retrieved passage in phase4.2/provenance/phase4.2.4/source_captures/batch03/verified_source_passages.md.",
       "independent_validity": "PASS"
     },
     {
@@ -589,7 +591,7 @@
       },
       {
         "field": "search_examples",
-        "value": "Limited source example: ALFRED shows a January 1990 unemployment value of 5.3% in the February 2, 1990 vintage and a revised 5.4% value on March 8, 1996. This illustrates economic-data vintages only, not crypto-market data or backtest performance.",
+        "value": "ALFRED documentation example for economic data only: January 1990 US unemployment rate reported as 5.3% on 1990-02-02 and revised to 5.4% on 1996-03-08. Source locator: ALFRED API documentation example paragraph; retrieved text recorded in phase4.2/provenance/phase4.2.4/source_captures/batch03/verified_source_passages.md. This does not establish a revision rule for crypto-market data or backtest performance.",
         "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
         "scope_gate": "Sources S-P4-14 through S-P4-17 only: source-specific ALFRED, Databento, missingness, and PROV-DM material. No universal crypto/market schema or performance claim."
@@ -730,7 +732,8 @@
     "Evidence strength is NOT_ASSESSED per atomic claim; PR8 evidence_grade is preserved raw and is not silently equated to that scale.",
     "Record-level source_ids are not assigned to claims; only reviewer claim-level source references are linked to claims.",
     "Approval state PENDING is a project-policy mapping; no owner approval exists and knowledge_state remains DRAFT.",
-    "Candidate ranking is qualitative review only and does not approve or activate the record."
+    "Candidate ranking is qualitative review only and does not approve or activate the record.",
+    "Phase 4.2.4 batch 06 historical-payload restoration: source_claim_payload restored exactly from the original reviewer artifact. Effective current wording remains in claims[].text/evidence_rationale/source_refs; prior edits and values are retained in batches 02-04 snapshots and change logs. No approval state or active card text changed."
   ],
   "candidate_assessment": {
     "shortlist_rank": 4,

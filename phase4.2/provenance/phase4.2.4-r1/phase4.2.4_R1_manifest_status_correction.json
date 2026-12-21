@@ -1,0 +1,38 @@
+{
+  "artifact": "phase4.2.4_R1_manifest_status_correction",
+  "recorded_at_utc": "2026-12-16T13:44:00Z",
+  "corrects_without_overwriting": "phase4.2/provenance/phase4.2.4-r1/phase4.2.4_R1_frozen_candidate_import_manifest.json",
+  "corrected_manifest_sha256": "dc7199e3e74be637682039bf82ccbc55c8cb6a9f06d544d7743e15a071176fc7",
+  "reason": "The frozen import manifest reports approval_lifecycle_status_check=PASS_NO_CHANGE and includes per-claim approval_fields_unchanged booleans, but the actual schema stores knowledge_state and approval_state at the record top level, not on claim objects. Its displayed top_level check records knowledge_layer only. That assertion is therefore not valid evidence for lifecycle-state preservation and is retained only as historical metadata.",
+  "verification": {
+    "repository": "manususer999-cyber/autonomous-trading-intelligence",
+    "pr14_head_commit": "bddfa980a6a0d5cec5f32d28324f19df60d37a7c",
+    "pinned_candidate_commit": "55516004a607821eb7d65852dd24c21bdea0ae0c",
+    "method": "Read each actual phase4.2/migration/records/K-P4-NNN.json with git show at both commits and compare the schema-defined top-level fields knowledge_state, approval_state, and knowledge_layer.",
+    "result": "All 13 records have knowledge_state DRAFT, approval_state PENDING, and knowledge_layer ORGANIZED_KNOWLEDGE at both commits. No record-level lifecycle field changed.",
+    "records": [
+      {"knowledge_id":"K-P4-001","knowledge_state":"DRAFT","approval_state":"PENDING","knowledge_layer":"ORGANIZED_KNOWLEDGE","lifecycle_fields_unchanged":true},
+      {"knowledge_id":"K-P4-002","knowledge_state":"DRAFT","approval_state":"PENDING","knowledge_layer":"ORGANIZED_KNOWLEDGE","lifecycle_fields_unchanged":true},
+      {"knowledge_id":"K-P4-003","knowledge_state":"DRAFT","approval_state":"PENDING","knowledge_layer":"ORGANIZED_KNOWLEDGE","lifecycle_fields_unchanged":true},
+      {"knowledge_id":"K-P4-004","knowledge_state":"DRAFT","approval_state":"PENDING","knowledge_layer":"ORGANIZED_KNOWLEDGE","lifecycle_fields_unchanged":true},
+      {"knowledge_id":"K-P4-005","knowledge_state":"DRAFT","approval_state":"PENDING","knowledge_layer":"ORGANIZED_KNOWLEDGE","lifecycle_fields_unchanged":true},
+      {"knowledge_id":"K-P4-006","knowledge_state":"DRAFT","approval_state":"PENDING","knowledge_layer":"ORGANIZED_KNOWLEDGE","lifecycle_fields_unchanged":true},
+      {"knowledge_id":"K-P4-007","knowledge_state":"DRAFT","approval_state":"PENDING","knowledge_layer":"ORGANIZED_KNOWLEDGE","lifecycle_fields_unchanged":true},
+      {"knowledge_id":"K-P4-008","knowledge_state":"DRAFT","approval_state":"PENDING","knowledge_layer":"ORGANIZED_KNOWLEDGE","lifecycle_fields_unchanged":true},
+      {"knowledge_id":"K-P4-009","knowledge_state":"DRAFT","approval_state":"PENDING","knowledge_layer":"ORGANIZED_KNOWLEDGE","lifecycle_fields_unchanged":true},
+      {"knowledge_id":"K-P4-010","knowledge_state":"DRAFT","approval_state":"PENDING","knowledge_layer":"ORGANIZED_KNOWLEDGE","lifecycle_fields_unchanged":true},
+      {"knowledge_id":"K-P4-011","knowledge_state":"DRAFT","approval_state":"PENDING","knowledge_layer":"ORGANIZED_KNOWLEDGE","lifecycle_fields_unchanged":true},
+      {"knowledge_id":"K-P4-012","knowledge_state":"DRAFT","approval_state":"PENDING","knowledge_layer":"ORGANIZED_KNOWLEDGE","lifecycle_fields_unchanged":true},
+      {"knowledge_id":"K-P4-013","knowledge_state":"DRAFT","approval_state":"PENDING","knowledge_layer":"ORGANIZED_KNOWLEDGE","lifecycle_fields_unchanged":true}
+    ],
+    "separate_classification_difference": {
+      "knowledge_id": "K-P4-012",
+      "field": "classification.concept_tags",
+      "pr14_value": ["risk", "invalidation", "scenario", "execution"],
+      "pinned_candidate_value": ["stop_orders", "order_execution", "kelly_criterion", "logarithmic_growth"],
+      "interpretation": "This is a classification/tag change, not a knowledge_state, approval_state, or knowledge_layer change. It is disclosed separately and is not treated as approval evidence."
+    }
+  },
+  "claim_level_note": "The claim-level approval_fields_unchanged values in the original import manifest must not be relied upon: the schema defines no per-claim approval_state or knowledge_state fields. This correction does not rewrite the old manifest or any source history.",
+  "r1_safeguard": "Subsequent R1 edits leave every record knowledge_state=DRAFT and approval_state=PENDING; verification is performed from those top-level fields, not per-claim placeholders."
+}

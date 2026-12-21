@@ -1,0 +1,162 @@
+{
+  "validation_layer": "Source-to-claim and historical payload integrity; deterministic, not independent content review",
+  "command": "python3 phase4.2/provenance/phase4.2.4-r1/batches/02_validate_source_claims.py",
+  "exit_code": 0,
+  "result": {
+    "validator": "Phase 4.2.4-R1 batch-02 source-to-claim and preservation checks",
+    "baseline_commit": "0a01b4d01d4cdee1331650e7f5a799695bb672e9",
+    "status": "PASS",
+    "checks": {
+      "passed": 21,
+      "total": 21,
+      "cases": [
+        {
+          "name": "historical_source_claim_payloads_byte-structure_equal_pinned_baseline",
+          "result": "PASS",
+          "detail": ""
+        },
+        {
+          "name": "knowledge_and_approval_lifecycle_unchanged",
+          "result": "PASS",
+          "detail": ""
+        },
+        {
+          "name": "all_affected_claim_payloads_explicitly_historical",
+          "result": "PASS",
+          "detail": ""
+        },
+        {
+          "name": "claim_source_identity_matches_record_source",
+          "result": "PASS",
+          "detail": ""
+        },
+        {
+          "name": "R1_overlay_targets_resolve_to_pinned_sources_and_cited_claims",
+          "result": "PASS",
+          "detail": ""
+        },
+        {
+          "name": "retained_source_artifact_hashes",
+          "result": "PASS",
+          "detail": ""
+        },
+        {
+          "name": "StockCharts_note_hash_matches_overlay",
+          "result": "PASS",
+          "detail": "overlay=c4fd329b962d7b921562ee649cde303c1dc40060d473010445f0d615bed3bfc3 note=c4fd329b962d7b921562ee649cde303c1dc40060d473010445f0d615bed3bfc3"
+        },
+        {
+          "name": "StockCharts_direct_extraction_hash_matches_overlay",
+          "result": "PASS",
+          "detail": "719fd5d6c137bfbb536ef868283771f318bc71f1e31bae722ca1e235fba21e29"
+        },
+        {
+          "name": "StockCharts_extraction_contains_first_value_scale_and_spike_caveat",
+          "result": "PASS",
+          "detail": "first value, thousands scale, absolute-value statement, and settling-period warning"
+        },
+        {
+          "name": "Binance_REST_extraction_contains_documented_Kline_fields_and_timezone_parameter",
+          "result": "PASS",
+          "detail": "Kline field labels and timeZone parameter are present in direct extraction"
+        },
+        {
+          "name": "Binance_WebSocket_extraction_contains_m_definition_and_aggregate_trade_scope",
+          "result": "PASS",
+          "detail": "Trade Streams m wording and single-taker-order aggregate description"
+        },
+        {
+          "name": "pandas_extraction_contains_resample_bin_and_alignment_parameters",
+          "result": "PASS",
+          "detail": "closed/label and origin/offset parameter definitions"
+        },
+        {
+          "name": "K004_C02_source_claim_matches_extracted_first-value-and-caveat",
+          "result": "PASS",
+          "detail": "In StockCharts’ worked example, the first OBV value equals the first period’s positive or negative volume; the displayed 8,200 is in thousands. The source says OBV’s absolute value is not important and warns that a volume spike can cause a sharp move requiring a settling period. These are source-specific explanatory statements, not a pivot rule or a performance result."
+        },
+        {
+          "name": "K004_C02_effective_claim_supported_by_retained_direct_passage",
+          "result": "PASS",
+          "detail": "In StockCharts’ worked example, the first OBV value equals the first period’s positive or negative volume; the displayed 8,200 is in thousands. The source says OBV’s absolute value is not important and warns that a volume spike can cause a sharp move requiring a settling period. These are source-specific explanatory statements, not a pivot rule or a performance result."
+        },
+        {
+          "name": "K004_C06_completed-close-rule_marked_editorial",
+          "result": "PASS",
+          "detail": "Editorial reproducibility proposal, not source-mandated protocol. StockCharts describes close-to-close comparison and period volume but does not prescribe venue/unit metadata, pivot algorithms, or completed-bar filtering. The completed-close requirement is explicitly an added procedure for stable snapshots."
+        },
+        {
+          "name": "K005_C07_formula_not_activated",
+          "result": "PASS",
+          "detail": "SUSPEND"
+        },
+        {
+          "name": "K005_C08_remains_scope_limited",
+          "result": "PASS",
+          "detail": "The Binance Spot Kline response is an aggregate interval record and does not itself provide event-by-event execution-side labels needed for the stated signed-flow construction. The OFI definition in Cont et al. requires best bid/ask and queue-quantity changes. This is a comparison of required inputs, not a source claim of empirical equivalence or predictive value."
+        },
+        {
+          "name": "Cont_footnote_3_located_in_section_3_2",
+          "result": "PASS",
+          "detail": "Abstract; §§2.2–2.3; §3.1 sample; §3.2 empirical findings and footnote 3 caveat; §5 conclusion. Footnote 3 is in §3.2.; Cont et al. §3.2 empirical findings, including footnote 3; §3.1 study sample; §5 conclusion. Footnote 3 is located in §3.2."
+        },
+        {
+          "name": "K006_C08_to_C10_remain_suspended",
+          "result": "PASS",
+          "detail": "C08-C10 remain suspended"
+        },
+        {
+          "name": "K007_C05_effective_claim_remains_narrow",
+          "result": "PASS",
+          "detail": "Binance Spot Kline documents a timeZone parameter and response fields [0] Open time and [6] Close time; this claim does not specify consumer receipt time or guarantee finality."
+        },
+        {
+          "name": "runtime_not_claimed_by_static_validator",
+          "result": "PASS",
+          "detail": "This validator checks artifacts only; actual Retrieval Runtime and lifecycle behavior remain NOT_RUN_BLOCKED."
+        }
+      ]
+    },
+    "negative_tests": {
+      "passed": 4,
+      "total": 4,
+      "cases": [
+        {
+          "name": "mutated_historical_payload",
+          "result": "PASS_REJECTED",
+          "errors": [
+            "K-P4-004-C01 historical payload mismatch"
+          ]
+        },
+        {
+          "name": "missing_historical_status",
+          "result": "PASS_REJECTED",
+          "errors": [
+            "K-P4-005-C01 historical status missing"
+          ]
+        },
+        {
+          "name": "approve_without_owner_authority",
+          "result": "PASS_REJECTED",
+          "errors": [
+            "K-P4-004 lifecycle changed"
+          ]
+        },
+        {
+          "name": "mislocate_cont_footnote",
+          "result": "PASS_REJECTED",
+          "errors": [
+            "footnote 3 locator mismatch"
+          ]
+        }
+      ]
+    },
+    "limitations": [
+      "This is deterministic repository and artifact integrity validation, not an independent source reviewer.",
+      "Extraction hashes identify Markdown text; no publisher-signed byte hashes are claimed.",
+      "It does not execute Retrieval Runtime, lifecycle filtering, or generated answers.",
+      "It does not establish crypto-market performance or predictive validity."
+    ]
+  },
+  "stderr": ""
+}

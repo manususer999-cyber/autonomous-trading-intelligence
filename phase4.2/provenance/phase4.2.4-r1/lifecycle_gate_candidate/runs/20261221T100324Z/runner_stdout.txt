@@ -1,0 +1,26 @@
+{
+  "status": "CANDIDATE_PATCH_TESTS_PASS_NOT_INTEGRATED",
+  "actual_canonical_operational_zero": true,
+  "baseline_leak_observed": true,
+  "baseline_leak_cases": [
+    "2",
+    "3",
+    "4",
+    "7",
+    "9",
+    "11",
+    "13",
+    "fixture_positive"
+  ],
+  "patched_mutation_zero_leak": true,
+  "positive_fixture_pass": true,
+  "gate_unit_test_exit": 0,
+  "phase4_regressions": {
+    "test_weighted_retrieval.py": 0,
+    "test_phase4_diagnostic.py": 0
+  },
+  "patch_sha256": "f982b0f0d865d70cad9c047f7567724b6b7ef52d8dc97264c5fa31076ee28fba",
+  "results_sha256": "8ae22bffac57f44c44153b168892cfdf18495549d94b7f4fe8818c09d2a329bc",
+  "results_path": "/tmp/phase4.2.4-r1-rerun-20261221T100324Z/phase4.2/provenance/phase4.2.4-r1/lifecycle_gate_candidate/phase4_lifecycle_gate_candidate_results.json",
+  "temporary_root": "/tmp/ati_phase4_lifecycle_gate_candidate_eut39eep"
+}

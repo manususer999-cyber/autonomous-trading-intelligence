@@ -1,0 +1,24 @@
+tested_sha=d0c08b5112547e560c8b043846a7ba9e32be10cb
+working_branch=phase4.2.4-r1/targeted-remediation-20261216
+
+$ python3 -m py_compile scripts/knowledge_core.py scripts/retrieve_knowledge.py tests/test_canonical_retrieval_runtime.py
+EXIT_CODE=0
+
+$ python3 -m unittest -v tests.test_canonical_retrieval_runtime
+test_current_synthetic_owner_approval_can_retrieve (tests.test_canonical_retrieval_runtime.CanonicalRuntimeE2E.test_current_synthetic_owner_approval_can_retrieve) ... ok
+test_owner_comment_must_match_record_and_be_merged_to_main (tests.test_canonical_retrieval_runtime.CanonicalRuntimeE2E.test_owner_comment_must_match_record_and_be_merged_to_main) ... ok
+test_packet_scope_is_mandatory (tests.test_canonical_retrieval_runtime.CanonicalRuntimeE2E.test_packet_scope_is_mandatory) ... ok
+test_pending_record_is_excluded_and_legacy_approval_is_ignored (tests.test_canonical_retrieval_runtime.CanonicalRuntimeE2E.test_pending_record_is_excluded_and_legacy_approval_is_ignored) ... ok
+test_registry_metadata_mismatch_is_fail_closed (tests.test_canonical_retrieval_runtime.CanonicalRuntimeE2E.test_registry_metadata_mismatch_is_fail_closed) ... ok
+test_revoked_or_invalid_claim_is_rejected (tests.test_canonical_retrieval_runtime.CanonicalRuntimeE2E.test_revoked_or_invalid_claim_is_rejected) ... ok
+test_stale_approved_content_is_rejected (tests.test_canonical_retrieval_runtime.CanonicalRuntimeE2E.test_stale_approved_content_is_rejected) ... ok
+test_unstructured_applicability_prose_fails_closed (tests.test_canonical_retrieval_runtime.CanonicalRuntimeE2E.test_unstructured_applicability_prose_fails_closed) ... ok
+test_wrong_pin_and_record_jsonl_disagreement_block (tests.test_canonical_retrieval_runtime.CanonicalRuntimeE2E.test_wrong_pin_and_record_jsonl_disagreement_block) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 3.998s
+
+OK
+EXIT_CODE=0
+
+No Retrieval run was made against the real main/origin/main corpus.

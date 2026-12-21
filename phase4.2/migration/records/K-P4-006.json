@@ -10,11 +10,11 @@
   "claims": [
     {
       "claim_id": "K-P4-006-C01",
-      "text": "في منتج CME، يجمع MBP الكمية وعدد الأوامر بحسب مستوى السعر ضمن عمق معلن، بينما يقدم MBO معلومات على مستوى الأمر وموضع الطابور بتفصيل أكبر.",
+      "text": "في منتج CME، لا ينشر MBP إلا ملخص أعلى 10 مستويات سعرية، ويعرض إجمالي الكمية وعدد الأوامر لكل مستوى. أما MBO فيوفر الأوامر الفردية عبر مستويات السعر، ويمكن تحديد ترتيب/موضع الطابور باستخدام OrderID وPriorityID.",
       "claim_type": "FACT",
       "evidence_type": "DIRECT_SOURCE_STATEMENT",
       "evidence_strength": "NOT_ASSESSED",
-      "evidence_rationale": "مراجعة المصدر: DIRECT_SUPPORT_WITHIN_SCOPE. إجراء التحرير: الإبقاء مع تقييد العبارة صراحة بمنتج CME وعدم تعميم حقولها أو حدودها على كل منصة.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "evidence_rationale": "CME FAQ “Background” و“MBP versus MBO” يذكران صراحة حد MBP لأعلى 10 مستويات وإجمالي الكمية وعدد الأوامر، ويميزان MBO بأوامر فردية عبر المستويات ومعلومات الطابور عبر OrderID/PriorityID. يظل الادعاء خاصاً بمنتج CME.",
       "review_disposition": "RETAIN_WITHIN_SCOPE",
       "reviewer_support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE",
       "source_refs": [
@@ -26,16 +26,18 @@
           "source_type": "official_market_data_docs",
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
-          "registry_claim_scope": "MBP versus MBO data structure and scope",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
-          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_claim_scope": "CME FAQ “Background” and “MBP versus MBO”: MBP disseminates summary for the top 10 price levels, with total quantity and order count per level; MBO provides individual orders across price levels and queue-position information using OrderID/PriorityID.",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "quality_notes": "Rechecked 2026-12-15 from the direct public-page extraction. Retained S-P4-09.extracted.md is a 1764-byte excerpt transcription (sha256:d9e263018b34e6f940c392b24bbc3fa4b4458d97d29108fc79d27086c59f4f98), not raw HTML; the complete extraction was directly read during source review. archive_hash continues to identify the older local evidence note, not upstream bytes. Claims remain DRAFT.",
           "registry_status": "DRAFT",
-          "claim_locator": "Background؛ MBP versus MBO",
+          "claim_locator": "CME Group, Market by Order FAQ, “Background” and “MBP versus MBO”: MBP top 10 levels and aggregate quantity/order count; MBO individual orders at all price levels, with queue information from OrderID/PriorityID.",
           "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
         }
       ],
       "unresolved_source_labels": [],
-      "internal_refs": [],
+      "internal_refs": [
+        "phase4.2/provenance/phase4.2.4/batches/02_source_verification.md"
+      ],
       "source_claim_payload": {
         "claim": "في منتج CME، يجمع MBP الكمية وعدد الأوامر بحسب مستوى السعر ضمن عمق معلن، بينما يقدم MBO معلومات على مستوى الأمر وموضع الطابور بتفصيل أكبر.",
         "claim_type": "FACT",
@@ -44,7 +46,8 @@
         "locator": "Background؛ MBP versus MBO",
         "source_id": "S-P4-09",
         "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
-      }
+      },
+      "source_claim_payload_status": "HISTORICAL_NON_EFFECTIVE"
     },
     {
       "claim_id": "K-P4-006-C02",
@@ -52,7 +55,7 @@
       "claim_type": "FACT",
       "evidence_type": "DIRECT_SOURCE_STATEMENT",
       "evidence_strength": "NOT_ASSESSED",
-      "evidence_rationale": "مراجعة المصدر: DIRECT_SUPPORT_WITHIN_SCOPE. إجراء التحرير: الإبقاء كمثال خاص ببيانات الدراسة وأسهمها، لا كتعريف عالمي لكل مزودي السوق.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "evidence_rationale": "Cont et al. §3.1 directly describes one calendar month (April 2010), 50 randomly selected S&P 500 stocks, and separate TAQ consolidated quotes and consolidated trades databases. The claim remains limited to this study data.",
       "review_disposition": "RETAIN_WITHIN_SCOPE",
       "reviewer_support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE",
       "source_refs": [
@@ -64,16 +67,18 @@
           "source_type": "academic_paper",
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
-          "registry_claim_scope": "Sections 2.1-2.3 and 5; OFI definition, sample-specific result and caveat",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
-          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_claim_scope": "§2.1–2.3: OFI/event definition and model; §3.1: April 2010 TAQ sample; §3.2: empirical findings and footnote 3 caveat; §5: conclusion. Footnote 3 is located in §3.2, not §5.",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "quality_notes": "Rechecked against the retained arXiv PDF response and layout-preserving text extraction; response sha256:40d1d5f0baf7944a1b9f4c12d3644038e657acf4a3dfb500b2057c2269edd25f, text sha256:6701dfbffcc25d088c57aad4c1ebe6add17073eef5600038fa4bfc75fc995651. The current tool-returned extraction hash is recorded in the batch-02 source note and is not a publisher-signed digest. §3.2 contains footnote 3; claims remain DRAFT.",
           "registry_status": "DRAFT",
-          "claim_locator": "§3.1، وصف بيانات TAQ ومجموعتي consolidated quotes وconsolidated trades",
+          "claim_locator": "Cont et al., §3.1 “The trades and quotes (TAQ) data”: sample selection and separate TAQ consolidated quotes / consolidated trades databases; quote and trade field descriptions.",
           "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
         }
       ],
       "unresolved_source_labels": [],
-      "internal_refs": [],
+      "internal_refs": [
+        "phase4.2/provenance/phase4.2.4/batches/02_source_verification.md"
+      ],
       "source_claim_payload": {
         "claim": "في بيانات الدراسة، عُرضت بيانات consolidated quotes وconsolidated trades كقاعدتي بيانات منفصلتين؛ ووصفت trades بوقت وسعر وحجم.",
         "claim_type": "FACT",
@@ -82,7 +87,8 @@
         "locator": "§3.1، وصف بيانات TAQ ومجموعتي consolidated quotes وconsolidated trades",
         "source_id": "S-P4-08",
         "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
-      }
+      },
+      "source_claim_payload_status": "HISTORICAL_NON_EFFECTIVE"
     },
     {
       "claim_id": "K-P4-006-C03",
@@ -102,9 +108,9 @@
           "source_type": "academic_paper",
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
-          "registry_claim_scope": "Sections 2.1-2.3 and 5; OFI definition, sample-specific result and caveat",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
-          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_claim_scope": "§2.1–2.3: OFI/event definition and model; §3.1: April 2010 TAQ sample; §3.2: empirical findings and footnote 3 caveat; §5: conclusion. Footnote 3 is located in §3.2, not §5.",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "quality_notes": "Rechecked against the retained arXiv PDF response and layout-preserving text extraction; response sha256:40d1d5f0baf7944a1b9f4c12d3644038e657acf4a3dfb500b2057c2269edd25f, text sha256:6701dfbffcc25d088c57aad4c1ebe6add17073eef5600038fa4bfc75fc995651. The current tool-returned extraction hash is recorded in the batch-02 source note and is not a publisher-signed digest. §3.2 contains footnote 3; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "§2.1، أحداث تغير الطابور وتعريف OFI",
           "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
@@ -120,7 +126,8 @@
         "locator": "§2.1، أحداث تغير الطابور وتعريف OFI",
         "source_id": "S-P4-08",
         "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
-      }
+      },
+      "source_claim_payload_status": "HISTORICAL_NON_EFFECTIVE"
     },
     {
       "claim_id": "K-P4-006-C04",
@@ -140,9 +147,9 @@
           "source_type": "academic_paper",
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
-          "registry_claim_scope": "Sections 2.1-2.3 and 5; OFI definition, sample-specific result and caveat",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
-          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_claim_scope": "§2.1–2.3: OFI/event definition and model; §3.1: April 2010 TAQ sample; §3.2: empirical findings and footnote 3 caveat; §5: conclusion. Footnote 3 is located in §3.2, not §5.",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "quality_notes": "Rechecked against the retained arXiv PDF response and layout-preserving text extraction; response sha256:40d1d5f0baf7944a1b9f4c12d3644038e657acf4a3dfb500b2057c2269edd25f, text sha256:6701dfbffcc25d088c57aad4c1ebe6add17073eef5600038fa4bfc75fc995651. The current tool-returned extraction hash is recorded in the batch-02 source note and is not a publisher-signed digest. §3.2 contains footnote 3; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "§2.1 لتعدد أسباب انخفاض الطابور؛ §3.1 لفصل بيانات quotes عن trades. لا يقدم المصدر موضعاً يقرر حرفياً قاعدة عامة عن النية أو التنفيذ اللاحق.",
           "support_verdict": "PARTIAL_SUPPORT_NARROW"
@@ -158,7 +165,8 @@
         "locator": "§2.1 لتعدد أسباب انخفاض الطابور؛ §3.1 لفصل بيانات quotes عن trades. لا يقدم المصدر موضعاً يقرر حرفياً قاعدة عامة عن النية أو التنفيذ اللاحق.",
         "source_id": "S-P4-08",
         "support_verdict": "PARTIAL_SUPPORT_NARROW"
-      }
+      },
+      "source_claim_payload_status": "HISTORICAL_NON_EFFECTIVE"
     },
     {
       "claim_id": "K-P4-006-C05",
@@ -178,9 +186,9 @@
           "source_type": "academic_paper",
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
-          "registry_claim_scope": "Sections 2.1-2.3 and 5; OFI definition, sample-specific result and caveat",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
-          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_claim_scope": "§2.1–2.3: OFI/event definition and model; §3.1: April 2010 TAQ sample; §3.2: empirical findings and footnote 3 caveat; §5: conclusion. Footnote 3 is located in §3.2, not §5.",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "quality_notes": "Rechecked against the retained arXiv PDF response and layout-preserving text extraction; response sha256:40d1d5f0baf7944a1b9f4c12d3644038e657acf4a3dfb500b2057c2269edd25f, text sha256:6701dfbffcc25d088c57aad4c1ebe6add17073eef5600038fa4bfc75fc995651. The current tool-returned extraction hash is recorded in the batch-02 source note and is not a publisher-signed digest. §3.2 contains footnote 3; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "§§2.2–2.3، المعادلات (1)–(3) وافتراضات النموذج؛ لا يوجد موضع يدعم استنتاج ضمان التنفيذ.",
           "support_verdict": "PARTIAL_SUPPORT_NARROW"
@@ -196,7 +204,8 @@
         "locator": "§§2.2–2.3، المعادلات (1)–(3) وافتراضات النموذج؛ لا يوجد موضع يدعم استنتاج ضمان التنفيذ.",
         "source_id": "S-P4-08",
         "support_verdict": "PARTIAL_SUPPORT_NARROW"
-      }
+      },
+      "source_claim_payload_status": "HISTORICAL_NON_EFFECTIVE"
     },
     {
       "claim_id": "K-P4-006-C06",
@@ -216,16 +225,18 @@
           "source_type": "academic_paper",
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
-          "registry_claim_scope": "Sections 2.1-2.3 and 5; OFI definition, sample-specific result and caveat",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
-          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_claim_scope": "§2.1–2.3: OFI/event definition and model; §3.1: April 2010 TAQ sample; §3.2: empirical findings and footnote 3 caveat; §5: conclusion. Footnote 3 is located in §3.2, not §5.",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "quality_notes": "Rechecked against the retained arXiv PDF response and layout-preserving text extraction; response sha256:40d1d5f0baf7944a1b9f4c12d3644038e657acf4a3dfb500b2057c2269edd25f, text sha256:6701dfbffcc25d088c57aad4c1ebe6add17073eef5600038fa4bfc75fc995651. The current tool-returned extraction hash is recorded in the batch-02 source note and is not a publisher-signed digest. §3.2 contains footnote 3; claims remain DRAFT.",
           "registry_status": "DRAFT",
-          "claim_locator": "§5 والحاشية 3؛ نطاق بيانات العينة وتصميمها في §3.1",
+          "claim_locator": "Cont et al. §3.2 empirical findings, including footnote 3; §3.1 study sample; §5 conclusion. Footnote 3 is located in §3.2.",
           "support_verdict": "PARTIAL_SUPPORT_NARROW"
         }
       ],
       "unresolved_source_labels": [],
-      "internal_refs": [],
+      "internal_refs": [
+        "phase4.2/provenance/phase4.2.4-r1/batches/02_direct_source_passages.md"
+      ],
       "source_claim_payload": {
         "claim": "أبلغت الدراسة عن علاقة إحصائية قصيرة الأجل بين OFI وتغيرات أسعار الأسهم المدروسة، مع قيد التداخل المشار إليه في الحاشية 3.",
         "claim_type": "FACT",
@@ -234,7 +245,8 @@
         "locator": "§5 والحاشية 3؛ نطاق بيانات العينة وتصميمها في §3.1",
         "source_id": "S-P4-08",
         "support_verdict": "PARTIAL_SUPPORT_NARROW"
-      }
+      },
+      "source_claim_payload_status": "HISTORICAL_NON_EFFECTIVE"
     },
     {
       "claim_id": "K-P4-006-C07",
@@ -254,16 +266,18 @@
           "source_type": "official_market_data_docs",
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
-          "registry_claim_scope": "MBP versus MBO data structure and scope",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
-          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_claim_scope": "CME FAQ “Background” and “MBP versus MBO”: MBP disseminates summary for the top 10 price levels, with total quantity and order count per level; MBO provides individual orders across price levels and queue-position information using OrderID/PriorityID.",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "quality_notes": "Rechecked 2026-12-15 from the direct public-page extraction. Retained S-P4-09.extracted.md is a 1764-byte excerpt transcription (sha256:d9e263018b34e6f940c392b24bbc3fa4b4458d97d29108fc79d27086c59f4f98), not raw HTML; the complete extraction was directly read during source review. archive_hash continues to identify the older local evidence note, not upstream bytes. Claims remain DRAFT.",
           "registry_status": "DRAFT",
-          "claim_locator": "Background؛ MBP versus MBO؛ ويُستأنس بنطاق بيانات الدراسة في S-P4-08 §3.1. لا يسرد المصدران هذا الإجراء العام كاملاً ولا يحددان معدل فقد أو دقة تحديث موحدين.",
+          "claim_locator": "CME FAQ, “Background” and “MBP versus MBO”: product-specific examples of documented depth and order fields. These passages do not prescribe the proposed general documentation checklist.",
           "support_verdict": "PARTIAL_SUPPORT_NARROW"
         }
       ],
       "unresolved_source_labels": [],
-      "internal_refs": [],
+      "internal_refs": [
+        "phase4.2/provenance/phase4.2.4-r1/batches/02_direct_source_passages.md"
+      ],
       "source_claim_payload": {
         "claim": "ينبغي توثيق المنصة والمنتج ووقت الرصد والعمق والوحدة وتعريف الحقول والتغطية قبل تحليل الكتاب أو مقارنة بياناته.",
         "claim_type": "PROCEDURE",
@@ -272,7 +286,8 @@
         "locator": "Background؛ MBP versus MBO؛ ويُستأنس بنطاق بيانات الدراسة في S-P4-08 §3.1. لا يسرد المصدران هذا الإجراء العام كاملاً ولا يحددان معدل فقد أو دقة تحديث موحدين.",
         "source_id": "S-P4-09",
         "support_verdict": "PARTIAL_SUPPORT_NARROW"
-      }
+      },
+      "source_claim_payload_status": "HISTORICAL_NON_EFFECTIVE"
     },
     {
       "claim_id": "K-P4-006-C08",
@@ -292,9 +307,9 @@
           "source_type": "official_market_data_docs",
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
-          "registry_claim_scope": "MBP versus MBO data structure and scope",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
-          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_claim_scope": "CME FAQ “Background” and “MBP versus MBO”: MBP disseminates summary for the top 10 price levels, with total quantity and order count per level; MBO provides individual orders across price levels and queue-position information using OrderID/PriorityID.",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "quality_notes": "Rechecked 2026-12-15 from the direct public-page extraction. Retained S-P4-09.extracted.md is a 1764-byte excerpt transcription (sha256:d9e263018b34e6f940c392b24bbc3fa4b4458d97d29108fc79d27086c59f4f98), not raw HTML; the complete extraction was directly read during source review. archive_hash continues to identify the older local evidence note, not upstream bytes. Claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "MBP versus MBO؛ توثيق CME المذكور في سجل التدقيق يحدد أعلى 10 مستويات لـMBP، ولا يدعم أن خمسة حد المصدر.",
           "support_verdict": "UNSUPPORTED_SUSPEND"
@@ -310,7 +325,8 @@
         "locator": "MBP versus MBO؛ توثيق CME المذكور في سجل التدقيق يحدد أعلى 10 مستويات لـMBP، ولا يدعم أن خمسة حد المصدر.",
         "source_id": "S-P4-09",
         "support_verdict": "UNSUPPORTED_SUSPEND"
-      }
+      },
+      "source_claim_payload_status": "HISTORICAL_NON_EFFECTIVE"
     },
     {
       "claim_id": "K-P4-006-C09",
@@ -330,16 +346,18 @@
           "source_type": "official_market_data_docs",
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
-          "registry_claim_scope": "MBP versus MBO data structure and scope",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
-          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_claim_scope": "CME FAQ “Background” and “MBP versus MBO”: MBP disseminates summary for the top 10 price levels, with total quantity and order count per level; MBO provides individual orders across price levels and queue-position information using OrderID/PriorityID.",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "quality_notes": "Rechecked 2026-12-15 from the direct public-page extraction. Retained S-P4-09.extracted.md is a 1764-byte excerpt transcription (sha256:d9e263018b34e6f940c392b24bbc3fa4b4458d97d29108fc79d27086c59f4f98), not raw HTML; the complete extraction was directly read during source review. archive_hash continues to identify the older local evidence note, not upstream bytes. Claims remain DRAFT.",
           "registry_status": "DRAFT",
-          "claim_locator": "MBP versus MBO يخص خصائص CME؛ S-P4-08 §§3.1 و5 يخص بيانات الدراسة ونتائجها. لا يوجد موضع يدعم هذا التعميم.",
+          "claim_locator": "CME FAQ, “Background” and “MBP versus MBO”: CME-specific product descriptions; no passage establishes universal application across assets, venues, or crypto markets.",
           "support_verdict": "UNSUPPORTED_SUSPEND"
         }
       ],
       "unresolved_source_labels": [],
-      "internal_refs": [],
+      "internal_refs": [
+        "phase4.2/provenance/phase4.2.4-r1/batches/02_direct_source_passages.md"
+      ],
       "source_claim_payload": {
         "claim": "تعريفات MBP/MBO ووصف تغير الكتاب ونتائج OFI في الدراسة تنطبق على كل الأصول والمنصات، بما فيها الكريبتو.",
         "claim_type": "FACT",
@@ -348,7 +366,8 @@
         "locator": "MBP versus MBO يخص خصائص CME؛ S-P4-08 §§3.1 و5 يخص بيانات الدراسة ونتائجها. لا يوجد موضع يدعم هذا التعميم.",
         "source_id": "S-P4-09",
         "support_verdict": "UNSUPPORTED_SUSPEND"
-      }
+      },
+      "source_claim_payload_status": "HISTORICAL_NON_EFFECTIVE"
     },
     {
       "claim_id": "K-P4-006-C10",
@@ -368,16 +387,18 @@
           "source_type": "academic_paper",
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
-          "registry_claim_scope": "Sections 2.1-2.3 and 5; OFI definition, sample-specific result and caveat",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
-          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_claim_scope": "§2.1–2.3: OFI/event definition and model; §3.1: April 2010 TAQ sample; §3.2: empirical findings and footnote 3 caveat; §5: conclusion. Footnote 3 is located in §3.2, not §5.",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "quality_notes": "Rechecked against the retained arXiv PDF response and layout-preserving text extraction; response sha256:40d1d5f0baf7944a1b9f4c12d3644038e657acf4a3dfb500b2057c2269edd25f, text sha256:6701dfbffcc25d088c57aad4c1ebe6add17073eef5600038fa4bfc75fc995651. The current tool-returned extraction hash is recorded in the batch-02 source note and is not a publisher-signed digest. §3.2 contains footnote 3; claims remain DRAFT.",
           "registry_status": "DRAFT",
-          "claim_locator": "§2.1 يدعم فقط تعدد أسباب تغير الطابور؛ لا يتناول المصدران الجدران كإشارة أو يقيسان النية أو استمرار الأمر.",
+          "claim_locator": "Cont et al. §2.1 defines OFI from best-price/queue events and describes event contributions; it does not test order walls as a signal or establish owner intent or persistence.",
           "support_verdict": "UNSUPPORTED_SUSPEND"
         }
       ],
       "unresolved_source_labels": [],
-      "internal_refs": [],
+      "internal_refs": [
+        "phase4.2/provenance/phase4.2.4-r1/batches/02_direct_source_passages.md"
+      ],
       "source_claim_payload": {
         "claim": "وجود جدار أو أمر كبير يثبت دعماً مستقبلياً أو نية مزود/صانع سوق لتحريك السعر.",
         "claim_type": "INTERPRETATION",
@@ -386,7 +407,8 @@
         "locator": "§2.1 يدعم فقط تعدد أسباب تغير الطابور؛ لا يتناول المصدران الجدران كإشارة أو يقيسان النية أو استمرار الأمر.",
         "source_id": "S-P4-08",
         "support_verdict": "UNSUPPORTED_SUSPEND"
-      }
+      },
+      "source_claim_payload_status": "HISTORICAL_NON_EFFECTIVE"
     }
   ],
   "knowledge_state": "DRAFT",
@@ -441,9 +463,9 @@
       "source_type": "academic_paper",
       "published_at_utc": "",
       "retrieved_at_utc": "2026-12-09",
-      "registry_claim_scope": "Sections 2.1-2.3 and 5; OFI definition, sample-specific result and caveat",
-      "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
-      "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+      "registry_claim_scope": "§2.1–2.3: OFI/event definition and model; §3.1: April 2010 TAQ sample; §3.2: empirical findings and footnote 3 caveat; §5: conclusion. Footnote 3 is located in §3.2, not §5.",
+      "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "quality_notes": "Rechecked against the retained arXiv PDF response and layout-preserving text extraction; response sha256:40d1d5f0baf7944a1b9f4c12d3644038e657acf4a3dfb500b2057c2269edd25f, text sha256:6701dfbffcc25d088c57aad4c1ebe6add17073eef5600038fa4bfc75fc995651. The current tool-returned extraction hash is recorded in the batch-02 source note and is not a publisher-signed digest. §3.2 contains footnote 3; claims remain DRAFT.",
       "registry_status": "DRAFT",
       "claim_locator": "RECORD_LEVEL_ONLY: PR8 source_ids; not assigned to an individual claim",
       "support_verdict": "UNASSIGNED_RECORD_LEVEL_SOURCE"
@@ -456,9 +478,9 @@
       "source_type": "official_market_data_docs",
       "published_at_utc": "",
       "retrieved_at_utc": "2026-12-09",
-      "registry_claim_scope": "MBP versus MBO data structure and scope",
-      "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
-      "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+      "registry_claim_scope": "CME FAQ “Background” and “MBP versus MBO”: MBP disseminates summary for the top 10 price levels, with total quantity and order count per level; MBO provides individual orders across price levels and queue-position information using OrderID/PriorityID.",
+      "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "quality_notes": "Rechecked 2026-12-15 from the direct public-page extraction. Retained S-P4-09.extracted.md is a 1764-byte excerpt transcription (sha256:d9e263018b34e6f940c392b24bbc3fa4b4458d97d29108fc79d27086c59f4f98), not raw HTML; the complete extraction was directly read during source review. archive_hash continues to identify the older local evidence note, not upstream bytes. Claims remain DRAFT.",
       "registry_status": "DRAFT",
       "claim_locator": "RECORD_LEVEL_ONLY: PR8 source_ids; not assigned to an individual claim",
       "support_verdict": "UNASSIGNED_RECORD_LEVEL_SOURCE"
@@ -678,7 +700,9 @@
     "Evidence strength is NOT_ASSESSED per atomic claim; PR8 evidence_grade is preserved raw and is not silently equated to that scale.",
     "Record-level source_ids are not assigned to claims; only reviewer claim-level source references are linked to claims.",
     "Approval state PENDING is a project-policy mapping; no owner approval exists and knowledge_state remains DRAFT.",
-    "Candidate ranking is qualitative review only and does not approve or activate the record."
+    "Candidate ranking is qualitative review only and does not approve or activate the record.",
+    "Phase 4.2.4 batch 06 historical-payload restoration: source_claim_payload restored exactly from the original reviewer artifact. Effective current wording remains in claims[].text/evidence_rationale/source_refs; prior edits and values are retained in batches 02-04 snapshots and change logs. No approval state or active card text changed.",
+    "R1 batch 02: every claims[].source_claim_payload in this record is explicitly HISTORICAL_NON_EFFECTIVE. Effective content remains in claims[].text, evidence_rationale, and current source_refs. Retrieval status enforcement is not runtime-verified."
   ],
   "candidate_assessment": {
     "shortlist_rank": 2,

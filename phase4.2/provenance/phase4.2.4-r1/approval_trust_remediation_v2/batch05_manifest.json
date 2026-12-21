@@ -1,0 +1,58 @@
+{
+  "manifest": "Phase 4.2.4-R1 Batch 05 artifact manifest",
+  "created_at_utc": "2026-12-19T11:38:30Z",
+  "scope": "isolated PR #15 approval-trust candidate; R1 not accepted",
+  "hash_algorithm": "SHA-256",
+  "artifacts": [
+    {
+      "path": "phase4.2/provenance/phase4.2.4-r1/approval_trust_remediation_v2/phase4_github_approval_trust.py",
+      "bytes": 24326,
+      "sha256": "0602afcef192c308ec43c6e120ae26880846028b1efa64bd4a0eb5dccde58efc"
+    },
+    {
+      "path": "phase4.2/provenance/phase4.2.4-r1/approval_trust_remediation_v2/test_phase4_github_approval_trust.py",
+      "bytes": 27008,
+      "sha256": "e6b3b1a479fb09ab43dece9108582ce2086ac5ebd743ad30fe5eee4e01080e33"
+    },
+    {
+      "path": "phase4.2/provenance/phase4.2.4-r1/approval_trust_remediation_v2/github_api_sources.md",
+      "bytes": 4752,
+      "sha256": "b0774e67f66eabf9f62c753520aed1199b78ded24da019b4a2203fc261f9084f"
+    },
+    {
+      "path": "phase4.2/provenance/phase4.2.4-r1/approval_trust_remediation_v2/batch05_results.json",
+      "bytes": 5370,
+      "sha256": "98ece604848ea0c3d5752b2c9e549d89b1709acc4d359c27a7af7597564f475d"
+    },
+    {
+      "path": "phase4.2/provenance/phase4.2.4-r1/approval_trust_remediation_v2/independent_review_01.md",
+      "bytes": 3243,
+      "sha256": "89b474be0fbc6c858ab9f81d73779bb24ada976d2ece78a6cc086e67f699f19c"
+    },
+    {
+      "path": "phase4.2/provenance/phase4.2.4-r1/approval_trust_remediation_v2/independent_review_02.md",
+      "bytes": 3848,
+      "sha256": "71bb3265c60e297eba8f852e8a361ace15f7480677ccefb3c8fe60a5f83ba340"
+    },
+    {
+      "path": "phase4.2/provenance/phase4.2.4-r1/approval_trust_remediation_v2/independent_review_03.md",
+      "bytes": 3209,
+      "sha256": "469bc7e224b5bd374b9bbe956aa763b1fb7253a4da654a8017a69a1a6ec17cf3"
+    },
+    {
+      "path": "phase4.2/provenance/phase4.2.4-r1/approval_trust_remediation_v2/independent_review_04.md",
+      "bytes": 2731,
+      "sha256": "b0933148baec81b472ab20e74a194b5c8e35f241f2920bb6bcdc7984f5211293"
+    },
+    {
+      "path": "phase4.2/provenance/phase4.2.4-r1/approval_trust_remediation_v2/independent_review_05.md",
+      "bytes": 2789,
+      "sha256": "5fc0a9850e9d1fff088eecf2cf499bb85561e350dea91dcade64a7485cacf357"
+    },
+    {
+      "path": "phase4.2/provenance/phase4.2.4-r1/approval_trust_remediation_v2/phase4.2.4_R1_batch05_checkpoint.md",
+      "bytes": 4826,
+      "sha256": "d83da42b6ac9ab5798a5e75ff5d5309e51ec293becd80756df4031f150f24ea5"
+    }
+  ]
+}

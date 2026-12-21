@@ -1,0 +1,217 @@
+{
+  "artifact": "Phase 4.2.4-R2 canonical Retrieval runtime candidate manifest",
+  "created_at_utc": "2026-12-21",
+  "repository": "manususer999-cyber/autonomous-trading-intelligence",
+  "work_branch": "phase4.2.4-r1/targeted-remediation-20261216",
+  "baseline": {
+    "r1_head_sha": "62f4b67d70bf2697c9473b3c93aa75da20b09a2c",
+    "origin_main_sha": "7cd2c09840a898d75aa5b3da7550eba292be50a7",
+    "pr14": {
+      "number": 14,
+      "state": "OPEN",
+      "draft": true,
+      "head_sha": "bddfa980a6a0d5cec5f32d28324f19df60d37a7c",
+      "base_branch": "phase4.2.3/record-retrieval-alignment-20261214"
+    },
+    "pr15_pre_r2_push": {
+      "number": 15,
+      "state": "OPEN",
+      "draft": true,
+      "head_sha": "62f4b67d70bf2697c9473b3c93aa75da20b09a2c",
+      "base_branch": "phase4.2.4/review-corrections-20261216",
+      "base_sha": "bddfa980a6a0d5cec5f32d28324f19df60d37a7c"
+    },
+    "main_modified": false,
+    "retrieval_run_on_main": false,
+    "any_pr_merged": false
+  },
+  "prior_component_sources": [
+    {
+      "role": "Phase 3 proposed Retrieval CLI",
+      "source_commit": "b7ecace3bba9f14663bbfbfd5292349d29a2c593",
+      "path": "scripts/retrieve_knowledge.py",
+      "sha256": "d1b380a7fba374e16133e88d70f9d0f56075bc4ecba5e2a40c5c8dec6e3e22c9",
+      "status": "unmerged CSV consumer; CLI interface retained in R2"
+    },
+    {
+      "role": "Phase 3 proposed retrieval core",
+      "source_commit": "b7ecace3bba9f14663bbfbfd5292349d29a2c593",
+      "path": "scripts/knowledge_core.py",
+      "sha256": "fd9009fbb7508832f79f6148e971f711b4ca6014a58c0e17cb03f89787094d74",
+      "status": "unmerged CSV consumer; canonical lifecycle replacement required"
+    },
+    {
+      "role": "Phase 4 diagnostic retrieval mode",
+      "source_commit": "bc535e5423c62adb9fef80670efe436cbbcee426",
+      "path": "scripts/phase4_draft_retrieval_diagnostic.py",
+      "sha256": "ec13b093512d3a0c593b8b3ad30e3348352eafb7595d1b0969621ac8530c3b62",
+      "status": "unmerged diagnostic CSV mode; operational label remains bypass-prone under legacy mutation"
+    },
+    {
+      "role": "R1 lifecycle gate candidate",
+      "source_commit": "R1 candidate file in baseline worktree",
+      "path": "phase4.2/provenance/phase4.2.4-r1/lifecycle_gate_candidate/phase4_lifecycle_gate.py",
+      "sha256": "ab05046849a3b876db761ce3c98b2c827ff5ce6e1c4c275593c385e47c1786d1",
+      "status": "pure fail-closed candidate previously tested through temporary adapter; not a runtime consumer"
+    },
+    {
+      "role": "R1 Phase 4 diagnostic archive reference",
+      "source_commit": "bc535e5423c62adb9fef80670efe436cbbcee426",
+      "path": "Phase 4 diagnostic runtime archive",
+      "sha256": "052350a5394f4d27e7dde7b0f7775f8367f4268a5d3502a344dc779df34854cf",
+      "status": "diagnostic source reference only; no operational integration claimed"
+    }
+  ],
+  "implementation": {
+    "commit_sha": "d0c08b5112547e560c8b043846a7ba9e32be10cb",
+    "commit_title": "Phase 4.2.4-R2: canonical retrieval runtime candidate",
+    "paths": [
+      "scripts/knowledge_core.py",
+      "scripts/retrieve_knowledge.py",
+      "tests/test_canonical_retrieval_runtime.py",
+      "requirements-runtime.txt",
+      "phase4.2/provenance/phase4.2.4-r2_checkpoint_20261221.md"
+    ],
+    "sha256": {
+      "scripts/knowledge_core.py": "752a851c3213565731d99675e0a768da47030387f0ac91243afd640c4048cf09",
+      "scripts/retrieve_knowledge.py": "ecbc941be3ac2b791e710b2f82e97dbf94a1d21a3a1b9620730d9bb1547826f6",
+      "tests/test_canonical_retrieval_runtime.py": "cffadfe040170a061493c4fb456c3c8686be78596c052cc853a870c13cc2df7b",
+      "requirements-runtime.txt": "bc195740d1e136d168c3aa33fca36cc6a661703427a56954e55f627ac900d5d9"
+    },
+    "runtime_dependency": {
+      "package": "jsonschema",
+      "version_observed": "4.26.0",
+      "requirement": ">=4.18,<5"
+    },
+    "data_source_contract": {
+      "main_ref": "origin/main",
+      "required_pin_parameter": "--main-commit",
+      "canonical_jsonl": "phase4.2/migration/canonical_records.jsonl",
+      "per_record_path": "phase4.2/migration/records/{knowledge_id}.json",
+      "legacy_csv_fallback": false,
+      "local_adapter": false,
+      "schema_path": "phase4.2/schema/knowledge-record.schema.json"
+    },
+    "approval_test_design": {
+      "owner_id_expected_by_candidate": 342210640,
+      "comment_marker": "APPROVE_KNOWLEDGE <knowledge_id>@<revision>",
+      "positive_case": "TEST_FIXTURE with local mocked gh API responses",
+      "real_owner_approval_verified": false,
+      "live_github_authorization_tested": false
+    }
+  },
+  "test_run": {
+    "tested_commit_sha": "d0c08b5112547e560c8b043846a7ba9e32be10cb",
+    "environment": "isolated temporary Git repositories; temporary origin/main refs; TEST_FIXTURE data only",
+    "retrieval_run_on_real_origin_main": false,
+    "github_api_mocked": true,
+    "commands": [
+      {
+        "command": "python3 -m py_compile scripts/knowledge_core.py scripts/retrieve_knowledge.py tests/test_canonical_retrieval_runtime.py",
+        "exit_code": 0,
+        "result": "PASS"
+      },
+      {
+        "command": "python3 -m unittest -v tests.test_canonical_retrieval_runtime",
+        "exit_code": 0,
+        "result": "PASS; 9 tests"
+      }
+    ],
+    "cases": [
+      "synthetic owner approval positive path",
+      "pending record denial",
+      "legacy approval mutation cannot authorize",
+      "stale content after approval is denied",
+      "wrong owner comment and unmerged PR are denied",
+      "revoked state and revocation event are denied",
+      "registry archive_hash mismatch is denied",
+      "wrong main SHA and canonical/per-record JSON disagreement block",
+      "missing scope and unstructured applicability prose fail closed"
+    ],
+    "log_path": "phase4.2/provenance/phase4.2.4-r2/runs/d0c08b5112547e560c8b043846a7ba9e32be10cb/commands-and-output.log",
+    "log_sha256": "a88b3c20a77cff9998d5d2b939a4e2dab5f01bf6dbb5044a9c0b4a8596d9b1b4"
+  },
+  "preserved_r1_baselines": {
+    "reference_commit": "bb468ed342579d6fce4230dd5a709a2f23e9e9d9",
+    "semantic": {
+      "status": "FAIL",
+      "exit_code": 1,
+      "error_count": 255,
+      "categories": {
+        "archive_hash": 166,
+        "quality_notes": 68,
+        "retrieved_at_utc": 21
+      },
+      "stdout_path": "phase4.2/provenance/phase4.2.4-r1/lifecycle_gate_candidate/runs/20261221T100400Z/semantic.stdout.json"
+    },
+    "canonical_consistency": {
+      "status": "FAIL",
+      "exit_code": 1,
+      "error_count": 50,
+      "error_field": "archive_hash",
+      "stdout_path": "phase4.2/provenance/phase4.2.4-r1/lifecycle_gate_candidate/runs/20261221T100400Z/consistency.stdout.json"
+    },
+    "schema": {
+      "status": "PASS",
+      "record_count": 13,
+      "exit_code": 0,
+      "note": "R1 result; not rerun during R2 because its inputs and validator were unchanged. R2 tests validate synthetic fixtures only."
+    },
+    "migration": {
+      "status": "LIMITED_PASS",
+      "pr8_rows_tested": 13,
+      "source_rows_tested": 19,
+      "mapping_entries": 92,
+      "pr2_rows_tested": 0,
+      "pr7_rows_tested": 0,
+      "overall_pr2_pr7_status": "INCOMPLETE",
+      "exit_code": 0,
+      "stdout_path": "phase4.2/provenance/phase4.2.4-r1/lifecycle_gate_candidate/runs/20261221T100400Z/migration.stdout.json"
+    },
+    "archive_hash_evidence": {
+      "historical_pr8_hash": "572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+      "historical_path": "04_RESEARCH/research_reports/phase4_source_evidence.md",
+      "historical_source_commit": "bc535e5423c62adb9fef80670efe436cbbcee426",
+      "current_note_hash": "6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "current_note_path": "phase4.2/provenance/pr8_source_evidence_notes.md",
+      "interpretation": "distinct local files and metadata versions; neither hash is a publisher-byte digest; no global replacement made"
+    }
+  },
+  "migration_audit": {
+    "pr2_commit": "8003144cc75ac9579c86dae573ceb0c51bcdafe5",
+    "pr2_knowledge_index_columns": 20,
+    "pr2_knowledge_rows": 0,
+    "pr7_commit": "b7ecace3bba9f14663bbfbfd5292349d29a2c593",
+    "pr7_knowledge_index_columns": 35,
+    "pr7_knowledge_rows": 0,
+    "synthetic_historical_rows_created": false,
+    "status": "INCOMPLETE"
+  },
+  "status_matrix": {
+    "IMPLEMENTED": "canonical runtime candidate exists on PR15 branch",
+    "TESTED": "9 synthetic isolated CLI E2E tests; command log and exit codes saved",
+    "VERIFIED": "GitHub PR state at pre-push check; baseline commit and saved-validator identities inspected; source SHAs computed",
+    "BLOCKED": [
+      "not integrated in main; canonical JSONL and consumer absent there",
+      "all canonical records remain DRAFT/PENDING",
+      "no real owner approval tested",
+      "semantic 255 and consistency 50 baseline errors remain",
+      "PR2/PR7 migration lacks original data rows",
+      "PR8 separate diagnostic operational mode is not disabled by this branch",
+      "no comprehensive production alternate-path audit across future deployments"
+    ],
+    "NOT_RUN": [
+      "Retrieval on real main",
+      "real GitHub owner approval path",
+      "retrieval precision/recall on independent real corpus",
+      "conceptual validation or market/trading performance",
+      "Phase 5"
+    ]
+  },
+  "final_review_readiness": {
+    "isolated_candidate_code_review": "READY",
+    "operational_acceptance": "BLOCKED",
+    "knowledge_approval": "NONE",
+    "merge_or_main_change": "NOT AUTHORIZED / NOT DONE"
+  }
+}

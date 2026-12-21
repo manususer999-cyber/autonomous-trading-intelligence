@@ -27,7 +27,7 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "closed/label/origin/offset resampling semantics",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "DataFrame.resample API: معاملات `closed` و`label`؛ الشرح والأمثلة الموسومة `label=\"right\"` و`closed=\"right\"` التي تميز عضوية الطرف عن تسمية الحاوية.",
@@ -44,7 +44,8 @@
         "locator": "DataFrame.resample API: معاملات `closed` و`label`؛ الشرح والأمثلة الموسومة `label=\"right\"` و`closed=\"right\"` التي تميز عضوية الطرف عن تسمية الحاوية.",
         "source_id": "S-P4-04",
         "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
-      }
+      },
+      "source_claim_payload_status": "HISTORICAL_NON_EFFECTIVE"
     },
     {
       "claim_id": "K-P4-007-C02",
@@ -65,7 +66,7 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "closed/label/origin/offset resampling semantics",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "قسم `origin` وقيد الترددات الثابتة من نوع Tick؛ أمثلة `ts.resample(\"17min\")` مع تغييرات `origin` و`offset`.",
@@ -82,7 +83,8 @@
         "locator": "قسم `origin` وقيد الترددات الثابتة من نوع Tick؛ أمثلة `ts.resample(\"17min\")` مع تغييرات `origin` و`offset`.",
         "source_id": "S-P4-04",
         "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
-      }
+      },
+      "source_claim_payload_status": "HISTORICAL_NON_EFFECTIVE"
     },
     {
       "claim_id": "K-P4-007-C03",
@@ -103,7 +105,7 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "closed/label/origin/offset resampling semantics",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "اشتقاق مشروط من تعريف `closed` وأمثلة تغيّر عضوية/تجميع النقاط؛ لا يوجد في الموضع اختبار سوقي مباشر لشموع OHLC.",
@@ -120,7 +122,8 @@
         "locator": "اشتقاق مشروط من تعريف `closed` وأمثلة تغيّر عضوية/تجميع النقاط؛ لا يوجد في الموضع اختبار سوقي مباشر لشموع OHLC.",
         "source_id": "S-P4-04",
         "support_verdict": "PARTIAL_SUPPORT_NARROW"
-      }
+      },
+      "source_claim_payload_status": "HISTORICAL_NON_EFFECTIVE"
     },
     {
       "claim_id": "K-P4-007-C04",
@@ -141,7 +144,7 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "closed/label/origin/offset resampling semantics",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "شرح معامل `origin` في مرجع `DataFrame.resample`؛ شرط توافق timezone لـ`origin` ذي الطابع الزمني مع فهرس البيانات.",
@@ -158,7 +161,8 @@
         "locator": "شرح معامل `origin` في مرجع `DataFrame.resample`؛ شرط توافق timezone لـ`origin` ذي الطابع الزمني مع فهرس البيانات.",
         "source_id": "S-P4-04",
         "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
-      }
+      },
+      "source_claim_payload_status": "HISTORICAL_NON_EFFECTIVE"
     },
     {
       "claim_id": "K-P4-007-C05",
@@ -166,7 +170,7 @@
       "claim_type": "FACT",
       "evidence_type": "DIRECT_SOURCE_STATEMENT",
       "evidence_strength": "NOT_ASSESSED",
-      "evidence_rationale": "Narrowed to the documented parameter and field names only. The cited endpoint page does not establish a client-side completion or receipt guarantee.",
+      "evidence_rationale": "The effective claim is limited to the documented timeZone parameter and response-field names [0]/[6]. The rechecked source extraction also documents timezone interval interpretation and UTC handling of startTime/endTime, but those broader semantics remain outside this narrowed claim. The prior payload is preserved verbatim in the batch before/after audit.",
       "review_disposition": "NARROW",
       "reviewer_support_verdict": "PARTIAL_SUPPORT_NARROW",
       "source_refs": [
@@ -178,16 +182,19 @@
           "source_type": "official_api_docs",
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
-          "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volumes; bar-level delta formula and limitations",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
-          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; candle-aggregate delta is source-specific, claims remain DRAFT.",
+          "registry_claim_scope": "Binance Spot REST Kline schema and documented response field names only; no Binance-published candle-delta formula. Any consumer derivation Δ=2B−V is conditional on the consumer-defined Δ=B−S and explicit assumption V=B+S for matched fields, units, symbol, interval, and coverage.",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "quality_notes": "Rechecked 2026-12-15T11:53:54Z from the retained public-page extraction S-P4-03.extract.md (sha256:625411dde05fe0d99101dff25744954dd41ad62a54925ad4d5e8f52fc7f49e20); raw HTTP capture failed. [5] is Volume; [9] is Taker buy base asset volume; [10] is Taker buy quote asset volume; the documented timeZone notes were checked. The source does not state the proposed candle-delta formula. archive_hash continues to identify the older local evidence note, not upstream response bytes. Claims remain DRAFT.",
           "registry_status": "DRAFT",
-          "claim_locator": "S-P4-03, Kline/Candlestick data, GET /api/v3/klines, timeZone note and response fields [0]/[6].",
+          "claim_locator": "Binance Spot REST GET /api/v3/klines, Kline/Candlestick data: timeZone parameter note and Responses [0] Open time / [6] Close time. The verified timeZone and UTC semantics are outside the narrowed claim.",
           "support_verdict": "PARTIAL_SUPPORT_NARROW"
         }
       ],
       "unresolved_source_labels": [],
-      "internal_refs": [],
+      "internal_refs": [
+        "phase4.2/provenance/phase4.2.4/batches/02_source_verification.md",
+        "phase4.2/provenance/phase4.2.4-r1/batches/02_direct_source_passages.md"
+      ],
       "source_claim_payload": {
         "claim": "في Binance Spot، يؤثر `timeZone` الموثق في تفسير فواصل Kline؛ وتبقى `startTime` و`endTime` مفسرتين بتوقيت UTC، والاستجابة تسمي [0] وقت الفتح و[6] وقت الإغلاق.",
         "claim_type": "FACT",
@@ -196,7 +203,8 @@
         "locator": "`GET /api/v3/klines`، ملاحظة `timeZone` وحقول الاستجابة [0] و[6].",
         "source_id": "S-P4-03",
         "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
-      }
+      },
+      "source_claim_payload_status": "HISTORICAL_NON_EFFECTIVE"
     },
     {
       "claim_id": "K-P4-007-C06",
@@ -217,7 +225,7 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "closed/label/origin/offset resampling semantics",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "S-P4-04: معاملات عضوية/محاذاة resample؛ S-P4-03: ملاحظة `timeZone` ومخطط Kline. لا يقدم أي موضع اختبار مقارنة بين Binance وpandas.",
@@ -231,9 +239,9 @@
           "source_type": "official_api_docs",
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
-          "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volumes; bar-level delta formula and limitations",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
-          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; candle-aggregate delta is source-specific, claims remain DRAFT.",
+          "registry_claim_scope": "Binance Spot REST Kline schema and documented response field names only; no Binance-published candle-delta formula. Any consumer derivation Δ=2B−V is conditional on the consumer-defined Δ=B−S and explicit assumption V=B+S for matched fields, units, symbol, interval, and coverage.",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "quality_notes": "Rechecked 2026-12-15T11:53:54Z from the retained public-page extraction S-P4-03.extract.md (sha256:625411dde05fe0d99101dff25744954dd41ad62a54925ad4d5e8f52fc7f49e20); raw HTTP capture failed. [5] is Volume; [9] is Taker buy base asset volume; [10] is Taker buy quote asset volume; the documented timeZone notes were checked. The source does not state the proposed candle-delta formula. archive_hash continues to identify the older local evidence note, not upstream response bytes. Claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "S-P4-04: معاملات عضوية/محاذاة resample؛ S-P4-03: ملاحظة `timeZone` ومخطط Kline. لا يقدم أي موضع اختبار مقارنة بين Binance وpandas.",
           "support_verdict": "PARTIAL_SUPPORT_NARROW"
@@ -249,7 +257,8 @@
         "locator": "S-P4-04: معاملات عضوية/محاذاة resample؛ S-P4-03: ملاحظة `timeZone` ومخطط Kline. لا يقدم أي موضع اختبار مقارنة بين Binance وpandas.",
         "source_id": "S-P4-04; S-P4-03",
         "support_verdict": "PARTIAL_SUPPORT_NARROW"
-      }
+      },
+      "source_claim_payload_status": "HISTORICAL_NON_EFFECTIVE"
     },
     {
       "claim_id": "K-P4-007-C07",
@@ -270,7 +279,7 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "closed/label/origin/offset resampling semantics",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "تعريف إعادة التعيين إلى حاويات في `DataFrame.resample`؛ المصدر لا يناقش استقلال إشارات 1H/4H أو الارتباط الإحصائي بينها.",
@@ -287,7 +296,8 @@
         "locator": "تعريف إعادة التعيين إلى حاويات في `DataFrame.resample`؛ المصدر لا يناقش استقلال إشارات 1H/4H أو الارتباط الإحصائي بينها.",
         "source_id": "S-P4-04",
         "support_verdict": "PARTIAL_SUPPORT_NARROW"
-      }
+      },
+      "source_claim_payload_status": "HISTORICAL_NON_EFFECTIVE"
     },
     {
       "claim_id": "K-P4-007-C08",
@@ -308,7 +318,7 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "closed/label/origin/offset resampling semantics",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "إجراء تحريري مستنبط من معاملات pandas الموثقة ومن حقول وملاحظة Kline في Binance؛ ليس إجراءً منصوصاً عليه كاملاً في المصدرين.",
@@ -322,9 +332,9 @@
           "source_type": "official_api_docs",
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
-          "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volumes; bar-level delta formula and limitations",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
-          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; candle-aggregate delta is source-specific, claims remain DRAFT.",
+          "registry_claim_scope": "Binance Spot REST Kline schema and documented response field names only; no Binance-published candle-delta formula. Any consumer derivation Δ=2B−V is conditional on the consumer-defined Δ=B−S and explicit assumption V=B+S for matched fields, units, symbol, interval, and coverage.",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "quality_notes": "Rechecked 2026-12-15T11:53:54Z from the retained public-page extraction S-P4-03.extract.md (sha256:625411dde05fe0d99101dff25744954dd41ad62a54925ad4d5e8f52fc7f49e20); raw HTTP capture failed. [5] is Volume; [9] is Taker buy base asset volume; [10] is Taker buy quote asset volume; the documented timeZone notes were checked. The source does not state the proposed candle-delta formula. archive_hash continues to identify the older local evidence note, not upstream response bytes. Claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "إجراء تحريري مستنبط من معاملات pandas الموثقة ومن حقول وملاحظة Kline في Binance؛ ليس إجراءً منصوصاً عليه كاملاً في المصدرين.",
           "support_verdict": "PARTIAL_SUPPORT_NARROW"
@@ -340,7 +350,8 @@
         "locator": "إجراء تحريري مستنبط من معاملات pandas الموثقة ومن حقول وملاحظة Kline في Binance؛ ليس إجراءً منصوصاً عليه كاملاً في المصدرين.",
         "source_id": "S-P4-04; S-P4-03",
         "support_verdict": "PARTIAL_SUPPORT_NARROW"
-      }
+      },
+      "source_claim_payload_status": "HISTORICAL_NON_EFFECTIVE"
     },
     {
       "claim_id": "K-P4-007-C09",
@@ -361,7 +372,7 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "closed/label/origin/offset resampling semantics",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "لا يوجد موضع مصدري يحدد هذه الوصفة أو يختبر مطابقتها؛ أقرب ما يوجد S-P4-04 تعريف `closed` وS-P4-03 مخطط Kline و`timeZone`.",
@@ -375,9 +386,9 @@
           "source_type": "official_api_docs",
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
-          "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volumes; bar-level delta formula and limitations",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
-          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; candle-aggregate delta is source-specific, claims remain DRAFT.",
+          "registry_claim_scope": "Binance Spot REST Kline schema and documented response field names only; no Binance-published candle-delta formula. Any consumer derivation Δ=2B−V is conditional on the consumer-defined Δ=B−S and explicit assumption V=B+S for matched fields, units, symbol, interval, and coverage.",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "quality_notes": "Rechecked 2026-12-15T11:53:54Z from the retained public-page extraction S-P4-03.extract.md (sha256:625411dde05fe0d99101dff25744954dd41ad62a54925ad4d5e8f52fc7f49e20); raw HTTP capture failed. [5] is Volume; [9] is Taker buy base asset volume; [10] is Taker buy quote asset volume; the documented timeZone notes were checked. The source does not state the proposed candle-delta formula. archive_hash continues to identify the older local evidence note, not upstream response bytes. Claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "لا يوجد موضع مصدري يحدد هذه الوصفة أو يختبر مطابقتها؛ أقرب ما يوجد S-P4-04 تعريف `closed` وS-P4-03 مخطط Kline و`timeZone`.",
           "support_verdict": "UNSUPPORTED_SUSPEND"
@@ -393,7 +404,8 @@
         "locator": "لا يوجد موضع مصدري يحدد هذه الوصفة أو يختبر مطابقتها؛ أقرب ما يوجد S-P4-04 تعريف `closed` وS-P4-03 مخطط Kline و`timeZone`.",
         "source_id": "S-P4-04; S-P4-03",
         "support_verdict": "UNSUPPORTED_SUSPEND"
-      }
+      },
+      "source_claim_payload_status": "HISTORICAL_NON_EFFECTIVE"
     },
     {
       "claim_id": "K-P4-007-C10",
@@ -414,7 +426,7 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "closed/label/origin/offset resampling semantics",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "لا يدعم المرجع ادعاءً إحصائياً؛ توثيقه يخص آلية إعادة التعيين إلى الحاويات ولا يختبر أطر سوقية أو إشاراتها.",
@@ -431,7 +443,8 @@
         "locator": "لا يدعم المرجع ادعاءً إحصائياً؛ توثيقه يخص آلية إعادة التعيين إلى الحاويات ولا يختبر أطر سوقية أو إشاراتها.",
         "source_id": "S-P4-04",
         "support_verdict": "UNSUPPORTED_SUSPEND"
-      }
+      },
+      "source_claim_payload_status": "HISTORICAL_NON_EFFECTIVE"
     }
   ],
   "knowledge_state": "DRAFT",
@@ -487,9 +500,9 @@
       "source_type": "official_api_docs",
       "published_at_utc": "",
       "retrieved_at_utc": "2026-12-09",
-      "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volumes; bar-level delta formula and limitations",
-      "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
-      "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; candle-aggregate delta is source-specific, claims remain DRAFT.",
+      "registry_claim_scope": "Binance Spot REST Kline schema and documented response field names only; no Binance-published candle-delta formula. Any consumer derivation Δ=2B−V is conditional on the consumer-defined Δ=B−S and explicit assumption V=B+S for matched fields, units, symbol, interval, and coverage.",
+      "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "quality_notes": "Rechecked 2026-12-15T11:53:54Z from the retained public-page extraction S-P4-03.extract.md (sha256:625411dde05fe0d99101dff25744954dd41ad62a54925ad4d5e8f52fc7f49e20); raw HTTP capture failed. [5] is Volume; [9] is Taker buy base asset volume; [10] is Taker buy quote asset volume; the documented timeZone notes were checked. The source does not state the proposed candle-delta formula. archive_hash continues to identify the older local evidence note, not upstream response bytes. Claims remain DRAFT.",
       "registry_status": "DRAFT",
       "claim_locator": "RECORD_LEVEL_ONLY: PR8 source_ids; not assigned to an individual claim",
       "support_verdict": "UNASSIGNED_RECORD_LEVEL_SOURCE"
@@ -503,7 +516,7 @@
       "published_at_utc": "",
       "retrieved_at_utc": "2026-12-09",
       "registry_claim_scope": "closed/label/origin/offset resampling semantics",
-      "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+      "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
       "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
       "registry_status": "DRAFT",
       "claim_locator": "RECORD_LEVEL_ONLY: PR8 source_ids; not assigned to an individual claim",
@@ -738,7 +751,9 @@
     "Evidence strength is NOT_ASSESSED per atomic claim; PR8 evidence_grade is preserved raw and is not silently equated to that scale.",
     "Record-level source_ids are not assigned to claims; only reviewer claim-level source references are linked to claims.",
     "Approval state PENDING is a project-policy mapping; no owner approval exists and knowledge_state remains DRAFT.",
-    "Candidate ranking is qualitative review only and does not approve or activate the record."
+    "Candidate ranking is qualitative review only and does not approve or activate the record.",
+    "Phase 4.2.4 batch 06 historical-payload restoration: source_claim_payload restored exactly from the original reviewer artifact. Effective current wording remains in claims[].text/evidence_rationale/source_refs; prior edits and values are retained in batches 02-04 snapshots and change logs. No approval state or active card text changed.",
+    "R1 batch 02: every claims[].source_claim_payload in this record is explicitly HISTORICAL_NON_EFFECTIVE. Effective content remains in claims[].text, evidence_rationale, and current source_refs. Retrieval status enforcement is not runtime-verified."
   ],
   "candidate_assessment": {
     "shortlist_rank": null,

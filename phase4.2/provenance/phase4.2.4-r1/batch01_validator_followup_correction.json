@@ -1,0 +1,36 @@
+{
+  "artifact": "R1 batch-01 validator follow-up correction",
+  "status": "RECORDED_NOT_ACCEPTED",
+  "reason": "The first deterministic validator found that K-P4-001-C04 source-ref registry_claim_scope was a narrower paraphrase but not byte-identical to the new claim-scoped overlay. Exact alignment improves traceability without changing claim text, source identity, lifecycle, or approval state.",
+  "claim_id": "K-P4-001-C04",
+  "source_id": "S-P4-02",
+  "old_registry_claim_scope": "Section II.B paper-specific moving-window detection procedure: d is the number of days after pattern completion before detection; Section III example uses l=35 and d=3 in a 38-trading-day window. Not a universal pivot or crypto rule.",
+  "new_registry_claim_scope": "Targeted supplement for K-P4-001-C04 only: Section II.B paper-specific moving-window detection procedure defines d as the number of days after pattern completion before detection; Section III example uses l=35 and d=3 in a 38-trading-day window. This does not replace broader historical registry scope for other claims and is not a universal pivot or crypto rule.",
+  "changed_files": {
+    "phase4.2/migration/records/K-P4-001.json": {
+      "before_sha256": "fa8834b2dc9089322c4395e0312e6cee51cf3995f878bc670f9b1e1ca15d25d1",
+      "after_sha256": "192da074574119e438af0b1a73e096519d5e3ea1fe00718891b2b4f9c6245c18"
+    },
+    "phase4.2/migration/canonical_records.jsonl": {
+      "before_sha256": "a144638cb0c8b1e6df54eaff58ca5a9de4d6c2e216b140041983a348d92e7886",
+      "after_sha256": "461a849ee459353583296742e90d5ba1e679980b8857ca7cf0f0e5b444e6aa48"
+    }
+  },
+  "lifecycle_before_after": {
+    "knowledge_state": [
+      "DRAFT",
+      "DRAFT"
+    ],
+    "approval_state": [
+      "PENDING",
+      "PENDING"
+    ],
+    "knowledge_layer": [
+      "ORGANIZED_KNOWLEDGE",
+      "ORGANIZED_KNOWLEDGE"
+    ]
+  },
+  "claim_text_changed": false,
+  "source_payload_changed": false,
+  "approval_event_added": false
+}

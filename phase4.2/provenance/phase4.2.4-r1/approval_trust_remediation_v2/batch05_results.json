@@ -1,0 +1,74 @@
+{
+  "batch": "Phase 4.2.4-R1 Batch 05",
+  "status": "COMPLETED_LIMITED_REMEDIATION_R1_NOT_ACCEPTED",
+  "recorded_at_utc": "2026-12-19T11:36:40Z",
+  "scope": "isolated approval-trust candidate on PR #15 only; no Retrieval Runtime integration; no main changes; no merge",
+  "source_state_before_changes": {
+    "local_branch": "phase4.2.4-r1/targeted-remediation-20261216",
+    "local_head_before_batch": "d258cd22a493fb97a2b713592d82f16572b2e8df",
+    "pr15": {"state": "open", "draft": true, "head_sha": "d258cd22a493fb97a2b713592d82f16572b2e8df", "base_ref": "phase4.2.4/review-corrections-20261216", "review_count": 0, "observed_at_utc": "2026-12-19T11:23:04Z"},
+    "pr14": {"state": "open", "draft": true, "head_sha": "bddfa980a6a0d5cec5f32d28324f19df60d37a7c", "base_ref": "phase4.2.3/record-retrieval-alignment-20261214", "observed_at_utc": "2026-12-19T11:23:04Z"},
+    "main_sha": "7cd2c09840a898d75aa5b3da7550eba292be50a7",
+    "accidental_manifest_outside_correct_repo": "left untouched as instructed"
+  },
+  "candidate_changes": [
+    "Pin isolated policy to the exact repository, PR #15, and owner user ID 342210640; reject alternate env targets.",
+    "Pin gh api hostname to github.com.",
+    "Bind approval marker to exact record ID, SHA-256 of raw record bytes, and current PR head commit.",
+    "Re-read PR/repository/reviews/timeline and fail closed on observed drift; this is not an atomic snapshot and does not eliminate ABA/page inconsistency.",
+    "Use strict Base64 decoding after stripping whitespace.",
+    "Require PR state=open; Draft remains allowed for the authorized isolated test, closed PRs are denied.",
+    "Reject malformed review_dismissed payload, review ID, or state rather than silently skipping it.",
+    "Do not infer dismissal actor from original review author; actor attribution is null/unverified.",
+    "Replace operationally_authorized with candidate_approval_evidence_complete; lifecycle is explicitly candidate_record_lifecycle_ready sourced from the PR-branch record, not canonical main.",
+    "CLI success means candidate evidence completeness only; it does not establish production authorization, canonical approval, or Retrieval Runtime enforcement."
+  ],
+  "automated_tests": {
+    "command": "python3 -m unittest -v test_phase4_github_approval_trust.py && python3 -m py_compile phase4_github_approval_trust.py test_phase4_github_approval_trust.py",
+    "observed_at_utc": "2026-12-19T11:37:05Z",
+    "unittest_count": 34,
+    "passed": 34,
+    "failed": 0,
+    "syntax_check": "passed",
+    "test_type": "synthetic/unit/API-adapter tests; rerun after independent review 05; not semantic retrieval, not a real positive approval test, not predictive or trading performance evidence"
+  },
+  "live_read_only_check": {
+    "observed_at_utc": "2026-12-19T11:35:29Z",
+    "target": "PR #15 / record K-P4-004 at head d258cd22a493fb97a2b713592d82f16572b2e8df",
+    "record_path": "phase4.2/migration/records/K-P4-004.json",
+    "raw_record_sha256": "e0b4f2fedaa1c4ed255cd24eda5c34e681248fc15d5fcfa7b2e767d6bac30480",
+    "result": {
+      "approval_evidence_active": false,
+      "candidate_record_lifecycle_ready": false,
+      "candidate_approval_evidence_complete": false,
+      "effective_events": [],
+      "reason": "no_matching_owner_approval_for_record_hash_and_head_commit",
+      "exit_code": 2
+    },
+    "interpretation": "real GitHub read-only negative check after the final code changes: no matching owner review observed; not a positive approval authenticity test"
+  },
+  "independent_reviews": {
+    "review_01": "REVISE on earlier candidate; findings and subsequent remediations recorded in independent_review_01.md",
+    "review_02": "REVISE on earlier candidate; findings and subsequent remediations recorded in independent_review_02.md",
+    "review_03": "REVISE on earlier candidate; findings and subsequent remediations recorded in independent_review_03.md",
+    "review_04": "REVISE on candidate before the final naming/discriminator changes; findings recorded in independent_review_04.md",
+    "review_05": "ACCEPT of limited isolated candidate naming/semantics only; reviewer did not run tests or query GitHub, and explicitly did not accept R1; see independent_review_05.md"
+  },
+  "known_unresolved_limits": [
+    "No protected deployment/configuration or executable provenance has been established; the candidate is not a production trust root.",
+    "No atomic GitHub snapshot; ABA, pagination inconsistency, and post-read changes remain possible.",
+    "No actual positive owner approval exists in the observed live check.",
+    "Candidate is not integrated into Phase 4 Retrieval Runtime; no consumer-enforcement test exists.",
+    "R1 prior acceptance blockers remain, including 255 semantic failures, 50 canonical consistency issues, incomplete original PR #2/#7 migrations, and unresolved earlier review findings; these were not resolved in Batch 05.",
+    "The live check verifies only a negative case; synthetic tests do not prove authentic positive owner approval retrieval or production trust."
+  ],
+  "decision": {
+    "limited_candidate_change": "ACCEPTED_BY_INDEPENDENT_REVIEW_05",
+    "phase_4_2_4_r1": "NOT ACCEPTED",
+    "phase_4_3_started": false,
+    "rq_0002_started": false,
+    "main_modified": false,
+    "any_pr_merged": false,
+    "accidental_manifest_deleted": false
+  }
+}

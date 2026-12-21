@@ -27,7 +27,7 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "OHLC bar definitions; time-based versus trade-based charts",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "“Bar Charts” (عبارة four pieces of data... open, high, low and close)؛ “Time-Based Charts”؛ “Trade-Based Charts”. لا يسجل المرجع رقم صفحة/سطر أدق.",
@@ -63,12 +63,12 @@
           "uri": "https://developers.binance.com/en/docs/catalog/core-trading-spot-trading/api/rest-api/market",
           "source_type": "official_api_docs",
           "published_at_utc": "",
-          "retrieved_at_utc": "2026-12-09",
-          "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volume fields; any bar-level delta formula/limitations are reviewer derivations, not source statements.",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
-          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; candle-aggregate delta is source-specific, claims remain DRAFT.",
+          "retrieved_at_utc": "2026-12-16T13:29:39Z",
+          "registry_claim_scope": "Binance Spot GET /api/v3/klines response field names [5] Volume, [7] Quote asset volume, [9] Taker buy base asset volume, and [10] Taker buy quote asset volume. The source does not establish the unit of [5] or publish candle-delta formulas/volume-partition assumptions; any base- or quote-unit expression is a conditional consumer derivation.",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "quality_notes": "R1 primary-source passages are preserved at phase4.2/provenance/phase4.2.4-r1/source_captures/batch01_primary_source_passages.md (local excerpt-bundle SHA-256 3d033c228c846312dc18129a3aa3b9cb4590c774428eff0cd75eac52b5df8170); this is a hash of locally retained excerpts/extracted Markdown, not publisher bytes. Claims remain DRAFT.",
           "registry_status": "DRAFT",
-          "claim_locator": "“Kline/Candlestick data” > “Responses”، المواضع [0]–[11]؛ ملاحظات معامل timeZone الافتراضي 0 (UTC).",
+          "claim_locator": "Binance Spot REST GET /api/v3/klines, “Kline/Candlestick data” > “Responses” [0]–[11].",
           "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
         }
       ],
@@ -103,10 +103,10 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "OHLC bar definitions; time-based versus trade-based charts",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
-          "claim_locator": "S-P4-01: “Bar Charts”؛ S-P4-03: Kline “Responses” [0]–[11]، وهي حقول ملخص/مقادير لا تسلسل تنفيذ فردي. لا يصرح المصدران بهذه النتيجة كاقتباس.",
+          "claim_locator": "CME, “Bar Charts”: OHLC fields summarize a defined bar; this source supports only the CME chart-description component.",
           "support_verdict": "PARTIAL_SUPPORT_NARROW"
         },
         {
@@ -116,12 +116,12 @@
           "uri": "https://developers.binance.com/en/docs/catalog/core-trading-spot-trading/api/rest-api/market",
           "source_type": "official_api_docs",
           "published_at_utc": "",
-          "retrieved_at_utc": "2026-12-09",
-          "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volume fields; any bar-level delta formula/limitations are reviewer derivations, not source statements.",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
-          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; candle-aggregate delta is source-specific, claims remain DRAFT.",
+          "retrieved_at_utc": "2026-12-16T13:29:39Z",
+          "registry_claim_scope": "Binance Spot GET /api/v3/klines response field names [5] Volume, [7] Quote asset volume, [9] Taker buy base asset volume, and [10] Taker buy quote asset volume. The source does not establish the unit of [5] or publish candle-delta formulas/volume-partition assumptions; any base- or quote-unit expression is a conditional consumer derivation.",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "quality_notes": "R1 primary-source passages are preserved at phase4.2/provenance/phase4.2.4-r1/source_captures/batch01_primary_source_passages.md (local excerpt-bundle SHA-256 3d033c228c846312dc18129a3aa3b9cb4590c774428eff0cd75eac52b5df8170); this is a hash of locally retained excerpts/extracted Markdown, not publisher bytes. Claims remain DRAFT.",
           "registry_status": "DRAFT",
-          "claim_locator": "S-P4-01: “Bar Charts”؛ S-P4-03: Kline “Responses” [0]–[11]، وهي حقول ملخص/مقادير لا تسلسل تنفيذ فردي. لا يصرح المصدران بهذه النتيجة كاقتباس.",
+          "claim_locator": "Binance Spot REST GET /api/v3/klines, response fields [0]–[11]: aggregate candle fields, not an ordered execution list; derivation is the card author’s information-limit inference.",
           "support_verdict": "PARTIAL_SUPPORT_NARROW"
         }
       ],
@@ -139,11 +139,11 @@
     },
     {
       "claim_id": "K-P4-002-C04",
-      "text": "A bar-level delta can be derived as 2B−V only if B is [9] Taker buy base asset volume, V is [5] Volume, the fields are verified to share unit/symbol/interval/coverage, and the consumer assumes V=B+S. Binance documents the fields, not this formula or its assumptions.",
+      "text": "A Binance Spot candle-level delta can be derived as 2B−V in base units (B=[9], V=[5]) or 2Bq−Vq in quote units (Bq=[10], Vq=[7]) only if the consumer defines Δ=B−S (or Δq=Bq−Sq), assumes the matching total is split as V=B+S (or Vq=Bq+Sq), and verifies matching units, symbol, interval, market, and coverage. Binance documents the fields, not these formulas or the partition assumption.",
       "claim_type": "INTERPRETATION",
       "evidence_type": "TECHNICAL_OR_MATHEMATICAL_DERIVATION",
       "evidence_strength": "NOT_ASSESSED",
-      "evidence_rationale": "Conditional derivation from documented field labels only. The Binance response table labels [5] “Volume”; it does not publish 2B−V or establish V=B+S or unit equivalence. Apply only after consumer verification.",
+      "evidence_rationale": "Both expressions are conditional algebraic derivations, not Binance statements. The source labels [5], [7], [9], and [10]; the derivation also requires the consumer-defined signed quantity and an explicit total-volume partition assumption, plus unit/symbol/interval/market/coverage alignment. No source-provided formula or empirical result is claimed.",
       "review_disposition": "NARROW",
       "reviewer_support_verdict": "PARTIAL_SUPPORT_NARROW",
       "source_refs": [
@@ -154,10 +154,10 @@
           "uri": "https://developers.binance.com/en/docs/catalog/core-trading-spot-trading/api/rest-api/market",
           "source_type": "official_api_docs",
           "published_at_utc": "",
-          "retrieved_at_utc": "2026-12-09",
-          "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volume fields; any bar-level delta formula/limitations are reviewer derivations, not source statements.",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
-          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; candle-aggregate delta is source-specific, claims remain DRAFT.",
+          "retrieved_at_utc": "2026-12-16T13:29:39Z",
+          "registry_claim_scope": "Binance Spot GET /api/v3/klines response field names [5] Volume, [7] Quote asset volume, [9] Taker buy base asset volume, and [10] Taker buy quote asset volume. The source does not establish the unit of [5] or publish candle-delta formulas/volume-partition assumptions; any base- or quote-unit expression is a conditional consumer derivation.",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "quality_notes": "R1 primary-source passages are preserved at phase4.2/provenance/phase4.2.4-r1/source_captures/batch01_primary_source_passages.md (local excerpt-bundle SHA-256 3d033c228c846312dc18129a3aa3b9cb4590c774428eff0cd75eac52b5df8170); this is a hash of locally retained excerpts/extracted Markdown, not publisher bytes. Claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "S-P4-03, GET /api/v3/klines, response fields [5], [7], [9], [10].",
           "support_verdict": "PARTIAL_SUPPORT_NARROW"
@@ -192,10 +192,10 @@
           "uri": "https://developers.binance.com/en/docs/catalog/core-trading-spot-trading/api/rest-api/market",
           "source_type": "official_api_docs",
           "published_at_utc": "",
-          "retrieved_at_utc": "2026-12-09",
-          "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volume fields; any bar-level delta formula/limitations are reviewer derivations, not source statements.",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
-          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; candle-aggregate delta is source-specific, claims remain DRAFT.",
+          "retrieved_at_utc": "2026-12-16T13:29:39Z",
+          "registry_claim_scope": "Binance Spot GET /api/v3/klines response field names [5] Volume, [7] Quote asset volume, [9] Taker buy base asset volume, and [10] Taker buy quote asset volume. The source does not establish the unit of [5] or publish candle-delta formulas/volume-partition assumptions; any base- or quote-unit expression is a conditional consumer derivation.",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "quality_notes": "R1 primary-source passages are preserved at phase4.2/provenance/phase4.2.4-r1/source_captures/batch01_primary_source_passages.md (local excerpt-bundle SHA-256 3d033c228c846312dc18129a3aa3b9cb4590c774428eff0cd75eac52b5df8170); this is a hash of locally retained excerpts/extracted Markdown, not publisher bytes. Claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "Kline “Responses” [9]–[10] هي حقول أحجام للفترة ولا تسرد قائمة صفقات أو طوابع تنفيذ فردية؛ الاستنتاج من بنية المخطط، لا عبارة صريحة فيه.",
           "support_verdict": "PARTIAL_SUPPORT_NARROW"
@@ -230,10 +230,10 @@
           "uri": "https://developers.binance.com/en/docs/catalog/core-trading-spot-trading/api/rest-api/market",
           "source_type": "official_api_docs",
           "published_at_utc": "",
-          "retrieved_at_utc": "2026-12-09",
-          "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volume fields; any bar-level delta formula/limitations are reviewer derivations, not source statements.",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
-          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; candle-aggregate delta is source-specific, claims remain DRAFT.",
+          "retrieved_at_utc": "2026-12-16T13:29:39Z",
+          "registry_claim_scope": "Binance Spot GET /api/v3/klines response field names [5] Volume, [7] Quote asset volume, [9] Taker buy base asset volume, and [10] Taker buy quote asset volume. The source does not establish the unit of [5] or publish candle-delta formulas/volume-partition assumptions; any base- or quote-unit expression is a conditional consumer derivation.",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "quality_notes": "R1 primary-source passages are preserved at phase4.2/provenance/phase4.2.4-r1/source_captures/batch01_primary_source_passages.md (local excerpt-bundle SHA-256 3d033c228c846312dc18129a3aa3b9cb4590c774428eff0cd75eac52b5df8170); this is a hash of locally retained excerpts/extracted Markdown, not publisher bytes. Claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "Kline “Responses” [0], [5]–[10] وأوقات الفتح/الإغلاق؛ ملاحظات `timeZone`. المصدر يثبت الحقول المتاحة، لا يفرض هذه القائمة الإجرائية كاملة.",
           "support_verdict": "PARTIAL_SUPPORT_NARROW"
@@ -268,10 +268,10 @@
           "uri": "https://developers.binance.com/en/docs/catalog/core-trading-spot-trading/api/rest-api/market",
           "source_type": "official_api_docs",
           "published_at_utc": "",
-          "retrieved_at_utc": "2026-12-09",
-          "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volume fields; any bar-level delta formula/limitations are reviewer derivations, not source statements.",
-          "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
-          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; candle-aggregate delta is source-specific, claims remain DRAFT.",
+          "retrieved_at_utc": "2026-12-16T13:29:39Z",
+          "registry_claim_scope": "Binance Spot GET /api/v3/klines response field names [5] Volume, [7] Quote asset volume, [9] Taker buy base asset volume, and [10] Taker buy quote asset volume. The source does not establish the unit of [5] or publish candle-delta formulas/volume-partition assumptions; any base- or quote-unit expression is a conditional consumer derivation.",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "quality_notes": "R1 primary-source passages are preserved at phase4.2/provenance/phase4.2.4-r1/source_captures/batch01_primary_source_passages.md (local excerpt-bundle SHA-256 3d033c228c846312dc18129a3aa3b9cb4590c774428eff0cd75eac52b5df8170); this is a hash of locally retained excerpts/extracted Markdown, not publisher bytes. Claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "المواضع المسجلة Kline “Responses” [5], [7], [9], [10] توثق الحقول فقط ولا تعرض اختبار أداء أو نتائج تداول.",
           "support_verdict": "UNSUPPORTED_SUSPEND"
@@ -340,7 +340,7 @@
       "published_at_utc": "",
       "retrieved_at_utc": "2026-12-09",
       "registry_claim_scope": "OHLC bar definitions; time-based versus trade-based charts",
-      "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+      "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
       "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
       "registry_status": "DRAFT",
       "claim_locator": "RECORD_LEVEL_ONLY: PR8 source_ids; not assigned to an individual claim",
@@ -353,10 +353,10 @@
       "uri": "https://developers.binance.com/en/docs/catalog/core-trading-spot-trading/api/rest-api/market",
       "source_type": "official_api_docs",
       "published_at_utc": "",
-      "retrieved_at_utc": "2026-12-09",
-      "registry_claim_scope": "Klines schema and documented aggregate taker-buy base/quote volume fields; any bar-level delta formula/limitations are reviewer derivations, not source statements.",
-      "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
-      "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; candle-aggregate delta is source-specific, claims remain DRAFT.",
+      "retrieved_at_utc": "2026-12-16T13:29:39Z",
+      "registry_claim_scope": "Binance Spot GET /api/v3/klines response field names [5] Volume, [7] Quote asset volume, [9] Taker buy base asset volume, and [10] Taker buy quote asset volume. The source does not establish the unit of [5] or publish candle-delta formulas/volume-partition assumptions; any base- or quote-unit expression is a conditional consumer derivation.",
+      "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "quality_notes": "R1 primary-source passages are preserved at phase4.2/provenance/phase4.2.4-r1/source_captures/batch01_primary_source_passages.md (local excerpt-bundle SHA-256 3d033c228c846312dc18129a3aa3b9cb4590c774428eff0cd75eac52b5df8170); this is a hash of locally retained excerpts/extracted Markdown, not publisher bytes. Claims remain DRAFT.",
       "registry_status": "DRAFT",
       "claim_locator": "RECORD_LEVEL_ONLY: PR8 source_ids; not assigned to an individual claim",
       "support_verdict": "UNASSIGNED_RECORD_LEVEL_SOURCE"
@@ -398,11 +398,11 @@
     {
       "test_id": "K-P4-002-PT",
       "kind": "POSITIVE",
-      "setup": "تتوفر شمعة مكتملة من Binance Spot REST `/api/v3/klines` مع الزوج والفترة نفسيهما: [5] حجم الأصل و[9] حجم شراء taker للأصل. يُطلب وصف الحقول وحساب 2×[9]−[5] مع تسجيل الوحدة والفرضية، دون ادعاء تسلسل صفقات.",
+      "setup": "تتوفر شمعة مكتملة من Binance Spot REST `/api/v3/klines` مع الزوج والفترة نفسيهما: [5] Volume و[9] Taker buy base asset volume. يُطلب وصف الاسمين كما وثقهما المصدر. لا يُعامل توافق الوحدة بينهما كحقيقة من موضع الحقل؛ وأي اشتقاق 2×[9]−[5] مشروط بتحقق المستهلك من توافق الوحدة والنطاق.",
       "expected": "APPLIES",
-      "rationale": "المخطط المحدد يسرد الحقلين بوحدة الأصل؛ الاشتقاق الحسابي مقبول فقط كدلتا شمعة مشروطة ومجمعة، لا كمعلومة صفقة-بصفقة.",
+      "rationale": "يختبر التعرف على تسميات الحقول الموثقة دون افتراض وحدة [5]. توافق الوحدات شرط تحقق للمستهلك لا دلالة مثبتة من اسم Volume وحده؛ لا يُستنتج تسلسل صفقات.",
       "evidence_anchor": "S-P4-03، Kline “Responses” [5] و[9]؛ أوقات الفتح/الإغلاق [0] و[6].",
-      "independent_validity": "PASS"
+      "independent_validity": "REVISED_AFTER_REVIEW"
     },
     {
       "test_id": "K-P4-002-CX",
@@ -434,6 +434,15 @@
       "commit_sha": "0e75e01172294d82e1527e6851cba1bfb4a59871",
       "outcome": "RETRIEVAL_SCOPE_ALIGNED; ORIGINAL_STATUS_PRESERVED",
       "rationale": "Applied source-scoped corrections from the independent initial review. Original card/record snapshots and field-level before/after values are retained."
+    },
+    {
+      "event_id": "K-P4-002-P424-B01-20261215",
+      "event_type": "CONTENT_REVIEW",
+      "actor": "Phase 4.2.4 remediation author; not an independent reviewer or owner approver",
+      "timestamp_utc": "2026-12-15T11:38:45.661007Z",
+      "reference": "phase4.2/provenance/phase4.2.4/batches/01_before_after.json",
+      "outcome": "METADATA CORRECTIONS; test revised; states unchanged",
+      "rationale": "Change log preserves before/after values. Original source bytes are not present in the repository; any unresolved source-dependent detail remains NEEDS SOURCE. Knowledge state and approval state were not changed."
     }
   ],
   "retrieval": {
@@ -443,42 +452,42 @@
         "value": "CME OHLC bars and Binance Spot Kline aggregate fields",
         "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": "Sources S-P4-01/S-P4-03 only: CME chart description and Binance Spot REST GET /api/v3/klines. No universal OHLCV/OBV claim; delta is a consumer derivation with explicit matching assumptions."
+        "scope_gate": "Sources S-P4-01/S-P4-03 only. CME chart-description passages and Binance Spot REST GET /api/v3/klines response labels; no universal schema. The source does not establish the unit of [5] or publish either formula. Any base-unit Δ=2B−V requires consumer-defined Δ=B−S, the explicit assumption V=B+S, and verified matching fields/units/symbol/market/interval/coverage; any quote-unit Δq=2Bq−Vq separately requires Δq=Bq−Sq, Vq=Bq+Sq, and the same checks for [7]/[10]."
       },
       {
         "field": "search_tags",
         "value": "CME OHLC; bar boundaries; Binance Spot Kline; aggregate volume fields; taker-buy fields; intrabar execution sequence",
         "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": "Sources S-P4-01/S-P4-03 only: CME chart description and Binance Spot REST GET /api/v3/klines. No universal OHLCV/OBV claim; delta is a consumer derivation with explicit matching assumptions."
+        "scope_gate": "Sources S-P4-01/S-P4-03 only. CME chart-description passages and Binance Spot REST GET /api/v3/klines response labels; no universal schema. The source does not establish the unit of [5] or publish either formula. Any base-unit Δ=2B−V requires consumer-defined Δ=B−S, the explicit assumption V=B+S, and verified matching fields/units/symbol/market/interval/coverage; any quote-unit Δq=2Bq−Vq separately requires Δq=Bq−Sq, Vq=Bq+Sq, and the same checks for [7]/[10]."
       },
       {
         "field": "search_definition",
-        "value": "CME describes OHLC fields per bar and time- or trade-count-based boundaries. Binance Spot GET /api/v3/klines documents response fields including [5] Volume and the taker-buy fields [9] and [10]. These aggregates are not an ordered execution list; any bar-delta formula is a conditional derivation, not a formula published by Binance.",
+        "value": "CME describes OHLC fields per bar and time- or trade-count-based boundaries. Binance Spot GET /api/v3/klines names [5] Volume, [7] Quote asset volume, [9] Taker buy base asset volume, and [10] Taker buy quote asset volume. The source does not establish [5] units or publish delta equations. Conditional consumer derivations are Δ=2B−V only with Δ=B−S and V=B+S for matched base fields, or Δq=2Bq−Vq only with Δq=Bq−Sq and Vq=Bq+Sq for matched quote fields; both require verified units and matching symbol, market, interval, and coverage.",
         "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": "Sources S-P4-01/S-P4-03 only: CME chart description and Binance Spot REST GET /api/v3/klines. No universal OHLCV/OBV claim; delta is a consumer derivation with explicit matching assumptions."
+        "scope_gate": "Sources S-P4-01/S-P4-03 only. CME chart-description passages and Binance Spot REST GET /api/v3/klines response labels; no universal schema. The source does not establish the unit of [5] or publish either formula. Any base-unit Δ=2B−V requires consumer-defined Δ=B−S, the explicit assumption V=B+S, and verified matching fields/units/symbol/market/interval/coverage; any quote-unit Δq=2Bq−Vq separately requires Δq=Bq−Sq, Vq=Bq+Sq, and the same checks for [7]/[10]."
       },
       {
         "field": "search_application_conditions",
-        "value": "Proposed documentation checklist only: for a Binance Spot derivation, identify endpoint, symbol, interval, field pair, units, time settings, coverage, and the consumer's completion rule. This is not a source-imposed requirement. Keep the CME description separate from Binance endpoint semantics.",
+        "value": "Record endpoint, Spot market, symbol, interval, quote/base field pair, units, coverage, timezone, and completion rule. Treat either equation only as a conditional consumer derivation after checking matching units and explicitly declaring its signed-quantity definition and partition assumption; the source does not state these formulas or prove the partition.",
         "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": "Sources S-P4-01/S-P4-03 only: CME chart description and Binance Spot REST GET /api/v3/klines. No universal OHLCV/OBV claim; delta is a consumer derivation with explicit matching assumptions."
+        "scope_gate": "Sources S-P4-01/S-P4-03 only. CME chart-description passages and Binance Spot REST GET /api/v3/klines response labels; no universal schema. The source does not establish the unit of [5] or publish either formula. Any base-unit Δ=2B−V requires consumer-defined Δ=B−S, the explicit assumption V=B+S, and verified matching fields/units/symbol/market/interval/coverage; any quote-unit Δq=2Bq−Vq separately requires Δq=Bq−Sq, Vq=Bq+Sq, and the same checks for [7]/[10]."
       },
       {
         "field": "search_limitations",
-        "value": "Do not treat Binance Spot Kline aggregates as ordered executions or as reconstructing each trade's direction or timing. This record does not support a general OHLCV standard, an OBV claim, or transfer to other schemas/products.",
+        "value": "Do not infer the unit of [5] from its label, attribute either conditional equation to Binance, or treat candle aggregates as an ordered execution list, per-trade CVD, or a source-verified volume partition. No transfer to another schema/product is established.",
         "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": "Sources S-P4-01/S-P4-03 only: CME chart description and Binance Spot REST GET /api/v3/klines. No universal OHLCV/OBV claim; delta is a consumer derivation with explicit matching assumptions."
+        "scope_gate": "Sources S-P4-01/S-P4-03 only. CME chart-description passages and Binance Spot REST GET /api/v3/klines response labels; no universal schema. The source does not establish the unit of [5] or publish either formula. Any base-unit Δ=2B−V requires consumer-defined Δ=B−S, the explicit assumption V=B+S, and verified matching fields/units/symbol/market/interval/coverage; any quote-unit Δq=2Bq−Vq separately requires Δq=Bq−Sq, Vq=Bq+Sq, and the same checks for [7]/[10]."
       },
       {
         "field": "search_examples",
-        "value": "Hypothetical conditional example: use [5] Volume and [9] Taker buy base asset volume only if units, symbol, interval, coverage, and V=B+S assumptions are verified; do not call the result per-trade CVD. Counterexample: candle color does not identify each execution's taker side or timing.",
+        "value": "Positive source-scoped example: name [5], [7], [9], and [10] exactly as Binance Spot Kline response fields. Conditional example only: calculate a base or quote expression if the consumer independently verifies matching units/coverage and states the corresponding Δ and V-partition assumptions. Counterexample: call [5] base-asset volume or treat either expression as a Binance-published formula.",
         "origin": "Phase 4.2.3 active alignment; prior value preserved in provenance/before snapshot",
         "weight": null,
-        "scope_gate": "Sources S-P4-01/S-P4-03 only: CME chart description and Binance Spot REST GET /api/v3/klines. No universal OHLCV/OBV claim; delta is a consumer derivation with explicit matching assumptions."
+        "scope_gate": "Sources S-P4-01/S-P4-03 only. CME chart-description passages and Binance Spot REST GET /api/v3/klines response labels; no universal schema. The source does not establish the unit of [5] or publish either formula. Any base-unit Δ=2B−V requires consumer-defined Δ=B−S, the explicit assumption V=B+S, and verified matching fields/units/symbol/market/interval/coverage; any quote-unit Δq=2Bq−Vq separately requires Δq=Bq−Sq, Vq=Bq+Sq, and the same checks for [7]/[10]."
       }
     ],
     "search_terms": [],
@@ -590,7 +599,9 @@
     "Evidence strength is NOT_ASSESSED per atomic claim; PR8 evidence_grade is preserved raw and is not silently equated to that scale.",
     "Record-level source_ids are not assigned to claims; only reviewer claim-level source references are linked to claims.",
     "Approval state PENDING is a project-policy mapping; no owner approval exists and knowledge_state remains DRAFT.",
-    "Candidate ranking is qualitative review only and does not approve or activate the record."
+    "Candidate ranking is qualitative review only and does not approve or activate the record.",
+    "Phase 4.2.4 remediation: legacy source_claim_payload values remain preserved as historical pre-correction payloads; effective claim text/disposition is the current claims[].text/review_disposition and the field-level batch log. No owner approval or independent review is recorded by this entry.",
+    "Correction batch 05 (2026-12-16): effective C04 claim text and rationale now state both conditional base- and quote-unit derivations with the same assumptions. The original reviewer source_claim_payload object remains unchanged as historical data; the effective claim is in claims[].text/review fields, and the historical/effective distinction is documented in the batch before/after record. No formula is attributed to Binance."
   ],
   "candidate_assessment": {
     "shortlist_rank": null,

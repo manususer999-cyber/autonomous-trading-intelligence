@@ -1,0 +1,14 @@
+{
+  "packets": [
+    {
+      "packet_id": "REAL_MAIN_CORPUS_CHECK_20261221",
+      "features": ["volume", "market_structure"],
+      "asset_or_domain": "crypto",
+      "market": "spot",
+      "venue": "Bybit Spot",
+      "timeframe": "4h",
+      "data_fields": ["OHLCV", "completed_candle"],
+      "units": ["base asset volume"]
+    }
+  ]
+}

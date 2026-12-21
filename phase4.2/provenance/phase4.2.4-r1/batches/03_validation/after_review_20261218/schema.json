@@ -1,0 +1,25 @@
+{
+  "command": [
+    "python3",
+    "phase4.2/migration/validate_phase4_2_schema.py"
+  ],
+  "exit_code": 0,
+  "process_status": "PASS",
+  "stdout_parsed_json": {
+    "validation_layer": "JSON Schema only",
+    "schema_draft": "2020-12",
+    "schema_file_valid": true,
+    "records_checked": 13,
+    "status": "PASS",
+    "errors": [],
+    "not_tested_here": [
+      "cross-record or source-registry semantics",
+      "migration round-trip or losslessness",
+      "claim correctness or source support",
+      "conceptual test validity",
+      "market-data or trading performance"
+    ]
+  },
+  "stdout_raw": "{\n  \"validation_layer\": \"JSON Schema only\",\n  \"schema_draft\": \"2020-12\",\n  \"schema_file_valid\": true,\n  \"records_checked\": 13,\n  \"status\": \"PASS\",\n  \"errors\": [],\n  \"not_tested_here\": [\n    \"cross-record or source-registry semantics\",\n    \"migration round-trip or losslessness\",\n    \"claim correctness or source support\",\n    \"conceptual test validity\",\n    \"market-data or trading performance\"\n  ]\n}\n",
+  "stderr": ""
+}

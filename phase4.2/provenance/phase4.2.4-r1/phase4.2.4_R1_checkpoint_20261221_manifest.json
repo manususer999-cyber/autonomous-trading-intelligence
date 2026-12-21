@@ -1,0 +1,93 @@
+{
+  "artifact": "phase4.2.4_R1_checkpoint_20261221_manifest",
+  "created_at_utc": "2026-12-21T10:06:05.848461+00:00",
+  "baseline_r1_sha": "bb468ed342579d6fce4230dd5a709a2f23e9e9d9",
+  "live_main_sha": "7cd2c09840a898d75aa5b3da7550eba292be50a7",
+  "live_pr14_head_sha": "bddfa980a6a0d5cec5f32d28324f19df60d37a7c",
+  "live_pr15_head_sha_before_checkpoint": "bb468ed342579d6fce4230dd5a709a2f23e9e9d9",
+  "tested_phase4_runtime_sha": "bc535e5423c62adb9fef80670efe436cbbcee426",
+  "status": "NOT_ACCEPTED; candidate patch tests pass in disposable runtime copy, not integrated",
+  "files": [
+    {
+      "path": "phase4.2/provenance/phase4.2.4-r1/phase4.2.4_R1_checkpoint_20261221.md",
+      "bytes": 9711,
+      "sha256": "a9d72c37cb6b022507be974a85814086cdd0f83bf4055928f0204b1ac17b6599"
+    },
+    {
+      "path": "phase4.2/provenance/phase4.2.4-r1/lifecycle_gate_candidate/runs/20261221T100324Z/command_and_summary.txt",
+      "bytes": 1667,
+      "sha256": "abb5d2d314e216509b2e475dbefbda38f6ea3efc0944ec6bceffececf2245194"
+    },
+    {
+      "path": "phase4.2/provenance/phase4.2.4-r1/lifecycle_gate_candidate/runs/20261221T100324Z/phase4_draft_retrieval_diagnostic.patch",
+      "bytes": 1941,
+      "sha256": "f982b0f0d865d70cad9c047f7567724b6b7ef52d8dc97264c5fa31076ee28fba"
+    },
+    {
+      "path": "phase4.2/provenance/phase4.2.4-r1/lifecycle_gate_candidate/runs/20261221T100324Z/phase4_lifecycle_gate_candidate_results.json",
+      "bytes": 69122,
+      "sha256": "8ae22bffac57f44c44153b168892cfdf18495549d94b7f4fe8818c09d2a329bc"
+    },
+    {
+      "path": "phase4.2/provenance/phase4.2.4-r1/lifecycle_gate_candidate/runs/20261221T100324Z/runner_stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "phase4.2/provenance/phase4.2.4-r1/lifecycle_gate_candidate/runs/20261221T100324Z/runner_stdout.txt",
+      "bytes": 875,
+      "sha256": "e53a5dc5482ec88d82784f438dbc13b55ef9a6d87598ec595371ffd83b4ee57b"
+    },
+    {
+      "path": "phase4.2/provenance/phase4.2.4-r1/lifecycle_gate_candidate/runs/20261221T100400Z/commands_and_exit_codes.txt",
+      "bytes": 1473,
+      "sha256": "12f09d92c4e56b78c1766c20bd8d890cd46feff577e86629720aff151e2dde7a"
+    },
+    {
+      "path": "phase4.2/provenance/phase4.2.4-r1/lifecycle_gate_candidate/runs/20261221T100400Z/consistency.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "phase4.2/provenance/phase4.2.4-r1/lifecycle_gate_candidate/runs/20261221T100400Z/consistency.stdout.json",
+      "bytes": 6942,
+      "sha256": "cc94c37b34380317ff527c5c44239cb38106635ead7e35f52320e3a16dd4040a"
+    },
+    {
+      "path": "phase4.2/provenance/phase4.2.4-r1/lifecycle_gate_candidate/runs/20261221T100400Z/migration.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "phase4.2/provenance/phase4.2.4-r1/lifecycle_gate_candidate/runs/20261221T100400Z/migration.stdout.json",
+      "bytes": 911,
+      "sha256": "b8aa9e15ada770a7ddbfe35bf8c4aab94daee6e49241ef530cfaaa8f5d27e213"
+    },
+    {
+      "path": "phase4.2/provenance/phase4.2.4-r1/lifecycle_gate_candidate/runs/20261221T100400Z/schema.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "phase4.2/provenance/phase4.2.4-r1/lifecycle_gate_candidate/runs/20261221T100400Z/schema.stdout.json",
+      "bytes": 401,
+      "sha256": "74ad8289af8822e0955254d5b8b04d80eb1de5ad1bc73507a7e74c49abd273cb"
+    },
+    {
+      "path": "phase4.2/provenance/phase4.2.4-r1/lifecycle_gate_candidate/runs/20261221T100400Z/semantic.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "phase4.2/provenance/phase4.2.4-r1/lifecycle_gate_candidate/runs/20261221T100400Z/semantic.stdout.json",
+      "bytes": 33357,
+      "sha256": "46372bf961c19e6a87ac32182d133adf6aefd7de9f42e77c00fe1b9db955fcea"
+    },
+    {
+      "path": "phase4.2/provenance/phase4.2.4-r1/lifecycle_gate_candidate/runs/20261221T100400Z/summary.json",
+      "bytes": 45072,
+      "sha256": "10f30ddaefed8ea01f869eabcd054090f1f58c55e9169420bc58872641bda9b4"
+    }
+  ],
+  "self_hash_note": "This manifest excludes its own hash. Git commit and PR head identify the committed checkpoint."
+}

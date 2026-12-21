@@ -1,0 +1,2 @@
+# Runtime dependency for validating Phase 4.2 canonical JSON records.
+jsonschema>=4.18,<5

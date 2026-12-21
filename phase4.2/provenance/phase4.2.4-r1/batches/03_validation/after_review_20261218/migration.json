@@ -1,0 +1,44 @@
+{
+  "command": [
+    "python3",
+    "phase4.2/migration/validate_phase4_2_migration.py"
+  ],
+  "exit_code": 0,
+  "process_status": "PASS",
+  "stdout_parsed_json": {
+    "result": "PASS_MIGRATION_ROUNDTRIP_AND_CANONICAL_CONSISTENCY",
+    "snapshots": {
+      "PR2": {
+        "columns": 20,
+        "rows": 0
+      },
+      "PR7": {
+        "columns": 35,
+        "rows": 0
+      },
+      "PR8": {
+        "columns": 26,
+        "rows": 13
+      },
+      "PR8_SOURCE_REGISTRY": {
+        "columns": 11,
+        "rows": 19
+      }
+    },
+    "canonical_records_schema_validated": 13,
+    "PR8_exact_row_roundtrips": 13,
+    "source_registry_exact_rows": 19,
+    "claim_level_source_links_resolved": 137,
+    "field_mapping_entries_covered_and_ordered": 92,
+    "PR2_PR7_rows_tested": 0,
+    "all_DRAFT": true,
+    "all_approval_PENDING": true,
+    "schema_validation_also_run": true,
+    "limitations": [
+      "PR2 and PR7 have zero records, so only headers and mapping coverage were checked.",
+      "This migration validator does not grade conceptual tests or independent content-review outcomes; those are reported separately."
+    ]
+  },
+  "stdout_raw": "{\n  \"result\": \"PASS_MIGRATION_ROUNDTRIP_AND_CANONICAL_CONSISTENCY\",\n  \"snapshots\": {\n    \"PR2\": {\n      \"columns\": 20,\n      \"rows\": 0\n    },\n    \"PR7\": {\n      \"columns\": 35,\n      \"rows\": 0\n    },\n    \"PR8\": {\n      \"columns\": 26,\n      \"rows\": 13\n    },\n    \"PR8_SOURCE_REGISTRY\": {\n      \"columns\": 11,\n      \"rows\": 19\n    }\n  },\n  \"canonical_records_schema_validated\": 13,\n  \"PR8_exact_row_roundtrips\": 13,\n  \"source_registry_exact_rows\": 19,\n  \"claim_level_source_links_resolved\": 137,\n  \"field_mapping_entries_covered_and_ordered\": 92,\n  \"PR2_PR7_rows_tested\": 0,\n  \"all_DRAFT\": true,\n  \"all_approval_PENDING\": true,\n  \"schema_validation_also_run\": true,\n  \"limitations\": [\n    \"PR2 and PR7 have zero records, so only headers and mapping coverage were checked.\",\n    \"This migration validator does not grade conceptual tests or independent content-review outcomes; those are reported separately.\"\n  ]\n}\n",
+  "stderr": ""
+}

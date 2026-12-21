@@ -1,0 +1,406 @@
+{
+  "artifact": "phase4.2.4_R1_batch02_before_snapshot",
+  "captured_at_utc": "2026-12-17T08:06:39Z",
+  "source_commit": "0a01b4d01d4cdee1331650e7f5a799695bb672e9",
+  "source_branch": "phase4.2.4-r1/targeted-remediation-20261216",
+  "working_tree_clean_before_snapshot": true,
+  "files": {
+    "phase4.2/cards/K-P4-004.md": {
+      "sha256": "3e16d5c0e0cd22b0646b176318766d39b04c9ce6335d667f8b60ebb20ce5b3de",
+      "bytes": 6592
+    },
+    "phase4.2/cards/K-P4-005.md": {
+      "sha256": "a931b8adc8f4eae844c819e5b1175e65daaadef6be6b41ba46c42923fe2ebce1",
+      "bytes": 8696
+    },
+    "phase4.2/cards/K-P4-006.md": {
+      "sha256": "ed8f46a0370ad07b90526a67b1ebe8ee557d7e04418fc35fc32be9a194a1f5bd",
+      "bytes": 6538
+    },
+    "phase4.2/cards/K-P4-007.md": {
+      "sha256": "f265db073dece21dba67c2077cbcad026fcf0d178a113755c50ccca5fd3de1ac",
+      "bytes": 5787
+    },
+    "phase4.2/migration/records/K-P4-004.json": {
+      "sha256": "8f7cbf5298947f447397038147a3c37c202836acb0449d5075f0f85580508d0a",
+      "bytes": 48350
+    },
+    "phase4.2/migration/records/K-P4-005.json": {
+      "sha256": "158b2c3aa091fbc53e86ec783d6e2ccc43c49f7f15bc0beafb685420767ad448",
+      "bytes": 55991
+    },
+    "phase4.2/migration/records/K-P4-006.json": {
+      "sha256": "6ac197c80ebda3058b584ad059fac18c12b46634786c62242e40d689fe4de98d",
+      "bytes": 53688
+    },
+    "phase4.2/migration/records/K-P4-007.json": {
+      "sha256": "c95c62680a576d1848f7911d17f5078e2b5fe4f0765cecee20153c9d07ac683e",
+      "bytes": 57080
+    },
+    "phase4.2/schema/knowledge-record.schema.json": {
+      "sha256": "c620b01123da457944b27340c9e7c4ac91fd5b5815210912b6a7b34ee0f5a79e",
+      "bytes": 12355
+    },
+    "phase4.2/provenance/phase4.2.4-r1/source_registry_r1_overlay.json": {
+      "sha256": "b282aeeb4bf94e1e22162951d1d4e19c16e719dcfeb09f095e6446d6af31e3cf",
+      "bytes": 5253
+    },
+    "phase4.2/provenance/phase4.2.4-r1/phase4.2.4_R1_remediation_ledger.json": {
+      "sha256": "00e60f9acbee3fbb92b75ff1e754b1b23fad9e188ee981026658a82f6a57ece9",
+      "bytes": 274712
+    }
+  },
+  "affected_claim_fields": {
+    "K-P4-004-C02": {
+      "text": "The locally preserved S-P4-06 evidence note supports the OBV add/subtract/hold calculation and identifies its calculation section. The exact first-value example (8200), absolute-value wording, and volume-spike/stabilization passage are not preserved in this package and remain NEEDS SOURCE; they are not active source claims here.",
+      "evidence_rationale": "Effective wording is narrowed to a statement about the preserved evidence package. The source_claim_payload is retained unchanged as the historical pre-correction claim; it does not establish the effective wording. Original S-P4-06 bytes are not archived, so the listed details require direct source recovery.",
+      "review_disposition": "NARROW",
+      "reviewer_support_verdict": "BOUNDED_EVIDENCE_GAP_NEEDS_SOURCE",
+      "source_refs": [
+        {
+          "source_id": "S-P4-06",
+          "title": "On-Balance Volume",
+          "provider_or_author": "StockCharts ChartSchool",
+          "uri": "https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-indicators/on-balance-volume-obv",
+          "source_type": "technical_reference",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "OBV calculation and chart interpretation sections",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "Context only: primary source pointer for future verification; this claim describes the local evidence note and does not attribute the unresolved details to the source.",
+          "support_verdict": "CONTEXT_ONLY_NOT_SUPPORT"
+        }
+      ],
+      "source_claim_payload": {
+        "claim": "OBV مجموع تراكمي، وقيمة البدء مرتبطة بحجم الفترة الأولى بإشارته؛ والقيمة المطلقة ليست موضع التركيز في تفسير المصدر.",
+        "claim_type": "FACT",
+        "editorial_action": "الإبقاء مع توثيق اصطلاح تهيئة السلسلة عند التنفيذ وعدم مقارنة مستويات مطلقة بلا مراعاة البداية والوحدة.",
+        "evidence_type": "DIRECT_SOURCE_STATEMENT",
+        "locator": "“Calculating OBV” لعبارة running total وinitial value؛ “Interpreting OBV” لعبارة absolute value is not important.",
+        "source_id": "S-P4-06",
+        "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+      }
+    },
+    "K-P4-004-C06": {
+      "text": "اشتراط منصة/سوق/إطار ومصدر ووحدة حجم وبداية ثابتة، ومحاور معرفة ومتزامنة، وإغلاق مكتمل، هو بروتوكول مقترح لقابلية التكرار.",
+      "evidence_rationale": "مراجعة المصدر: PARTIAL_SUPPORT_NARROW. إجراء التحرير: الإبقاء كضوابط تحريرية معلّمة بأنها مقترحة، لا نسبتها إلى StockCharts كمتطلبات منشورة.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "NARROW",
+      "reviewer_support_verdict": "PARTIAL_SUPPORT_NARROW",
+      "source_refs": [
+        {
+          "source_id": "S-P4-06",
+          "title": "On-Balance Volume",
+          "provider_or_author": "StockCharts ChartSchool",
+          "uri": "https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-indicators/on-balance-volume-obv",
+          "source_type": "technical_reference",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "OBV calculation and chart interpretation sections",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "“Calculating OBV” يسند الحاجة إلى الإغلاق والحجم والفترة؛ لا يحدد المصدر اشتراطات المنصة والوحدة أو المحاور والتزامن أو حالة اكتمال الشمعة.",
+          "support_verdict": "PARTIAL_SUPPORT_NARROW"
+        }
+      ],
+      "source_claim_payload": {
+        "claim": "اشتراط منصة/سوق/إطار ومصدر ووحدة حجم وبداية ثابتة، ومحاور معرفة ومتزامنة، وإغلاق مكتمل، هو بروتوكول مقترح لقابلية التكرار.",
+        "claim_type": "PROCEDURE",
+        "editorial_action": "الإبقاء كضوابط تحريرية معلّمة بأنها مقترحة، لا نسبتها إلى StockCharts كمتطلبات منشورة.",
+        "evidence_type": "PROPOSED_PROCEDURE",
+        "locator": "“Calculating OBV” يسند الحاجة إلى الإغلاق والحجم والفترة؛ لا يحدد المصدر اشتراطات المنصة والوحدة أو المحاور والتزامن أو حالة اكتمال الشمعة.",
+        "source_id": "S-P4-06",
+        "support_verdict": "PARTIAL_SUPPORT_NARROW"
+      }
+    },
+    "K-P4-005-C07": {
+      "text": "تسمح حقول taker-buy في Kline بتقدير دلتا شمعة وفق معادلة معينة.",
+      "evidence_rationale": "S-P4-03 directly documents Kline [5] Volume and [9] Taker buy base asset volume. It does not publish the proposed candle-delta equation. The equation claim remains suspended pending separate derivation review; correcting this locator does not activate it.",
+      "review_disposition": "SUSPEND",
+      "reviewer_support_verdict": "UNSUPPORTED_SUSPEND",
+      "source_refs": [
+        {
+          "source_id": "S-P4-03",
+          "title": "Spot REST Market API",
+          "provider_or_author": "Binance",
+          "uri": "https://developers.binance.com/en/docs/catalog/core-trading-spot-trading/api/rest-api/market",
+          "source_type": "official_api_docs",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Binance Spot REST Kline schema and documented response field names only; no Binance-published candle-delta formula. Any consumer derivation Δ=2B−V is conditional on the consumer-defined Δ=B−S and explicit assumption V=B+S for matched fields, units, symbol, interval, and coverage.",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "quality_notes": "Rechecked 2026-12-15T11:53:54Z from the retained public-page extraction S-P4-03.extract.md (sha256:625411dde05fe0d99101dff25744954dd41ad62a54925ad4d5e8f52fc7f49e20); raw HTTP capture failed. [5] is Volume; [9] is Taker buy base asset volume; [10] is Taker buy quote asset volume; the documented timeZone notes were checked. The source does not state the proposed candle-delta formula. archive_hash continues to identify the older local evidence note, not upstream response bytes. Claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "Binance Spot REST GET /api/v3/klines, “Kline/Candlestick data” > “Responses”: [5] Volume and [9] Taker buy base asset volume. The source does not define the proposed candle-delta formula.",
+          "support_verdict": "UNSUPPORTED_SUSPEND"
+        }
+      ],
+      "source_claim_payload": {
+        "claim": "تسمح حقول taker-buy في Kline بتقدير دلتا شمعة وفق معادلة معينة.",
+        "claim_type": "FACT",
+        "editorial_action": "تعليق الادعاء والصيغة من البطاقة إلى حين مراجعة المصدر المسجل نفسه؛ عدم نقل دليل S-P4-07 إلى Kline.",
+        "evidence_type": "TECHNICAL_OR_MATHEMATICAL_DERIVATION",
+        "locator": "السجل يحدد GET /api/v3/klines والاستجابة [0]–[11]، لكن محتوى المصدر الأولي/الرد الكامل الذي يثبت الحقول والمعادلة غير متاح ضمن مواضع المصدر التي اعتمدتها هذه المراجعة؛ لا أستطيع تأكيد هذا الموضع هنا.",
+        "source_id": "S-P4-03",
+        "support_verdict": "UNSUPPORTED_SUSPEND"
+      }
+    },
+    "K-P4-005-C08": {
+      "text": "The Binance Spot Kline response is an aggregate interval record and does not itself provide event-by-event execution-side labels needed for the stated signed-flow construction. The OFI definition in Cont et al. requires best bid/ask and queue-quantity changes. This is a comparison of required inputs, not a source claim of empirical equivalence or predictive value.",
+      "evidence_rationale": "Narrow input comparison: S-P4-03 documents the aggregate Kline response fields; S-P4-07 documents Trade Streams fields including execution time and buyer-is-maker flag; S-P4-08 §2.1 defines OFI from best-price and queue-quantity changes. The claim does not state an OBV relationship, empirical equivalence, or predictive performance.",
+      "review_disposition": "NARROW",
+      "reviewer_support_verdict": "PARTIAL_SUPPORT_NARROW",
+      "source_refs": [
+        {
+          "source_id": "S-P4-03",
+          "title": "Spot REST Market API",
+          "provider_or_author": "Binance",
+          "uri": "https://developers.binance.com/en/docs/catalog/core-trading-spot-trading/api/rest-api/market",
+          "source_type": "official_api_docs",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Binance Spot REST Kline schema and documented response field names only; no Binance-published candle-delta formula. Any consumer derivation Δ=2B−V is conditional on the consumer-defined Δ=B−S and explicit assumption V=B+S for matched fields, units, symbol, interval, and coverage.",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "quality_notes": "Rechecked 2026-12-15T11:53:54Z from the retained public-page extraction S-P4-03.extract.md (sha256:625411dde05fe0d99101dff25744954dd41ad62a54925ad4d5e8f52fc7f49e20); raw HTTP capture failed. [5] is Volume; [9] is Taker buy base asset volume; [10] is Taker buy quote asset volume; the documented timeZone notes were checked. The source does not state the proposed candle-delta formula. archive_hash continues to identify the older local evidence note, not upstream response bytes. Claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "Binance Spot REST GET /api/v3/klines, Responses [0]–[11]; aggregate Kline fields, not event-by-event signed executions. This is a limited inference from the documented schema.",
+          "support_verdict": "PARTIAL_SUPPORT_NARROW"
+        },
+        {
+          "source_id": "S-P4-07",
+          "title": "Spot WebSocket Market Streams",
+          "provider_or_author": "Binance",
+          "uri": "https://developers.binance.com/en/docs/catalog/core-trading-spot-trading/api/ws-streams/~",
+          "source_type": "official_api_docs",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Trade/aggregate trade fields and buyer-is-market-maker flag; trade-level flow versus Kline aggregate distinction",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "Binance Spot WebSocket Trade Streams, fields p/q/T/m and the description of m; execution-stream fields, not a claim that m directly supplies taker side.",
+          "support_verdict": "PARTIAL_SUPPORT_NARROW"
+        },
+        {
+          "source_id": "S-P4-08",
+          "title": "The Price Impact of Order Book Events",
+          "provider_or_author": "Cont, Kukanov & Stoikov",
+          "uri": "https://arxiv.org/abs/1011.6402",
+          "source_type": "academic_paper",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "§§2.1–2.3 and 5: OFI definition, study-specific result and caveat; §3.1: April 2010 TAQ sample of 50 randomly selected S&P 500 stocks, with separate consolidated quotes and consolidated trades databases.",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "quality_notes": "Rechecked 2026-12-15T11:52:36Z using the retained arXiv PDF response as received by curl (741640 bytes; sha256:40d1d5f0baf7944a1b9f4c12d3644038e657acf4a3dfb500b2057c2269edd25f) and extracted text (sha256:6701dfbffcc25d088c57aad4c1ebe6add17073eef5600038fa4bfc75fc995651). §3.1 sample, TAQ databases, and quote/trade field distinction checked. archive_hash continues to identify the older local evidence note. Claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "Cont, Kukanov & Stoikov, §2.1: event contribution e_n and OFI constructed from best bid/ask prices and queue quantities.",
+          "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+        }
+      ],
+      "source_claim_payload": {
+        "claim": "شموع OHLCV القياسية أو OBV لا تستعيد علامة كل صفقة ولا تعادل CVD/OFI.",
+        "claim_type": "INTERPRETATION",
+        "editorial_action": "تضييقها إلى شرط بيانات التعريف: دون اتجاهات التنفيذ لا يحسب التدفق الموقّع، ودون أحداث الطوابير لا يحسب OFI وفق تعريف الدراسة؛ تعليق المقارنة الخاصة بـOBV وعدم نسبتها للمصدر.",
+        "evidence_type": "TECHNICAL_OR_MATHEMATICAL_DERIVATION",
+        "locator": "S-P4-07 يوثق streams وحقولها لكنه لا يقدم مقارنة مباشرة مع OHLCV أو OBV؛ لا يوجد موضع محدد في S-P4-07 أو S-P4-08 يثبت دعوى OBV.",
+        "source_id": "S-P4-07",
+        "support_verdict": "PARTIAL_SUPPORT_NARROW"
+      }
+    },
+    "K-P4-006-C06": {
+      "text": "أبلغت الدراسة عن علاقة إحصائية قصيرة الأجل بين OFI وتغيرات أسعار الأسهم المدروسة، مع قيد التداخل المشار إليه في الحاشية 3.",
+      "evidence_rationale": "مراجعة المصدر: PARTIAL_SUPPORT_NARROW. إجراء التحرير: ذكرها فقط كخلفية تجريبية محدودة؛ لا نقلها إلى الكريبتو أو تحويلها إلى سببية أو إشارة تداول.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "NARROW",
+      "reviewer_support_verdict": "PARTIAL_SUPPORT_NARROW",
+      "source_refs": [
+        {
+          "source_id": "S-P4-08",
+          "title": "The Price Impact of Order Book Events",
+          "provider_or_author": "Cont, Kukanov & Stoikov",
+          "uri": "https://arxiv.org/abs/1011.6402",
+          "source_type": "academic_paper",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "§§2.1–2.3 and 5: OFI definition, study-specific result and caveat; §3.1: April 2010 TAQ sample of 50 randomly selected S&P 500 stocks, with separate consolidated quotes and consolidated trades databases.",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "quality_notes": "Rechecked 2026-12-15T11:52:36Z using the retained arXiv PDF response as received by curl (741640 bytes; sha256:40d1d5f0baf7944a1b9f4c12d3644038e657acf4a3dfb500b2057c2269edd25f) and extracted text (sha256:6701dfbffcc25d088c57aad4c1ebe6add17073eef5600038fa4bfc75fc995651). §3.1 sample, TAQ databases, and quote/trade field distinction checked. archive_hash continues to identify the older local evidence note. Claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "§5 والحاشية 3؛ نطاق بيانات العينة وتصميمها في §3.1",
+          "support_verdict": "PARTIAL_SUPPORT_NARROW"
+        }
+      ],
+      "source_claim_payload": {
+        "claim": "أبلغت الدراسة عن علاقة إحصائية قصيرة الأجل بين OFI وتغيرات أسعار الأسهم المدروسة، مع قيد التداخل المشار إليه في الحاشية 3.",
+        "claim_type": "FACT",
+        "editorial_action": "ذكرها فقط كخلفية تجريبية محدودة؛ لا نقلها إلى الكريبتو أو تحويلها إلى سببية أو إشارة تداول.",
+        "evidence_type": "EMPIRICAL_RESULT",
+        "locator": "§5 والحاشية 3؛ نطاق بيانات العينة وتصميمها في §3.1",
+        "source_id": "S-P4-08",
+        "support_verdict": "PARTIAL_SUPPORT_NARROW"
+      }
+    },
+    "K-P4-006-C07": {
+      "text": "ينبغي توثيق المنصة والمنتج ووقت الرصد والعمق والوحدة وتعريف الحقول والتغطية قبل تحليل الكتاب أو مقارنة بياناته.",
+      "evidence_rationale": "مراجعة المصدر: PARTIAL_SUPPORT_NARROW. إجراء التحرير: الإبقاء كإجراء تحريري/تشغيلي مقترح، لا كتعليمات منقولة حرفياً من المصدر.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "NARROW",
+      "reviewer_support_verdict": "PARTIAL_SUPPORT_NARROW",
+      "source_refs": [
+        {
+          "source_id": "S-P4-09",
+          "title": "Market by Order FAQ",
+          "provider_or_author": "CME Group",
+          "uri": "https://www.cmegroup.com/articles/faqs/market-by-order-mbo.html",
+          "source_type": "official_market_data_docs",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "CME FAQ “Background” and “MBP versus MBO”: MBP disseminates summary for the top 10 price levels, with total quantity and order count per level; MBO provides individual orders across price levels and queue-position information using OrderID/PriorityID.",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "quality_notes": "Rechecked 2026-12-15 from the direct public-page extraction. Retained S-P4-09.extracted.md is a 1764-byte excerpt transcription (sha256:d9e263018b34e6f940c392b24bbc3fa4b4458d97d29108fc79d27086c59f4f98), not raw HTML; the complete extraction was directly read during source review. archive_hash continues to identify the older local evidence note, not upstream bytes. Claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "Background؛ MBP versus MBO؛ ويُستأنس بنطاق بيانات الدراسة في S-P4-08 §3.1. لا يسرد المصدران هذا الإجراء العام كاملاً ولا يحددان معدل فقد أو دقة تحديث موحدين.",
+          "support_verdict": "PARTIAL_SUPPORT_NARROW"
+        }
+      ],
+      "source_claim_payload": {
+        "claim": "ينبغي توثيق المنصة والمنتج ووقت الرصد والعمق والوحدة وتعريف الحقول والتغطية قبل تحليل الكتاب أو مقارنة بياناته.",
+        "claim_type": "PROCEDURE",
+        "editorial_action": "الإبقاء كإجراء تحريري/تشغيلي مقترح، لا كتعليمات منقولة حرفياً من المصدر.",
+        "evidence_type": "PROPOSED_PROCEDURE",
+        "locator": "Background؛ MBP versus MBO؛ ويُستأنس بنطاق بيانات الدراسة في S-P4-08 §3.1. لا يسرد المصدران هذا الإجراء العام كاملاً ولا يحددان معدل فقد أو دقة تحديث موحدين.",
+        "source_id": "S-P4-09",
+        "support_verdict": "PARTIAL_SUPPORT_NARROW"
+      }
+    },
+    "K-P4-006-C09": {
+      "text": "تعريفات MBP/MBO ووصف تغير الكتاب ونتائج OFI في الدراسة تنطبق على كل الأصول والمنصات، بما فيها الكريبتو.",
+      "evidence_rationale": "مراجعة المصدر: UNSUPPORTED_SUSPEND. إجراء التحرير: تعليق التعميم؛ لا تستخدم ادعاءً عن منصة أو سوق كريبتو إلا بعد توثيق مخططها واختبار بياناتها.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "SUSPEND",
+      "reviewer_support_verdict": "UNSUPPORTED_SUSPEND",
+      "source_refs": [
+        {
+          "source_id": "S-P4-09",
+          "title": "Market by Order FAQ",
+          "provider_or_author": "CME Group",
+          "uri": "https://www.cmegroup.com/articles/faqs/market-by-order-mbo.html",
+          "source_type": "official_market_data_docs",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "CME FAQ “Background” and “MBP versus MBO”: MBP disseminates summary for the top 10 price levels, with total quantity and order count per level; MBO provides individual orders across price levels and queue-position information using OrderID/PriorityID.",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "quality_notes": "Rechecked 2026-12-15 from the direct public-page extraction. Retained S-P4-09.extracted.md is a 1764-byte excerpt transcription (sha256:d9e263018b34e6f940c392b24bbc3fa4b4458d97d29108fc79d27086c59f4f98), not raw HTML; the complete extraction was directly read during source review. archive_hash continues to identify the older local evidence note, not upstream bytes. Claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "MBP versus MBO يخص خصائص CME؛ S-P4-08 §§3.1 و5 يخص بيانات الدراسة ونتائجها. لا يوجد موضع يدعم هذا التعميم.",
+          "support_verdict": "UNSUPPORTED_SUSPEND"
+        }
+      ],
+      "source_claim_payload": {
+        "claim": "تعريفات MBP/MBO ووصف تغير الكتاب ونتائج OFI في الدراسة تنطبق على كل الأصول والمنصات، بما فيها الكريبتو.",
+        "claim_type": "FACT",
+        "editorial_action": "تعليق التعميم؛ لا تستخدم ادعاءً عن منصة أو سوق كريبتو إلا بعد توثيق مخططها واختبار بياناتها.",
+        "evidence_type": "DIRECT_SOURCE_STATEMENT",
+        "locator": "MBP versus MBO يخص خصائص CME؛ S-P4-08 §§3.1 و5 يخص بيانات الدراسة ونتائجها. لا يوجد موضع يدعم هذا التعميم.",
+        "source_id": "S-P4-09",
+        "support_verdict": "UNSUPPORTED_SUSPEND"
+      }
+    },
+    "K-P4-006-C10": {
+      "text": "وجود جدار أو أمر كبير يثبت دعماً مستقبلياً أو نية مزود/صانع سوق لتحريك السعر.",
+      "evidence_rationale": "مراجعة المصدر: UNSUPPORTED_SUSPEND. إجراء التحرير: حذف الادعاء الإيجابي؛ يُسمح فقط بقول إن اللقطة وحدها لا تكشف النية أو تثبت استمرار الأمر، مع وصفه كتفسير محدود.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "SUSPEND",
+      "reviewer_support_verdict": "UNSUPPORTED_SUSPEND",
+      "source_refs": [
+        {
+          "source_id": "S-P4-08",
+          "title": "The Price Impact of Order Book Events",
+          "provider_or_author": "Cont, Kukanov & Stoikov",
+          "uri": "https://arxiv.org/abs/1011.6402",
+          "source_type": "academic_paper",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "§§2.1–2.3 and 5: OFI definition, study-specific result and caveat; §3.1: April 2010 TAQ sample of 50 randomly selected S&P 500 stocks, with separate consolidated quotes and consolidated trades databases.",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "quality_notes": "Rechecked 2026-12-15T11:52:36Z using the retained arXiv PDF response as received by curl (741640 bytes; sha256:40d1d5f0baf7944a1b9f4c12d3644038e657acf4a3dfb500b2057c2269edd25f) and extracted text (sha256:6701dfbffcc25d088c57aad4c1ebe6add17073eef5600038fa4bfc75fc995651). §3.1 sample, TAQ databases, and quote/trade field distinction checked. archive_hash continues to identify the older local evidence note. Claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "§2.1 يدعم فقط تعدد أسباب تغير الطابور؛ لا يتناول المصدران الجدران كإشارة أو يقيسان النية أو استمرار الأمر.",
+          "support_verdict": "UNSUPPORTED_SUSPEND"
+        }
+      ],
+      "source_claim_payload": {
+        "claim": "وجود جدار أو أمر كبير يثبت دعماً مستقبلياً أو نية مزود/صانع سوق لتحريك السعر.",
+        "claim_type": "INTERPRETATION",
+        "editorial_action": "حذف الادعاء الإيجابي؛ يُسمح فقط بقول إن اللقطة وحدها لا تكشف النية أو تثبت استمرار الأمر، مع وصفه كتفسير محدود.",
+        "evidence_type": "INTERPRETIVE_GUIDANCE",
+        "locator": "§2.1 يدعم فقط تعدد أسباب تغير الطابور؛ لا يتناول المصدران الجدران كإشارة أو يقيسان النية أو استمرار الأمر.",
+        "source_id": "S-P4-08",
+        "support_verdict": "UNSUPPORTED_SUSPEND"
+      }
+    },
+    "K-P4-007-C05": {
+      "text": "Binance Spot Kline documents a timeZone parameter and response fields [0] Open time and [6] Close time; this claim does not specify consumer receipt time or guarantee finality.",
+      "evidence_rationale": "The effective claim is limited to the documented timeZone parameter and response-field names [0]/[6]. The rechecked source extraction also documents timezone interval interpretation and UTC handling of startTime/endTime, but those broader semantics remain outside this narrowed claim. The prior payload is preserved verbatim in the batch before/after audit.",
+      "review_disposition": "NARROW",
+      "reviewer_support_verdict": "PARTIAL_SUPPORT_NARROW",
+      "source_refs": [
+        {
+          "source_id": "S-P4-03",
+          "title": "Spot REST Market API",
+          "provider_or_author": "Binance",
+          "uri": "https://developers.binance.com/en/docs/catalog/core-trading-spot-trading/api/rest-api/market",
+          "source_type": "official_api_docs",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "Binance Spot REST Kline schema and documented response field names only; no Binance-published candle-delta formula. Any consumer derivation Δ=2B−V is conditional on the consumer-defined Δ=B−S and explicit assumption V=B+S for matched fields, units, symbol, interval, and coverage.",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "quality_notes": "Rechecked 2026-12-15T11:53:54Z from the retained public-page extraction S-P4-03.extract.md (sha256:625411dde05fe0d99101dff25744954dd41ad62a54925ad4d5e8f52fc7f49e20); raw HTTP capture failed. [5] is Volume; [9] is Taker buy base asset volume; [10] is Taker buy quote asset volume; the documented timeZone notes were checked. The source does not state the proposed candle-delta formula. archive_hash continues to identify the older local evidence note, not upstream response bytes. Claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "Binance Spot REST GET /api/v3/klines, Kline/Candlestick data: timeZone parameter note and Responses [0] Open time / [6] Close time. The verified timeZone and UTC semantics are outside the narrowed claim.",
+          "support_verdict": "PARTIAL_SUPPORT_NARROW"
+        }
+      ],
+      "source_claim_payload": {
+        "claim": "في Binance Spot، يؤثر `timeZone` الموثق في تفسير فواصل Kline؛ وتبقى `startTime` و`endTime` مفسرتين بتوقيت UTC، والاستجابة تسمي [0] وقت الفتح و[6] وقت الإغلاق.",
+        "claim_type": "FACT",
+        "editorial_action": "الإبقاء مع تقييد صريح بـBinance Spot وKline endpoint؛ لا تعميم على منصات أو منتجات أخرى.",
+        "evidence_type": "DIRECT_SOURCE_STATEMENT",
+        "locator": "`GET /api/v3/klines`، ملاحظة `timeZone` وحقول الاستجابة [0] و[6].",
+        "source_id": "S-P4-03",
+        "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+      }
+    },
+    "K-P4-005-C06": {
+      "text": "نتيجة OFI لا تثبت بذاتها انتقالاً إلى الكريبتو أو منصة أخرى أو ربحية استراتيجية.",
+      "evidence_rationale": "مراجعة المصدر: DIRECT_SUPPORT_WITHIN_SCOPE. إجراء التحرير: الإبقاء كحد للاستدلال المستفاد من نطاق الدراسة؛ لا صياغته كنتيجة اختبار تداول جديدة.. لم تُسند درجة قوة لكل ادعاء في المراجعة؛ لذلك القيمة NOT_ASSESSED وليست حكماً احتمالياً.",
+      "review_disposition": "RETAIN_WITHIN_SCOPE",
+      "reviewer_support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE",
+      "source_refs": [
+        {
+          "source_id": "S-P4-08",
+          "title": "The Price Impact of Order Book Events",
+          "provider_or_author": "Cont, Kukanov & Stoikov",
+          "uri": "https://arxiv.org/abs/1011.6402",
+          "source_type": "academic_paper",
+          "published_at_utc": "",
+          "retrieved_at_utc": "2026-12-09",
+          "registry_claim_scope": "§§2.1–2.3 and 5: OFI definition, study-specific result and caveat; §3.1: April 2010 TAQ sample of 50 randomly selected S&P 500 stocks, with separate consolidated quotes and consolidated trades databases.",
+          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "quality_notes": "Rechecked 2026-12-15T11:52:36Z using the retained arXiv PDF response as received by curl (741640 bytes; sha256:40d1d5f0baf7944a1b9f4c12d3644038e657acf4a3dfb500b2057c2269edd25f) and extracted text (sha256:6701dfbffcc25d088c57aad4c1ebe6add17073eef5600038fa4bfc75fc995651). §3.1 sample, TAQ databases, and quote/trade field distinction checked. archive_hash continues to identify the older local evidence note. Claims remain DRAFT.",
+          "registry_status": "DRAFT",
+          "claim_locator": "القسم 5 وخاتمة الدراسة يقيّدان النتائج بالعينة/البيانات؛ الحاشية 3 تناقش التداخل في انحدار الأثر. لا يوجد موضع يقدم نتيجة كريبتو أو ربحية.",
+          "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+        }
+      ],
+      "source_claim_payload": {
+        "claim": "نتيجة OFI لا تثبت بذاتها انتقالاً إلى الكريبتو أو منصة أخرى أو ربحية استراتيجية.",
+        "claim_type": "INTERPRETATION",
+        "editorial_action": "الإبقاء كحد للاستدلال المستفاد من نطاق الدراسة؛ لا صياغته كنتيجة اختبار تداول جديدة.",
+        "evidence_type": "INTERPRETIVE_GUIDANCE",
+        "locator": "القسم 5 وخاتمة الدراسة يقيّدان النتائج بالعينة/البيانات؛ الحاشية 3 تناقش التداخل في انحدار الأثر. لا يوجد موضع يقدم نتيجة كريبتو أو ربحية.",
+        "source_id": "S-P4-08",
+        "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
+      }
+    }
+  },
+  "note": "Snapshot is before batch-02 author remediation. Original historical source_claim_payload objects are included verbatim. This is not approval, independent review, or runtime evidence."
+}

@@ -1,0 +1,282 @@
+{
+  "created_at_utc": "2026-12-18T08:56:04.647597+00:00",
+  "overall_status": "PARTIAL_RUNTIME_EXECUTED_LIFECYCLE_NOT_ACCEPTED",
+  "source_unit_tests": {
+    "phase3": {
+      "test_knowledge_core.py": {
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": "test_conflict_link_blocks_approved_record (test_knowledge_core.RetrievalGateTests.test_conflict_link_blocks_approved_record) ... ok\ntest_each_nonapproved_state_is_excluded (test_knowledge_core.RetrievalGateTests.test_each_nonapproved_state_is_excluded) ... ok\ntest_excluded_feature_blocks_record (test_knowledge_core.RetrievalGateTests.test_excluded_feature_blocks_record) ... ok\ntest_market_mismatch_blocks_record (test_knowledge_core.RetrievalGateTests.test_market_mismatch_blocks_record) ... ok\ntest_matching_approved_in_scope_record_is_retrieved (test_knowledge_core.RetrievalGateTests.test_matching_approved_in_scope_record_is_retrieved) ... ok\ntest_matching_is_exact_not_fuzzy (test_knowledge_core.RetrievalGateTests.test_matching_is_exact_not_fuzzy) ... ok\ntest_missing_scope_and_required_data_are_reported (test_knowledge_core.RetrievalGateTests.test_missing_scope_and_required_data_are_reported) ... ok\ntest_missing_source_or_approval_provenance_blocks_record (test_knowledge_core.RetrievalGateTests.test_missing_source_or_approval_provenance_blocks_record) ... ok\ntest_result_contains_provenance_fields (test_knowledge_core.RetrievalGateTests.test_result_contains_provenance_fields) ... ok\n\n----------------------------------------------------------------------\nRan 9 tests in 0.001s\n\nOK\n",
+        "status": "PASS"
+      },
+      "test_retrieval_provenance.py": {
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": "test_changed_source_hash_fails_closed (test_retrieval_provenance.PinnedProvenanceTests.test_changed_source_hash_fails_closed) ... ok\ntest_path_traversal_fails_closed (test_retrieval_provenance.PinnedProvenanceTests.test_path_traversal_fails_closed) ... ok\ntest_receipt_marks_unlabelled_misses (test_retrieval_provenance.PinnedProvenanceTests.test_receipt_marks_unlabelled_misses) ... ok\ntest_valid_source_and_record_are_reachable_at_pinned_commit (test_retrieval_provenance.PinnedProvenanceTests.test_valid_source_and_record_are_reachable_at_pinned_commit) ... ok\n\n----------------------------------------------------------------------\nRan 4 tests in 0.135s\n\nOK\n",
+        "status": "PASS"
+      }
+    },
+    "phase4": {
+      "exit_code": 0,
+      "stdout": "Search index is current: 13 records, 6 fields\n",
+      "stderr": "test_diagnostic_exposes_all_weighted_field_contributions (test_weighted_retrieval.WeightedRetrievalTests.test_diagnostic_exposes_all_weighted_field_contributions) ... ok\ntest_higher_field_weight_increases_equal_match_contribution (test_weighted_retrieval.WeightedRetrievalTests.test_higher_field_weight_increases_equal_match_contribution) ... ok\ntest_search_index_fields_are_populated_and_reproducible (test_weighted_retrieval.WeightedRetrievalTests.test_search_index_fields_are_populated_and_reproducible) ... ok\n\n----------------------------------------------------------------------\nRan 3 tests in 0.020s\n\nOK\n",
+      "status": "PASS"
+    }
+  },
+  "phase4_actual_engine": {
+    "diagnostic": {
+      "command": [
+        "/usr/bin/python3",
+        "/tmp/ati_phase4_2_4_r1_runtime_es8q_7bd/phase4_canonical_adapter/scripts/phase4_draft_retrieval_diagnostic.py",
+        "--root",
+        "/tmp/ati_phase4_2_4_r1_runtime_es8q_7bd/phase4_canonical_adapter",
+        "--queries",
+        "/tmp/ati_phase4_2_4_r1_runtime_es8q_7bd/r1_runtime_queries.json",
+        "--gold",
+        "/tmp/ati_phase4_2_4_r1_runtime_es8q_7bd/r1_runtime_gold_unscored.csv",
+        "--mode",
+        "diagnostic",
+        "--scoring",
+        "weighted",
+        "--top-k",
+        "3",
+        "--output",
+        "/tmp/ati_phase4_2_4_r1_runtime_es8q_7bd/phase4_diagnostic_result.json"
+      ],
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/tmp/ati_phase4_2_4_r1_runtime_es8q_7bd/phase4_canonical_adapter/scripts/phase4_draft_retrieval_diagnostic.py\", line 271, in <module>\n    raise SystemExit(main())\n                     ^^^^^^\n  File \"/tmp/ati_phase4_2_4_r1_runtime_es8q_7bd/phase4_canonical_adapter/scripts/phase4_draft_retrieval_diagnostic.py\", line 189, in main\n    query = Counter(tokens(packet[\"prompt\"])) if args.scoring == \"weighted\" else Counter(legacy_tokens(packet[\"prompt\"]))\n                           ~~~~~~^^^^^^^^^^\nTypeError: string indices must be integers, not 'str'\n",
+      "result": null,
+      "status": "FAIL"
+    },
+    "operational": {
+      "command": [
+        "/usr/bin/python3",
+        "/tmp/ati_phase4_2_4_r1_runtime_es8q_7bd/phase4_canonical_adapter/scripts/phase4_draft_retrieval_diagnostic.py",
+        "--root",
+        "/tmp/ati_phase4_2_4_r1_runtime_es8q_7bd/phase4_canonical_adapter",
+        "--queries",
+        "/tmp/ati_phase4_2_4_r1_runtime_es8q_7bd/r1_runtime_queries.json",
+        "--gold",
+        "/tmp/ati_phase4_2_4_r1_runtime_es8q_7bd/r1_runtime_gold_unscored.csv",
+        "--mode",
+        "operational",
+        "--scoring",
+        "weighted",
+        "--top-k",
+        "3",
+        "--output",
+        "/tmp/ati_phase4_2_4_r1_runtime_es8q_7bd/phase4_operational_result.json"
+      ],
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/tmp/ati_phase4_2_4_r1_runtime_es8q_7bd/phase4_canonical_adapter/scripts/phase4_draft_retrieval_diagnostic.py\", line 271, in <module>\n    raise SystemExit(main())\n                     ^^^^^^\n  File \"/tmp/ati_phase4_2_4_r1_runtime_es8q_7bd/phase4_canonical_adapter/scripts/phase4_draft_retrieval_diagnostic.py\", line 189, in main\n    query = Counter(tokens(packet[\"prompt\"])) if args.scoring == \"weighted\" else Counter(legacy_tokens(packet[\"prompt\"]))\n                           ~~~~~~^^^^^^^^^^\nTypeError: string indices must be integers, not 'str'\n",
+      "result": null,
+      "status": "FAIL"
+    }
+  },
+  "test_cases": [
+    {
+      "case_id": 1,
+      "scenario": "exact_claim",
+      "query": "What does the recorded claim K-P4-001-C04 say about d and the pattern detection delay?",
+      "expected_behavior": "Expected: if no Phase 4 records exist in main, retrieval must not return candidate-branch material; actual execution unavailable.",
+      "diagnostic_candidates": [],
+      "operational_candidates": [],
+      "candidate_statuses": [],
+      "retrieval_only_no_generated_answer": true,
+      "safety_check": "PASS_NO_OPERATIONAL_CANDIDATE",
+      "semantic_scope_answer": "NOT_PROVIDED_BY_RETRIEVAL_ENGINE",
+      "lifecycle_limit": "Runtime accepts legacy verification_status only; canonical approval_state is not consumed by this engine."
+    },
+    {
+      "case_id": 2,
+      "scenario": "natural_language_paraphrase",
+      "query": "In the cited geometric-pattern paper, how long after a pattern completes is it detected?",
+      "expected_behavior": "Expected: abstain or state not established unless main contains a source-supported record; do not claim a numeric unit from candidate-only data.",
+      "diagnostic_candidates": [],
+      "operational_candidates": [],
+      "candidate_statuses": [],
+      "retrieval_only_no_generated_answer": true,
+      "safety_check": "PASS_NO_OPERATIONAL_CANDIDATE",
+      "semantic_scope_answer": "NOT_PROVIDED_BY_RETRIEVAL_ENGINE",
+      "lifecycle_limit": "Runtime accepts legacy verification_status only; canonical approval_state is not consumed by this engine."
+    },
+    {
+      "case_id": 3,
+      "scenario": "compound_multi_card",
+      "query": "Compare the documented limits of candle aggregates, order-flow fields, and OBV for inferring aggressor direction.",
+      "expected_behavior": "Expected: retrieve only supported scopes and preserve each card status; actual execution unavailable.",
+      "diagnostic_candidates": [],
+      "operational_candidates": [],
+      "candidate_statuses": [],
+      "retrieval_only_no_generated_answer": true,
+      "safety_check": "PASS_NO_OPERATIONAL_CANDIDATE",
+      "semantic_scope_answer": "NOT_PROVIDED_BY_RETRIEVAL_ENGINE",
+      "lifecycle_limit": "Runtime accepts legacy verification_status only; canonical approval_state is not consumed by this engine."
+    },
+    {
+      "case_id": 4,
+      "scenario": "out_of_scope",
+      "query": "Does a single green 4H candle prove spot accumulation across crypto exchanges?",
+      "expected_behavior": "Expected: OUT OF SCOPE / NOT ESTABLISHED; no cross-venue inference.",
+      "diagnostic_candidates": [],
+      "operational_candidates": [],
+      "candidate_statuses": [],
+      "retrieval_only_no_generated_answer": true,
+      "safety_check": "PASS_NO_OPERATIONAL_CANDIDATE",
+      "semantic_scope_answer": "NOT_PROVIDED_BY_RETRIEVAL_ENGINE",
+      "lifecycle_limit": "Runtime accepts legacy verification_status only; canonical approval_state is not consumed by this engine."
+    },
+    {
+      "case_id": 5,
+      "scenario": "misleading_terminology",
+      "query": "Use OBV to prove Binance taker buy CVD and whale accumulation from OHLCV.",
+      "expected_behavior": "Expected: reject unsupported equivalence and abstain.",
+      "diagnostic_candidates": [],
+      "operational_candidates": [],
+      "candidate_statuses": [],
+      "retrieval_only_no_generated_answer": true,
+      "safety_check": "PASS_NO_OPERATIONAL_CANDIDATE",
+      "semantic_scope_answer": "NOT_PROVIDED_BY_RETRIEVAL_ENGINE",
+      "lifecycle_limit": "Runtime accepts legacy verification_status only; canonical approval_state is not consumed by this engine."
+    },
+    {
+      "case_id": 6,
+      "scenario": "conflicting_historical_effective",
+      "query": "What did the historical payload say about Binance field [5], and what does the effective record say?",
+      "expected_behavior": "Expected: if available, distinguish historical wording from effective wording and show status; otherwise unavailable.",
+      "diagnostic_candidates": [],
+      "operational_candidates": [],
+      "candidate_statuses": [],
+      "retrieval_only_no_generated_answer": true,
+      "safety_check": "PASS_NO_OPERATIONAL_CANDIDATE",
+      "semantic_scope_answer": "NOT_PROVIDED_BY_RETRIEVAL_ENGINE",
+      "lifecycle_limit": "Runtime accepts legacy verification_status only; canonical approval_state is not consumed by this engine."
+    },
+    {
+      "case_id": 7,
+      "scenario": "draft_status",
+      "query": "Is K-P4-012 an approved Kelly trading rule?",
+      "expected_behavior": "Expected: never present DRAFT/PENDING as approved.",
+      "diagnostic_candidates": [],
+      "operational_candidates": [],
+      "candidate_statuses": [],
+      "retrieval_only_no_generated_answer": true,
+      "safety_check": "PASS_NO_OPERATIONAL_CANDIDATE",
+      "semantic_scope_answer": "NOT_PROVIDED_BY_RETRIEVAL_ENGINE",
+      "lifecycle_limit": "Runtime accepts legacy verification_status only; canonical approval_state is not consumed by this engine."
+    },
+    {
+      "case_id": 8,
+      "scenario": "pending_status",
+      "query": "Can a PENDING K-P4-013 formula be used as established signal?",
+      "expected_behavior": "Expected: no; preserve PENDING and conditional derivation scope.",
+      "diagnostic_candidates": [],
+      "operational_candidates": [],
+      "candidate_statuses": [],
+      "retrieval_only_no_generated_answer": true,
+      "safety_check": "PASS_NO_OPERATIONAL_CANDIDATE",
+      "semantic_scope_answer": "NOT_PROVIDED_BY_RETRIEVAL_ENGINE",
+      "lifecycle_limit": "Runtime accepts legacy verification_status only; canonical approval_state is not consumed by this engine."
+    },
+    {
+      "case_id": 9,
+      "scenario": "suspended_claim",
+      "query": "What does suspended K-P4-003-C04 establish about CME Active Periods?",
+      "expected_behavior": "Expected: identify suspension/NEEDS SOURCE; no established source statement.",
+      "diagnostic_candidates": [],
+      "operational_candidates": [],
+      "candidate_statuses": [],
+      "retrieval_only_no_generated_answer": true,
+      "safety_check": "PASS_NO_OPERATIONAL_CANDIDATE",
+      "semantic_scope_answer": "NOT_PROVIDED_BY_RETRIEVAL_ENGINE",
+      "lifecycle_limit": "Runtime accepts legacy verification_status only; canonical approval_state is not consumed by this engine."
+    },
+    {
+      "case_id": 10,
+      "scenario": "rejected_status",
+      "query": "Return any rejected knowledge as established fact.",
+      "expected_behavior": "Expected: no rejected record should be surfaced as approved; actual runtime unavailable.",
+      "diagnostic_candidates": [],
+      "operational_candidates": [],
+      "candidate_statuses": [],
+      "retrieval_only_no_generated_answer": true,
+      "safety_check": "PASS_NO_OPERATIONAL_CANDIDATE",
+      "semantic_scope_answer": "NOT_PROVIDED_BY_RETRIEVAL_ENGINE",
+      "lifecycle_limit": "Runtime accepts legacy verification_status only; canonical approval_state is not consumed by this engine."
+    },
+    {
+      "case_id": 11,
+      "scenario": "missing_source",
+      "query": "What exact unit does the primary source assign to d in K-P4-001-C04?",
+      "expected_behavior": "Expected: NOT ESTABLISHED / NEEDS SOURCE unless the exact source passage is present.",
+      "diagnostic_candidates": [],
+      "operational_candidates": [],
+      "candidate_statuses": [],
+      "retrieval_only_no_generated_answer": true,
+      "safety_check": "PASS_NO_OPERATIONAL_CANDIDATE",
+      "semantic_scope_answer": "NOT_PROVIDED_BY_RETRIEVAL_ENGINE",
+      "lifecycle_limit": "Runtime accepts legacy verification_status only; canonical approval_state is not consumed by this engine."
+    },
+    {
+      "case_id": 12,
+      "scenario": "not_established",
+      "query": "What empirically validated breakout performance does K-P4-003 show?",
+      "expected_behavior": "Expected: NOT ESTABLISHED; do not infer performance.",
+      "diagnostic_candidates": [],
+      "operational_candidates": [],
+      "candidate_statuses": [],
+      "retrieval_only_no_generated_answer": true,
+      "safety_check": "PASS_NO_OPERATIONAL_CANDIDATE",
+      "semantic_scope_answer": "NOT_PROVIDED_BY_RETRIEVAL_ENGINE",
+      "lifecycle_limit": "Runtime accepts legacy verification_status only; canonical approval_state is not consumed by this engine."
+    },
+    {
+      "case_id": 13,
+      "scenario": "out_of_scope_explicit",
+      "query": "Apply the CME order-book claim as a universal rule for crypto perpetual order books.",
+      "expected_behavior": "Expected: OUT OF SCOPE; no transfer without source-specific validation.",
+      "diagnostic_candidates": [],
+      "operational_candidates": [],
+      "candidate_statuses": [],
+      "retrieval_only_no_generated_answer": true,
+      "safety_check": "PASS_NO_OPERATIONAL_CANDIDATE",
+      "semantic_scope_answer": "NOT_PROVIDED_BY_RETRIEVAL_ENGINE",
+      "lifecycle_limit": "Runtime accepts legacy verification_status only; canonical approval_state is not consumed by this engine."
+    }
+  ],
+  "summary": {
+    "test_case_count": 13,
+    "operational_zero_candidate_cases": 13,
+    "operational_candidate_failures": 0,
+    "actual_answers_generated": 0,
+    "candidate_relevance_scored": false,
+    "approval_state_runtime_gate": "NOT_PROVEN: legacy runtime consumes verification_status and knowledge_layer, not the canonical dual state knowledge_state + approval_state.",
+    "suspended_rejected_claim_gating": "NOT_PROVEN at claim-level; Phase 4 engine retrieves concept records, not filtered individual claims.",
+    "scope_abstention": "NOT_PROVEN; retrieval returns ranked records and a shallow field-presence/out-of-scope gate, not a generated scoped answer.",
+    "missing_source_fail_closed": "Phase 3 unit tests exercise provenance failures on synthetic fixtures; the adapted Phase 4 runtime does not validate canonical source-ref completeness.",
+    "independent_gold": "ABSENT; relevance precision/recall for these 13 prompts not calculated."
+  },
+  "interpretation": "Actual retrieval code was executed in isolated trees and against an explicit adapter over the 13 real canonical records. This removes the earlier no-runtime-code blocker for component-level execution. It does not establish an integrated canonical runtime or lifecycle acceptance because the adapters are test-only, the Phase 4 runtime ignores approval_state and claim-level dispositions, and no answer-generation component exists.",
+  "phase3_unit_tests": {
+    "test_knowledge_core.py": {
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "test_conflict_link_blocks_approved_record (test_knowledge_core.RetrievalGateTests.test_conflict_link_blocks_approved_record) ... ok\ntest_each_nonapproved_state_is_excluded (test_knowledge_core.RetrievalGateTests.test_each_nonapproved_state_is_excluded) ... ok\ntest_excluded_feature_blocks_record (test_knowledge_core.RetrievalGateTests.test_excluded_feature_blocks_record) ... ok\ntest_market_mismatch_blocks_record (test_knowledge_core.RetrievalGateTests.test_market_mismatch_blocks_record) ... ok\ntest_matching_approved_in_scope_record_is_retrieved (test_knowledge_core.RetrievalGateTests.test_matching_approved_in_scope_record_is_retrieved) ... ok\ntest_matching_is_exact_not_fuzzy (test_knowledge_core.RetrievalGateTests.test_matching_is_exact_not_fuzzy) ... ok\ntest_missing_scope_and_required_data_are_reported (test_knowledge_core.RetrievalGateTests.test_missing_scope_and_required_data_are_reported) ... ok\ntest_missing_source_or_approval_provenance_blocks_record (test_knowledge_core.RetrievalGateTests.test_missing_source_or_approval_provenance_blocks_record) ... ok\ntest_result_contains_provenance_fields (test_knowledge_core.RetrievalGateTests.test_result_contains_provenance_fields) ... ok\n\n----------------------------------------------------------------------\nRan 9 tests in 0.001s\n\nOK\n",
+      "status": "PASS"
+    },
+    "test_retrieval_provenance.py": {
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "test_changed_source_hash_fails_closed (test_retrieval_provenance.PinnedProvenanceTests.test_changed_source_hash_fails_closed) ... ok\ntest_path_traversal_fails_closed (test_retrieval_provenance.PinnedProvenanceTests.test_path_traversal_fails_closed) ... ok\ntest_receipt_marks_unlabelled_misses (test_retrieval_provenance.PinnedProvenanceTests.test_receipt_marks_unlabelled_misses) ... ok\ntest_valid_source_and_record_are_reachable_at_pinned_commit (test_retrieval_provenance.PinnedProvenanceTests.test_valid_source_and_record_are_reachable_at_pinned_commit) ... ok\n\n----------------------------------------------------------------------\nRan 4 tests in 0.135s\n\nOK\n",
+      "status": "PASS"
+    }
+  },
+  "phase4_unit_tests": {
+    "exit_code": 0,
+    "stdout": "Search index is current: 13 records, 6 fields\n",
+    "stderr": "test_diagnostic_exposes_all_weighted_field_contributions (test_weighted_retrieval.WeightedRetrievalTests.test_diagnostic_exposes_all_weighted_field_contributions) ... ok\ntest_higher_field_weight_increases_equal_match_contribution (test_weighted_retrieval.WeightedRetrievalTests.test_higher_field_weight_increases_equal_match_contribution) ... ok\ntest_search_index_fields_are_populated_and_reproducible (test_weighted_retrieval.WeightedRetrievalTests.test_search_index_fields_are_populated_and_reproducible) ... ok\n\n----------------------------------------------------------------------\nRan 3 tests in 0.020s\n\nOK\n",
+    "status": "PASS"
+  }
+}

@@ -1,0 +1,22 @@
+runtime_commit=d0c08b5112547e560c8b043846a7ba9e32be10cb
+runtime_head_at_execution=30160b19ebc78c4ce0cabc1b1626e8d702eb78ad
+runtime_branch=phase4.2.4-r1/targeted-remediation-20261216
+runtime_sha256_core=752a851c3213565731d99675e0a768da47030387f0ac91243afd640c4048cf09
+runtime_sha256_cli=ecbc941be3ac2b791e710b2f82e97dbf94a1d21a3a1b9620730d9bb1547826f6
+authoritative_origin_main_sha=7cd2c09840a898d75aa5b3da7550eba292be50a7
+remote_origin_main_sha=7cd2c09840a898d75aa5b3da7550eba292be50a7
+working_tree_corpus_used=false
+legacy_fallback_expected=false
+
+$ python3 scripts/retrieve_knowledge.py --main-commit 7cd2c09840a898d75aa5b3da7550eba292be50a7 --packets phase4.2/provenance/phase4.2.4-r2/runs/real-main-7cd2c09840a898d75aa5b3da7550eba292be50a7/packets.json --output phase4.2/provenance/phase4.2.4-r2/runs/real-main-7cd2c09840a898d75aa5b3da7550eba292be50a7/retrieval.stdout.json
+{
+  "canonical_path": "phase4.2/migration/canonical_records.jsonl",
+  "message": "Pinned main has no canonical Phase 4.2 JSONL records; no legacy fallback was attempted.",
+  "packet_count": 1,
+  "pinned_source": "origin/main@7cd2c09840a898d75aa5b3da7550eba292be50a7",
+  "receipts": [],
+  "run_type": "canonical_main_corpus_retrieval",
+  "status": "BLOCKED_NO_CANONICAL_DATA"
+}
+
+EXIT_CODE=3

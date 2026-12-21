@@ -1,0 +1,27 @@
+{
+  "phase": "4.2.4",
+  "batch": 3,
+  "captured_at_utc": "2026-12-15T12:04Z",
+  "retrieval_method": "Public extraction tool fetches of already-registered source URLs. Direct curl raw-byte capture failed TLS certificate validation; TLS verification was not bypassed.",
+  "source_bytes_archived": false,
+  "files": [
+    {
+      "path": "phase4.2/provenance/phase4.2.4/source_captures/batch03/S-P4-12.fetch_extraction.md",
+      "bytes": 77692,
+      "sha256": "9b15c6f6bf023755274972fc06e51916dfbd1e37a5f31a3e73e8c483cd368dfc",
+      "representation": "extracted text or excerpt; not raw publisher response bytes"
+    },
+    {
+      "path": "phase4.2/provenance/phase4.2.4/source_captures/batch03/S-P4-13.fetch_extraction.md",
+      "bytes": 65310,
+      "sha256": "3803a14d9502d8b57744bc1235335bb09beae8393f0c89c5f381143c3cd41a76",
+      "representation": "extracted text or excerpt; not raw publisher response bytes"
+    },
+    {
+      "path": "phase4.2/provenance/phase4.2.4/source_captures/batch03/verified_source_passages.md",
+      "bytes": 3162,
+      "sha256": "57c0f6046356c3ad8321dd586ec560058ac5d22ee43a4009a6aefa5b9e36366f",
+      "representation": "extracted text or excerpt; not raw publisher response bytes"
+    }
+  ]
+}

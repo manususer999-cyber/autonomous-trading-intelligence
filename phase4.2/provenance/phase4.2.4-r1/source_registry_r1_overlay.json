@@ -1,0 +1,138 @@
+{
+  "artifact": "phase4.2.4_R1_source_registry_overlay",
+  "recorded_at_utc": "2026-12-16T13:42:00Z",
+  "base_registry_snapshot": {
+    "path": "phase4.2/migration/source_registry_snapshot.json",
+    "source_pr": 8,
+    "source_head_sha": "bc535e5423c62adb9fef80670efe436cbbcee426",
+    "preserved_unchanged": true
+  },
+  "overlay_mode": "Claim-scoped supplement to the pinned PR8 source registry; it does not replace the historical registry rows or imply that every claim citing a source is supported by this excerpt.",
+  "overlay_semantics": "Additive R1 corrections to source scope and capture metadata; historical PR8 fixture and snapshot remain unchanged. Hashes below identify local extracted Markdown or excerpt capture, not publisher-hosted source bytes.",
+  "excerpt_bundle": {
+    "path": "phase4.2/provenance/phase4.2.4-r1/source_captures/batch01_primary_source_passages.md",
+    "sha256": "3d033c228c846312dc18129a3aa3b9cb4590c774428eff0cd75eac52b5df8170",
+    "kind": "local verbatim-excerpt bundle derived from public source extraction",
+    "publisher_bytes_captured": false
+  },
+  "sources": [
+    {
+      "source_id": "S-P4-02",
+      "targeted_claims": [
+        "K-P4-001-C04"
+      ],
+      "title": "Foundations of Technical Analysis",
+      "author_or_provider": "Lo, Mamaysky & Wang / NBER Working Paper 7613",
+      "url": "https://www.nber.org/system/files/working_papers/w7613/w7613.pdf",
+      "retrieved_at_utc": "2026-12-16T13:29:35Z",
+      "claim_scope": "Targeted supplement for K-P4-001-C04 only: Section II.B paper-specific moving-window detection procedure defines d as the number of days after pattern completion before detection; Section III example uses l=35 and d=3 in a 38-trading-day window. This does not replace broader historical registry scope for other claims and is not a universal pivot or crypto rule.",
+      "locator": "Section II.B, moving-window/delay paragraph defining d and the Section III parameter example; no page number asserted.",
+      "capture_artifact": "/home/ubuntu/upload/www.nber.org_system_files_working_papers_w7613_w7613.pdf_37e949b1-d2cd-400e-8554-521e3bc96d6c.md",
+      "capture_sha256": "8c5941ab679bfa0e6f4ab8b1371e6efa7e51d262ccf2f431fd298d73597cb37a",
+      "capture_type": "public PDF text extraction Markdown",
+      "raw_source_download": "HTTP 403; publisher PDF bytes not obtained",
+      "quality_limit": "Hash is of extracted Markdown, not the publisher PDF."
+    },
+    {
+      "source_id": "S-P4-03",
+      "targeted_claims": [
+        "K-P4-002-C02",
+        "K-P4-002-C03",
+        "K-P4-002-C04",
+        "K-P4-002-C05",
+        "K-P4-002-C06",
+        "K-P4-003-C03",
+        "K-P4-003-C08 (context only)",
+        "K-P4-005-C07",
+        "K-P4-005-C08",
+        "K-P4-007-C05"
+      ],
+      "title": "Spot REST Market API",
+      "author_or_provider": "Binance",
+      "url": "https://developers.binance.com/en/docs/catalog/core-trading-spot-trading/api/rest-api/market",
+      "retrieved_at_utc": "2026-12-16T13:29:39Z",
+      "claim_scope": "Binance Spot GET /api/v3/klines response field names [5] Volume, [7] Quote asset volume, [9] Taker buy base asset volume, and [10] Taker buy quote asset volume. The source does not establish the unit of [5] or publish candle-delta formulas/volume-partition assumptions; any base- or quote-unit expression is a conditional consumer derivation. Additional targeted claims: K-P4-005-C07/C08 use the documented Kline aggregate fields only and do not assert a Binance-published candle-delta formula; K-P4-007-C05 is limited to the documented timeZone parameter and response labels [0]/[6].",
+      "locator": "GET /api/v3/klines → Kline/Candlestick data → Responses, fields [5], [7], [9], [10].",
+      "capture_artifact": "/home/ubuntu/upload/developers.binance.com_en_docs_catalog_core-trading-spot-trading_api_rest-api_market_954b9019-2065-4a55-8101-115893d29553.md",
+      "capture_sha256": "2fb7b8c0f293ba3050126a09c581701c702ff83242ea565dc266fa7f345f8539",
+      "capture_type": "public documentation extraction Markdown",
+      "raw_source_download": "Not byte-verified; no publisher-byte capture claimed",
+      "quality_limit": "Hash identifies local extracted Markdown, not the publisher page bytes.",
+      "supplemental_captures": [
+        {
+          "artifact": "phase4.2/provenance/phase4.2.4/source_captures/batch02/S-P4-03.direct-20261217.md",
+          "retrieved_at_utc": "2026-12-17T08:00:25Z",
+          "extraction_sha256": "0e633dac5fa53ce82cde87534426c9d789d1f2eeda0427561a02348a66950c14",
+          "capture_type": "directly extracted Markdown; not publisher bytes",
+          "targeted_claims": [
+            "K-P4-005-C07",
+            "K-P4-005-C08",
+            "K-P4-007-C05"
+          ],
+          "note": "Kline field labels [5], [7], [9], [10] and the timeZone note checked; no Binance candle-delta formula asserted."
+        }
+      ]
+    },
+    {
+      "source_id": "S-P4-05",
+      "targeted_claims": [
+        "K-P4-003-C01",
+        "K-P4-003-C02",
+        "K-P4-003-C04",
+        "K-P4-003-C08 (context only)"
+      ],
+      "title": "What Is Volume?",
+      "author_or_provider": "CME Group",
+      "url": "https://www.cmegroup.com/education/courses/introduction-to-futures/what-is-volume",
+      "retrieved_at_utc": "2026-12-16T13:29:35Z",
+      "claim_scope": "CME futures education: contract-volume definition and the limitation that volume alone does not show buying/selling or opening/closing; under Active Periods, CME associates higher-volume times with more traders actively interested in buying and selling. Does not count unique participants, identify net direction/aggressor, or generalize across venues/products.",
+      "locator": "Page headings “What is Volume?”, “Active Periods”, and “Summary”.",
+      "capture_artifact": "phase4.2/provenance/phase4.2.4-r1/source_captures/batch01_primary_source_passages.md",
+      "capture_sha256": "3d033c228c846312dc18129a3aa3b9cb4590c774428eff0cd75eac52b5df8170",
+      "capture_type": "verbatim excerpt bundle from full public page text extraction; not full-page archive",
+      "raw_source_download": "No raw HTML/publisher bytes captured",
+      "quality_limit": "The source is verified at page/heading level from public extraction; the local hash covers excerpts, not publisher bytes."
+    },
+    {
+      "source_id": "S-P4-06",
+      "targeted_claims": [
+        "K-P4-004-C02",
+        "K-P4-004-C06"
+      ],
+      "title": "On-Balance Volume",
+      "author_or_provider": "StockCharts ChartSchool",
+      "url": "https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-indicators/on-balance-volume-obv",
+      "retrieved_at_utc": "2026-12-17T08:00:25Z",
+      "claim_scope": "StockCharts educational page: worked-example first OBV value and displayed volume scale; source statement that absolute OBV value is not important; warning that volume spikes may require a settling period. No crypto-performance validation.",
+      "locator": "“Calculating OBV” first-value example; “Interpreting OBV” absolute value and volume-spike/settling-period passage.",
+      "capture_artifact": "phase4.2/provenance/phase4.2.4-r1/batches/02_direct_source_passages.md",
+      "capture_sha256": "c4fd329b962d7b921562ee649cde303c1dc40060d473010445f0d615bed3bfc3",
+      "capture_type": "targeted public-page passage note based on direct Markdown extraction",
+      "raw_source_download": "No publisher-byte capture claimed.",
+      "quality_limit": "Note hash covers the local source passage note; direct extraction hash covers tool-returned Markdown, not publisher bytes.",
+      "direct_extraction_artifact": "phase4.2/provenance/phase4.2.4/source_captures/batch02/S-P4-06.direct-20261217.md",
+      "direct_extraction_sha256": "719fd5d6c137bfbb536ef868283771f318bc71f1e31bae722ca1e235fba21e29"
+    },
+    {
+      "source_id": "S-P4-08",
+      "targeted_claims": [
+        "K-P4-005-C05",
+        "K-P4-005-C06",
+        "K-P4-005-C08",
+        "K-P4-006-C06",
+        "K-P4-006-C10"
+      ],
+      "title": "The Price Impact of Order Book Events",
+      "author_or_provider": "Cont, Kukanov & Stoikov",
+      "url": "https://arxiv.org/abs/1011.6402",
+      "retrieved_at_utc": "2026-12-17T08:08:10Z",
+      "claim_scope": "§2.1–2.3: OFI/event definition and model; §3.1: April 2010 TAQ sample; §3.2: empirical findings and footnote 3 caveat; §5: conclusion. Footnote 3 is located in §3.2, not §5.",
+      "locator": "§2.1 OFI definition; §3.1 TAQ sample; §3.2 empirical findings and footnote 3; §5 conclusion.",
+      "capture_artifact": "phase4.2/provenance/phase4.2.4/source_captures/batch02/S-P4-08.response; phase4.2/provenance/phase4.2.4-r1/batches/02_direct_source_passages.md",
+      "capture_sha256": "40d1d5f0baf7944a1b9f4c12d3644038e657acf4a3dfb500b2057c2269edd25f",
+      "capture_type": "retained response-as-received plus text extraction; supplemental targeted source passage note",
+      "raw_source_download": "Response bytes as received by curl are retained; not a publisher-signed digest and content encoding may apply.",
+      "quality_limit": "The response hash identifies the retained response representation, not a publisher-signed source-byte attestation; footnote 3 was verified in §3.2."
+    }
+  ]
+}

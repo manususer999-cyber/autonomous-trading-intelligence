@@ -1,0 +1,43 @@
+{
+  "artifact": "Phase 4.2.4-R1 batch-02 direct extraction copies",
+  "retrieved_at_utc_approx": "2026-12-17T08:00:25Z",
+  "publisher_bytes_claimed": false,
+  "artifacts": [
+    {
+      "source_id": "S-P4-06",
+      "artifact": "phase4.2/provenance/phase4.2.4/source_captures/batch02/S-P4-06.direct-20261217.md",
+      "sha256": "719fd5d6c137bfbb536ef868283771f318bc71f1e31bae722ca1e235fba21e29",
+      "bytes": 18143,
+      "type": "tool-returned Markdown extraction; not publisher bytes",
+      "source_file_name": "chartschool.stockcharts.com_table-of-contents_technical-indicators-and-overlays_technical-indicators_911a7d5f-4e2c-4610-be4d-ae106cf8f06c.md",
+      "matches_expected_hash": true
+    },
+    {
+      "source_id": "S-P4-03",
+      "artifact": "phase4.2/provenance/phase4.2.4/source_captures/batch02/S-P4-03.direct-20261217.md",
+      "sha256": "0e633dac5fa53ce82cde87534426c9d789d1f2eeda0427561a02348a66950c14",
+      "bytes": 35708,
+      "type": "tool-returned Markdown extraction; not publisher bytes",
+      "source_file_name": "developers.binance.com_docs_binance-spot-api-docs_rest-api_market-data-endpoints_d25c93eb-c9d2-4dea-9b10-bf1339507ab3.md",
+      "matches_expected_hash": true
+    },
+    {
+      "source_id": "S-P4-07",
+      "artifact": "phase4.2/provenance/phase4.2.4/source_captures/batch02/S-P4-07.direct-20261217.md",
+      "sha256": "ff57e959e310a72e1df41116018c328bac5337488dd48164e2b32c542ecf89be",
+      "bytes": 40724,
+      "type": "tool-returned Markdown extraction; not publisher bytes",
+      "source_file_name": "developers.binance.com_docs_binance-spot-api-docs_web-socket-streams_90fa8a05-dc26-4faa-afdc-0da9aaaa8b6a.md",
+      "matches_expected_hash": true
+    },
+    {
+      "source_id": "S-P4-04",
+      "artifact": "phase4.2/provenance/phase4.2.4/source_captures/batch02/S-P4-04.direct-20261217.md",
+      "sha256": "a314fc8877e92f276145f20867506353896b69cbbc4d60affbe87055ad1a1794",
+      "bytes": 12284,
+      "type": "tool-returned Markdown extraction; not publisher bytes",
+      "source_file_name": "pandas.pydata.org_docs_reference_api_pandas.DataFrame.resample.html_7767a17e-ee67-4ee1-8453-dc665395104b.md",
+      "matches_expected_hash": true
+    }
+  ]
+}
