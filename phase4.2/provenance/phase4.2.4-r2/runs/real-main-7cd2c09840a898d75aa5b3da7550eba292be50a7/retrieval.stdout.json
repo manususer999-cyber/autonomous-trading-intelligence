@@ -1,0 +1,9 @@
+{
+  "canonical_path": "phase4.2/migration/canonical_records.jsonl",
+  "message": "Pinned main has no canonical Phase 4.2 JSONL records; no legacy fallback was attempted.",
+  "packet_count": 1,
+  "pinned_source": "origin/main@7cd2c09840a898d75aa5b3da7550eba292be50a7",
+  "receipts": [],
+  "run_type": "canonical_main_corpus_retrieval",
+  "status": "BLOCKED_NO_CANONICAL_DATA"
+}
