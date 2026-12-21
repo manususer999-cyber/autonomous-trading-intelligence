@@ -252,8 +252,71 @@ def calculate_metrics(symbol: str, rows: list[list], seed_rng: np.random.Generat
     }
 
 
+def run_kline_only() -> None:
+    """Run the registered metrics from the captured Kline fields only."""
+    OUT.mkdir(parents=True, exist_ok=True)
+    input_path = OUT / "binance_klines_4h_2024-12-28_to_2026-01-01.jsonl.gz"
+    kline_rows: dict[str, list[list]] = {symbol: [] for symbol in SYMBOLS}
+    with gzip.open(input_path, "rt", encoding="utf-8") as handle:
+        for line in handle:
+            record = json.loads(line)
+            kline_rows[record["symbol"]].append(record["row"])
+    quality = {}
+    for symbol, rows in kline_rows.items():
+        rows.sort(key=lambda row: int(row[0]))
+        opens = [int(row[0]) for row in rows]
+        sample_opens = [t for t in opens if ms(SAMPLE_START) <= t < ms(SAMPLE_END)]
+        quality[symbol] = {
+            "rows_in_snapshot": len(rows),
+            "sample_rows_2025": len(sample_opens),
+            "expected_sample_rows_2025": 2190,
+            "duplicate_open_times": len(opens) - len(set(opens)),
+            "sample_gap_count": sum(sample_opens[i + 1] - sample_opens[i] != INTERVAL_MS
+                                     for i in range(len(sample_opens) - 1)),
+            "first_sample_open_ms": min(sample_opens) if sample_opens else None,
+            "last_sample_open_ms": max(sample_opens) if sample_opens else None,
+        }
+    rng = np.random.default_rng(20261221)
+    metrics = [calculate_metrics(symbol, kline_rows[symbol], rng) for symbol in SYMBOLS]
+    result = {
+        "run_id": "LE-RQ0002-PREREG-2026-12-21-01",
+        "mode": "Kline-only fallback; no raw-trade CVD verification",
+        "data_retrieval_window_start_utc": os.environ.get("RQ0002_KLINE_RETRIEVED_AT_UTC", "NOT_RECORDED"),
+        "calculation_started_at_utc": dt.datetime.now(dt.timezone.utc).isoformat(),
+        "source": "https://api.binance.com/api/v3/klines",
+        "symbol_market": "Binance Spot",
+        "interval": "4h UTC",
+        "raw_kline_path": input_path.name,
+        "raw_kline_sha256": sha256(input_path),
+        "raw_aggtrades_path": None,
+        "raw_aggtrades_sha256": None,
+        "validation_windows_expected": len(SYMBOLS) * 12,
+        "validation_windows_complete_by_pagination": 0,
+        "raw_trade_validation_status": "INCOMPLETE_STOPPED_FOR_ACQUISITION_BURDEN",
+        "validation_records": [],
+        "data_quality": quality,
+        "metrics": metrics,
+        "limitations": [
+            "The flow measure is Kline-implied signed taker-volume delta from documented taker-buy and total-base-volume fields; it is not independently reconstructed from raw aggregate trades.",
+            "Raw aggregate-trade validation is incomplete: no validation interval completed; 24 preselected intervals were not replaced.",
+            "Historical REST records were retrieved post hoc on 2026-12-21, not from immutable contemporaneous snapshots; not strict as-known-at-the-time point-in-time data.",
+            "Temporal holdout is a measurement-convergence holdout only; no prediction, future return, trading, fees, or profitability test.",
+            "Only BTCUSDT and ETHUSDT Binance Spot 4h data in calendar 2025; no cross-venue or market-wide generalization."
+        ]
+    }
+    result["calculation_completed_at_utc"] = dt.datetime.now(dt.timezone.utc).isoformat()
+    result_path = OUT / "results.json"
+    result_path.write_text(json.dumps(result, indent=2, sort_keys=True) + "\n")
+    print(json.dumps({k: result[k] for k in ("mode", "raw_kline_sha256", "raw_trade_validation_status", "data_quality", "metrics")}, indent=2))
+    print("RESULTS_SHA256=" + sha256(result_path))
+    print("OUTPUT_DIR=" + str(OUT.resolve()))
+
+
 def main() -> None:
     global REQUESTS
+    if os.environ.get("RQ0002_KLINE_ONLY") == "1":
+        run_kline_only()
+        return
     OUT.mkdir(parents=True, exist_ok=True)
     retrieved_at = dt.datetime.now(dt.timezone.utc).isoformat()
     kline_rows: dict[str, list[list]] = {}
