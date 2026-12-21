@@ -236,7 +236,7 @@ def calculate_metrics(symbol: str, rows: list[list], seed_rng: np.random.Generat
         "symbol": symbol,
         "requested_kline_rows": len(rows),
         "expected_2025_bars": 2190,
-        "sample_2025_bars": sum(ms(SAMPLE_START) <= r["open_ms"] < ms(SAMPLE_END) for r in rows),
+        "sample_2025_bars": sum(ms(SAMPLE_START) <= r["open_ms"] < ms(SAMPLE_END) for r in data),
         "development_valid_primary_rows": sum(r["segment"] == "development" and r["obv20"] is not None and r["cvd20"] is not None for r in records),
         "holdout_valid_primary_n": len(holdout),
         "primary_spearman_obv20_cvd20": primary_rho,
