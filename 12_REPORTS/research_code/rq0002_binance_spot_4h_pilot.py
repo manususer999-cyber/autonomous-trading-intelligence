@@ -248,7 +248,7 @@ def calculate_metrics(symbol: str, rows: list[list], seed_rng: np.random.Generat
         "secondary_spearman_rvol20_abs_bar_delta_ratio": spearman(
             [r["rvol20"] for r in secondary], [r["abs_delta_ratio"] for r in secondary]),
         "holdout_first_open_utc": dt.datetime.fromtimestamp(ms(TRAIN_END) / 1000, tz=dt.timezone.utc).isoformat(),
-        "holdout_last_open_utc": dt.datetime.fromtimestamp(ms(SAMPLE_END) / 1000 - INTERVAL_MS, tz=dt.timezone.utc).isoformat(),
+        "holdout_last_open_utc": dt.datetime.fromtimestamp((ms(SAMPLE_END) - INTERVAL_MS) / 1000, tz=dt.timezone.utc).isoformat(),
     }
 
 
@@ -305,7 +305,7 @@ def run_kline_only() -> None:
         ]
     }
     result["calculation_completed_at_utc"] = dt.datetime.now(dt.timezone.utc).isoformat()
-    result_path = OUT / "results.json"
+    result_path = OUT / os.environ.get("RQ0002_RESULTS_NAME", "results.json")
     result_path.write_text(json.dumps(result, indent=2, sort_keys=True) + "\n")
     print(json.dumps({k: result[k] for k in ("mode", "raw_kline_sha256", "raw_trade_validation_status", "data_quality", "metrics")}, indent=2))
     print("RESULTS_SHA256=" + sha256(result_path))
