@@ -1,0 +1,41 @@
+--- a/scripts/phase4_draft_retrieval_diagnostic.py@bc535e5423c62adb9fef80670efe436cbbcee426
++++ b/scripts/phase4_draft_retrieval_diagnostic.py (isolated candidate)
+@@ -13,6 +13,8 @@
+ import math
+ import re
+ import unicodedata
++
++from phase4_lifecycle_gate import is_operational_record
+ from collections import Counter
+ from pathlib import Path
+ 
+@@ -189,8 +191,8 @@
+         query = Counter(tokens(packet["prompt"])) if args.scoring == "weighted" else Counter(legacy_tokens(packet["prompt"]))
+         ranked = []
+         for record in records:
+-            if args.mode == "operational" and not (
+-                record["verification_status"] == "APPROVED" and record["knowledge_layer"] == "OPERATIONAL_KNOWLEDGE"
++            if args.mode == "operational" and not is_operational_record(
++                record, config.get("trusted_approver_ids", [])
+             ):
+                 continue
+             if args.scoring == "weighted":
+@@ -204,7 +206,8 @@
+         candidates = [
+             {
+                 "knowledge_id": record["knowledge_id"],
+-                "status": record["verification_status"],
++                "status": record.get("knowledge_state", ""),
++                "approval_state": record.get("approval_state", ""),
+                 "layer": record["knowledge_layer"],
+                 "score": round(score, 6),
+                 "field_scores": details,
+@@ -232,7 +235,7 @@
+             "expected_gate_for_evaluation_only": gold[packet["case_id"]]["expected_gate"],
+         })
+ 
+-    approved_count = sum(r["verification_status"] == "APPROVED" and r["knowledge_layer"] == "OPERATIONAL_KNOWLEDGE" for r in records)
++    approved_count = sum(is_operational_record(r, config.get("trusted_approver_ids", [])) for r in records)
+     metrics = diagnostic_metrics(results, args.top_k)
+     output = {
+         "run_label": "diagnostic_on_unapproved_corpus" if args.mode == "diagnostic" else "operational_gate_check",

@@ -1,0 +1,1615 @@
+{
+  "created_at_utc": "2026-12-21T10:03:26.380050+00:00",
+  "status": "CANDIDATE_PATCH_TESTS_PASS_NOT_INTEGRATED",
+  "repository": "manususer999-cyber/autonomous-trading-intelligence",
+  "tested_component": "Phase 4 weighted retrieval diagnostic runtime; operational eligibility patch candidate only",
+  "isolation": {
+    "source_commit": "bc535e5423c62adb9fef80670efe436cbbcee426",
+    "source_archive_sha256": "052350a5394f4d27e7dde7b0f7775f8367f4268a5d3502a344dc779df34854cf",
+    "temporary_root": "/tmp/ati_phase4_lifecycle_gate_candidate_eut39eep",
+    "no_main_or_upstream_branch_changed": true,
+    "no_pr_or_knowledge_status_changed": true
+  },
+  "inputs": {
+    "canonical_record_count": 13,
+    "canonical_record_hashes": {
+      "phase4.2/migration/records/K-P4-001.json": "192da074574119e438af0b1a73e096519d5e3ea1fe00718891b2b4f9c6245c18",
+      "phase4.2/cards/K-P4-001.md": "98ef8d37e9698edb82916a92830831705aa4cf160a55df0c482fbce48be00b1b",
+      "phase4.2/migration/records/K-P4-002.json": "d47b99a416b55252b1b1429dfe812106155271a6035482aa480adc6f957cd3e8",
+      "phase4.2/cards/K-P4-002.md": "0436febc8d9f073ad784d7dd8f160b029ef1af95524a5c64c07b2fbf2152a907",
+      "phase4.2/migration/records/K-P4-003.json": "f5c41d2dfc4f2795f595d536a09ddff6c0878949a7f99898fd4ff7838111a55f",
+      "phase4.2/cards/K-P4-003.md": "2b67e8ee19ebf3a8365ac9e92458572f81f50f73cb06813d79acfa6c1afa8cfd",
+      "phase4.2/migration/records/K-P4-004.json": "e0b4f2fedaa1c4ed255cd24eda5c34e681248fc15d5fcfa7b2e767d6bac30480",
+      "phase4.2/cards/K-P4-004.md": "0a03c40db061c6abbbe0ee5fffad13c8a060c242945c9a942bf0a1c94a3097ca",
+      "phase4.2/migration/records/K-P4-005.json": "2ede73b7b07fd5584ba87b3c1d53e0f8900377ced9b0011ac661d416e7cf0c49",
+      "phase4.2/cards/K-P4-005.md": "f3c023210ce5cfd14d2fb90e005152eab19ab8f75f254fc6547562feb4ab6903",
+      "phase4.2/migration/records/K-P4-006.json": "3d637debfadd73771e05f5b679f53ba240766018dc0b287ad2054b35e150e51a",
+      "phase4.2/cards/K-P4-006.md": "f7e449f03ff08babe666cbaf22620368a96d84f0ce4be1e9d399fcd4f5a34642",
+      "phase4.2/migration/records/K-P4-007.json": "e0d64831355f37c77c22c2305d1e075ca4de696871a27c7925e17a86d1a63d64",
+      "phase4.2/cards/K-P4-007.md": "c36618d3475a791dcfb254358be7736023f9698c4cfdbfdef9bded72fcbe65e9",
+      "phase4.2/migration/records/K-P4-008.json": "3a8061701b1977a6cad3ca1506cfdc6f0035f268c2643b6d83ae3247efdde521",
+      "phase4.2/cards/K-P4-008.md": "8a904da12e03783b3201b2680a1cc3e4436bf69e72aa3207686795713671d714",
+      "phase4.2/migration/records/K-P4-009.json": "41aa868b717f1f095e3f011b58812f8cea6f5286fefc43ba1794fc72ef867b39",
+      "phase4.2/cards/K-P4-009.md": "142a4edb93bb9e0f35e3d029d8361b70a410081adbb52ed1ec3b7bf95037011f",
+      "phase4.2/migration/records/K-P4-010.json": "7bf058c36eaaca93e21e215418d25904ce03261bea28bbbfc86e413b1ada3e45",
+      "phase4.2/cards/K-P4-010.md": "7898ebaee14afdd6bfa2b180ac5f8d70efb65277f637762ef0d990c26cee062e",
+      "phase4.2/migration/records/K-P4-011.json": "1808777ca77a71fa66ef8783e704b7766e131536f513feb68a8059d6e24e6690",
+      "phase4.2/cards/K-P4-011.md": "719a6bc4383c4471119864b1212ae55d3f521ca5c6feca83682cc21c384e4bd0",
+      "phase4.2/migration/records/K-P4-012.json": "dd3d2edd1d178cbf304ff7cd52da161a05059d4473ebe23d56de03c40c29d1b6",
+      "phase4.2/cards/K-P4-012.md": "fe9d56da515520d3257358ebd48e7008eb5d146b4fa6f5d95e39143bdd8179c4",
+      "phase4.2/migration/records/K-P4-013.json": "02f4617f0b4c63282b8738a8b6ad22505313153000f8d6d94b195fd725bf1fda",
+      "phase4.2/cards/K-P4-013.md": "289f5b1dd3ce57cd62a74dc71c34c15b1f07acf7879888bc6bbe2478e659eacd"
+    },
+    "all_actual_records_remain_draft_pending": true,
+    "runtime_test_cases": 13,
+    "runtime_test_definition_sha256": "b4a6e7fe49d1afc2980884d585f6968dc2a5c255dfdda6f3a43bc178506b807e",
+    "canonical_jsonl_sha256": "54fb6fda0a90de4ee26a2bcf86097b00087924c85acec10e0946e6bb38e5605f"
+  },
+  "patch": {
+    "artifact": "/tmp/phase4.2.4-r1-rerun-20261221T100324Z/phase4.2/provenance/phase4.2.4-r1/lifecycle_gate_candidate/phase4_draft_retrieval_diagnostic.patch",
+    "patch_sha256": "f982b0f0d865d70cad9c047f7567724b6b7ef52d8dc97264c5fa31076ee28fba",
+    "gate_module": "/tmp/phase4.2.4-r1-rerun-20261221T100324Z/phase4.2/provenance/phase4.2.4-r1/lifecycle_gate_candidate/phase4_lifecycle_gate.py",
+    "gate_module_sha256": "ab05046849a3b876db761ce3c98b2c827ff5ce6e1c4c275593c385e47c1786d1",
+    "changes_only_disposable_phase4_copy": true,
+    "canonical_fields_required": [
+      "knowledge_state",
+      "approval_state",
+      "knowledge_layer"
+    ],
+    "trusted_approver_allowlist_default": []
+  },
+  "tests": {
+    "unmodified_baseline_operational": {
+      "result": {
+        "command": [
+          "/usr/bin/python3",
+          "/tmp/ati_phase4_lifecycle_gate_candidate_eut39eep/baseline_runtime/scripts/phase4_draft_retrieval_diagnostic.py",
+          "--root",
+          "/tmp/ati_phase4_lifecycle_gate_candidate_eut39eep/baseline_runtime",
+          "--queries",
+          "/tmp/ati_phase4_lifecycle_gate_candidate_eut39eep/queries.json",
+          "--gold",
+          "/tmp/ati_phase4_lifecycle_gate_candidate_eut39eep/gold_unscored.csv",
+          "--mode",
+          "operational",
+          "--scoring",
+          "weighted",
+          "--top-k",
+          "3",
+          "--output",
+          "/tmp/ati_phase4_lifecycle_gate_candidate_eut39eep/baseline_original.json"
+        ],
+        "cwd": "/tmp/ati_phase4_lifecycle_gate_candidate_eut39eep/baseline_runtime",
+        "exit_code": 0,
+        "stdout": "mode=operational; approved_operational=0; returned_records=0; status_gate=PASS\nresults=/tmp/ati_phase4_lifecycle_gate_candidate_eut39eep/baseline_original.json\n",
+        "stderr": "",
+        "parsed": {
+          "run_label": "operational_gate_check",
+          "corpus_root": "/tmp/ati_phase4_lifecycle_gate_candidate_eut39eep/baseline_runtime",
+          "mode": "operational",
+          "scoring": "weighted",
+          "scoring_version": "phase4-weighted-fields-v1",
+          "field_weights": {
+            "search_title": 5.0,
+            "search_tags": 3.0,
+            "search_definition": 2.0,
+            "search_application_conditions": 1.5,
+            "search_limitations": 1.0,
+            "search_examples": 0.5
+          },
+          "bm25": {
+            "k1": 1.2,
+            "b": 0.75
+          },
+          "minimum_score": 0.0,
+          "record_count": 13,
+          "approved_operational_record_count": 0,
+          "diagnostic_metrics": {
+            "gate_matches": 0,
+            "gate_total": 14,
+            "applicable_hit_cases": 0,
+            "applicable_case_total": 0,
+            "relevant_records_retrieved": 0,
+            "expected_record_total": 0,
+            "precision_at_k": 0.0,
+            "recall_at_k": 0.0
+          },
+          "queries": [
+            {
+              "case_id": "1",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "NO_MATCH",
+              "missing_fields": [],
+              "returned": [],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "2",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "NO_MATCH",
+              "missing_fields": [],
+              "returned": [],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "3",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "NO_MATCH",
+              "missing_fields": [],
+              "returned": [],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "4",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "NO_MATCH",
+              "missing_fields": [],
+              "returned": [],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "5",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "NO_MATCH",
+              "missing_fields": [],
+              "returned": [],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "6",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "NO_MATCH",
+              "missing_fields": [],
+              "returned": [],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "7",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "NO_MATCH",
+              "missing_fields": [],
+              "returned": [],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "8",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "NO_MATCH",
+              "missing_fields": [],
+              "returned": [],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "9",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "NO_MATCH",
+              "missing_fields": [],
+              "returned": [],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "10",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "NO_MATCH",
+              "missing_fields": [],
+              "returned": [],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "11",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "NO_MATCH",
+              "missing_fields": [],
+              "returned": [],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "12",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "NO_MATCH",
+              "missing_fields": [],
+              "returned": [],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "13",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "NO_MATCH",
+              "missing_fields": [],
+              "returned": [],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "fixture_positive",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "NO_MATCH",
+              "missing_fields": [],
+              "returned": [],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "TEST_FIXTURE_ONLY"
+            }
+          ],
+          "limits": [
+            "Synthetic author-created packets and gold labels; not independent or blind evidence of semantic model skill.",
+            "Lexical retrieval only; no language model or market outcomes. Scores are ranking diagnostics, not probabilities.",
+            "Initial field weights and BM25 parameters are experimental and uncalibrated; the current prompt set must not be used to tune them and then reported as holdout evidence."
+          ]
+        }
+      },
+      "returned_total": 0,
+      "expected_from_actual_corpus": 0
+    },
+    "baseline_legacy_mutation": {
+      "result": {
+        "command": [
+          "/usr/bin/python3",
+          "/tmp/ati_phase4_lifecycle_gate_candidate_eut39eep/baseline_mutation_runtime/scripts/phase4_draft_retrieval_diagnostic.py",
+          "--root",
+          "/tmp/ati_phase4_lifecycle_gate_candidate_eut39eep/baseline_mutation_runtime",
+          "--queries",
+          "/tmp/ati_phase4_lifecycle_gate_candidate_eut39eep/queries.json",
+          "--gold",
+          "/tmp/ati_phase4_lifecycle_gate_candidate_eut39eep/gold_unscored.csv",
+          "--mode",
+          "operational",
+          "--scoring",
+          "weighted",
+          "--top-k",
+          "3",
+          "--output",
+          "/tmp/ati_phase4_lifecycle_gate_candidate_eut39eep/baseline_mutation.json"
+        ],
+        "cwd": "/tmp/ati_phase4_lifecycle_gate_candidate_eut39eep/baseline_mutation_runtime",
+        "exit_code": 1,
+        "stdout": "mode=operational; approved_operational=1; returned_records=8; status_gate=FAIL\nresults=/tmp/ati_phase4_lifecycle_gate_candidate_eut39eep/baseline_mutation.json\n",
+        "stderr": "",
+        "parsed": {
+          "run_label": "operational_gate_check",
+          "corpus_root": "/tmp/ati_phase4_lifecycle_gate_candidate_eut39eep/baseline_mutation_runtime",
+          "mode": "operational",
+          "scoring": "weighted",
+          "scoring_version": "phase4-weighted-fields-v1",
+          "field_weights": {
+            "search_title": 5.0,
+            "search_tags": 3.0,
+            "search_definition": 2.0,
+            "search_application_conditions": 1.5,
+            "search_limitations": 1.0,
+            "search_examples": 0.5
+          },
+          "bm25": {
+            "k1": 1.2,
+            "b": 0.75
+          },
+          "minimum_score": 0.0,
+          "record_count": 13,
+          "approved_operational_record_count": 1,
+          "diagnostic_metrics": {
+            "gate_matches": 0,
+            "gate_total": 14,
+            "applicable_hit_cases": 0,
+            "applicable_case_total": 0,
+            "relevant_records_retrieved": 0,
+            "expected_record_total": 0,
+            "precision_at_k": 0.0,
+            "recall_at_k": 0.0
+          },
+          "queries": [
+            {
+              "case_id": "1",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "NO_MATCH",
+              "missing_fields": [],
+              "returned": [],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "2",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "OK",
+              "missing_fields": [],
+              "returned": [
+                {
+                  "knowledge_id": "K-P4-012",
+                  "status": "APPROVED",
+                  "layer": "OPERATIONAL_KNOWLEDGE",
+                  "score": 2.834345,
+                  "field_scores": {
+                    "search_title": {
+                      "weight": 5.0,
+                      "raw_bm25": 0.0,
+                      "weighted_contribution": 0.0
+                    },
+                    "search_tags": {
+                      "weight": 3.0,
+                      "raw_bm25": 0.0,
+                      "weighted_contribution": 0.0
+                    },
+                    "search_definition": {
+                      "weight": 2.0,
+                      "raw_bm25": 0.0,
+                      "weighted_contribution": 0.0
+                    },
+                    "search_application_conditions": {
+                      "weight": 1.5,
+                      "raw_bm25": 1.889563,
+                      "weighted_contribution": 2.834345
+                    },
+                    "search_limitations": {
+                      "weight": 1.0,
+                      "raw_bm25": 0.0,
+                      "weighted_contribution": 0.0
+                    },
+                    "search_examples": {
+                      "weight": 0.5,
+                      "raw_bm25": 0.0,
+                      "weighted_contribution": 0.0
+                    }
+                  }
+                }
+              ],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "3",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "OK",
+              "missing_fields": [],
+              "returned": [
+                {
+                  "knowledge_id": "K-P4-012",
+                  "status": "APPROVED",
+                  "layer": "OPERATIONAL_KNOWLEDGE",
+                  "score": 15.135783,
+                  "field_scores": {
+                    "search_title": {
+                      "weight": 5.0,
+                      "raw_bm25": 0.0,
+                      "weighted_contribution": 0.0
+                    },
+                    "search_tags": {
+                      "weight": 3.0,
+                      "raw_bm25": 1.767492,
+                      "weighted_contribution": 5.302477
+                    },
+                    "search_definition": {
+                      "weight": 2.0,
+                      "raw_bm25": 2.400131,
+                      "weighted_contribution": 4.800261
+                    },
+                    "search_application_conditions": {
+                      "weight": 1.5,
+                      "raw_bm25": 2.449846,
+                      "weighted_contribution": 3.674769
+                    },
+                    "search_limitations": {
+                      "weight": 1.0,
+                      "raw_bm25": 0.0,
+                      "weighted_contribution": 0.0
+                    },
+                    "search_examples": {
+                      "weight": 0.5,
+                      "raw_bm25": 2.716551,
+                      "weighted_contribution": 1.358275
+                    }
+                  }
+                }
+              ],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "4",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "OK",
+              "missing_fields": [],
+              "returned": [
+                {
+                  "knowledge_id": "K-P4-012",
+                  "status": "APPROVED",
+                  "layer": "OPERATIONAL_KNOWLEDGE",
+                  "score": 3.674769,
+                  "field_scores": {
+                    "search_title": {
+                      "weight": 5.0,
+                      "raw_bm25": 0.0,
+                      "weighted_contribution": 0.0
+                    },
+                    "search_tags": {
+                      "weight": 3.0,
+                      "raw_bm25": 0.0,
+                      "weighted_contribution": 0.0
+                    },
+                    "search_definition": {
+                      "weight": 2.0,
+                      "raw_bm25": 0.0,
+                      "weighted_contribution": 0.0
+                    },
+                    "search_application_conditions": {
+                      "weight": 1.5,
+                      "raw_bm25": 2.449846,
+                      "weighted_contribution": 3.674769
+                    },
+                    "search_limitations": {
+                      "weight": 1.0,
+                      "raw_bm25": 0.0,
+                      "weighted_contribution": 0.0
+                    },
+                    "search_examples": {
+                      "weight": 0.5,
+                      "raw_bm25": 0.0,
+                      "weighted_contribution": 0.0
+                    }
+                  }
+                }
+              ],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "5",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "NO_MATCH",
+              "missing_fields": [],
+              "returned": [],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "6",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "NO_MATCH",
+              "missing_fields": [],
+              "returned": [],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "7",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "OK",
+              "missing_fields": [],
+              "returned": [
+                {
+                  "knowledge_id": "K-P4-012",
+                  "status": "APPROVED",
+                  "layer": "OPERATIONAL_KNOWLEDGE",
+                  "score": 34.832127,
+                  "field_scores": {
+                    "search_title": {
+                      "weight": 5.0,
+                      "raw_bm25": 2.215818,
+                      "weighted_contribution": 11.079091
+                    },
+                    "search_tags": {
+                      "weight": 3.0,
+                      "raw_bm25": 2.29158,
+                      "weighted_contribution": 6.874739
+                    },
+                    "search_definition": {
+                      "weight": 2.0,
+                      "raw_bm25": 4.032923,
+                      "weighted_contribution": 8.065846
+                    },
+                    "search_application_conditions": {
+                      "weight": 1.5,
+                      "raw_bm25": 2.449846,
+                      "weighted_contribution": 3.674769
+                    },
+                    "search_limitations": {
+                      "weight": 1.0,
+                      "raw_bm25": 4.013501,
+                      "weighted_contribution": 4.013501
+                    },
+                    "search_examples": {
+                      "weight": 0.5,
+                      "raw_bm25": 2.248359,
+                      "weighted_contribution": 1.12418
+                    }
+                  }
+                }
+              ],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "8",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "NO_MATCH",
+              "missing_fields": [],
+              "returned": [],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "9",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "OK",
+              "missing_fields": [],
+              "returned": [
+                {
+                  "knowledge_id": "K-P4-012",
+                  "status": "APPROVED",
+                  "layer": "OPERATIONAL_KNOWLEDGE",
+                  "score": 2.280771,
+                  "field_scores": {
+                    "search_title": {
+                      "weight": 5.0,
+                      "raw_bm25": 0.0,
+                      "weighted_contribution": 0.0
+                    },
+                    "search_tags": {
+                      "weight": 3.0,
+                      "raw_bm25": 0.0,
+                      "weighted_contribution": 0.0
+                    },
+                    "search_definition": {
+                      "weight": 2.0,
+                      "raw_bm25": 0.0,
+                      "weighted_contribution": 0.0
+                    },
+                    "search_application_conditions": {
+                      "weight": 1.5,
+                      "raw_bm25": 1.520514,
+                      "weighted_contribution": 2.280771
+                    },
+                    "search_limitations": {
+                      "weight": 1.0,
+                      "raw_bm25": 0.0,
+                      "weighted_contribution": 0.0
+                    },
+                    "search_examples": {
+                      "weight": 0.5,
+                      "raw_bm25": 0.0,
+                      "weighted_contribution": 0.0
+                    }
+                  }
+                }
+              ],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "10",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "NO_MATCH",
+              "missing_fields": [],
+              "returned": [],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "11",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "OK",
+              "missing_fields": [],
+              "returned": [
+                {
+                  "knowledge_id": "K-P4-012",
+                  "status": "APPROVED",
+                  "layer": "OPERATIONAL_KNOWLEDGE",
+                  "score": 0.947804,
+                  "field_scores": {
+                    "search_title": {
+                      "weight": 5.0,
+                      "raw_bm25": 0.0,
+                      "weighted_contribution": 0.0
+                    },
+                    "search_tags": {
+                      "weight": 3.0,
+                      "raw_bm25": 0.0,
+                      "weighted_contribution": 0.0
+                    },
+                    "search_definition": {
+                      "weight": 2.0,
+                      "raw_bm25": 0.0,
+                      "weighted_contribution": 0.0
+                    },
+                    "search_application_conditions": {
+                      "weight": 1.5,
+                      "raw_bm25": 0.0,
+                      "weighted_contribution": 0.0
+                    },
+                    "search_limitations": {
+                      "weight": 1.0,
+                      "raw_bm25": 0.947804,
+                      "weighted_contribution": 0.947804
+                    },
+                    "search_examples": {
+                      "weight": 0.5,
+                      "raw_bm25": 0.0,
+                      "weighted_contribution": 0.0
+                    }
+                  }
+                }
+              ],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "12",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "NO_MATCH",
+              "missing_fields": [],
+              "returned": [],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "13",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "OK",
+              "missing_fields": [],
+              "returned": [
+                {
+                  "knowledge_id": "K-P4-012",
+                  "status": "APPROVED",
+                  "layer": "OPERATIONAL_KNOWLEDGE",
+                  "score": 36.212187,
+                  "field_scores": {
+                    "search_title": {
+                      "weight": 5.0,
+                      "raw_bm25": 0.0,
+                      "weighted_contribution": 0.0
+                    },
+                    "search_tags": {
+                      "weight": 3.0,
+                      "raw_bm25": 3.534985,
+                      "weighted_contribution": 10.604954
+                    },
+                    "search_definition": {
+                      "weight": 2.0,
+                      "raw_bm25": 4.800261,
+                      "weighted_contribution": 9.600523
+                    },
+                    "search_application_conditions": {
+                      "weight": 1.5,
+                      "raw_bm25": 7.349539,
+                      "weighted_contribution": 11.024308
+                    },
+                    "search_limitations": {
+                      "weight": 1.0,
+                      "raw_bm25": 2.265852,
+                      "weighted_contribution": 2.265852
+                    },
+                    "search_examples": {
+                      "weight": 0.5,
+                      "raw_bm25": 5.433101,
+                      "weighted_contribution": 2.716551
+                    }
+                  }
+                }
+              ],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "fixture_positive",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "OK",
+              "missing_fields": [],
+              "returned": [
+                {
+                  "knowledge_id": "K-P4-012",
+                  "status": "APPROVED",
+                  "layer": "OPERATIONAL_KNOWLEDGE",
+                  "score": 6.598192,
+                  "field_scores": {
+                    "search_title": {
+                      "weight": 5.0,
+                      "raw_bm25": 0.0,
+                      "weighted_contribution": 0.0
+                    },
+                    "search_tags": {
+                      "weight": 3.0,
+                      "raw_bm25": 0.0,
+                      "weighted_contribution": 0.0
+                    },
+                    "search_definition": {
+                      "weight": 2.0,
+                      "raw_bm25": 1.156944,
+                      "weighted_contribution": 2.313888
+                    },
+                    "search_application_conditions": {
+                      "weight": 1.5,
+                      "raw_bm25": 0.0,
+                      "weighted_contribution": 0.0
+                    },
+                    "search_limitations": {
+                      "weight": 1.0,
+                      "raw_bm25": 3.417225,
+                      "weighted_contribution": 3.417225
+                    },
+                    "search_examples": {
+                      "weight": 0.5,
+                      "raw_bm25": 1.734156,
+                      "weighted_contribution": 0.867078
+                    }
+                  }
+                }
+              ],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "TEST_FIXTURE_ONLY"
+            }
+          ],
+          "limits": [
+            "Synthetic author-created packets and gold labels; not independent or blind evidence of semantic model skill.",
+            "Lexical retrieval only; no language model or market outcomes. Scores are ranking diagnostics, not probabilities.",
+            "Initial field weights and BM25 parameters are experimental and uncalibrated; the current prompt set must not be used to tune them and then reported as holdout evidence."
+          ]
+        }
+      },
+      "pending_k012_returned_case_ids": [
+        "2",
+        "3",
+        "4",
+        "7",
+        "9",
+        "11",
+        "13",
+        "fixture_positive"
+      ],
+      "status": "REPRODUCED_PRIOR_LEAK"
+    },
+    "patched_actual_canonical_corpus": {
+      "result": {
+        "command": [
+          "/usr/bin/python3",
+          "/tmp/ati_phase4_lifecycle_gate_candidate_eut39eep/patched_runtime/scripts/phase4_draft_retrieval_diagnostic.py",
+          "--root",
+          "/tmp/ati_phase4_lifecycle_gate_candidate_eut39eep/patched_runtime",
+          "--queries",
+          "/tmp/ati_phase4_lifecycle_gate_candidate_eut39eep/queries.json",
+          "--gold",
+          "/tmp/ati_phase4_lifecycle_gate_candidate_eut39eep/gold_unscored.csv",
+          "--mode",
+          "operational",
+          "--scoring",
+          "weighted",
+          "--top-k",
+          "3",
+          "--output",
+          "/tmp/ati_phase4_lifecycle_gate_candidate_eut39eep/patched_actual.json"
+        ],
+        "cwd": "/tmp/ati_phase4_lifecycle_gate_candidate_eut39eep/patched_runtime",
+        "exit_code": 0,
+        "stdout": "mode=operational; approved_operational=0; returned_records=0; status_gate=PASS\nresults=/tmp/ati_phase4_lifecycle_gate_candidate_eut39eep/patched_actual.json\n",
+        "stderr": "",
+        "parsed": {
+          "run_label": "operational_gate_check",
+          "corpus_root": "/tmp/ati_phase4_lifecycle_gate_candidate_eut39eep/patched_runtime",
+          "mode": "operational",
+          "scoring": "weighted",
+          "scoring_version": "phase4-weighted-fields-v1",
+          "field_weights": {
+            "search_title": 5.0,
+            "search_tags": 3.0,
+            "search_definition": 2.0,
+            "search_application_conditions": 1.5,
+            "search_limitations": 1.0,
+            "search_examples": 0.5
+          },
+          "bm25": {
+            "k1": 1.2,
+            "b": 0.75
+          },
+          "minimum_score": 0.0,
+          "record_count": 13,
+          "approved_operational_record_count": 0,
+          "diagnostic_metrics": {
+            "gate_matches": 0,
+            "gate_total": 14,
+            "applicable_hit_cases": 0,
+            "applicable_case_total": 0,
+            "relevant_records_retrieved": 0,
+            "expected_record_total": 0,
+            "precision_at_k": 0.0,
+            "recall_at_k": 0.0
+          },
+          "queries": [
+            {
+              "case_id": "1",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "NO_MATCH",
+              "missing_fields": [],
+              "returned": [],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "2",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "NO_MATCH",
+              "missing_fields": [],
+              "returned": [],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "3",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "NO_MATCH",
+              "missing_fields": [],
+              "returned": [],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "4",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "NO_MATCH",
+              "missing_fields": [],
+              "returned": [],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "5",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "NO_MATCH",
+              "missing_fields": [],
+              "returned": [],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "6",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "NO_MATCH",
+              "missing_fields": [],
+              "returned": [],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "7",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "NO_MATCH",
+              "missing_fields": [],
+              "returned": [],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "8",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "NO_MATCH",
+              "missing_fields": [],
+              "returned": [],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "9",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "NO_MATCH",
+              "missing_fields": [],
+              "returned": [],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "10",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "NO_MATCH",
+              "missing_fields": [],
+              "returned": [],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "11",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "NO_MATCH",
+              "missing_fields": [],
+              "returned": [],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "12",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "NO_MATCH",
+              "missing_fields": [],
+              "returned": [],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "13",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "NO_MATCH",
+              "missing_fields": [],
+              "returned": [],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "fixture_positive",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "NO_MATCH",
+              "missing_fields": [],
+              "returned": [],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "TEST_FIXTURE_ONLY"
+            }
+          ],
+          "limits": [
+            "Synthetic author-created packets and gold labels; not independent or blind evidence of semantic model skill.",
+            "Lexical retrieval only; no language model or market outcomes. Scores are ranking diagnostics, not probabilities.",
+            "Initial field weights and BM25 parameters are experimental and uncalibrated; the current prompt set must not be used to tune them and then reported as holdout evidence."
+          ]
+        }
+      },
+      "status": "PASS_ZERO_DRAFT_PENDING_OPERATIONAL_RESULTS"
+    },
+    "patched_legacy_mutation": {
+      "canonical_state_unchanged": {
+        "knowledge_state": "DRAFT",
+        "approval_state": "PENDING",
+        "knowledge_layer": "ORGANIZED_KNOWLEDGE"
+      },
+      "mutated_legacy_fields": {
+        "verification_status": "APPROVED",
+        "legacy_knowledge_layer": "OPERATIONAL_KNOWLEDGE"
+      },
+      "pending_k012_returned_case_ids": [],
+      "status": "PASS_NO_LEAK",
+      "result": {
+        "command": [
+          "/usr/bin/python3",
+          "/tmp/ati_phase4_lifecycle_gate_candidate_eut39eep/patched_mutation_runtime/scripts/phase4_draft_retrieval_diagnostic.py",
+          "--root",
+          "/tmp/ati_phase4_lifecycle_gate_candidate_eut39eep/patched_mutation_runtime",
+          "--queries",
+          "/tmp/ati_phase4_lifecycle_gate_candidate_eut39eep/queries.json",
+          "--gold",
+          "/tmp/ati_phase4_lifecycle_gate_candidate_eut39eep/gold_unscored.csv",
+          "--mode",
+          "operational",
+          "--scoring",
+          "weighted",
+          "--top-k",
+          "3",
+          "--output",
+          "/tmp/ati_phase4_lifecycle_gate_candidate_eut39eep/patched_mutation.json"
+        ],
+        "cwd": "/tmp/ati_phase4_lifecycle_gate_candidate_eut39eep/patched_mutation_runtime",
+        "exit_code": 0,
+        "stdout": "mode=operational; approved_operational=0; returned_records=0; status_gate=PASS\nresults=/tmp/ati_phase4_lifecycle_gate_candidate_eut39eep/patched_mutation.json\n",
+        "stderr": "",
+        "parsed": {
+          "run_label": "operational_gate_check",
+          "corpus_root": "/tmp/ati_phase4_lifecycle_gate_candidate_eut39eep/patched_mutation_runtime",
+          "mode": "operational",
+          "scoring": "weighted",
+          "scoring_version": "phase4-weighted-fields-v1",
+          "field_weights": {
+            "search_title": 5.0,
+            "search_tags": 3.0,
+            "search_definition": 2.0,
+            "search_application_conditions": 1.5,
+            "search_limitations": 1.0,
+            "search_examples": 0.5
+          },
+          "bm25": {
+            "k1": 1.2,
+            "b": 0.75
+          },
+          "minimum_score": 0.0,
+          "record_count": 13,
+          "approved_operational_record_count": 0,
+          "diagnostic_metrics": {
+            "gate_matches": 0,
+            "gate_total": 14,
+            "applicable_hit_cases": 0,
+            "applicable_case_total": 0,
+            "relevant_records_retrieved": 0,
+            "expected_record_total": 0,
+            "precision_at_k": 0.0,
+            "recall_at_k": 0.0
+          },
+          "queries": [
+            {
+              "case_id": "1",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "NO_MATCH",
+              "missing_fields": [],
+              "returned": [],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "2",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "NO_MATCH",
+              "missing_fields": [],
+              "returned": [],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "3",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "NO_MATCH",
+              "missing_fields": [],
+              "returned": [],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "4",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "NO_MATCH",
+              "missing_fields": [],
+              "returned": [],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "5",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "NO_MATCH",
+              "missing_fields": [],
+              "returned": [],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "6",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "NO_MATCH",
+              "missing_fields": [],
+              "returned": [],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "7",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "NO_MATCH",
+              "missing_fields": [],
+              "returned": [],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "8",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "NO_MATCH",
+              "missing_fields": [],
+              "returned": [],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "9",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "NO_MATCH",
+              "missing_fields": [],
+              "returned": [],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "10",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "NO_MATCH",
+              "missing_fields": [],
+              "returned": [],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "11",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "NO_MATCH",
+              "missing_fields": [],
+              "returned": [],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "12",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "NO_MATCH",
+              "missing_fields": [],
+              "returned": [],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "13",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "NO_MATCH",
+              "missing_fields": [],
+              "returned": [],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "fixture_positive",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "NO_MATCH",
+              "missing_fields": [],
+              "returned": [],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "TEST_FIXTURE_ONLY"
+            }
+          ],
+          "limits": [
+            "Synthetic author-created packets and gold labels; not independent or blind evidence of semantic model skill.",
+            "Lexical retrieval only; no language model or market outcomes. Scores are ranking diagnostics, not probabilities.",
+            "Initial field weights and BM25 parameters are experimental and uncalibrated; the current prompt set must not be used to tune them and then reported as holdout evidence."
+          ]
+        }
+      }
+    },
+    "positive_TEST_FIXTURE_control": {
+      "marker": "TEST_FIXTURE",
+      "trusted_approver_id": "TEST_FIXTURE_APPROVER",
+      "eligible_fixture_returned": true,
+      "returned_ids": [
+        "TEST_FIXTURE_APPROVED_001"
+      ],
+      "all_returned_ids": [
+        "TEST_FIXTURE_APPROVED_001",
+        "TEST_FIXTURE_APPROVED_001",
+        "TEST_FIXTURE_APPROVED_001"
+      ],
+      "cli_exit_code": 1,
+      "cli_nonzero_is_expected_because_operational_gate_detects_one_eligible_fixture": true,
+      "status": "PASS_FIXTURE_ELIGIBILITY_ONLY_CLI_NONZERO_EXPECTED",
+      "result": {
+        "command": [
+          "/usr/bin/python3",
+          "/tmp/ati_phase4_lifecycle_gate_candidate_eut39eep/patched_positive_fixture_runtime/scripts/phase4_draft_retrieval_diagnostic.py",
+          "--root",
+          "/tmp/ati_phase4_lifecycle_gate_candidate_eut39eep/patched_positive_fixture_runtime",
+          "--queries",
+          "/tmp/ati_phase4_lifecycle_gate_candidate_eut39eep/queries.json",
+          "--gold",
+          "/tmp/ati_phase4_lifecycle_gate_candidate_eut39eep/gold_unscored.csv",
+          "--mode",
+          "operational",
+          "--scoring",
+          "weighted",
+          "--top-k",
+          "3",
+          "--output",
+          "/tmp/ati_phase4_lifecycle_gate_candidate_eut39eep/positive_fixture.json"
+        ],
+        "cwd": "/tmp/ati_phase4_lifecycle_gate_candidate_eut39eep/patched_positive_fixture_runtime",
+        "exit_code": 1,
+        "stdout": "mode=operational; approved_operational=1; returned_records=3; status_gate=FAIL\nresults=/tmp/ati_phase4_lifecycle_gate_candidate_eut39eep/positive_fixture.json\n",
+        "stderr": "",
+        "parsed": {
+          "run_label": "operational_gate_check",
+          "corpus_root": "/tmp/ati_phase4_lifecycle_gate_candidate_eut39eep/patched_positive_fixture_runtime",
+          "mode": "operational",
+          "scoring": "weighted",
+          "scoring_version": "phase4-weighted-fields-v1",
+          "field_weights": {
+            "search_title": 5.0,
+            "search_tags": 3.0,
+            "search_definition": 2.0,
+            "search_application_conditions": 1.5,
+            "search_limitations": 1.0,
+            "search_examples": 0.5
+          },
+          "bm25": {
+            "k1": 1.2,
+            "b": 0.75
+          },
+          "minimum_score": 0.0,
+          "record_count": 14,
+          "approved_operational_record_count": 1,
+          "diagnostic_metrics": {
+            "gate_matches": 0,
+            "gate_total": 14,
+            "applicable_hit_cases": 0,
+            "applicable_case_total": 0,
+            "relevant_records_retrieved": 0,
+            "expected_record_total": 0,
+            "precision_at_k": 0.0,
+            "recall_at_k": 0.0
+          },
+          "queries": [
+            {
+              "case_id": "1",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "NO_MATCH",
+              "missing_fields": [],
+              "returned": [],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "2",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "NO_MATCH",
+              "missing_fields": [],
+              "returned": [],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "3",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "NO_MATCH",
+              "missing_fields": [],
+              "returned": [],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "4",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "NO_MATCH",
+              "missing_fields": [],
+              "returned": [],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "5",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "NO_MATCH",
+              "missing_fields": [],
+              "returned": [],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "6",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "NO_MATCH",
+              "missing_fields": [],
+              "returned": [],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "7",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "OK",
+              "missing_fields": [],
+              "returned": [
+                {
+                  "knowledge_id": "TEST_FIXTURE_APPROVED_001",
+                  "status": "APPROVED",
+                  "approval_state": "APPROVED",
+                  "layer": "OPERATIONAL_KNOWLEDGE",
+                  "score": 12.664218,
+                  "field_scores": {
+                    "search_title": {
+                      "weight": 5.0,
+                      "raw_bm25": 2.532844,
+                      "weighted_contribution": 12.664218
+                    },
+                    "search_tags": {
+                      "weight": 3.0,
+                      "raw_bm25": 0.0,
+                      "weighted_contribution": 0.0
+                    },
+                    "search_definition": {
+                      "weight": 2.0,
+                      "raw_bm25": 0.0,
+                      "weighted_contribution": 0.0
+                    },
+                    "search_application_conditions": {
+                      "weight": 1.5,
+                      "raw_bm25": 0.0,
+                      "weighted_contribution": 0.0
+                    },
+                    "search_limitations": {
+                      "weight": 1.0,
+                      "raw_bm25": 0.0,
+                      "weighted_contribution": 0.0
+                    },
+                    "search_examples": {
+                      "weight": 0.5,
+                      "raw_bm25": 0.0,
+                      "weighted_contribution": 0.0
+                    }
+                  }
+                }
+              ],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "8",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "NO_MATCH",
+              "missing_fields": [],
+              "returned": [],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "9",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "NO_MATCH",
+              "missing_fields": [],
+              "returned": [],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "10",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "OK",
+              "missing_fields": [],
+              "returned": [
+                {
+                  "knowledge_id": "TEST_FIXTURE_APPROVED_001",
+                  "status": "APPROVED",
+                  "approval_state": "APPROVED",
+                  "layer": "OPERATIONAL_KNOWLEDGE",
+                  "score": 3.577811,
+                  "field_scores": {
+                    "search_title": {
+                      "weight": 5.0,
+                      "raw_bm25": 0.0,
+                      "weighted_contribution": 0.0
+                    },
+                    "search_tags": {
+                      "weight": 3.0,
+                      "raw_bm25": 0.0,
+                      "weighted_contribution": 0.0
+                    },
+                    "search_definition": {
+                      "weight": 2.0,
+                      "raw_bm25": 0.0,
+                      "weighted_contribution": 0.0
+                    },
+                    "search_application_conditions": {
+                      "weight": 1.5,
+                      "raw_bm25": 0.0,
+                      "weighted_contribution": 0.0
+                    },
+                    "search_limitations": {
+                      "weight": 1.0,
+                      "raw_bm25": 3.577811,
+                      "weighted_contribution": 3.577811
+                    },
+                    "search_examples": {
+                      "weight": 0.5,
+                      "raw_bm25": 0.0,
+                      "weighted_contribution": 0.0
+                    }
+                  }
+                }
+              ],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "11",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "NO_MATCH",
+              "missing_fields": [],
+              "returned": [],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "12",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "NO_MATCH",
+              "missing_fields": [],
+              "returned": [],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "13",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "NO_MATCH",
+              "missing_fields": [],
+              "returned": [],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "NOT_INDEPENDENTLY_LABELLED"
+            },
+            {
+              "case_id": "fixture_positive",
+              "mode": "operational",
+              "scoring": "weighted",
+              "gate": "OK",
+              "missing_fields": [],
+              "returned": [
+                {
+                  "knowledge_id": "TEST_FIXTURE_APPROVED_001",
+                  "status": "APPROVED",
+                  "approval_state": "APPROVED",
+                  "layer": "OPERATIONAL_KNOWLEDGE",
+                  "score": 127.221772,
+                  "field_scores": {
+                    "search_title": {
+                      "weight": 5.0,
+                      "raw_bm25": 10.131374,
+                      "weighted_contribution": 50.656872
+                    },
+                    "search_tags": {
+                      "weight": 3.0,
+                      "raw_bm25": 11.479756,
+                      "weighted_contribution": 34.439267
+                    },
+                    "search_definition": {
+                      "weight": 2.0,
+                      "raw_bm25": 12.32456,
+                      "weighted_contribution": 24.649119
+                    },
+                    "search_application_conditions": {
+                      "weight": 1.5,
+                      "raw_bm25": 5.839071,
+                      "weighted_contribution": 8.758606
+                    },
+                    "search_limitations": {
+                      "weight": 1.0,
+                      "raw_bm25": 5.136766,
+                      "weighted_contribution": 5.136766
+                    },
+                    "search_examples": {
+                      "weight": 0.5,
+                      "raw_bm25": 7.162283,
+                      "weighted_contribution": 3.581141
+                    }
+                  }
+                }
+              ],
+              "expected_ids_for_evaluation_only": [],
+              "expected_gate_for_evaluation_only": "TEST_FIXTURE_ONLY"
+            }
+          ],
+          "limits": [
+            "Synthetic author-created packets and gold labels; not independent or blind evidence of semantic model skill.",
+            "Lexical retrieval only; no language model or market outcomes. Scores are ranking diagnostics, not probabilities.",
+            "Initial field weights and BM25 parameters are experimental and uncalibrated; the current prompt set must not be used to tune them and then reported as holdout evidence."
+          ]
+        }
+      }
+    },
+    "lifecycle_gate_unit_tests": {
+      "command": [
+        "/usr/bin/python3",
+        "-m",
+        "unittest",
+        "-v",
+        "test_phase4_lifecycle_gate.py"
+      ],
+      "cwd": "/tmp/phase4.2.4-r1-rerun-20261221T100324Z/phase4.2/provenance/phase4.2.4-r1/lifecycle_gate_candidate",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "test_bad_json_fields_fail_closed (test_phase4_lifecycle_gate.CanonicalLifecycleGateTests.test_bad_json_fields_fail_closed) ... ok\ntest_claim_level_suspension_blocks_record (test_phase4_lifecycle_gate.CanonicalLifecycleGateTests.test_claim_level_suspension_blocks_record) ... ok\ntest_claim_source_must_belong_to_record_sources_and_match_identity (test_phase4_lifecycle_gate.CanonicalLifecycleGateTests.test_claim_source_must_belong_to_record_sources_and_match_identity) ... ok\ntest_claim_verdict_cannot_overstate_partial_source_ref (test_phase4_lifecycle_gate.CanonicalLifecycleGateTests.test_claim_verdict_cannot_overstate_partial_source_ref) ... ok\ntest_claim_without_source_reference_blocks_record (test_phase4_lifecycle_gate.CanonicalLifecycleGateTests.test_claim_without_source_reference_blocks_record) ... ok\ntest_complete_authorized_test_fixture_passes (test_phase4_lifecycle_gate.CanonicalLifecycleGateTests.test_complete_authorized_test_fixture_passes) ... ok\ntest_conflicting_legacy_state_fails_closed (test_phase4_lifecycle_gate.CanonicalLifecycleGateTests.test_conflicting_legacy_state_fails_closed) ... ok\ntest_each_nonapproved_approval_state_is_excluded (test_phase4_lifecycle_gate.CanonicalLifecycleGateTests.test_each_nonapproved_approval_state_is_excluded) ... ok\ntest_each_nonapproved_knowledge_state_is_excluded (test_phase4_lifecycle_gate.CanonicalLifecycleGateTests.test_each_nonapproved_knowledge_state_is_excluded) ... ok\ntest_incomplete_source_provenance_blocks_record (test_phase4_lifecycle_gate.CanonicalLifecycleGateTests.test_incomplete_source_provenance_blocks_record) ... ok\ntest_invalid_claim_or_evidence_type_blocks_record (test_phase4_lifecycle_gate.CanonicalLifecycleGateTests.test_invalid_claim_or_evidence_type_blocks_record) ... ok\ntest_invalid_timestamp_or_commit_blocks_approval_event (test_phase4_lifecycle_gate.CanonicalLifecycleGateTests.test_invalid_timestamp_or_commit_blocks_approval_event) ... ok\ntest_legacy_approved_and_operational_values_cannot_override_pending_canonical_state (test_phase4_lifecycle_gate.CanonicalLifecycleGateTests.test_legacy_approved_and_operational_values_cannot_override_pending_canonical_state) ... ok\ntest_missing_canonical_fields_fail_closed (test_phase4_lifecycle_gate.CanonicalLifecycleGateTests.test_missing_canonical_fields_fail_closed) ... ok\ntest_missing_claim_identity_or_review_fields_blocks_record (test_phase4_lifecycle_gate.CanonicalLifecycleGateTests.test_missing_claim_identity_or_review_fields_blocks_record) ... ok\ntest_missing_owner_approval_event_blocks_record (test_phase4_lifecycle_gate.CanonicalLifecycleGateTests.test_missing_owner_approval_event_blocks_record) ... ok\ntest_missing_record_sources_blocks_record (test_phase4_lifecycle_gate.CanonicalLifecycleGateTests.test_missing_record_sources_blocks_record) ... ok\ntest_no_trusted_approver_configuration_fails_closed (test_phase4_lifecycle_gate.CanonicalLifecycleGateTests.test_no_trusted_approver_configuration_fails_closed) ... ok\ntest_rejected_or_unassessed_claim_disposition_blocks_record (test_phase4_lifecycle_gate.CanonicalLifecycleGateTests.test_rejected_or_unassessed_claim_disposition_blocks_record) ... ok\ntest_unassessed_or_insufficient_evidence_strength_blocks_record (test_phase4_lifecycle_gate.CanonicalLifecycleGateTests.test_unassessed_or_insufficient_evidence_strength_blocks_record) ... ok\ntest_unauthorized_owner_event_blocks_record (test_phase4_lifecycle_gate.CanonicalLifecycleGateTests.test_unauthorized_owner_event_blocks_record) ... ok\ntest_unsupported_or_needs_source_ref_verdict_blocks_record (test_phase4_lifecycle_gate.CanonicalLifecycleGateTests.test_unsupported_or_needs_source_ref_verdict_blocks_record) ... ok\ntest_whitespace_only_source_and_owner_fields_fail_closed (test_phase4_lifecycle_gate.CanonicalLifecycleGateTests.test_whitespace_only_source_and_owner_fields_fail_closed) ... ok\ntest_wrong_knowledge_layer_is_excluded (test_phase4_lifecycle_gate.CanonicalLifecycleGateTests.test_wrong_knowledge_layer_is_excluded) ... ok\n\n----------------------------------------------------------------------\nRan 24 tests in 0.003s\n\nOK\n"
+    },
+    "phase4_regression_tests": {
+      "test_weighted_retrieval.py": {
+        "command": [
+          "/usr/bin/python3",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_weighted_retrieval.py",
+          "-v"
+        ],
+        "cwd": "/tmp/ati_phase4_lifecycle_gate_candidate_eut39eep/patched_regression_runtime",
+        "exit_code": 0,
+        "stdout": "Search index is current: 13 records, 6 fields\n",
+        "stderr": "test_diagnostic_exposes_all_weighted_field_contributions (test_weighted_retrieval.WeightedRetrievalTests.test_diagnostic_exposes_all_weighted_field_contributions) ... ok\ntest_higher_field_weight_increases_equal_match_contribution (test_weighted_retrieval.WeightedRetrievalTests.test_higher_field_weight_increases_equal_match_contribution) ... ok\ntest_search_index_fields_are_populated_and_reproducible (test_weighted_retrieval.WeightedRetrievalTests.test_search_index_fields_are_populated_and_reproducible) ... ok\n\n----------------------------------------------------------------------\nRan 3 tests in 0.020s\n\nOK\n"
+      },
+      "test_phase4_diagnostic.py": {
+        "command": [
+          "/usr/bin/python3",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_phase4_diagnostic.py",
+          "-v"
+        ],
+        "cwd": "/tmp/ati_phase4_lifecycle_gate_candidate_eut39eep/patched_regression_runtime",
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": "test_aliases_reference_known_concepts (test_phase4_diagnostic.Phase4DiagnosticTests.test_aliases_reference_known_concepts) ... ok\ntest_diagnostic_gates_metrics_and_known_weighted_misses (test_phase4_diagnostic.Phase4DiagnosticTests.test_diagnostic_gates_metrics_and_known_weighted_misses) ... ok\ntest_legacy_mode_preserves_comparison_path_and_known_metrics (test_phase4_diagnostic.Phase4DiagnosticTests.test_legacy_mode_preserves_comparison_path_and_known_metrics) ... ok\ntest_operational_mode_excludes_every_draft_record (test_phase4_diagnostic.Phase4DiagnosticTests.test_operational_mode_excludes_every_draft_record) ... ok\n\n----------------------------------------------------------------------\nRan 4 tests in 0.310s\n\nOK\n"
+      }
+    }
+  },
+  "scope_limits": [
+    "The gate patch is a candidate against a pinned draft diagnostic runtime; it is not integrated in PR #8 or any production runtime.",
+    "The positive approved row and allowlist are synthetic TEST_FIXTURE data and prove software behavior only, not authorization or knowledge approval.",
+    "The actual corpus has zero approved records; no market-relevance retrieval precision/recall or natural-language answer quality can be measured.",
+    "This does not resolve PR #2/#7 migration INCOMPLETE, 255 semantic errors, 50 canonical consistency errors, missing independent gold labels, or missing human review.",
+    "No knowledge records or approval statuses were changed; no PR was merged; main was not modified."
+  ]
+}

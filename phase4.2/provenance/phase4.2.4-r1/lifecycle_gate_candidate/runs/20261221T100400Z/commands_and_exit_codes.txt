@@ -1,0 +1,26 @@
+PINNED_SHA=bb468ed342579d6fce4230dd5a709a2f23e9e9d9
+Preparing worktree (detached HEAD bb468ed)
+HEAD is now at bb468ed Add consolidated PR #15 independent reviews 01-04
+
+COMMAND schema: PYTHONDONTWRITEBYTECODE=1 python3 -B phase4.2/migration/validate_phase4_2_schema.py
+EXIT_CODE_schema=0
+
+COMMAND semantic: PYTHONDONTWRITEBYTECODE=1 python3 -B phase4.2/migration/validate_phase4_2_semantics.py
+EXIT_CODE_semantic=1
+
+COMMAND consistency: PYTHONDONTWRITEBYTECODE=1 python3 -B phase4.2/migration/validate_phase4_2_3_consistency.py
+EXIT_CODE_consistency=1
+
+COMMAND migration: PYTHONDONTWRITEBYTECODE=1 python3 -B phase4.2/migration/validate_phase4_2_migration.py
+EXIT_CODE_migration=0
+
+ARTIFACT_HASHES
+74ad8289af8822e0955254d5b8b04d80eb1de5ad1bc73507a7e74c49abd273cb  schema.stdout.json
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  schema.stderr.txt
+46372bf961c19e6a87ac32182d133adf6aefd7de9f42e77c00fe1b9db955fcea  semantic.stdout.json
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  semantic.stderr.txt
+cc94c37b34380317ff527c5c44239cb38106635ead7e35f52320e3a16dd4040a  consistency.stdout.json
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  consistency.stderr.txt
+b8aa9e15ada770a7ddbfe35bf8c4aab94daee6e49241ef530cfaaa8f5d27e213  migration.stdout.json
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  migration.stderr.txt
+10f30ddaefed8ea01f869eabcd054090f1f58c55e9169420bc58872641bda9b4  summary.json
