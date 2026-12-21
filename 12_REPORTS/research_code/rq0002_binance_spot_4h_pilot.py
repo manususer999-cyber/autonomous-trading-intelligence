@@ -102,7 +102,7 @@ def first_monday(year: int, month: int) -> dt.datetime:
 
 
 def fetch_aggtrades(symbol: str, start_ms: int, end_ms_inclusive: int) -> tuple[list[dict], int, bool]:
-    """Fetch a complete time window by the documented time filter then fromId."""
+    """Fetch by time filter, then page by ID; boundary-overrun rows are discarded."""
     rows: list[dict] = []
     calls_before = REQUESTS
     complete = False
@@ -118,8 +118,7 @@ def fetch_aggtrades(symbol: str, start_ms: int, end_ms_inclusive: int) -> tuple[
     while len(page) == 1000:
         next_id = int(page[-1]["a"]) + 1
         page = get_json("/api/v3/aggTrades", {
-            "symbol": symbol, "fromId": next_id,
-            "endTime": end_ms_inclusive, "limit": 1000,
+            "symbol": symbol, "fromId": next_id, "limit": 1000,
         })
         if not isinstance(page, list):
             raise RuntimeError(f"Unexpected aggTrades pagination response: {page}")
@@ -127,7 +126,7 @@ def fetch_aggtrades(symbol: str, start_ms: int, end_ms_inclusive: int) -> tuple[
             complete = True
             break
         rows.extend(page)
-        if int(page[-1]["T"]) > end_ms_inclusive:
+        if int(page[0]["T"]) > end_ms_inclusive or int(page[-1]["T"]) > end_ms_inclusive:
             complete = True
             break
         if len(page) < 1000:
