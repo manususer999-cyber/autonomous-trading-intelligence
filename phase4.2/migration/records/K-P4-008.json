@@ -27,8 +27,8 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "TradingView Pine documentation on higher-timeframe values, realtime/historical differences, repainting, lookahead behavior, and the high[1] with barmerge.lookahead_on example for a prior HTF value; Pine-specific.",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
-          "quality_notes": "Rechecked 2026-12-15T11:53:54Z from the retained public-page extraction (272038 bytes; sha256:0656eee8df2ddc8e4f0a9dae2df9f572f621e14496fe40c1dd5ff46166199c2a) and gzip-compressed response as received by curl (96173 bytes; sha256:1eb26a54ffd5b84ab5d06d6d99b9f3202299970a68ebcb53630c595a60b7b7d8). The high[1] / barmerge.lookahead_on example and reload-related repainting text were checked. archive_hash continues to identify the older local evidence note. Claims remain DRAFT.",
+          "archive_hash": "sha256:1eb26a54ffd5b84ab5d06d6d99b9f3202299970a68ebcb53630c595a60b7b7d8",
+          "quality_notes": "Rechecked 2026-12-15T11:53:54Z from the retained public-page extraction (272038 bytes; sha256:0656eee8df2ddc8e4f0a9dae2df9f572f621e14496fe40c1dd5ff46166199c2a) and gzip-compressed response as received by curl (96173 bytes; sha256:1eb26a54ffd5b84ab5d06d6d99b9f3202299970a68ebcb53630c595a60b7b7d8). The high[1] / barmerge.lookahead_on example and reload-related repainting text were checked. archive_hash continues to identify the older local evidence note. Claims remain DRAFT. Phase 4.2.5 archive-hash reconciliation: archive_hash now identifies the retained exact response bytes at phase4.2/provenance/phase4.2.4/source_captures/batch02/S-P4-10.response (SHA-256 1eb26a54ffd5b84ab5d06d6d99b9f3202299970a68ebcb53630c595a60b7b7d8); see phase4.2/provenance/phase4.2.5/source_registry_reconciliation.json. Original retrieval timestamp variants are preserved in the reconciliation; the record-level retrieved_at_utc value was not silently replaced.",
           "registry_status": "DRAFT",
           "claim_locator": "TradingView Pine v6, “Other timeframes and data” > “Avoiding repainting — Higher-timeframe data” and “lookahead”: realtime HTF high, historical exposure, reload repainting.",
           "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
@@ -67,8 +67,8 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "TradingView Pine documentation on higher-timeframe values, realtime/historical differences, repainting, lookahead behavior, and the high[1] with barmerge.lookahead_on example for a prior HTF value; Pine-specific.",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
-          "quality_notes": "Rechecked 2026-12-15T11:53:54Z from the retained public-page extraction (272038 bytes; sha256:0656eee8df2ddc8e4f0a9dae2df9f572f621e14496fe40c1dd5ff46166199c2a) and gzip-compressed response as received by curl (96173 bytes; sha256:1eb26a54ffd5b84ab5d06d6d99b9f3202299970a68ebcb53630c595a60b7b7d8). The high[1] / barmerge.lookahead_on example and reload-related repainting text were checked. archive_hash continues to identify the older local evidence note. Claims remain DRAFT.",
+          "archive_hash": "sha256:1eb26a54ffd5b84ab5d06d6d99b9f3202299970a68ebcb53630c595a60b7b7d8",
+          "quality_notes": "Rechecked 2026-12-15T11:53:54Z from the retained public-page extraction (272038 bytes; sha256:0656eee8df2ddc8e4f0a9dae2df9f572f621e14496fe40c1dd5ff46166199c2a) and gzip-compressed response as received by curl (96173 bytes; sha256:1eb26a54ffd5b84ab5d06d6d99b9f3202299970a68ebcb53630c595a60b7b7d8). The high[1] / barmerge.lookahead_on example and reload-related repainting text were checked. archive_hash continues to identify the older local evidence note. Claims remain DRAFT. Phase 4.2.5 archive-hash reconciliation: archive_hash now identifies the retained exact response bytes at phase4.2/provenance/phase4.2.4/source_captures/batch02/S-P4-10.response (SHA-256 1eb26a54ffd5b84ab5d06d6d99b9f3202299970a68ebcb53630c595a60b7b7d8); see phase4.2/provenance/phase4.2.5/source_registry_reconciliation.json. Original retrieval timestamp variants are preserved in the reconciliation; the record-level retrieved_at_utc value was not silently replaced.",
           "registry_status": "DRAFT",
           "claim_locator": "TradingView Pine v6, “Other timeframes and data” > “lookahead”: request.security with high and barmerge.lookahead_on compared with high[1] and the same setting; historical/realtime behavior in the illustrated example.",
           "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
@@ -107,8 +107,8 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "TradingView Pine documentation on higher-timeframe values, realtime/historical differences, repainting, lookahead behavior, and the high[1] with barmerge.lookahead_on example for a prior HTF value; Pine-specific.",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
-          "quality_notes": "Rechecked 2026-12-15T11:53:54Z from the retained public-page extraction (272038 bytes; sha256:0656eee8df2ddc8e4f0a9dae2df9f572f621e14496fe40c1dd5ff46166199c2a) and gzip-compressed response as received by curl (96173 bytes; sha256:1eb26a54ffd5b84ab5d06d6d99b9f3202299970a68ebcb53630c595a60b7b7d8). The high[1] / barmerge.lookahead_on example and reload-related repainting text were checked. archive_hash continues to identify the older local evidence note. Claims remain DRAFT.",
+          "archive_hash": "sha256:1eb26a54ffd5b84ab5d06d6d99b9f3202299970a68ebcb53630c595a60b7b7d8",
+          "quality_notes": "Rechecked 2026-12-15T11:53:54Z from the retained public-page extraction (272038 bytes; sha256:0656eee8df2ddc8e4f0a9dae2df9f572f621e14496fe40c1dd5ff46166199c2a) and gzip-compressed response as received by curl (96173 bytes; sha256:1eb26a54ffd5b84ab5d06d6d99b9f3202299970a68ebcb53630c595a60b7b7d8). The high[1] / barmerge.lookahead_on example and reload-related repainting text were checked. archive_hash continues to identify the older local evidence note. Claims remain DRAFT. Phase 4.2.5 archive-hash reconciliation: archive_hash now identifies the retained exact response bytes at phase4.2/provenance/phase4.2.4/source_captures/batch02/S-P4-10.response (SHA-256 1eb26a54ffd5b84ab5d06d6d99b9f3202299970a68ebcb53630c595a60b7b7d8); see phase4.2/provenance/phase4.2.5/source_registry_reconciliation.json. Original retrieval timestamp variants are preserved in the reconciliation; the record-level retrieved_at_utc value was not silently replaced.",
           "registry_status": "DRAFT",
           "claim_locator": "TradingView Pine v6, “Other timeframes and data” > “lookahead”: documented high[1] expression offset with barmerge.lookahead_on and its historical/realtime behavior.",
           "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
@@ -147,14 +147,16 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Binance Spot REST Kline schema and documented response field names only; no Binance-published candle-delta formula. Any consumer derivation Δ=2B−V is conditional on the consumer-defined Δ=B−S and explicit assumption V=B+S for matched fields, units, symbol, interval, and coverage.",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Rechecked 2026-12-15T11:53:54Z from the retained public-page extraction S-P4-03.extract.md (sha256:625411dde05fe0d99101dff25744954dd41ad62a54925ad4d5e8f52fc7f49e20); raw HTTP capture failed. [5] is Volume; [9] is Taker buy base asset volume; [10] is Taker buy quote asset volume; the documented timeZone notes were checked. The source does not state the proposed candle-delta formula. archive_hash continues to identify the older local evidence note, not upstream response bytes. Claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "Spot REST Market API → Kline/Candlestick data → GET /api/v3/klines → Responses؛ وقت الفتح [0] وحقول الأسعار/الحجم [1]–[5] ووقت الإغلاق [6].",
           "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
         }
       ],
-      "unresolved_source_labels": [],
+      "unresolved_source_labels": [
+        "S-P4-03: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank"
+      ],
       "internal_refs": [],
       "source_claim_payload": {
         "claim": "يوثق Binance Spot REST Kline وقت الفتح وحقول OHLCV ووقت الإغلاق في مخطط الاستجابة.",
@@ -185,8 +187,8 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "TradingView Pine documentation on higher-timeframe values, realtime/historical differences, repainting, lookahead behavior, and the high[1] with barmerge.lookahead_on example for a prior HTF value; Pine-specific.",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
-          "quality_notes": "Rechecked 2026-12-15T11:53:54Z from the retained public-page extraction (272038 bytes; sha256:0656eee8df2ddc8e4f0a9dae2df9f572f621e14496fe40c1dd5ff46166199c2a) and gzip-compressed response as received by curl (96173 bytes; sha256:1eb26a54ffd5b84ab5d06d6d99b9f3202299970a68ebcb53630c595a60b7b7d8). The high[1] / barmerge.lookahead_on example and reload-related repainting text were checked. archive_hash continues to identify the older local evidence note. Claims remain DRAFT.",
+          "archive_hash": "sha256:1eb26a54ffd5b84ab5d06d6d99b9f3202299970a68ebcb53630c595a60b7b7d8",
+          "quality_notes": "Rechecked 2026-12-15T11:53:54Z from the retained public-page extraction (272038 bytes; sha256:0656eee8df2ddc8e4f0a9dae2df9f572f621e14496fe40c1dd5ff46166199c2a) and gzip-compressed response as received by curl (96173 bytes; sha256:1eb26a54ffd5b84ab5d06d6d99b9f3202299970a68ebcb53630c595a60b7b7d8). The high[1] / barmerge.lookahead_on example and reload-related repainting text were checked. archive_hash continues to identify the older local evidence note. Claims remain DRAFT. Phase 4.2.5 archive-hash reconciliation: archive_hash now identifies the retained exact response bytes at phase4.2/provenance/phase4.2.4/source_captures/batch02/S-P4-10.response (SHA-256 1eb26a54ffd5b84ab5d06d6d99b9f3202299970a68ebcb53630c595a60b7b7d8); see phase4.2/provenance/phase4.2.5/source_registry_reconciliation.json. Original retrieval timestamp variants are preserved in the reconciliation; the record-level retrieved_at_utc value was not silently replaced.",
           "registry_status": "DRAFT",
           "claim_locator": "Other timeframes and data → Higher timeframes وAvoiding repainting — Higher-timeframe data، فيما يخص الفرق بين المعلومات غير المؤكدة والقيمة المؤكدة.",
           "support_verdict": "PARTIAL_SUPPORT_NARROW"
@@ -223,14 +225,16 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Binance Spot REST Kline schema and documented response field names only; no Binance-published candle-delta formula. Any consumer derivation Δ=2B−V is conditional on the consumer-defined Δ=B−S and explicit assumption V=B+S for matched fields, units, symbol, interval, and coverage.",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Rechecked 2026-12-15T11:53:54Z from the retained public-page extraction S-P4-03.extract.md (sha256:625411dde05fe0d99101dff25744954dd41ad62a54925ad4d5e8f52fc7f49e20); raw HTTP capture failed. [5] is Volume; [9] is Taker buy base asset volume; [10] is Taker buy quote asset volume; the documented timeZone notes were checked. The source does not state the proposed candle-delta formula. archive_hash continues to identify the older local evidence note, not upstream response bytes. Claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "Kline/Candlestick data → GET /api/v3/klines → Responses؛ الموضع يوثق الحقول، لكنه لا يصف حالة تغير الشمعة المفتوحة أو إشارة نهائية عند الاستلام وفق مراجعة الموضع المحدد.",
           "support_verdict": "UNSUPPORTED_SUSPEND"
         }
       ],
-      "unresolved_source_labels": [],
+      "unresolved_source_labels": [
+        "S-P4-03: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank"
+      ],
       "internal_refs": [],
       "source_claim_payload": {
         "claim": "مخطط Binance Spot Kline في الموضع المسجل يثبت أن شمعة مفتوحة تتغير أو أن سجل Kline نهائي عند استلامه لمجرد وجود Close time.",
@@ -261,8 +265,8 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "TradingView Pine documentation on higher-timeframe values, realtime/historical differences, repainting, lookahead behavior, and the high[1] with barmerge.lookahead_on example for a prior HTF value; Pine-specific.",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
-          "quality_notes": "Rechecked 2026-12-15T11:53:54Z from the retained public-page extraction (272038 bytes; sha256:0656eee8df2ddc8e4f0a9dae2df9f572f621e14496fe40c1dd5ff46166199c2a) and gzip-compressed response as received by curl (96173 bytes; sha256:1eb26a54ffd5b84ab5d06d6d99b9f3202299970a68ebcb53630c595a60b7b7d8). The high[1] / barmerge.lookahead_on example and reload-related repainting text were checked. archive_hash continues to identify the older local evidence note. Claims remain DRAFT.",
+          "archive_hash": "sha256:1eb26a54ffd5b84ab5d06d6d99b9f3202299970a68ebcb53630c595a60b7b7d8",
+          "quality_notes": "Rechecked 2026-12-15T11:53:54Z from the retained public-page extraction (272038 bytes; sha256:0656eee8df2ddc8e4f0a9dae2df9f572f621e14496fe40c1dd5ff46166199c2a) and gzip-compressed response as received by curl (96173 bytes; sha256:1eb26a54ffd5b84ab5d06d6d99b9f3202299970a68ebcb53630c595a60b7b7d8). The high[1] / barmerge.lookahead_on example and reload-related repainting text were checked. archive_hash continues to identify the older local evidence note. Claims remain DRAFT. Phase 4.2.5 archive-hash reconciliation: archive_hash now identifies the retained exact response bytes at phase4.2/provenance/phase4.2.4/source_captures/batch02/S-P4-10.response (SHA-256 1eb26a54ffd5b84ab5d06d6d99b9f3202299970a68ebcb53630c595a60b7b7d8); see phase4.2/provenance/phase4.2.5/source_registry_reconciliation.json. Original retrieval timestamp variants are preserved in the reconciliation; the record-level retrieved_at_utc value was not silently replaced.",
           "registry_status": "DRAFT",
           "claim_locator": "S-P4-10: Higher timeframes وAvoiding repainting؛ S-P4-03: Kline/Candlestick data → GET /api/v3/klines → Responses. المواضع المسموحة لا تقدم قاعدة شاملة لكل الحقول والمزودين.",
           "support_verdict": "UNSUPPORTED_SUSPEND"
@@ -276,14 +280,16 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Binance Spot REST Kline schema and documented response field names only; no Binance-published candle-delta formula. Any consumer derivation Δ=2B−V is conditional on the consumer-defined Δ=B−S and explicit assumption V=B+S for matched fields, units, symbol, interval, and coverage.",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Rechecked 2026-12-15T11:53:54Z from the retained public-page extraction S-P4-03.extract.md (sha256:625411dde05fe0d99101dff25744954dd41ad62a54925ad4d5e8f52fc7f49e20); raw HTTP capture failed. [5] is Volume; [9] is Taker buy base asset volume; [10] is Taker buy quote asset volume; the documented timeZone notes were checked. The source does not state the proposed candle-delta formula. archive_hash continues to identify the older local evidence note, not upstream response bytes. Claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "S-P4-10: Higher timeframes وAvoiding repainting؛ S-P4-03: Kline/Candlestick data → GET /api/v3/klines → Responses. المواضع المسموحة لا تقدم قاعدة شاملة لكل الحقول والمزودين.",
           "support_verdict": "UNSUPPORTED_SUSPEND"
         }
       ],
-      "unresolved_source_labels": [],
+      "unresolved_source_labels": [
+        "S-P4-03: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank"
+      ],
       "internal_refs": [],
       "source_claim_payload": {
         "claim": "كل حقول OHLCV لدى جميع المزودين والأسواق تتغير أثناء تكوين شمعة HTF حتى انتهائها.",
@@ -314,8 +320,8 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "TradingView Pine documentation on higher-timeframe values, realtime/historical differences, repainting, lookahead behavior, and the high[1] with barmerge.lookahead_on example for a prior HTF value; Pine-specific.",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
-          "quality_notes": "Rechecked 2026-12-15T11:53:54Z from the retained public-page extraction (272038 bytes; sha256:0656eee8df2ddc8e4f0a9dae2df9f572f621e14496fe40c1dd5ff46166199c2a) and gzip-compressed response as received by curl (96173 bytes; sha256:1eb26a54ffd5b84ab5d06d6d99b9f3202299970a68ebcb53630c595a60b7b7d8). The high[1] / barmerge.lookahead_on example and reload-related repainting text were checked. archive_hash continues to identify the older local evidence note. Claims remain DRAFT.",
+          "archive_hash": "sha256:1eb26a54ffd5b84ab5d06d6d99b9f3202299970a68ebcb53630c595a60b7b7d8",
+          "quality_notes": "Rechecked 2026-12-15T11:53:54Z from the retained public-page extraction (272038 bytes; sha256:0656eee8df2ddc8e4f0a9dae2df9f572f621e14496fe40c1dd5ff46166199c2a) and gzip-compressed response as received by curl (96173 bytes; sha256:1eb26a54ffd5b84ab5d06d6d99b9f3202299970a68ebcb53630c595a60b7b7d8). The high[1] / barmerge.lookahead_on example and reload-related repainting text were checked. archive_hash continues to identify the older local evidence note. Claims remain DRAFT. Phase 4.2.5 archive-hash reconciliation: archive_hash now identifies the retained exact response bytes at phase4.2/provenance/phase4.2.4/source_captures/batch02/S-P4-10.response (SHA-256 1eb26a54ffd5b84ab5d06d6d99b9f3202299970a68ebcb53630c595a60b7b7d8); see phase4.2/provenance/phase4.2.5/source_registry_reconciliation.json. Original retrieval timestamp variants are preserved in the reconciliation; the record-level retrieved_at_utc value was not silently replaced.",
           "registry_status": "DRAFT",
           "claim_locator": "لا تتضمن المواضع المسجلة اختبار دقة أو نتائج تداول: S-P4-10 في lookahead وHigher timeframes؛ وS-P4-03 في Kline/Candlestick data.",
           "support_verdict": "UNSUPPORTED_SUSPEND"
@@ -329,14 +335,16 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Binance Spot REST Kline schema and documented response field names only; no Binance-published candle-delta formula. Any consumer derivation Δ=2B−V is conditional on the consumer-defined Δ=B−S and explicit assumption V=B+S for matched fields, units, symbol, interval, and coverage.",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Rechecked 2026-12-15T11:53:54Z from the retained public-page extraction S-P4-03.extract.md (sha256:625411dde05fe0d99101dff25744954dd41ad62a54925ad4d5e8f52fc7f49e20); raw HTTP capture failed. [5] is Volume; [9] is Taker buy base asset volume; [10] is Taker buy quote asset volume; the documented timeZone notes were checked. The source does not state the proposed candle-delta formula. archive_hash continues to identify the older local evidence note, not upstream response bytes. Claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "لا تتضمن المواضع المسجلة اختبار دقة أو نتائج تداول: S-P4-10 في lookahead وHigher timeframes؛ وS-P4-03 في Kline/Candlestick data.",
           "support_verdict": "UNSUPPORTED_SUSPEND"
         }
       ],
-      "unresolved_source_labels": [],
+      "unresolved_source_labels": [
+        "S-P4-03: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank"
+      ],
       "internal_refs": [],
       "source_claim_payload": {
         "claim": "انتظار إغلاق HTF أو استعمال الإنذار اللحظي يحسن الدقة التنبؤية أو الربحية.",
@@ -367,7 +375,7 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Binance Spot REST Kline schema and documented response field names only; no Binance-published candle-delta formula. Any consumer derivation Δ=2B−V is conditional on the consumer-defined Δ=B−S and explicit assumption V=B+S for matched fields, units, symbol, interval, and coverage.",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Rechecked 2026-12-15T11:53:54Z from the retained public-page extraction S-P4-03.extract.md (sha256:625411dde05fe0d99101dff25744954dd41ad62a54925ad4d5e8f52fc7f49e20); raw HTTP capture failed. [5] is Volume; [9] is Taker buy base asset volume; [10] is Taker buy quote asset volume; the documented timeZone notes were checked. The source does not state the proposed candle-delta formula. archive_hash continues to identify the older local evidence note, not upstream response bytes. Claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "S-P4-03: حقول Kline ووقت الإغلاق؛ S-P4-10: الفرق بين HTF غير المؤكدة والبيانات التاريخية. لا تنص المواضع على وجوب حفظ snapshot أو آلية عامة لإثبات الاستلام.",
@@ -382,14 +390,16 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "TradingView Pine documentation on higher-timeframe values, realtime/historical differences, repainting, lookahead behavior, and the high[1] with barmerge.lookahead_on example for a prior HTF value; Pine-specific.",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
-          "quality_notes": "Rechecked 2026-12-15T11:53:54Z from the retained public-page extraction (272038 bytes; sha256:0656eee8df2ddc8e4f0a9dae2df9f572f621e14496fe40c1dd5ff46166199c2a) and gzip-compressed response as received by curl (96173 bytes; sha256:1eb26a54ffd5b84ab5d06d6d99b9f3202299970a68ebcb53630c595a60b7b7d8). The high[1] / barmerge.lookahead_on example and reload-related repainting text were checked. archive_hash continues to identify the older local evidence note. Claims remain DRAFT.",
+          "archive_hash": "sha256:1eb26a54ffd5b84ab5d06d6d99b9f3202299970a68ebcb53630c595a60b7b7d8",
+          "quality_notes": "Rechecked 2026-12-15T11:53:54Z from the retained public-page extraction (272038 bytes; sha256:0656eee8df2ddc8e4f0a9dae2df9f572f621e14496fe40c1dd5ff46166199c2a) and gzip-compressed response as received by curl (96173 bytes; sha256:1eb26a54ffd5b84ab5d06d6d99b9f3202299970a68ebcb53630c595a60b7b7d8). The high[1] / barmerge.lookahead_on example and reload-related repainting text were checked. archive_hash continues to identify the older local evidence note. Claims remain DRAFT. Phase 4.2.5 archive-hash reconciliation: archive_hash now identifies the retained exact response bytes at phase4.2/provenance/phase4.2.4/source_captures/batch02/S-P4-10.response (SHA-256 1eb26a54ffd5b84ab5d06d6d99b9f3202299970a68ebcb53630c595a60b7b7d8); see phase4.2/provenance/phase4.2.5/source_registry_reconciliation.json. Original retrieval timestamp variants are preserved in the reconciliation; the record-level retrieved_at_utc value was not silently replaced.",
           "registry_status": "DRAFT",
           "claim_locator": "S-P4-03: حقول Kline ووقت الإغلاق؛ S-P4-10: الفرق بين HTF غير المؤكدة والبيانات التاريخية. لا تنص المواضع على وجوب حفظ snapshot أو آلية عامة لإثبات الاستلام.",
           "support_verdict": "PARTIAL_SUPPORT_NARROW"
         }
       ],
-      "unresolved_source_labels": [],
+      "unresolved_source_labels": [
+        "S-P4-03: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank"
+      ],
       "internal_refs": [],
       "source_claim_payload": {
         "claim": "اقتراح منهجي: تحديد معيار اكتمال المصدر وتوقيت الاستلام وتسجيل لقطة البيانات قبل تفسير إشارة مباشرة.",
@@ -455,7 +465,7 @@
       "published_at_utc": "",
       "retrieved_at_utc": "2026-12-09",
       "registry_claim_scope": "Binance Spot REST Kline schema and documented response field names only; no Binance-published candle-delta formula. Any consumer derivation Δ=2B−V is conditional on the consumer-defined Δ=B−S and explicit assumption V=B+S for matched fields, units, symbol, interval, and coverage.",
-      "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "archive_hash": "",
       "quality_notes": "Rechecked 2026-12-15T11:53:54Z from the retained public-page extraction S-P4-03.extract.md (sha256:625411dde05fe0d99101dff25744954dd41ad62a54925ad4d5e8f52fc7f49e20); raw HTTP capture failed. [5] is Volume; [9] is Taker buy base asset volume; [10] is Taker buy quote asset volume; the documented timeZone notes were checked. The source does not state the proposed candle-delta formula. archive_hash continues to identify the older local evidence note, not upstream response bytes. Claims remain DRAFT.",
       "registry_status": "DRAFT",
       "claim_locator": "RECORD_LEVEL_ONLY: PR8 source_ids; not assigned to an individual claim",
@@ -470,8 +480,8 @@
       "published_at_utc": "",
       "retrieved_at_utc": "2026-12-09",
       "registry_claim_scope": "TradingView Pine documentation on higher-timeframe values, realtime/historical differences, repainting, lookahead behavior, and the high[1] with barmerge.lookahead_on example for a prior HTF value; Pine-specific.",
-      "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
-      "quality_notes": "Rechecked 2026-12-15T11:53:54Z from the retained public-page extraction (272038 bytes; sha256:0656eee8df2ddc8e4f0a9dae2df9f572f621e14496fe40c1dd5ff46166199c2a) and gzip-compressed response as received by curl (96173 bytes; sha256:1eb26a54ffd5b84ab5d06d6d99b9f3202299970a68ebcb53630c595a60b7b7d8). The high[1] / barmerge.lookahead_on example and reload-related repainting text were checked. archive_hash continues to identify the older local evidence note. Claims remain DRAFT.",
+      "archive_hash": "sha256:1eb26a54ffd5b84ab5d06d6d99b9f3202299970a68ebcb53630c595a60b7b7d8",
+      "quality_notes": "Rechecked 2026-12-15T11:53:54Z from the retained public-page extraction (272038 bytes; sha256:0656eee8df2ddc8e4f0a9dae2df9f572f621e14496fe40c1dd5ff46166199c2a) and gzip-compressed response as received by curl (96173 bytes; sha256:1eb26a54ffd5b84ab5d06d6d99b9f3202299970a68ebcb53630c595a60b7b7d8). The high[1] / barmerge.lookahead_on example and reload-related repainting text were checked. archive_hash continues to identify the older local evidence note. Claims remain DRAFT. Phase 4.2.5 archive-hash reconciliation: archive_hash now identifies the retained exact response bytes at phase4.2/provenance/phase4.2.4/source_captures/batch02/S-P4-10.response (SHA-256 1eb26a54ffd5b84ab5d06d6d99b9f3202299970a68ebcb53630c595a60b7b7d8); see phase4.2/provenance/phase4.2.5/source_registry_reconciliation.json. Original retrieval timestamp variants are preserved in the reconciliation; the record-level retrieved_at_utc value was not silently replaced.",
       "registry_status": "DRAFT",
       "claim_locator": "RECORD_LEVEL_ONLY: PR8 source_ids; not assigned to an individual claim",
       "support_verdict": "UNASSIGNED_RECORD_LEVEL_SOURCE"

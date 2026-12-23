@@ -27,14 +27,16 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Independence versus zero correlation, lesson 18.3-18.5",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "الدرس 18.3، النظرية والأمثلة 18.4–18.5؛ شروط تعريف الارتباط قيد رياضي لازم لتطبيق العبارة.",
           "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
         }
       ],
-      "unresolved_source_labels": [],
+      "unresolved_source_labels": [
+        "S-P4-11: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank"
+      ],
       "internal_refs": [],
       "source_claim_payload": {
         "claim": "استقلال متغيرين عشوائيين يستلزم ارتباطاً صفرياً، بشرط وجود العزوم المناسبة وأن يكون الارتباط معرّفاً (انحرافان معياريان محدودان وغير صفريين).",
@@ -65,14 +67,16 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Independence versus zero correlation, lesson 18.3-18.5",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "Example 18.5 ضمن الدرس 18؛ المذكرة المسجلة تحدد المثال بوصفه شاهداً على فشل الاستلزام العكسي.",
           "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
         }
       ],
-      "unresolved_source_labels": [],
+      "unresolved_source_labels": [
+        "S-P4-11: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank"
+      ],
       "internal_refs": [],
       "source_claim_payload": {
         "claim": "الارتباط الصفري لا يستلزم الاستقلال؛ يعرض Example 18.5 شاهداً مضاداً.",
@@ -103,14 +107,16 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Independence versus zero correlation, lesson 18.3-18.5",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "Penn State STAT 414, Lesson 18.3 “Understanding Rho,” Example 18.5; retrieved source passage in phase4.2/provenance/phase4.2.4/source_captures/batch03/verified_source_passages.md. The passage identifies failure of the converse; it does not report a market-sample inference.",
           "support_verdict": "PARTIAL_SUPPORT_NARROW"
         }
       ],
-      "unresolved_source_labels": [],
+      "unresolved_source_labels": [
+        "S-P4-11: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank"
+      ],
       "internal_refs": [],
       "source_claim_payload": {
         "claim": "معامل بيرسون العيني القريب من الصفر لا يثبت أن متغيرات السوق مستقلة في المجتمع.",
@@ -142,14 +148,16 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Independence versus zero correlation, lesson 18.3-18.5",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "الدرس 18.3 والأمثلة 18.4–18.5 تشرح العلاقة العامة بين الارتباط والاستقلال ولا تختبر مؤشرات أو أطر سوقية.",
           "support_verdict": "UNSUPPORTED_SUSPEND"
         }
       ],
-      "unresolved_source_labels": [],
+      "unresolved_source_labels": [
+        "S-P4-11: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank"
+      ],
       "internal_refs": [],
       "source_claim_payload": {
         "claim": "اشتراك RSI وOBV أو أطر 4H واليومي في OHLCV قد يجعل مخرجاتها معتمدة أو مكررة معلوماتياً.",
@@ -180,14 +188,16 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Independence versus zero correlation, lesson 18.3-18.5",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "الدرس 18.3 وExample 18.5 يحددان أن الارتباط الصفري لا يكفي لإثبات الاستقلال؛ المصدر لا يصف إجراءً خاصاً بالمؤشرات.",
           "support_verdict": "PARTIAL_SUPPORT_NARROW"
         }
       ],
-      "unresolved_source_labels": [],
+      "unresolved_source_labels": [
+        "S-P4-11: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank"
+      ],
       "internal_refs": [],
       "source_claim_payload": {
         "claim": "لا تُعدّ المؤشرات المختلفة أدلة إحصائية مستقلة لمجرد اختلاف أسمائها؛ يلزم تعريف المتغيرات والبيانات قبل تقييم علاقتها.",
@@ -218,14 +228,16 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Section II; automated geometric pattern definitions and detection limits",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "القسم II، “Automating Technical Analysis” وفقرة الخطوات الثلاث؛ القسم II.B لطول النافذة والتنعيم وتأخر اكتمال النمط.",
           "support_verdict": "PARTIAL_SUPPORT_NARROW"
         }
       ],
-      "unresolved_source_labels": [],
+      "unresolved_source_labels": [
+        "S-P4-02: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank"
+      ],
       "internal_refs": [],
       "source_claim_payload": {
         "claim": "S-P4-02 يتناول تعريف الأنماط الهندسية وكشفها، ولا يقدم دليلاً على استقلال أو اعتماد مخرجات مؤشرات متعددة.",
@@ -285,7 +297,7 @@
       "published_at_utc": "",
       "retrieved_at_utc": "2026-12-09",
       "registry_claim_scope": "Section II; automated geometric pattern definitions and detection limits",
-      "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "archive_hash": "",
       "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
       "registry_status": "DRAFT",
       "claim_locator": "RECORD_LEVEL_ONLY: PR8 source_ids; not assigned to an individual claim",
@@ -300,7 +312,7 @@
       "published_at_utc": "",
       "retrieved_at_utc": "2026-12-09",
       "registry_claim_scope": "Independence versus zero correlation, lesson 18.3-18.5",
-      "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "archive_hash": "",
       "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
       "registry_status": "DRAFT",
       "claim_locator": "RECORD_LEVEL_ONLY: PR8 source_ids; not assigned to an individual claim",

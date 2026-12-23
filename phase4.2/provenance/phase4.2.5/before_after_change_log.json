@@ -1,0 +1,1678 @@
+{
+  "phase": "4.2.5",
+  "base_commit": "933a96db2e64f8b248d1b8992bfa99f1173bb117",
+  "change_count_archive_hash_fields": 166,
+  "change_count_quality_notes": 20,
+  "new_unresolved_claim_label_count": 120,
+  "changes": [
+    {
+      "record_id": "K-P4-001",
+      "claim_id": "",
+      "reference_kind": "record_source",
+      "source_id": "S-P4-01",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-001",
+      "claim_id": "",
+      "reference_kind": "record_source",
+      "source_id": "S-P4-02",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-001",
+      "claim_id": "K-P4-001-C01",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-01",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-001",
+      "claim_id": "K-P4-001-C02",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-01",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-001",
+      "claim_id": "K-P4-001-C03",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-02",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-001",
+      "claim_id": "K-P4-001-C04",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-02",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-001",
+      "claim_id": "K-P4-001-C05",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-01",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-001",
+      "claim_id": "K-P4-001-C05",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-02",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-001",
+      "claim_id": "K-P4-001-C06",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-02",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-001",
+      "claim_id": "K-P4-001-C07",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-02",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-001",
+      "claim_id": "K-P4-001-C08",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-02",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-001",
+      "claim_id": "K-P4-001-C09",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-01",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-001",
+      "claim_id": "K-P4-001-C09",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-02",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-002",
+      "claim_id": "",
+      "reference_kind": "record_source",
+      "source_id": "S-P4-01",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-002",
+      "claim_id": "",
+      "reference_kind": "record_source",
+      "source_id": "S-P4-03",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-002",
+      "claim_id": "K-P4-002-C01",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-01",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-002",
+      "claim_id": "K-P4-002-C02",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-03",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-002",
+      "claim_id": "K-P4-002-C03",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-01",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-002",
+      "claim_id": "K-P4-002-C03",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-03",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-002",
+      "claim_id": "K-P4-002-C04",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-03",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-002",
+      "claim_id": "K-P4-002-C05",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-03",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-002",
+      "claim_id": "K-P4-002-C06",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-03",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-002",
+      "claim_id": "K-P4-002-C07",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-03",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-003",
+      "claim_id": "",
+      "reference_kind": "record_source",
+      "source_id": "S-P4-03",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-003",
+      "claim_id": "",
+      "reference_kind": "record_source",
+      "source_id": "S-P4-05",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-003",
+      "claim_id": "K-P4-003-C01",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-05",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-003",
+      "claim_id": "K-P4-003-C02",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-05",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-003",
+      "claim_id": "K-P4-003-C03",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-03",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-003",
+      "claim_id": "K-P4-003-C04",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-05",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-003",
+      "claim_id": "K-P4-003-C05",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-03",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-003",
+      "claim_id": "K-P4-003-C05",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-05",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-003",
+      "claim_id": "K-P4-003-C06",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-03",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-003",
+      "claim_id": "K-P4-003-C06",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-05",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-003",
+      "claim_id": "K-P4-003-C07",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-05",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-003",
+      "claim_id": "K-P4-003-C08",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-03",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-003",
+      "claim_id": "K-P4-003-C08",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-05",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-004",
+      "claim_id": "",
+      "reference_kind": "record_source",
+      "source_id": "S-P4-03",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-004",
+      "claim_id": "",
+      "reference_kind": "record_source",
+      "source_id": "S-P4-06",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-004",
+      "claim_id": "K-P4-004-C01",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-06",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-004",
+      "claim_id": "K-P4-004-C02",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-06",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-004",
+      "claim_id": "K-P4-004-C03",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-06",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-004",
+      "claim_id": "K-P4-004-C04",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-06",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-004",
+      "claim_id": "K-P4-004-C05",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-06",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-004",
+      "claim_id": "K-P4-004-C06",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-06",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-004",
+      "claim_id": "K-P4-004-C07",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-06",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-004",
+      "claim_id": "K-P4-004-C08",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-06",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-004",
+      "claim_id": "K-P4-004-C09",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-06",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-005",
+      "claim_id": "",
+      "reference_kind": "record_source",
+      "source_id": "S-P4-03",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-005",
+      "claim_id": "",
+      "reference_kind": "record_source",
+      "source_id": "S-P4-07",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-005",
+      "claim_id": "",
+      "reference_kind": "record_source",
+      "source_id": "S-P4-08",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "sha256:40d1d5f0baf7944a1b9f4c12d3644038e657acf4a3dfb500b2057c2269edd25f",
+      "evidence": "phase4.2/provenance/phase4.2.4/source_captures/batch02/S-P4-08.response"
+    },
+    {
+      "record_id": "K-P4-005",
+      "claim_id": "K-P4-005-C01",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-07",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-005",
+      "claim_id": "K-P4-005-C02",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-07",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-005",
+      "claim_id": "K-P4-005-C03",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-07",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-005",
+      "claim_id": "K-P4-005-C04",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-08",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "sha256:40d1d5f0baf7944a1b9f4c12d3644038e657acf4a3dfb500b2057c2269edd25f",
+      "evidence": "phase4.2/provenance/phase4.2.4/source_captures/batch02/S-P4-08.response"
+    },
+    {
+      "record_id": "K-P4-005",
+      "claim_id": "K-P4-005-C05",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-08",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "sha256:40d1d5f0baf7944a1b9f4c12d3644038e657acf4a3dfb500b2057c2269edd25f",
+      "evidence": "phase4.2/provenance/phase4.2.4/source_captures/batch02/S-P4-08.response"
+    },
+    {
+      "record_id": "K-P4-005",
+      "claim_id": "K-P4-005-C06",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-08",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "sha256:40d1d5f0baf7944a1b9f4c12d3644038e657acf4a3dfb500b2057c2269edd25f",
+      "evidence": "phase4.2/provenance/phase4.2.4/source_captures/batch02/S-P4-08.response"
+    },
+    {
+      "record_id": "K-P4-005",
+      "claim_id": "K-P4-005-C07",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-03",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-005",
+      "claim_id": "K-P4-005-C08",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-03",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-005",
+      "claim_id": "K-P4-005-C08",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-07",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-005",
+      "claim_id": "K-P4-005-C08",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-08",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "sha256:40d1d5f0baf7944a1b9f4c12d3644038e657acf4a3dfb500b2057c2269edd25f",
+      "evidence": "phase4.2/provenance/phase4.2.4/source_captures/batch02/S-P4-08.response"
+    },
+    {
+      "record_id": "K-P4-005",
+      "claim_id": "K-P4-005-C09",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-07",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-006",
+      "claim_id": "",
+      "reference_kind": "record_source",
+      "source_id": "S-P4-08",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "sha256:40d1d5f0baf7944a1b9f4c12d3644038e657acf4a3dfb500b2057c2269edd25f",
+      "evidence": "phase4.2/provenance/phase4.2.4/source_captures/batch02/S-P4-08.response"
+    },
+    {
+      "record_id": "K-P4-006",
+      "claim_id": "",
+      "reference_kind": "record_source",
+      "source_id": "S-P4-09",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-006",
+      "claim_id": "K-P4-006-C01",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-09",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-006",
+      "claim_id": "K-P4-006-C02",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-08",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "sha256:40d1d5f0baf7944a1b9f4c12d3644038e657acf4a3dfb500b2057c2269edd25f",
+      "evidence": "phase4.2/provenance/phase4.2.4/source_captures/batch02/S-P4-08.response"
+    },
+    {
+      "record_id": "K-P4-006",
+      "claim_id": "K-P4-006-C03",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-08",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "sha256:40d1d5f0baf7944a1b9f4c12d3644038e657acf4a3dfb500b2057c2269edd25f",
+      "evidence": "phase4.2/provenance/phase4.2.4/source_captures/batch02/S-P4-08.response"
+    },
+    {
+      "record_id": "K-P4-006",
+      "claim_id": "K-P4-006-C04",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-08",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "sha256:40d1d5f0baf7944a1b9f4c12d3644038e657acf4a3dfb500b2057c2269edd25f",
+      "evidence": "phase4.2/provenance/phase4.2.4/source_captures/batch02/S-P4-08.response"
+    },
+    {
+      "record_id": "K-P4-006",
+      "claim_id": "K-P4-006-C05",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-08",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "sha256:40d1d5f0baf7944a1b9f4c12d3644038e657acf4a3dfb500b2057c2269edd25f",
+      "evidence": "phase4.2/provenance/phase4.2.4/source_captures/batch02/S-P4-08.response"
+    },
+    {
+      "record_id": "K-P4-006",
+      "claim_id": "K-P4-006-C06",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-08",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "sha256:40d1d5f0baf7944a1b9f4c12d3644038e657acf4a3dfb500b2057c2269edd25f",
+      "evidence": "phase4.2/provenance/phase4.2.4/source_captures/batch02/S-P4-08.response"
+    },
+    {
+      "record_id": "K-P4-006",
+      "claim_id": "K-P4-006-C07",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-09",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-006",
+      "claim_id": "K-P4-006-C08",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-09",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-006",
+      "claim_id": "K-P4-006-C09",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-09",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-006",
+      "claim_id": "K-P4-006-C10",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-08",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "sha256:40d1d5f0baf7944a1b9f4c12d3644038e657acf4a3dfb500b2057c2269edd25f",
+      "evidence": "phase4.2/provenance/phase4.2.4/source_captures/batch02/S-P4-08.response"
+    },
+    {
+      "record_id": "K-P4-007",
+      "claim_id": "",
+      "reference_kind": "record_source",
+      "source_id": "S-P4-03",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-007",
+      "claim_id": "",
+      "reference_kind": "record_source",
+      "source_id": "S-P4-04",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-007",
+      "claim_id": "K-P4-007-C01",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-04",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-007",
+      "claim_id": "K-P4-007-C02",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-04",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-007",
+      "claim_id": "K-P4-007-C03",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-04",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-007",
+      "claim_id": "K-P4-007-C04",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-04",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-007",
+      "claim_id": "K-P4-007-C05",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-03",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-007",
+      "claim_id": "K-P4-007-C06",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-03",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-007",
+      "claim_id": "K-P4-007-C06",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-04",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-007",
+      "claim_id": "K-P4-007-C07",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-04",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-007",
+      "claim_id": "K-P4-007-C08",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-03",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-007",
+      "claim_id": "K-P4-007-C08",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-04",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-007",
+      "claim_id": "K-P4-007-C09",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-03",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-007",
+      "claim_id": "K-P4-007-C09",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-04",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-007",
+      "claim_id": "K-P4-007-C10",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-04",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-008",
+      "claim_id": "",
+      "reference_kind": "record_source",
+      "source_id": "S-P4-03",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-008",
+      "claim_id": "",
+      "reference_kind": "record_source",
+      "source_id": "S-P4-10",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "sha256:1eb26a54ffd5b84ab5d06d6d99b9f3202299970a68ebcb53630c595a60b7b7d8",
+      "evidence": "phase4.2/provenance/phase4.2.4/source_captures/batch02/S-P4-10.response"
+    },
+    {
+      "record_id": "K-P4-008",
+      "claim_id": "K-P4-008-C01",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-10",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "sha256:1eb26a54ffd5b84ab5d06d6d99b9f3202299970a68ebcb53630c595a60b7b7d8",
+      "evidence": "phase4.2/provenance/phase4.2.4/source_captures/batch02/S-P4-10.response"
+    },
+    {
+      "record_id": "K-P4-008",
+      "claim_id": "K-P4-008-C02",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-10",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "sha256:1eb26a54ffd5b84ab5d06d6d99b9f3202299970a68ebcb53630c595a60b7b7d8",
+      "evidence": "phase4.2/provenance/phase4.2.4/source_captures/batch02/S-P4-10.response"
+    },
+    {
+      "record_id": "K-P4-008",
+      "claim_id": "K-P4-008-C03",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-10",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "sha256:1eb26a54ffd5b84ab5d06d6d99b9f3202299970a68ebcb53630c595a60b7b7d8",
+      "evidence": "phase4.2/provenance/phase4.2.4/source_captures/batch02/S-P4-10.response"
+    },
+    {
+      "record_id": "K-P4-008",
+      "claim_id": "K-P4-008-C04",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-03",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-008",
+      "claim_id": "K-P4-008-C05",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-10",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "sha256:1eb26a54ffd5b84ab5d06d6d99b9f3202299970a68ebcb53630c595a60b7b7d8",
+      "evidence": "phase4.2/provenance/phase4.2.4/source_captures/batch02/S-P4-10.response"
+    },
+    {
+      "record_id": "K-P4-008",
+      "claim_id": "K-P4-008-C06",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-03",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-008",
+      "claim_id": "K-P4-008-C07",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-03",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-008",
+      "claim_id": "K-P4-008-C07",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-10",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "sha256:1eb26a54ffd5b84ab5d06d6d99b9f3202299970a68ebcb53630c595a60b7b7d8",
+      "evidence": "phase4.2/provenance/phase4.2.4/source_captures/batch02/S-P4-10.response"
+    },
+    {
+      "record_id": "K-P4-008",
+      "claim_id": "K-P4-008-C08",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-03",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-008",
+      "claim_id": "K-P4-008-C08",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-10",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "sha256:1eb26a54ffd5b84ab5d06d6d99b9f3202299970a68ebcb53630c595a60b7b7d8",
+      "evidence": "phase4.2/provenance/phase4.2.4/source_captures/batch02/S-P4-10.response"
+    },
+    {
+      "record_id": "K-P4-008",
+      "claim_id": "K-P4-008-C09",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-03",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-008",
+      "claim_id": "K-P4-008-C09",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-10",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "sha256:1eb26a54ffd5b84ab5d06d6d99b9f3202299970a68ebcb53630c595a60b7b7d8",
+      "evidence": "phase4.2/provenance/phase4.2.4/source_captures/batch02/S-P4-10.response"
+    },
+    {
+      "record_id": "K-P4-009",
+      "claim_id": "",
+      "reference_kind": "record_source",
+      "source_id": "S-P4-02",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-009",
+      "claim_id": "",
+      "reference_kind": "record_source",
+      "source_id": "S-P4-11",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-009",
+      "claim_id": "K-P4-009-C01",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-11",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-009",
+      "claim_id": "K-P4-009-C02",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-11",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-009",
+      "claim_id": "K-P4-009-C03",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-11",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-009",
+      "claim_id": "K-P4-009-C04",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-11",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-009",
+      "claim_id": "K-P4-009-C05",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-11",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-009",
+      "claim_id": "K-P4-009-C06",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-02",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-010",
+      "claim_id": "",
+      "reference_kind": "record_source",
+      "source_id": "S-P4-12",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-010",
+      "claim_id": "",
+      "reference_kind": "record_source",
+      "source_id": "S-P4-13",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-010",
+      "claim_id": "K-P4-010-C01",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-12",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-010",
+      "claim_id": "K-P4-010-C02",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-12",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-010",
+      "claim_id": "K-P4-010-C03",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-13",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-010",
+      "claim_id": "K-P4-010-C04",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-13",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-010",
+      "claim_id": "K-P4-010-C05",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-12",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-010",
+      "claim_id": "K-P4-010-C05",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-13",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-010",
+      "claim_id": "K-P4-010-C06",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-13",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-010",
+      "claim_id": "K-P4-010-C07",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-13",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-010",
+      "claim_id": "K-P4-010-C08",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-12",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-010",
+      "claim_id": "K-P4-010-C08",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-13",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-011",
+      "claim_id": "",
+      "reference_kind": "record_source",
+      "source_id": "S-P4-14",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-011",
+      "claim_id": "",
+      "reference_kind": "record_source",
+      "source_id": "S-P4-15",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-011",
+      "claim_id": "",
+      "reference_kind": "record_source",
+      "source_id": "S-P4-16",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-011",
+      "claim_id": "",
+      "reference_kind": "record_source",
+      "source_id": "S-P4-17",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-011",
+      "claim_id": "K-P4-011-C01",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-14",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-011",
+      "claim_id": "K-P4-011-C02",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-15",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-011",
+      "claim_id": "K-P4-011-C03",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-16",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-011",
+      "claim_id": "K-P4-011-C04",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-17",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-011",
+      "claim_id": "K-P4-011-C05",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-14",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-011",
+      "claim_id": "K-P4-011-C05",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-15",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-011",
+      "claim_id": "K-P4-011-C05",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-16",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-011",
+      "claim_id": "K-P4-011-C05",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-17",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-011",
+      "claim_id": "K-P4-011-C06",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-14",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-011",
+      "claim_id": "K-P4-011-C07",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-14",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-011",
+      "claim_id": "K-P4-011-C07",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-15",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-011",
+      "claim_id": "K-P4-011-C07",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-16",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-011",
+      "claim_id": "K-P4-011-C07",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-17",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-012",
+      "claim_id": "",
+      "reference_kind": "record_source",
+      "source_id": "S-P4-18",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-012",
+      "claim_id": "",
+      "reference_kind": "record_source",
+      "source_id": "S-P4-19",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-012",
+      "claim_id": "K-P4-012-C01",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-18",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-012",
+      "claim_id": "K-P4-012-C02",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-18",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-012",
+      "claim_id": "K-P4-012-C03",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-18",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-012",
+      "claim_id": "K-P4-012-C04",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-19",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-012",
+      "claim_id": "K-P4-012-C05",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-19",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-012",
+      "claim_id": "K-P4-012-C06",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-19",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-012",
+      "claim_id": "K-P4-012-C07",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-18",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-012",
+      "claim_id": "K-P4-012-C07",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-19",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-012",
+      "claim_id": "K-P4-012-C08",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-18",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-012",
+      "claim_id": "K-P4-012-C08",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-19",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-012",
+      "claim_id": "K-P4-012-C09",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-18",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-012",
+      "claim_id": "K-P4-012-C10",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-18",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-012",
+      "claim_id": "K-P4-012-C10",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-19",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-013",
+      "claim_id": "",
+      "reference_kind": "record_source",
+      "source_id": "S-P4-03",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-013",
+      "claim_id": "",
+      "reference_kind": "record_source",
+      "source_id": "S-P4-07",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-013",
+      "claim_id": "K-P4-013-C01",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-03",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-013",
+      "claim_id": "K-P4-013-C02",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-03",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-013",
+      "claim_id": "K-P4-013-C03",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-03",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-013",
+      "claim_id": "K-P4-013-C04",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-03",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-013",
+      "claim_id": "K-P4-013-C04",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-07",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-013",
+      "claim_id": "K-P4-013-C05",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-07",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-013",
+      "claim_id": "K-P4-013-C06",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-07",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-013",
+      "claim_id": "K-P4-013-C07",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-03",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-013",
+      "claim_id": "K-P4-013-C08",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-03",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    },
+    {
+      "record_id": "K-P4-013",
+      "claim_id": "K-P4-013-C08",
+      "reference_kind": "claim_source_ref",
+      "source_id": "S-P4-07",
+      "field": "archive_hash",
+      "before": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "after": "",
+      "evidence": "No source artifact; blank intentionally represents unresolved publisher-byte hash"
+    }
+  ],
+  "invariants": {
+    "knowledge_states_unchanged": true,
+    "approval_states_unchanged": true,
+    "historical_registry_unchanged": true,
+    "claim_scopes_and_support_verdicts_changed": false,
+    "record_reference_retrieval_timestamps_changed": false,
+    "review_history_changed": false,
+    "PR2_PR7_migration_artifacts_changed": false
+  }
+}

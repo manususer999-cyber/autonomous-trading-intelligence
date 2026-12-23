@@ -1,0 +1,25 @@
+{
+  "checked_at_utc": "2026-12-23T05:58:43.510761Z",
+  "compared_against_commit": "933a96db2e64f8b248d1b8992bfa99f1173bb117",
+  "record_count": 13,
+  "reference_count": 166,
+  "field_change_count": 283,
+  "field_changes_csv": "phase4.2/provenance/phase4.2.5/before_after_field_changes.csv",
+  "checks": {
+    "candidate_records_13": true,
+    "archive_hash_fields_reconciled_166": true,
+    "only_S08_S10_have_nonblank_hash": true,
+    "all_states_DRAFT_PENDING": true,
+    "all_record_retrieval_timestamps_preserved": true,
+    "all_claim_retrieval_timestamps_preserved": true,
+    "all_claim_scopes_preserved": true,
+    "all_support_verdicts_preserved": true,
+    "all_review_histories_preserved": true,
+    "all_migration_states_preserved": true,
+    "historical_source_registry_unchanged": true,
+    "PR2_PR7_fixture_files_unchanged": true,
+    "canonical_jsonl_equals_per_record_json": true
+  },
+  "all_checks_pass": true,
+  "scope_note": "This confirms provenance-field handling and corpus synchronization only; it does not establish claim correctness or source support."
+}

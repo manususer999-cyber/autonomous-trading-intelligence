@@ -27,14 +27,16 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Specification search adjustment and scope assumptions",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "الملخص و§1، ص 1097 وما يليها بحسب موضع المصدر المسجل في مذكرة تدقيق Phase 4.1.",
           "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
         }
       ],
-      "unresolved_source_labels": [],
+      "unresolved_source_labels": [
+        "S-P4-12: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank"
+      ],
       "internal_refs": [],
       "source_claim_payload": {
         "claim": "يعرف White data snooping بأنه إعادة استخدام مجموعة بيانات للاستدلال أو اختيار النموذج؛ ويبحث أثر ذلك على تفوق أفضل نموذج من بحث مواصفات.",
@@ -65,14 +67,16 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Specification search adjustment and scope assumptions",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "White (2000), §2.a “The Basic Framework” and §2.b “Basic Theory”; retrieved primary-source passage in phase4.2/provenance/phase4.2.4/source_captures/batch03/verified_source_passages.md.",
           "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
         }
       ],
-      "unresolved_source_labels": [],
+      "unresolved_source_labels": [
+        "S-P4-12: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank"
+      ],
       "internal_refs": [],
       "source_claim_payload": {
         "claim": "تختبر White’s Reality Check فرضية أن أفضل نموذج من بحث المواصفات لا يتفوق تنبؤياً على benchmark محدد، باستخدام إحصاء أعظم وإجراء bootstrap.",
@@ -103,14 +107,16 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "PBO definitions and CSCV procedure",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "Bailey et al., Definitions 2.1–2.2 and §3.1; retrieved primary-source passage in phase4.2/provenance/phase4.2.4/source_captures/batch03/verified_source_passages.md.",
           "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
         }
       ],
-      "unresolved_source_labels": [],
+      "unresolved_source_labels": [
+        "S-P4-13: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank"
+      ],
       "internal_refs": [],
       "source_claim_payload": {
         "claim": "يعرف Bailey وآخرون PBO بالنسبة إلى اختيار أمثل IS وترتيبه مقارنة بوسيط الترتيب OOS، ويقدر CSCV ذلك عبر تقسيمات متكاملة.",
@@ -141,14 +147,16 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "PBO definitions and CSCV procedure",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "Bailey et al., Algorithm 2.3, pp. 10–12: T×N matrix, synchronous rows, subsample-estimable metric, even S equal-dimension row blocks; retrieved primary-source passage in phase4.2/provenance/phase4.2.4/source_captures/batch03/verified_source_passages.md.",
           "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
         }
       ],
-      "unresolved_source_labels": [],
+      "unresolved_source_labels": [
+        "S-P4-13: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank"
+      ],
       "internal_refs": [],
       "source_claim_payload": {
         "claim": "تتطلب خوارزمية CSCV مصفوفة أداء T×N ذات صفوف مشتركة زمنياً، وتقسيم S زوجي من كتل متساوية إلى S/2 كتل IS ومتممها OOS.",
@@ -179,7 +187,7 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Specification search adjustment and scope assumptions",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "لا يحدد المصدران نموذج تكلفة أو حقول سجل إلزامية؛ S-P4-12 §2 وS-P4-13 الخوارزمية 2.3 هي مواضع الطرق، ولا تسند هذا الإلزام.",
@@ -194,14 +202,17 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "PBO definitions and CSCV procedure",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "لا يحدد المصدران نموذج تكلفة أو حقول سجل إلزامية؛ S-P4-12 §2 وS-P4-13 الخوارزمية 2.3 هي مواضع الطرق، ولا تسند هذا الإلزام.",
           "support_verdict": "UNSUPPORTED_SUSPEND"
         }
       ],
-      "unresolved_source_labels": [],
+      "unresolved_source_labels": [
+        "S-P4-12: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank",
+        "S-P4-13: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank"
+      ],
       "internal_refs": [],
       "source_claim_payload": {
         "claim": "التكاليف حقول إلزامية في White Reality Check وCSCV.",
@@ -232,14 +243,16 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "PBO definitions and CSCV procedure",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "لا يوجد موضع يقرر 200 حداً؛ §6، ص 25، يورد مثالاً آخر ولا يثبت عتبة كفاية عامة.",
           "support_verdict": "UNSUPPORTED_SUSPEND"
         }
       ],
-      "unresolved_source_labels": [],
+      "unresolved_source_labels": [
+        "S-P4-13: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank"
+      ],
       "internal_refs": [],
       "source_claim_payload": {
         "claim": "عدد 200 استراتيجية يصلح كحد كفاية أو توصية تطبيقية عامة.",
@@ -270,14 +283,16 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "PBO definitions and CSCV procedure",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "Bailey et al., §6, p. 25, practical application using a random-walk-generated daily price series; retrieved primary-source passage in phase4.2/provenance/phase4.2.4/source_captures/batch03/verified_source_passages.md.",
           "support_verdict": "PARTIAL_SUPPORT_NARROW"
         }
       ],
-      "unresolved_source_labels": [],
+      "unresolved_source_labels": [
+        "S-P4-13: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank"
+      ],
       "internal_refs": [],
       "source_claim_payload": {
         "claim": "استخدام بيانات اصطناعية لا يمنع CSCV بذاته إذا توفرت مصفوفة مناسبة، لكن الناتج يخص الإعداد الاصطناعي.",
@@ -308,7 +323,7 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Specification search adjustment and scope assumptions",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "لا يوجد موضع محدد في المصدرين يثبت صلاحية سوق/منصة كريبتو؛ النطاق المسجل في المصدرين هو طريقة إحصائية/مصفوفة تجارب لا تحقق كريبتو خاص.",
@@ -323,14 +338,17 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "PBO definitions and CSCV procedure",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "لا يوجد موضع محدد في المصدرين يثبت صلاحية سوق/منصة كريبتو؛ النطاق المسجل في المصدرين هو طريقة إحصائية/مصفوفة تجارب لا تحقق كريبتو خاص.",
           "support_verdict": "UNSUPPORTED_SUSPEND"
         }
       ],
-      "unresolved_source_labels": [],
+      "unresolved_source_labels": [
+        "S-P4-12: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank",
+        "S-P4-13: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank"
+      ],
       "internal_refs": [],
       "source_claim_payload": {
         "claim": "تثبت المصادر صلاحية PBO أو Reality Check لسوق الكريبتو أو منصة بعينها.",
@@ -392,7 +410,7 @@
       "published_at_utc": "",
       "retrieved_at_utc": "2026-12-09",
       "registry_claim_scope": "Specification search adjustment and scope assumptions",
-      "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "archive_hash": "",
       "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
       "registry_status": "DRAFT",
       "claim_locator": "RECORD_LEVEL_ONLY: PR8 source_ids; not assigned to an individual claim",
@@ -407,7 +425,7 @@
       "published_at_utc": "",
       "retrieved_at_utc": "2026-12-09",
       "registry_claim_scope": "PBO definitions and CSCV procedure",
-      "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "archive_hash": "",
       "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
       "registry_status": "DRAFT",
       "claim_locator": "RECORD_LEVEL_ONLY: PR8 source_ids; not assigned to an individual claim",
