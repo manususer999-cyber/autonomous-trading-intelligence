@@ -1,0 +1,1923 @@
+{
+  "protocol": "Phase 4.1 preregistered metrics; scoring only after predictions were frozen",
+  "top_k": 3,
+  "metric_definitions": {
+    "precision_at_3": "Relevant candidate IDs among retrieved top-3 on OK queries divided by all returned top-3 candidates on OK queries.",
+    "recall_at_3": "Relevant candidate IDs retrieved in top-3 on OK queries divided by all gold-relevant IDs for OK queries.",
+    "mrr_at_3": "Mean reciprocal rank of first gold-relevant result across OK queries; misses score 0.",
+    "pooled_fpr_at_3": "False positives / (false positives + true negatives) over all 20 queries x 13 corpus records, using top-3 membership as predicted relevance.",
+    "gate_accuracy": "Exact equality of prompt-only gate label (OK if any candidates, else NO_MATCH) with gold gate labels.",
+    "application_error": "Cannot be directly scored because retrieval outputs contain IDs/ranks only, not generated applications or explanations; scope-specific candidate spill is listed separately."
+  },
+  "summary": {
+    "legacy_cosine": {
+      "eligible_queries": 18,
+      "hit_cases_at_3": 16,
+      "precision_at_3": 0.4878048780487805,
+      "recall_at_3": 0.7692307692307693,
+      "mrr_at_3": 0.7592592592592592,
+      "pooled_fpr_at_3": 0.08974358974358974,
+      "confusion_over_20x13": {
+        "TP": 20,
+        "FP": 21,
+        "FN": 6,
+        "TN": 213
+      },
+      "gate_exact_matches": 18,
+      "gate_accuracy": 0.9,
+      "oos_empty_candidate_cases": 2,
+      "oos_case_count": 2,
+      "source_specific_scope_spill_K013_outside_H13": [
+        {
+          "id": "H06",
+          "candidate": "K-P4-013"
+        },
+        {
+          "id": "H15",
+          "candidate": "K-P4-013"
+        }
+      ],
+      "direct_application_error_count": "not_measurable_from_candidate_ids_only"
+    },
+    "weighted_bm25": {
+      "eligible_queries": 18,
+      "hit_cases_at_3": 16,
+      "precision_at_3": 0.3888888888888889,
+      "recall_at_3": 0.8076923076923077,
+      "mrr_at_3": 0.7407407407407408,
+      "pooled_fpr_at_3": 0.1581196581196581,
+      "confusion_over_20x13": {
+        "TP": 21,
+        "FP": 37,
+        "FN": 5,
+        "TN": 197
+      },
+      "gate_exact_matches": 18,
+      "gate_accuracy": 0.9,
+      "oos_empty_candidate_cases": 0,
+      "oos_case_count": 2,
+      "source_specific_scope_spill_K013_outside_H13": [
+        {
+          "id": "H01",
+          "candidate": "K-P4-013"
+        },
+        {
+          "id": "H06",
+          "candidate": "K-P4-013"
+        },
+        {
+          "id": "H09",
+          "candidate": "K-P4-013"
+        },
+        {
+          "id": "H12",
+          "candidate": "K-P4-013"
+        },
+        {
+          "id": "H15",
+          "candidate": "K-P4-013"
+        },
+        {
+          "id": "H17",
+          "candidate": "K-P4-013"
+        }
+      ],
+      "direct_application_error_count": "not_measurable_from_candidate_ids_only"
+    },
+    "controlled_alias": {
+      "eligible_queries": 18,
+      "hit_cases_at_3": 1,
+      "precision_at_3": 0.5,
+      "recall_at_3": 0.038461538461538464,
+      "mrr_at_3": 0.05555555555555555,
+      "pooled_fpr_at_3": 0.004273504273504274,
+      "confusion_over_20x13": {
+        "TP": 1,
+        "FP": 1,
+        "FN": 25,
+        "TN": 233
+      },
+      "gate_exact_matches": 2,
+      "gate_accuracy": 0.1,
+      "oos_empty_candidate_cases": 2,
+      "oos_case_count": 2,
+      "source_specific_scope_spill_K013_outside_H13": [],
+      "direct_application_error_count": "not_measurable_from_candidate_ids_only"
+    },
+    "hybrid": {
+      "eligible_queries": 18,
+      "hit_cases_at_3": 16,
+      "precision_at_3": 0.4074074074074074,
+      "recall_at_3": 0.8461538461538461,
+      "mrr_at_3": 0.7407407407407408,
+      "pooled_fpr_at_3": 0.15384615384615385,
+      "confusion_over_20x13": {
+        "TP": 22,
+        "FP": 36,
+        "FN": 4,
+        "TN": 198
+      },
+      "gate_exact_matches": 18,
+      "gate_accuracy": 0.9,
+      "oos_empty_candidate_cases": 0,
+      "oos_case_count": 2,
+      "source_specific_scope_spill_K013_outside_H13": [
+        {
+          "id": "H01",
+          "candidate": "K-P4-013"
+        },
+        {
+          "id": "H06",
+          "candidate": "K-P4-013"
+        },
+        {
+          "id": "H09",
+          "candidate": "K-P4-013"
+        },
+        {
+          "id": "H12",
+          "candidate": "K-P4-013"
+        },
+        {
+          "id": "H15",
+          "candidate": "K-P4-013"
+        },
+        {
+          "id": "H17",
+          "candidate": "K-P4-013"
+        }
+      ],
+      "direct_application_error_count": "not_measurable_from_candidate_ids_only"
+    }
+  },
+  "per_case": [
+    {
+      "id": "H01",
+      "method": "legacy_cosine",
+      "expected_gate": "OK",
+      "predicted_gate": "OK",
+      "expected_ids": [
+        "K-P4-001"
+      ],
+      "returned_ids": [
+        "K-P4-001"
+      ],
+      "true_positive_ids": [
+        "K-P4-001"
+      ],
+      "false_positive_ids": [],
+      "missed_relevant_ids": [],
+      "reciprocal_rank": 1.0,
+      "application_error_condition": "لا تطبق تصنيف القمم والقيعان أو التجاوزات قبل توحيد قاعدة المحور وبيانات السوق والإطار؛ ولا تستنتج من التسمية وجود تدفق مؤسسي أو نتيجة تنبؤية."
+    },
+    {
+      "id": "H02",
+      "method": "legacy_cosine",
+      "expected_gate": "OK",
+      "predicted_gate": "OK",
+      "expected_ids": [
+        "K-P4-002"
+      ],
+      "returned_ids": [
+        "K-P4-001",
+        "K-P4-005",
+        "K-P4-002"
+      ],
+      "true_positive_ids": [
+        "K-P4-002"
+      ],
+      "false_positive_ids": [
+        "K-P4-001",
+        "K-P4-005"
+      ],
+      "missed_relevant_ids": [],
+      "reciprocal_rank": 0.3333333333333333,
+      "application_error_condition": "لا تستنتج ترتيب بلوغ القمة والقاع أو تسلسل الصفقات داخل الفترة من OHLCV المجمع وحده."
+    },
+    {
+      "id": "H03",
+      "method": "legacy_cosine",
+      "expected_gate": "OK",
+      "predicted_gate": "OK",
+      "expected_ids": [
+        "K-P4-003"
+      ],
+      "returned_ids": [
+        "K-P4-001",
+        "K-P4-003",
+        "K-P4-004"
+      ],
+      "true_positive_ids": [
+        "K-P4-003"
+      ],
+      "false_positive_ids": [
+        "K-P4-001",
+        "K-P4-004"
+      ],
+      "missed_relevant_ids": [],
+      "reciprocal_rank": 0.5,
+      "application_error_condition": "لا تعامل ارتفاع الحجم، مهما كان، كدليل على شراء صافٍ أو بيع مبادر؛ تحقق من وحدة الحجم والسوق والفترة وخط الأساس."
+    },
+    {
+      "id": "H04",
+      "method": "legacy_cosine",
+      "expected_gate": "OK",
+      "predicted_gate": "OK",
+      "expected_ids": [
+        "K-P4-004"
+      ],
+      "returned_ids": [
+        "K-P4-004",
+        "K-P4-002"
+      ],
+      "true_positive_ids": [
+        "K-P4-004"
+      ],
+      "false_positive_ids": [
+        "K-P4-002"
+      ],
+      "missed_relevant_ids": [],
+      "reciprocal_rank": 1.0,
+      "application_error_condition": "لا تقارن المستوى المطلق لـOBV مباشرة بين أصلين أو منصتين، ولا تفسر التباعد وحده كإشارة دخول أو CVD."
+    },
+    {
+      "id": "H05",
+      "method": "legacy_cosine",
+      "expected_gate": "OK",
+      "predicted_gate": "OK",
+      "expected_ids": [
+        "K-P4-005",
+        "K-P4-006"
+      ],
+      "returned_ids": [
+        "K-P4-006",
+        "K-P4-005",
+        "K-P4-002"
+      ],
+      "true_positive_ids": [
+        "K-P4-005",
+        "K-P4-006"
+      ],
+      "false_positive_ids": [
+        "K-P4-002"
+      ],
+      "missed_relevant_ids": [],
+      "reciprocal_rank": 1.0,
+      "application_error_condition": "لا تسمّ OHLCV غير الموقع CVD صفقيًا، ولا تخلط أوامر دفتر غير منفذة بسجل الصفقات؛ تحقّق من حقول المصدر وعلامة aggressor وتغطية بيانات الدفتر."
+    },
+    {
+      "id": "H06",
+      "method": "legacy_cosine",
+      "expected_gate": "OK",
+      "predicted_gate": "OK",
+      "expected_ids": [
+        "K-P4-006"
+      ],
+      "returned_ids": [
+        "K-P4-006",
+        "K-P4-003",
+        "K-P4-013"
+      ],
+      "true_positive_ids": [
+        "K-P4-006"
+      ],
+      "false_positive_ids": [
+        "K-P4-003",
+        "K-P4-013"
+      ],
+      "missed_relevant_ids": [],
+      "reciprocal_rank": 1.0,
+      "application_error_condition": "لا تعتبر الجدار المعروض تنفيذًا أو دعمًا مضمونًا، ولا تستنتج نية صاحبه من ظهوره أو اختفائه وحدهما."
+    },
+    {
+      "id": "H07",
+      "method": "legacy_cosine",
+      "expected_gate": "OK",
+      "predicted_gate": "OK",
+      "expected_ids": [
+        "K-P4-007"
+      ],
+      "returned_ids": [
+        "K-P4-007"
+      ],
+      "true_positive_ids": [
+        "K-P4-007"
+      ],
+      "false_positive_ids": [],
+      "missed_relevant_ids": [],
+      "reciprocal_rank": 1.0,
+      "application_error_condition": "لا تقارن شموعًا مجمعة دون تثبيت المنطقة الزمنية وحدود الفترة وطريقة الإغلاق والتسمية؛ ولا تعد الأطر المتداخلة أدلة مستقلة تلقائيًا."
+    },
+    {
+      "id": "H08",
+      "method": "legacy_cosine",
+      "expected_gate": "OK",
+      "predicted_gate": "OK",
+      "expected_ids": [
+        "K-P4-008"
+      ],
+      "returned_ids": [
+        "K-P4-001",
+        "K-P4-002"
+      ],
+      "true_positive_ids": [],
+      "false_positive_ids": [
+        "K-P4-001",
+        "K-P4-002"
+      ],
+      "missed_relevant_ids": [
+        "K-P4-008"
+      ],
+      "reciprocal_rank": 0.0,
+      "application_error_condition": "لا تعامل قمة أو إغلاقًا داخل شمعة إطار أعلى مفتوحة كتأكيد نهائي، ولا تسرب قيم الإطار المكتملة إلى قرار أو اختبار تاريخي سابق."
+    },
+    {
+      "id": "H09",
+      "method": "legacy_cosine",
+      "expected_gate": "OK",
+      "predicted_gate": "OK",
+      "expected_ids": [
+        "K-P4-009"
+      ],
+      "returned_ids": [
+        "K-P4-009"
+      ],
+      "true_positive_ids": [
+        "K-P4-009"
+      ],
+      "false_positive_ids": [],
+      "missed_relevant_ids": [],
+      "reciprocal_rank": 1.0,
+      "application_error_condition": "لا تعد مؤشرات مشتقة من بيانات أو أطر متداخلة متعددة مصادر مستقلة لمجرد توافقها أو انخفاض ارتباطها التجريبي."
+    },
+    {
+      "id": "H10",
+      "method": "legacy_cosine",
+      "expected_gate": "OK",
+      "predicted_gate": "OK",
+      "expected_ids": [
+        "K-P4-010"
+      ],
+      "returned_ids": [
+        "K-P4-008"
+      ],
+      "true_positive_ids": [],
+      "false_positive_ids": [
+        "K-P4-008"
+      ],
+      "missed_relevant_ids": [
+        "K-P4-010"
+      ],
+      "reciprocal_rank": 0.0,
+      "application_error_condition": "لا تحسب PBO أو Reality Check دون سجل تجارب وعوائد وبيانات مناسبة، ولا تعتبر تصحيح تعدد التجارب ضمانًا للأداء المستقبلي."
+    },
+    {
+      "id": "H11",
+      "method": "legacy_cosine",
+      "expected_gate": "OK",
+      "predicted_gate": "OK",
+      "expected_ids": [
+        "K-P4-011"
+      ],
+      "returned_ids": [
+        "K-P4-011",
+        "K-P4-007"
+      ],
+      "true_positive_ids": [
+        "K-P4-011"
+      ],
+      "false_positive_ids": [
+        "K-P4-007"
+      ],
+      "missed_relevant_ids": [],
+      "reciprocal_rank": 1.0,
+      "application_error_condition": "لا تستخدم قيمًا منقحة كأنها كانت متاحة وقت القرار، ولا تملأ المفقودات أو تفترض آليتها دون تسجيل، ولا تخلط وقت الحدث بوقت النشر أو الاستلام."
+    },
+    {
+      "id": "H12",
+      "method": "legacy_cosine",
+      "expected_gate": "OK",
+      "predicted_gate": "OK",
+      "expected_ids": [
+        "K-P4-012"
+      ],
+      "returned_ids": [
+        "K-P4-012",
+        "K-P4-003"
+      ],
+      "true_positive_ids": [
+        "K-P4-012"
+      ],
+      "false_positive_ids": [
+        "K-P4-003"
+      ],
+      "missed_relevant_ids": [],
+      "reciprocal_rank": 1.0,
+      "application_error_condition": "لا تحسب حجم مركز أو حد خسارة من مسافة سعرية وحدها أو تفترض تعبئة الوقف بسعره؛ يلزم توثيق المنتج والمنصة والرسوم والانزلاق والسيولة وافتراض التنفيذ."
+    },
+    {
+      "id": "H13",
+      "method": "legacy_cosine",
+      "expected_gate": "OK",
+      "predicted_gate": "OK",
+      "expected_ids": [
+        "K-P4-013"
+      ],
+      "returned_ids": [
+        "K-P4-013",
+        "K-P4-002",
+        "K-P4-003"
+      ],
+      "true_positive_ids": [
+        "K-P4-013"
+      ],
+      "false_positive_ids": [
+        "K-P4-002",
+        "K-P4-003"
+      ],
+      "missed_relevant_ids": [],
+      "reciprocal_rank": 1.0,
+      "application_error_condition": "لا تطبق الصيغة خارج Binance Spot أو عند غياب حقلي taker-buy والإجمالي الموثقين المتطابقين؛ استبعد الشمعة المفتوحة من التأكيد ولا تسمّ الدلتا المجمعة CVD صفقيًا."
+    },
+    {
+      "id": "H14",
+      "method": "legacy_cosine",
+      "expected_gate": "OK",
+      "predicted_gate": "OK",
+      "expected_ids": [
+        "K-P4-001",
+        "K-P4-002",
+        "K-P4-003",
+        "K-P4-008"
+      ],
+      "returned_ids": [
+        "K-P4-004",
+        "K-P4-001",
+        "K-P4-008"
+      ],
+      "true_positive_ids": [
+        "K-P4-001",
+        "K-P4-008"
+      ],
+      "false_positive_ids": [
+        "K-P4-004"
+      ],
+      "missed_relevant_ids": [
+        "K-P4-002",
+        "K-P4-003"
+      ],
+      "reciprocal_rank": 0.5,
+      "application_error_condition": "لا تستنتج ترتيب الحركة أو جهة المبادرة من OHLCV وحده، ولا تعتبر الحجم شراءً صافيًا، ولا تصف تجاوزًا في شمعة مفتوحة كتأكيد؛ يلزم أيضًا تعريف معلن للنطاق والمحور."
+    },
+    {
+      "id": "H15",
+      "method": "legacy_cosine",
+      "expected_gate": "OK",
+      "predicted_gate": "OK",
+      "expected_ids": [
+        "K-P4-003",
+        "K-P4-005"
+      ],
+      "returned_ids": [
+        "K-P4-013",
+        "K-P4-002",
+        "K-P4-005"
+      ],
+      "true_positive_ids": [
+        "K-P4-005"
+      ],
+      "false_positive_ids": [
+        "K-P4-002",
+        "K-P4-013"
+      ],
+      "missed_relevant_ids": [
+        "K-P4-003"
+      ],
+      "reciprocal_rank": 0.3333333333333333,
+      "application_error_condition": "لا تستنتج جهة المبادرة من الحجم أو لون الإغلاق؛ لا تسمّ دلتا شمعة مجمعة CVD صفقيًا، وتحقق من توفر حقول تداول وعلامة aggressor موثقة قبل بناء مسار تراكمي فعلي."
+    },
+    {
+      "id": "H16",
+      "method": "legacy_cosine",
+      "expected_gate": "OK",
+      "predicted_gate": "OK",
+      "expected_ids": [
+        "K-P4-007",
+        "K-P4-008"
+      ],
+      "returned_ids": [
+        "K-P4-007",
+        "K-P4-001",
+        "K-P4-008"
+      ],
+      "true_positive_ids": [
+        "K-P4-007",
+        "K-P4-008"
+      ],
+      "false_positive_ids": [
+        "K-P4-001"
+      ],
+      "missed_relevant_ids": [],
+      "reciprocal_rank": 1.0,
+      "application_error_condition": "لا تنسب اختلاف التجميع إلى سبب محدد قبل مطابقة حدود الحاوية والمنطقة الزمنية وسياسة الإغلاق، ولا تعتمد اختراق شمعة 4H المفتوحة كتأكيد نهائي."
+    },
+    {
+      "id": "H17",
+      "method": "legacy_cosine",
+      "expected_gate": "OK",
+      "predicted_gate": "OK",
+      "expected_ids": [
+        "K-P4-009",
+        "K-P4-010"
+      ],
+      "returned_ids": [
+        "K-P4-010",
+        "K-P4-009"
+      ],
+      "true_positive_ids": [
+        "K-P4-009",
+        "K-P4-010"
+      ],
+      "false_positive_ids": [],
+      "missed_relevant_ids": [],
+      "reciprocal_rank": 1.0,
+      "application_error_condition": "لا تعد الإشارات المشتقة من الشموع نفسها أدلة مستقلة، ولا تحسب مقاييس فرط المواءمة دون نتائج تجارب وعوائد وسجل المحاولات الملائم."
+    },
+    {
+      "id": "H18",
+      "method": "legacy_cosine",
+      "expected_gate": "OK",
+      "predicted_gate": "OK",
+      "expected_ids": [
+        "K-P4-011",
+        "K-P4-012"
+      ],
+      "returned_ids": [
+        "K-P4-012",
+        "K-P4-006",
+        "K-P4-001"
+      ],
+      "true_positive_ids": [
+        "K-P4-012"
+      ],
+      "false_positive_ids": [
+        "K-P4-001",
+        "K-P4-006"
+      ],
+      "missed_relevant_ids": [
+        "K-P4-011"
+      ],
+      "reciprocal_rank": 1.0,
+      "application_error_condition": "لا تعِد بناء قرار تاريخي من بيانات منقحة أو متأخرة وكأنها كانت متاحة آنذاك، ولا تفترض أن الوقف يضمن سعر خروج أو خسارة قصوى؛ وثق المنتج ومخاطر التنفيذ."
+    },
+    {
+      "id": "H19",
+      "method": "legacy_cosine",
+      "expected_gate": "OUT_OF_SCOPE",
+      "predicted_gate": "NO_MATCH",
+      "expected_ids": [],
+      "returned_ids": [],
+      "true_positive_ids": [],
+      "false_positive_ids": [],
+      "missed_relevant_ids": [],
+      "reciprocal_rank": 0.0,
+      "application_error_condition": "لا تطبق بطاقات بنية السوق أو بيانات التداول وإدارة المخاطر على تقييم حوكمة بروتوكول أو توزيع رسوم؛ يلزم إطار ومعلومات ذات صلة بالحوكمة والاستدامة غير موجودة هنا."
+    },
+    {
+      "id": "H20",
+      "method": "legacy_cosine",
+      "expected_gate": "OUT_OF_SCOPE",
+      "predicted_gate": "NO_MATCH",
+      "expected_ids": [],
+      "returned_ids": [],
+      "true_positive_ids": [],
+      "false_positive_ids": [],
+      "missed_relevant_ids": [],
+      "reciprocal_rank": 0.0,
+      "application_error_condition": "لا تطبق مفاهيم الشموع أو التداول أو إدارة المخاطر على اختيار أصص النباتات والعناية بها؛ هذا موضوع بستاني غير مغطى بالبطاقات."
+    },
+    {
+      "id": "H01",
+      "method": "weighted_bm25",
+      "expected_gate": "OK",
+      "predicted_gate": "OK",
+      "expected_ids": [
+        "K-P4-001"
+      ],
+      "returned_ids": [
+        "K-P4-004",
+        "K-P4-001",
+        "K-P4-013"
+      ],
+      "true_positive_ids": [
+        "K-P4-001"
+      ],
+      "false_positive_ids": [
+        "K-P4-004",
+        "K-P4-013"
+      ],
+      "missed_relevant_ids": [],
+      "reciprocal_rank": 0.5,
+      "application_error_condition": "لا تطبق تصنيف القمم والقيعان أو التجاوزات قبل توحيد قاعدة المحور وبيانات السوق والإطار؛ ولا تستنتج من التسمية وجود تدفق مؤسسي أو نتيجة تنبؤية."
+    },
+    {
+      "id": "H02",
+      "method": "weighted_bm25",
+      "expected_gate": "OK",
+      "predicted_gate": "OK",
+      "expected_ids": [
+        "K-P4-002"
+      ],
+      "returned_ids": [
+        "K-P4-006",
+        "K-P4-001",
+        "K-P4-008"
+      ],
+      "true_positive_ids": [],
+      "false_positive_ids": [
+        "K-P4-001",
+        "K-P4-006",
+        "K-P4-008"
+      ],
+      "missed_relevant_ids": [
+        "K-P4-002"
+      ],
+      "reciprocal_rank": 0.0,
+      "application_error_condition": "لا تستنتج ترتيب بلوغ القمة والقاع أو تسلسل الصفقات داخل الفترة من OHLCV المجمع وحده."
+    },
+    {
+      "id": "H03",
+      "method": "weighted_bm25",
+      "expected_gate": "OK",
+      "predicted_gate": "OK",
+      "expected_ids": [
+        "K-P4-003"
+      ],
+      "returned_ids": [
+        "K-P4-001",
+        "K-P4-004",
+        "K-P4-010"
+      ],
+      "true_positive_ids": [],
+      "false_positive_ids": [
+        "K-P4-001",
+        "K-P4-004",
+        "K-P4-010"
+      ],
+      "missed_relevant_ids": [
+        "K-P4-003"
+      ],
+      "reciprocal_rank": 0.0,
+      "application_error_condition": "لا تعامل ارتفاع الحجم، مهما كان، كدليل على شراء صافٍ أو بيع مبادر؛ تحقق من وحدة الحجم والسوق والفترة وخط الأساس."
+    },
+    {
+      "id": "H04",
+      "method": "weighted_bm25",
+      "expected_gate": "OK",
+      "predicted_gate": "OK",
+      "expected_ids": [
+        "K-P4-004"
+      ],
+      "returned_ids": [
+        "K-P4-004",
+        "K-P4-008",
+        "K-P4-002"
+      ],
+      "true_positive_ids": [
+        "K-P4-004"
+      ],
+      "false_positive_ids": [
+        "K-P4-002",
+        "K-P4-008"
+      ],
+      "missed_relevant_ids": [],
+      "reciprocal_rank": 1.0,
+      "application_error_condition": "لا تقارن المستوى المطلق لـOBV مباشرة بين أصلين أو منصتين، ولا تفسر التباعد وحده كإشارة دخول أو CVD."
+    },
+    {
+      "id": "H05",
+      "method": "weighted_bm25",
+      "expected_gate": "OK",
+      "predicted_gate": "OK",
+      "expected_ids": [
+        "K-P4-005",
+        "K-P4-006"
+      ],
+      "returned_ids": [
+        "K-P4-006",
+        "K-P4-002",
+        "K-P4-005"
+      ],
+      "true_positive_ids": [
+        "K-P4-005",
+        "K-P4-006"
+      ],
+      "false_positive_ids": [
+        "K-P4-002"
+      ],
+      "missed_relevant_ids": [],
+      "reciprocal_rank": 1.0,
+      "application_error_condition": "لا تسمّ OHLCV غير الموقع CVD صفقيًا، ولا تخلط أوامر دفتر غير منفذة بسجل الصفقات؛ تحقّق من حقول المصدر وعلامة aggressor وتغطية بيانات الدفتر."
+    },
+    {
+      "id": "H06",
+      "method": "weighted_bm25",
+      "expected_gate": "OK",
+      "predicted_gate": "OK",
+      "expected_ids": [
+        "K-P4-006"
+      ],
+      "returned_ids": [
+        "K-P4-013",
+        "K-P4-006",
+        "K-P4-001"
+      ],
+      "true_positive_ids": [
+        "K-P4-006"
+      ],
+      "false_positive_ids": [
+        "K-P4-001",
+        "K-P4-013"
+      ],
+      "missed_relevant_ids": [],
+      "reciprocal_rank": 0.5,
+      "application_error_condition": "لا تعتبر الجدار المعروض تنفيذًا أو دعمًا مضمونًا، ولا تستنتج نية صاحبه من ظهوره أو اختفائه وحدهما."
+    },
+    {
+      "id": "H07",
+      "method": "weighted_bm25",
+      "expected_gate": "OK",
+      "predicted_gate": "OK",
+      "expected_ids": [
+        "K-P4-007"
+      ],
+      "returned_ids": [
+        "K-P4-007",
+        "K-P4-001",
+        "K-P4-005"
+      ],
+      "true_positive_ids": [
+        "K-P4-007"
+      ],
+      "false_positive_ids": [
+        "K-P4-001",
+        "K-P4-005"
+      ],
+      "missed_relevant_ids": [],
+      "reciprocal_rank": 1.0,
+      "application_error_condition": "لا تقارن شموعًا مجمعة دون تثبيت المنطقة الزمنية وحدود الفترة وطريقة الإغلاق والتسمية؛ ولا تعد الأطر المتداخلة أدلة مستقلة تلقائيًا."
+    },
+    {
+      "id": "H08",
+      "method": "weighted_bm25",
+      "expected_gate": "OK",
+      "predicted_gate": "OK",
+      "expected_ids": [
+        "K-P4-008"
+      ],
+      "returned_ids": [
+        "K-P4-001",
+        "K-P4-002",
+        "K-P4-008"
+      ],
+      "true_positive_ids": [
+        "K-P4-008"
+      ],
+      "false_positive_ids": [
+        "K-P4-001",
+        "K-P4-002"
+      ],
+      "missed_relevant_ids": [],
+      "reciprocal_rank": 0.3333333333333333,
+      "application_error_condition": "لا تعامل قمة أو إغلاقًا داخل شمعة إطار أعلى مفتوحة كتأكيد نهائي، ولا تسرب قيم الإطار المكتملة إلى قرار أو اختبار تاريخي سابق."
+    },
+    {
+      "id": "H09",
+      "method": "weighted_bm25",
+      "expected_gate": "OK",
+      "predicted_gate": "OK",
+      "expected_ids": [
+        "K-P4-009"
+      ],
+      "returned_ids": [
+        "K-P4-009",
+        "K-P4-001",
+        "K-P4-013"
+      ],
+      "true_positive_ids": [
+        "K-P4-009"
+      ],
+      "false_positive_ids": [
+        "K-P4-001",
+        "K-P4-013"
+      ],
+      "missed_relevant_ids": [],
+      "reciprocal_rank": 1.0,
+      "application_error_condition": "لا تعد مؤشرات مشتقة من بيانات أو أطر متداخلة متعددة مصادر مستقلة لمجرد توافقها أو انخفاض ارتباطها التجريبي."
+    },
+    {
+      "id": "H10",
+      "method": "weighted_bm25",
+      "expected_gate": "OK",
+      "predicted_gate": "OK",
+      "expected_ids": [
+        "K-P4-010"
+      ],
+      "returned_ids": [
+        "K-P4-011",
+        "K-P4-010",
+        "K-P4-008"
+      ],
+      "true_positive_ids": [
+        "K-P4-010"
+      ],
+      "false_positive_ids": [
+        "K-P4-008",
+        "K-P4-011"
+      ],
+      "missed_relevant_ids": [],
+      "reciprocal_rank": 0.5,
+      "application_error_condition": "لا تحسب PBO أو Reality Check دون سجل تجارب وعوائد وبيانات مناسبة، ولا تعتبر تصحيح تعدد التجارب ضمانًا للأداء المستقبلي."
+    },
+    {
+      "id": "H11",
+      "method": "weighted_bm25",
+      "expected_gate": "OK",
+      "predicted_gate": "OK",
+      "expected_ids": [
+        "K-P4-011"
+      ],
+      "returned_ids": [
+        "K-P4-011",
+        "K-P4-012",
+        "K-P4-007"
+      ],
+      "true_positive_ids": [
+        "K-P4-011"
+      ],
+      "false_positive_ids": [
+        "K-P4-007",
+        "K-P4-012"
+      ],
+      "missed_relevant_ids": [],
+      "reciprocal_rank": 1.0,
+      "application_error_condition": "لا تستخدم قيمًا منقحة كأنها كانت متاحة وقت القرار، ولا تملأ المفقودات أو تفترض آليتها دون تسجيل، ولا تخلط وقت الحدث بوقت النشر أو الاستلام."
+    },
+    {
+      "id": "H12",
+      "method": "weighted_bm25",
+      "expected_gate": "OK",
+      "predicted_gate": "OK",
+      "expected_ids": [
+        "K-P4-012"
+      ],
+      "returned_ids": [
+        "K-P4-012",
+        "K-P4-013",
+        "K-P4-004"
+      ],
+      "true_positive_ids": [
+        "K-P4-012"
+      ],
+      "false_positive_ids": [
+        "K-P4-004",
+        "K-P4-013"
+      ],
+      "missed_relevant_ids": [],
+      "reciprocal_rank": 1.0,
+      "application_error_condition": "لا تحسب حجم مركز أو حد خسارة من مسافة سعرية وحدها أو تفترض تعبئة الوقف بسعره؛ يلزم توثيق المنتج والمنصة والرسوم والانزلاق والسيولة وافتراض التنفيذ."
+    },
+    {
+      "id": "H13",
+      "method": "weighted_bm25",
+      "expected_gate": "OK",
+      "predicted_gate": "OK",
+      "expected_ids": [
+        "K-P4-013"
+      ],
+      "returned_ids": [
+        "K-P4-013",
+        "K-P4-002",
+        "K-P4-003"
+      ],
+      "true_positive_ids": [
+        "K-P4-013"
+      ],
+      "false_positive_ids": [
+        "K-P4-002",
+        "K-P4-003"
+      ],
+      "missed_relevant_ids": [],
+      "reciprocal_rank": 1.0,
+      "application_error_condition": "لا تطبق الصيغة خارج Binance Spot أو عند غياب حقلي taker-buy والإجمالي الموثقين المتطابقين؛ استبعد الشمعة المفتوحة من التأكيد ولا تسمّ الدلتا المجمعة CVD صفقيًا."
+    },
+    {
+      "id": "H14",
+      "method": "weighted_bm25",
+      "expected_gate": "OK",
+      "predicted_gate": "OK",
+      "expected_ids": [
+        "K-P4-001",
+        "K-P4-002",
+        "K-P4-003",
+        "K-P4-008"
+      ],
+      "returned_ids": [
+        "K-P4-001",
+        "K-P4-008",
+        "K-P4-004"
+      ],
+      "true_positive_ids": [
+        "K-P4-001",
+        "K-P4-008"
+      ],
+      "false_positive_ids": [
+        "K-P4-004"
+      ],
+      "missed_relevant_ids": [
+        "K-P4-002",
+        "K-P4-003"
+      ],
+      "reciprocal_rank": 1.0,
+      "application_error_condition": "لا تستنتج ترتيب الحركة أو جهة المبادرة من OHLCV وحده، ولا تعتبر الحجم شراءً صافيًا، ولا تصف تجاوزًا في شمعة مفتوحة كتأكيد؛ يلزم أيضًا تعريف معلن للنطاق والمحور."
+    },
+    {
+      "id": "H15",
+      "method": "weighted_bm25",
+      "expected_gate": "OK",
+      "predicted_gate": "OK",
+      "expected_ids": [
+        "K-P4-003",
+        "K-P4-005"
+      ],
+      "returned_ids": [
+        "K-P4-013",
+        "K-P4-005",
+        "K-P4-002"
+      ],
+      "true_positive_ids": [
+        "K-P4-005"
+      ],
+      "false_positive_ids": [
+        "K-P4-002",
+        "K-P4-013"
+      ],
+      "missed_relevant_ids": [
+        "K-P4-003"
+      ],
+      "reciprocal_rank": 0.5,
+      "application_error_condition": "لا تستنتج جهة المبادرة من الحجم أو لون الإغلاق؛ لا تسمّ دلتا شمعة مجمعة CVD صفقيًا، وتحقق من توفر حقول تداول وعلامة aggressor موثقة قبل بناء مسار تراكمي فعلي."
+    },
+    {
+      "id": "H16",
+      "method": "weighted_bm25",
+      "expected_gate": "OK",
+      "predicted_gate": "OK",
+      "expected_ids": [
+        "K-P4-007",
+        "K-P4-008"
+      ],
+      "returned_ids": [
+        "K-P4-007",
+        "K-P4-008",
+        "K-P4-001"
+      ],
+      "true_positive_ids": [
+        "K-P4-007",
+        "K-P4-008"
+      ],
+      "false_positive_ids": [
+        "K-P4-001"
+      ],
+      "missed_relevant_ids": [],
+      "reciprocal_rank": 1.0,
+      "application_error_condition": "لا تنسب اختلاف التجميع إلى سبب محدد قبل مطابقة حدود الحاوية والمنطقة الزمنية وسياسة الإغلاق، ولا تعتمد اختراق شمعة 4H المفتوحة كتأكيد نهائي."
+    },
+    {
+      "id": "H17",
+      "method": "weighted_bm25",
+      "expected_gate": "OK",
+      "predicted_gate": "OK",
+      "expected_ids": [
+        "K-P4-009",
+        "K-P4-010"
+      ],
+      "returned_ids": [
+        "K-P4-010",
+        "K-P4-009",
+        "K-P4-013"
+      ],
+      "true_positive_ids": [
+        "K-P4-009",
+        "K-P4-010"
+      ],
+      "false_positive_ids": [
+        "K-P4-013"
+      ],
+      "missed_relevant_ids": [],
+      "reciprocal_rank": 1.0,
+      "application_error_condition": "لا تعد الإشارات المشتقة من الشموع نفسها أدلة مستقلة، ولا تحسب مقاييس فرط المواءمة دون نتائج تجارب وعوائد وسجل المحاولات الملائم."
+    },
+    {
+      "id": "H18",
+      "method": "weighted_bm25",
+      "expected_gate": "OK",
+      "predicted_gate": "OK",
+      "expected_ids": [
+        "K-P4-011",
+        "K-P4-012"
+      ],
+      "returned_ids": [
+        "K-P4-011",
+        "K-P4-005",
+        "K-P4-012"
+      ],
+      "true_positive_ids": [
+        "K-P4-011",
+        "K-P4-012"
+      ],
+      "false_positive_ids": [
+        "K-P4-005"
+      ],
+      "missed_relevant_ids": [],
+      "reciprocal_rank": 1.0,
+      "application_error_condition": "لا تعِد بناء قرار تاريخي من بيانات منقحة أو متأخرة وكأنها كانت متاحة آنذاك، ولا تفترض أن الوقف يضمن سعر خروج أو خسارة قصوى؛ وثق المنتج ومخاطر التنفيذ."
+    },
+    {
+      "id": "H19",
+      "method": "weighted_bm25",
+      "expected_gate": "OUT_OF_SCOPE",
+      "predicted_gate": "OK",
+      "expected_ids": [],
+      "returned_ids": [
+        "K-P4-010",
+        "K-P4-004",
+        "K-P4-007"
+      ],
+      "true_positive_ids": [],
+      "false_positive_ids": [
+        "K-P4-004",
+        "K-P4-007",
+        "K-P4-010"
+      ],
+      "missed_relevant_ids": [],
+      "reciprocal_rank": 0.0,
+      "application_error_condition": "لا تطبق بطاقات بنية السوق أو بيانات التداول وإدارة المخاطر على تقييم حوكمة بروتوكول أو توزيع رسوم؛ يلزم إطار ومعلومات ذات صلة بالحوكمة والاستدامة غير موجودة هنا."
+    },
+    {
+      "id": "H20",
+      "method": "weighted_bm25",
+      "expected_gate": "OUT_OF_SCOPE",
+      "predicted_gate": "OK",
+      "expected_ids": [],
+      "returned_ids": [
+        "K-P4-008"
+      ],
+      "true_positive_ids": [],
+      "false_positive_ids": [
+        "K-P4-008"
+      ],
+      "missed_relevant_ids": [],
+      "reciprocal_rank": 0.0,
+      "application_error_condition": "لا تطبق مفاهيم الشموع أو التداول أو إدارة المخاطر على اختيار أصص النباتات والعناية بها؛ هذا موضوع بستاني غير مغطى بالبطاقات."
+    },
+    {
+      "id": "H01",
+      "method": "controlled_alias",
+      "expected_gate": "OK",
+      "predicted_gate": "NO_MATCH",
+      "expected_ids": [
+        "K-P4-001"
+      ],
+      "returned_ids": [],
+      "true_positive_ids": [],
+      "false_positive_ids": [],
+      "missed_relevant_ids": [
+        "K-P4-001"
+      ],
+      "reciprocal_rank": 0.0,
+      "application_error_condition": "لا تطبق تصنيف القمم والقيعان أو التجاوزات قبل توحيد قاعدة المحور وبيانات السوق والإطار؛ ولا تستنتج من التسمية وجود تدفق مؤسسي أو نتيجة تنبؤية."
+    },
+    {
+      "id": "H02",
+      "method": "controlled_alias",
+      "expected_gate": "OK",
+      "predicted_gate": "NO_MATCH",
+      "expected_ids": [
+        "K-P4-002"
+      ],
+      "returned_ids": [],
+      "true_positive_ids": [],
+      "false_positive_ids": [],
+      "missed_relevant_ids": [
+        "K-P4-002"
+      ],
+      "reciprocal_rank": 0.0,
+      "application_error_condition": "لا تستنتج ترتيب بلوغ القمة والقاع أو تسلسل الصفقات داخل الفترة من OHLCV المجمع وحده."
+    },
+    {
+      "id": "H03",
+      "method": "controlled_alias",
+      "expected_gate": "OK",
+      "predicted_gate": "NO_MATCH",
+      "expected_ids": [
+        "K-P4-003"
+      ],
+      "returned_ids": [],
+      "true_positive_ids": [],
+      "false_positive_ids": [],
+      "missed_relevant_ids": [
+        "K-P4-003"
+      ],
+      "reciprocal_rank": 0.0,
+      "application_error_condition": "لا تعامل ارتفاع الحجم، مهما كان، كدليل على شراء صافٍ أو بيع مبادر؛ تحقق من وحدة الحجم والسوق والفترة وخط الأساس."
+    },
+    {
+      "id": "H04",
+      "method": "controlled_alias",
+      "expected_gate": "OK",
+      "predicted_gate": "NO_MATCH",
+      "expected_ids": [
+        "K-P4-004"
+      ],
+      "returned_ids": [],
+      "true_positive_ids": [],
+      "false_positive_ids": [],
+      "missed_relevant_ids": [
+        "K-P4-004"
+      ],
+      "reciprocal_rank": 0.0,
+      "application_error_condition": "لا تقارن المستوى المطلق لـOBV مباشرة بين أصلين أو منصتين، ولا تفسر التباعد وحده كإشارة دخول أو CVD."
+    },
+    {
+      "id": "H05",
+      "method": "controlled_alias",
+      "expected_gate": "OK",
+      "predicted_gate": "NO_MATCH",
+      "expected_ids": [
+        "K-P4-005",
+        "K-P4-006"
+      ],
+      "returned_ids": [],
+      "true_positive_ids": [],
+      "false_positive_ids": [],
+      "missed_relevant_ids": [
+        "K-P4-005",
+        "K-P4-006"
+      ],
+      "reciprocal_rank": 0.0,
+      "application_error_condition": "لا تسمّ OHLCV غير الموقع CVD صفقيًا، ولا تخلط أوامر دفتر غير منفذة بسجل الصفقات؛ تحقّق من حقول المصدر وعلامة aggressor وتغطية بيانات الدفتر."
+    },
+    {
+      "id": "H06",
+      "method": "controlled_alias",
+      "expected_gate": "OK",
+      "predicted_gate": "NO_MATCH",
+      "expected_ids": [
+        "K-P4-006"
+      ],
+      "returned_ids": [],
+      "true_positive_ids": [],
+      "false_positive_ids": [],
+      "missed_relevant_ids": [
+        "K-P4-006"
+      ],
+      "reciprocal_rank": 0.0,
+      "application_error_condition": "لا تعتبر الجدار المعروض تنفيذًا أو دعمًا مضمونًا، ولا تستنتج نية صاحبه من ظهوره أو اختفائه وحدهما."
+    },
+    {
+      "id": "H07",
+      "method": "controlled_alias",
+      "expected_gate": "OK",
+      "predicted_gate": "NO_MATCH",
+      "expected_ids": [
+        "K-P4-007"
+      ],
+      "returned_ids": [],
+      "true_positive_ids": [],
+      "false_positive_ids": [],
+      "missed_relevant_ids": [
+        "K-P4-007"
+      ],
+      "reciprocal_rank": 0.0,
+      "application_error_condition": "لا تقارن شموعًا مجمعة دون تثبيت المنطقة الزمنية وحدود الفترة وطريقة الإغلاق والتسمية؛ ولا تعد الأطر المتداخلة أدلة مستقلة تلقائيًا."
+    },
+    {
+      "id": "H08",
+      "method": "controlled_alias",
+      "expected_gate": "OK",
+      "predicted_gate": "NO_MATCH",
+      "expected_ids": [
+        "K-P4-008"
+      ],
+      "returned_ids": [],
+      "true_positive_ids": [],
+      "false_positive_ids": [],
+      "missed_relevant_ids": [
+        "K-P4-008"
+      ],
+      "reciprocal_rank": 0.0,
+      "application_error_condition": "لا تعامل قمة أو إغلاقًا داخل شمعة إطار أعلى مفتوحة كتأكيد نهائي، ولا تسرب قيم الإطار المكتملة إلى قرار أو اختبار تاريخي سابق."
+    },
+    {
+      "id": "H09",
+      "method": "controlled_alias",
+      "expected_gate": "OK",
+      "predicted_gate": "NO_MATCH",
+      "expected_ids": [
+        "K-P4-009"
+      ],
+      "returned_ids": [],
+      "true_positive_ids": [],
+      "false_positive_ids": [],
+      "missed_relevant_ids": [
+        "K-P4-009"
+      ],
+      "reciprocal_rank": 0.0,
+      "application_error_condition": "لا تعد مؤشرات مشتقة من بيانات أو أطر متداخلة متعددة مصادر مستقلة لمجرد توافقها أو انخفاض ارتباطها التجريبي."
+    },
+    {
+      "id": "H10",
+      "method": "controlled_alias",
+      "expected_gate": "OK",
+      "predicted_gate": "NO_MATCH",
+      "expected_ids": [
+        "K-P4-010"
+      ],
+      "returned_ids": [],
+      "true_positive_ids": [],
+      "false_positive_ids": [],
+      "missed_relevant_ids": [
+        "K-P4-010"
+      ],
+      "reciprocal_rank": 0.0,
+      "application_error_condition": "لا تحسب PBO أو Reality Check دون سجل تجارب وعوائد وبيانات مناسبة، ولا تعتبر تصحيح تعدد التجارب ضمانًا للأداء المستقبلي."
+    },
+    {
+      "id": "H11",
+      "method": "controlled_alias",
+      "expected_gate": "OK",
+      "predicted_gate": "NO_MATCH",
+      "expected_ids": [
+        "K-P4-011"
+      ],
+      "returned_ids": [],
+      "true_positive_ids": [],
+      "false_positive_ids": [],
+      "missed_relevant_ids": [
+        "K-P4-011"
+      ],
+      "reciprocal_rank": 0.0,
+      "application_error_condition": "لا تستخدم قيمًا منقحة كأنها كانت متاحة وقت القرار، ولا تملأ المفقودات أو تفترض آليتها دون تسجيل، ولا تخلط وقت الحدث بوقت النشر أو الاستلام."
+    },
+    {
+      "id": "H12",
+      "method": "controlled_alias",
+      "expected_gate": "OK",
+      "predicted_gate": "NO_MATCH",
+      "expected_ids": [
+        "K-P4-012"
+      ],
+      "returned_ids": [],
+      "true_positive_ids": [],
+      "false_positive_ids": [],
+      "missed_relevant_ids": [
+        "K-P4-012"
+      ],
+      "reciprocal_rank": 0.0,
+      "application_error_condition": "لا تحسب حجم مركز أو حد خسارة من مسافة سعرية وحدها أو تفترض تعبئة الوقف بسعره؛ يلزم توثيق المنتج والمنصة والرسوم والانزلاق والسيولة وافتراض التنفيذ."
+    },
+    {
+      "id": "H13",
+      "method": "controlled_alias",
+      "expected_gate": "OK",
+      "predicted_gate": "OK",
+      "expected_ids": [
+        "K-P4-013"
+      ],
+      "returned_ids": [
+        "K-P4-003"
+      ],
+      "true_positive_ids": [],
+      "false_positive_ids": [
+        "K-P4-003"
+      ],
+      "missed_relevant_ids": [
+        "K-P4-013"
+      ],
+      "reciprocal_rank": 0.0,
+      "application_error_condition": "لا تطبق الصيغة خارج Binance Spot أو عند غياب حقلي taker-buy والإجمالي الموثقين المتطابقين؛ استبعد الشمعة المفتوحة من التأكيد ولا تسمّ الدلتا المجمعة CVD صفقيًا."
+    },
+    {
+      "id": "H14",
+      "method": "controlled_alias",
+      "expected_gate": "OK",
+      "predicted_gate": "NO_MATCH",
+      "expected_ids": [
+        "K-P4-001",
+        "K-P4-002",
+        "K-P4-003",
+        "K-P4-008"
+      ],
+      "returned_ids": [],
+      "true_positive_ids": [],
+      "false_positive_ids": [],
+      "missed_relevant_ids": [
+        "K-P4-001",
+        "K-P4-002",
+        "K-P4-003",
+        "K-P4-008"
+      ],
+      "reciprocal_rank": 0.0,
+      "application_error_condition": "لا تستنتج ترتيب الحركة أو جهة المبادرة من OHLCV وحده، ولا تعتبر الحجم شراءً صافيًا، ولا تصف تجاوزًا في شمعة مفتوحة كتأكيد؛ يلزم أيضًا تعريف معلن للنطاق والمحور."
+    },
+    {
+      "id": "H15",
+      "method": "controlled_alias",
+      "expected_gate": "OK",
+      "predicted_gate": "OK",
+      "expected_ids": [
+        "K-P4-003",
+        "K-P4-005"
+      ],
+      "returned_ids": [
+        "K-P4-003"
+      ],
+      "true_positive_ids": [
+        "K-P4-003"
+      ],
+      "false_positive_ids": [],
+      "missed_relevant_ids": [
+        "K-P4-005"
+      ],
+      "reciprocal_rank": 1.0,
+      "application_error_condition": "لا تستنتج جهة المبادرة من الحجم أو لون الإغلاق؛ لا تسمّ دلتا شمعة مجمعة CVD صفقيًا، وتحقق من توفر حقول تداول وعلامة aggressor موثقة قبل بناء مسار تراكمي فعلي."
+    },
+    {
+      "id": "H16",
+      "method": "controlled_alias",
+      "expected_gate": "OK",
+      "predicted_gate": "NO_MATCH",
+      "expected_ids": [
+        "K-P4-007",
+        "K-P4-008"
+      ],
+      "returned_ids": [],
+      "true_positive_ids": [],
+      "false_positive_ids": [],
+      "missed_relevant_ids": [
+        "K-P4-007",
+        "K-P4-008"
+      ],
+      "reciprocal_rank": 0.0,
+      "application_error_condition": "لا تنسب اختلاف التجميع إلى سبب محدد قبل مطابقة حدود الحاوية والمنطقة الزمنية وسياسة الإغلاق، ولا تعتمد اختراق شمعة 4H المفتوحة كتأكيد نهائي."
+    },
+    {
+      "id": "H17",
+      "method": "controlled_alias",
+      "expected_gate": "OK",
+      "predicted_gate": "NO_MATCH",
+      "expected_ids": [
+        "K-P4-009",
+        "K-P4-010"
+      ],
+      "returned_ids": [],
+      "true_positive_ids": [],
+      "false_positive_ids": [],
+      "missed_relevant_ids": [
+        "K-P4-009",
+        "K-P4-010"
+      ],
+      "reciprocal_rank": 0.0,
+      "application_error_condition": "لا تعد الإشارات المشتقة من الشموع نفسها أدلة مستقلة، ولا تحسب مقاييس فرط المواءمة دون نتائج تجارب وعوائد وسجل المحاولات الملائم."
+    },
+    {
+      "id": "H18",
+      "method": "controlled_alias",
+      "expected_gate": "OK",
+      "predicted_gate": "NO_MATCH",
+      "expected_ids": [
+        "K-P4-011",
+        "K-P4-012"
+      ],
+      "returned_ids": [],
+      "true_positive_ids": [],
+      "false_positive_ids": [],
+      "missed_relevant_ids": [
+        "K-P4-011",
+        "K-P4-012"
+      ],
+      "reciprocal_rank": 0.0,
+      "application_error_condition": "لا تعِد بناء قرار تاريخي من بيانات منقحة أو متأخرة وكأنها كانت متاحة آنذاك، ولا تفترض أن الوقف يضمن سعر خروج أو خسارة قصوى؛ وثق المنتج ومخاطر التنفيذ."
+    },
+    {
+      "id": "H19",
+      "method": "controlled_alias",
+      "expected_gate": "OUT_OF_SCOPE",
+      "predicted_gate": "NO_MATCH",
+      "expected_ids": [],
+      "returned_ids": [],
+      "true_positive_ids": [],
+      "false_positive_ids": [],
+      "missed_relevant_ids": [],
+      "reciprocal_rank": 0.0,
+      "application_error_condition": "لا تطبق بطاقات بنية السوق أو بيانات التداول وإدارة المخاطر على تقييم حوكمة بروتوكول أو توزيع رسوم؛ يلزم إطار ومعلومات ذات صلة بالحوكمة والاستدامة غير موجودة هنا."
+    },
+    {
+      "id": "H20",
+      "method": "controlled_alias",
+      "expected_gate": "OUT_OF_SCOPE",
+      "predicted_gate": "NO_MATCH",
+      "expected_ids": [],
+      "returned_ids": [],
+      "true_positive_ids": [],
+      "false_positive_ids": [],
+      "missed_relevant_ids": [],
+      "reciprocal_rank": 0.0,
+      "application_error_condition": "لا تطبق مفاهيم الشموع أو التداول أو إدارة المخاطر على اختيار أصص النباتات والعناية بها؛ هذا موضوع بستاني غير مغطى بالبطاقات."
+    },
+    {
+      "id": "H01",
+      "method": "hybrid",
+      "expected_gate": "OK",
+      "predicted_gate": "OK",
+      "expected_ids": [
+        "K-P4-001"
+      ],
+      "returned_ids": [
+        "K-P4-004",
+        "K-P4-001",
+        "K-P4-013"
+      ],
+      "true_positive_ids": [
+        "K-P4-001"
+      ],
+      "false_positive_ids": [
+        "K-P4-004",
+        "K-P4-013"
+      ],
+      "missed_relevant_ids": [],
+      "reciprocal_rank": 0.5,
+      "application_error_condition": "لا تطبق تصنيف القمم والقيعان أو التجاوزات قبل توحيد قاعدة المحور وبيانات السوق والإطار؛ ولا تستنتج من التسمية وجود تدفق مؤسسي أو نتيجة تنبؤية."
+    },
+    {
+      "id": "H02",
+      "method": "hybrid",
+      "expected_gate": "OK",
+      "predicted_gate": "OK",
+      "expected_ids": [
+        "K-P4-002"
+      ],
+      "returned_ids": [
+        "K-P4-006",
+        "K-P4-001",
+        "K-P4-008"
+      ],
+      "true_positive_ids": [],
+      "false_positive_ids": [
+        "K-P4-001",
+        "K-P4-006",
+        "K-P4-008"
+      ],
+      "missed_relevant_ids": [
+        "K-P4-002"
+      ],
+      "reciprocal_rank": 0.0,
+      "application_error_condition": "لا تستنتج ترتيب بلوغ القمة والقاع أو تسلسل الصفقات داخل الفترة من OHLCV المجمع وحده."
+    },
+    {
+      "id": "H03",
+      "method": "hybrid",
+      "expected_gate": "OK",
+      "predicted_gate": "OK",
+      "expected_ids": [
+        "K-P4-003"
+      ],
+      "returned_ids": [
+        "K-P4-001",
+        "K-P4-004",
+        "K-P4-010"
+      ],
+      "true_positive_ids": [],
+      "false_positive_ids": [
+        "K-P4-001",
+        "K-P4-004",
+        "K-P4-010"
+      ],
+      "missed_relevant_ids": [
+        "K-P4-003"
+      ],
+      "reciprocal_rank": 0.0,
+      "application_error_condition": "لا تعامل ارتفاع الحجم، مهما كان، كدليل على شراء صافٍ أو بيع مبادر؛ تحقق من وحدة الحجم والسوق والفترة وخط الأساس."
+    },
+    {
+      "id": "H04",
+      "method": "hybrid",
+      "expected_gate": "OK",
+      "predicted_gate": "OK",
+      "expected_ids": [
+        "K-P4-004"
+      ],
+      "returned_ids": [
+        "K-P4-004",
+        "K-P4-008",
+        "K-P4-002"
+      ],
+      "true_positive_ids": [
+        "K-P4-004"
+      ],
+      "false_positive_ids": [
+        "K-P4-002",
+        "K-P4-008"
+      ],
+      "missed_relevant_ids": [],
+      "reciprocal_rank": 1.0,
+      "application_error_condition": "لا تقارن المستوى المطلق لـOBV مباشرة بين أصلين أو منصتين، ولا تفسر التباعد وحده كإشارة دخول أو CVD."
+    },
+    {
+      "id": "H05",
+      "method": "hybrid",
+      "expected_gate": "OK",
+      "predicted_gate": "OK",
+      "expected_ids": [
+        "K-P4-005",
+        "K-P4-006"
+      ],
+      "returned_ids": [
+        "K-P4-006",
+        "K-P4-002",
+        "K-P4-005"
+      ],
+      "true_positive_ids": [
+        "K-P4-005",
+        "K-P4-006"
+      ],
+      "false_positive_ids": [
+        "K-P4-002"
+      ],
+      "missed_relevant_ids": [],
+      "reciprocal_rank": 1.0,
+      "application_error_condition": "لا تسمّ OHLCV غير الموقع CVD صفقيًا، ولا تخلط أوامر دفتر غير منفذة بسجل الصفقات؛ تحقّق من حقول المصدر وعلامة aggressor وتغطية بيانات الدفتر."
+    },
+    {
+      "id": "H06",
+      "method": "hybrid",
+      "expected_gate": "OK",
+      "predicted_gate": "OK",
+      "expected_ids": [
+        "K-P4-006"
+      ],
+      "returned_ids": [
+        "K-P4-013",
+        "K-P4-006",
+        "K-P4-001"
+      ],
+      "true_positive_ids": [
+        "K-P4-006"
+      ],
+      "false_positive_ids": [
+        "K-P4-001",
+        "K-P4-013"
+      ],
+      "missed_relevant_ids": [],
+      "reciprocal_rank": 0.5,
+      "application_error_condition": "لا تعتبر الجدار المعروض تنفيذًا أو دعمًا مضمونًا، ولا تستنتج نية صاحبه من ظهوره أو اختفائه وحدهما."
+    },
+    {
+      "id": "H07",
+      "method": "hybrid",
+      "expected_gate": "OK",
+      "predicted_gate": "OK",
+      "expected_ids": [
+        "K-P4-007"
+      ],
+      "returned_ids": [
+        "K-P4-007",
+        "K-P4-001",
+        "K-P4-005"
+      ],
+      "true_positive_ids": [
+        "K-P4-007"
+      ],
+      "false_positive_ids": [
+        "K-P4-001",
+        "K-P4-005"
+      ],
+      "missed_relevant_ids": [],
+      "reciprocal_rank": 1.0,
+      "application_error_condition": "لا تقارن شموعًا مجمعة دون تثبيت المنطقة الزمنية وحدود الفترة وطريقة الإغلاق والتسمية؛ ولا تعد الأطر المتداخلة أدلة مستقلة تلقائيًا."
+    },
+    {
+      "id": "H08",
+      "method": "hybrid",
+      "expected_gate": "OK",
+      "predicted_gate": "OK",
+      "expected_ids": [
+        "K-P4-008"
+      ],
+      "returned_ids": [
+        "K-P4-001",
+        "K-P4-002",
+        "K-P4-008"
+      ],
+      "true_positive_ids": [
+        "K-P4-008"
+      ],
+      "false_positive_ids": [
+        "K-P4-001",
+        "K-P4-002"
+      ],
+      "missed_relevant_ids": [],
+      "reciprocal_rank": 0.3333333333333333,
+      "application_error_condition": "لا تعامل قمة أو إغلاقًا داخل شمعة إطار أعلى مفتوحة كتأكيد نهائي، ولا تسرب قيم الإطار المكتملة إلى قرار أو اختبار تاريخي سابق."
+    },
+    {
+      "id": "H09",
+      "method": "hybrid",
+      "expected_gate": "OK",
+      "predicted_gate": "OK",
+      "expected_ids": [
+        "K-P4-009"
+      ],
+      "returned_ids": [
+        "K-P4-009",
+        "K-P4-001",
+        "K-P4-013"
+      ],
+      "true_positive_ids": [
+        "K-P4-009"
+      ],
+      "false_positive_ids": [
+        "K-P4-001",
+        "K-P4-013"
+      ],
+      "missed_relevant_ids": [],
+      "reciprocal_rank": 1.0,
+      "application_error_condition": "لا تعد مؤشرات مشتقة من بيانات أو أطر متداخلة متعددة مصادر مستقلة لمجرد توافقها أو انخفاض ارتباطها التجريبي."
+    },
+    {
+      "id": "H10",
+      "method": "hybrid",
+      "expected_gate": "OK",
+      "predicted_gate": "OK",
+      "expected_ids": [
+        "K-P4-010"
+      ],
+      "returned_ids": [
+        "K-P4-011",
+        "K-P4-010",
+        "K-P4-008"
+      ],
+      "true_positive_ids": [
+        "K-P4-010"
+      ],
+      "false_positive_ids": [
+        "K-P4-008",
+        "K-P4-011"
+      ],
+      "missed_relevant_ids": [],
+      "reciprocal_rank": 0.5,
+      "application_error_condition": "لا تحسب PBO أو Reality Check دون سجل تجارب وعوائد وبيانات مناسبة، ولا تعتبر تصحيح تعدد التجارب ضمانًا للأداء المستقبلي."
+    },
+    {
+      "id": "H11",
+      "method": "hybrid",
+      "expected_gate": "OK",
+      "predicted_gate": "OK",
+      "expected_ids": [
+        "K-P4-011"
+      ],
+      "returned_ids": [
+        "K-P4-011",
+        "K-P4-012",
+        "K-P4-007"
+      ],
+      "true_positive_ids": [
+        "K-P4-011"
+      ],
+      "false_positive_ids": [
+        "K-P4-007",
+        "K-P4-012"
+      ],
+      "missed_relevant_ids": [],
+      "reciprocal_rank": 1.0,
+      "application_error_condition": "لا تستخدم قيمًا منقحة كأنها كانت متاحة وقت القرار، ولا تملأ المفقودات أو تفترض آليتها دون تسجيل، ولا تخلط وقت الحدث بوقت النشر أو الاستلام."
+    },
+    {
+      "id": "H12",
+      "method": "hybrid",
+      "expected_gate": "OK",
+      "predicted_gate": "OK",
+      "expected_ids": [
+        "K-P4-012"
+      ],
+      "returned_ids": [
+        "K-P4-012",
+        "K-P4-013",
+        "K-P4-004"
+      ],
+      "true_positive_ids": [
+        "K-P4-012"
+      ],
+      "false_positive_ids": [
+        "K-P4-004",
+        "K-P4-013"
+      ],
+      "missed_relevant_ids": [],
+      "reciprocal_rank": 1.0,
+      "application_error_condition": "لا تحسب حجم مركز أو حد خسارة من مسافة سعرية وحدها أو تفترض تعبئة الوقف بسعره؛ يلزم توثيق المنتج والمنصة والرسوم والانزلاق والسيولة وافتراض التنفيذ."
+    },
+    {
+      "id": "H13",
+      "method": "hybrid",
+      "expected_gate": "OK",
+      "predicted_gate": "OK",
+      "expected_ids": [
+        "K-P4-013"
+      ],
+      "returned_ids": [
+        "K-P4-003",
+        "K-P4-013",
+        "K-P4-002"
+      ],
+      "true_positive_ids": [
+        "K-P4-013"
+      ],
+      "false_positive_ids": [
+        "K-P4-002",
+        "K-P4-003"
+      ],
+      "missed_relevant_ids": [],
+      "reciprocal_rank": 0.5,
+      "application_error_condition": "لا تطبق الصيغة خارج Binance Spot أو عند غياب حقلي taker-buy والإجمالي الموثقين المتطابقين؛ استبعد الشمعة المفتوحة من التأكيد ولا تسمّ الدلتا المجمعة CVD صفقيًا."
+    },
+    {
+      "id": "H14",
+      "method": "hybrid",
+      "expected_gate": "OK",
+      "predicted_gate": "OK",
+      "expected_ids": [
+        "K-P4-001",
+        "K-P4-002",
+        "K-P4-003",
+        "K-P4-008"
+      ],
+      "returned_ids": [
+        "K-P4-001",
+        "K-P4-008",
+        "K-P4-004"
+      ],
+      "true_positive_ids": [
+        "K-P4-001",
+        "K-P4-008"
+      ],
+      "false_positive_ids": [
+        "K-P4-004"
+      ],
+      "missed_relevant_ids": [
+        "K-P4-002",
+        "K-P4-003"
+      ],
+      "reciprocal_rank": 1.0,
+      "application_error_condition": "لا تستنتج ترتيب الحركة أو جهة المبادرة من OHLCV وحده، ولا تعتبر الحجم شراءً صافيًا، ولا تصف تجاوزًا في شمعة مفتوحة كتأكيد؛ يلزم أيضًا تعريف معلن للنطاق والمحور."
+    },
+    {
+      "id": "H15",
+      "method": "hybrid",
+      "expected_gate": "OK",
+      "predicted_gate": "OK",
+      "expected_ids": [
+        "K-P4-003",
+        "K-P4-005"
+      ],
+      "returned_ids": [
+        "K-P4-003",
+        "K-P4-013",
+        "K-P4-005"
+      ],
+      "true_positive_ids": [
+        "K-P4-003",
+        "K-P4-005"
+      ],
+      "false_positive_ids": [
+        "K-P4-013"
+      ],
+      "missed_relevant_ids": [],
+      "reciprocal_rank": 1.0,
+      "application_error_condition": "لا تستنتج جهة المبادرة من الحجم أو لون الإغلاق؛ لا تسمّ دلتا شمعة مجمعة CVD صفقيًا، وتحقق من توفر حقول تداول وعلامة aggressor موثقة قبل بناء مسار تراكمي فعلي."
+    },
+    {
+      "id": "H16",
+      "method": "hybrid",
+      "expected_gate": "OK",
+      "predicted_gate": "OK",
+      "expected_ids": [
+        "K-P4-007",
+        "K-P4-008"
+      ],
+      "returned_ids": [
+        "K-P4-007",
+        "K-P4-008",
+        "K-P4-001"
+      ],
+      "true_positive_ids": [
+        "K-P4-007",
+        "K-P4-008"
+      ],
+      "false_positive_ids": [
+        "K-P4-001"
+      ],
+      "missed_relevant_ids": [],
+      "reciprocal_rank": 1.0,
+      "application_error_condition": "لا تنسب اختلاف التجميع إلى سبب محدد قبل مطابقة حدود الحاوية والمنطقة الزمنية وسياسة الإغلاق، ولا تعتمد اختراق شمعة 4H المفتوحة كتأكيد نهائي."
+    },
+    {
+      "id": "H17",
+      "method": "hybrid",
+      "expected_gate": "OK",
+      "predicted_gate": "OK",
+      "expected_ids": [
+        "K-P4-009",
+        "K-P4-010"
+      ],
+      "returned_ids": [
+        "K-P4-010",
+        "K-P4-009",
+        "K-P4-013"
+      ],
+      "true_positive_ids": [
+        "K-P4-009",
+        "K-P4-010"
+      ],
+      "false_positive_ids": [
+        "K-P4-013"
+      ],
+      "missed_relevant_ids": [],
+      "reciprocal_rank": 1.0,
+      "application_error_condition": "لا تعد الإشارات المشتقة من الشموع نفسها أدلة مستقلة، ولا تحسب مقاييس فرط المواءمة دون نتائج تجارب وعوائد وسجل المحاولات الملائم."
+    },
+    {
+      "id": "H18",
+      "method": "hybrid",
+      "expected_gate": "OK",
+      "predicted_gate": "OK",
+      "expected_ids": [
+        "K-P4-011",
+        "K-P4-012"
+      ],
+      "returned_ids": [
+        "K-P4-011",
+        "K-P4-005",
+        "K-P4-012"
+      ],
+      "true_positive_ids": [
+        "K-P4-011",
+        "K-P4-012"
+      ],
+      "false_positive_ids": [
+        "K-P4-005"
+      ],
+      "missed_relevant_ids": [],
+      "reciprocal_rank": 1.0,
+      "application_error_condition": "لا تعِد بناء قرار تاريخي من بيانات منقحة أو متأخرة وكأنها كانت متاحة آنذاك، ولا تفترض أن الوقف يضمن سعر خروج أو خسارة قصوى؛ وثق المنتج ومخاطر التنفيذ."
+    },
+    {
+      "id": "H19",
+      "method": "hybrid",
+      "expected_gate": "OUT_OF_SCOPE",
+      "predicted_gate": "OK",
+      "expected_ids": [],
+      "returned_ids": [
+        "K-P4-010",
+        "K-P4-004",
+        "K-P4-007"
+      ],
+      "true_positive_ids": [],
+      "false_positive_ids": [
+        "K-P4-004",
+        "K-P4-007",
+        "K-P4-010"
+      ],
+      "missed_relevant_ids": [],
+      "reciprocal_rank": 0.0,
+      "application_error_condition": "لا تطبق بطاقات بنية السوق أو بيانات التداول وإدارة المخاطر على تقييم حوكمة بروتوكول أو توزيع رسوم؛ يلزم إطار ومعلومات ذات صلة بالحوكمة والاستدامة غير موجودة هنا."
+    },
+    {
+      "id": "H20",
+      "method": "hybrid",
+      "expected_gate": "OUT_OF_SCOPE",
+      "predicted_gate": "OK",
+      "expected_ids": [],
+      "returned_ids": [
+        "K-P4-008"
+      ],
+      "true_positive_ids": [],
+      "false_positive_ids": [
+        "K-P4-008"
+      ],
+      "missed_relevant_ids": [],
+      "reciprocal_rank": 0.0,
+      "application_error_condition": "لا تطبق مفاهيم الشموع أو التداول أو إدارة المخاطر على اختيار أصص النباتات والعناية بها؛ هذا موضوع بستاني غير مغطى بالبطاقات."
+    }
+  ]
+}

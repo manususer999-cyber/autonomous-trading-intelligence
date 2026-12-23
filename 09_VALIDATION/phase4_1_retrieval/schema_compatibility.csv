@@ -1,0 +1,32 @@
+pr2_field,pr7_field,compatibility,recommended_handling,loss_or_risk
+knowledge_id,knowledge_id,direct name overlap,Keep stable ID; validate uniqueness,None if semantics unchanged
+title,title,direct name overlap,Keep; do not treat title as the claim,Title may overstate evidence if used as claim
+claim_type,claim_type,direct name overlap,Preserve controlled vocabulary,Verify enum alignment
+claim,definition,not equivalent by name or guaranteed semantics,Add an explicit claim field or document a reviewed lossless mapping,Meaning may shift from falsifiable assertion to explanatory definition
+knowledge_layer,knowledge_layer,same field name but state vocabularies need alignment,Keep dimension separate from status,Layer/status conflation risk
+school,missing,not represented,Retain school as explicit field or controlled relation,School classification lost
+concept_tags,missing,not represented,Retain normalized concept tags,Concept retrieval labels lost
+asset_or_domain,asset_scope,partial candidate mapping,Use explicit domain/asset mapping table,Asset vs domain scope may not be equivalent
+market_scope,market_scope,direct name overlap,Keep and normalize vocabulary,None if controlled values match
+timeframe_scope,timeframe_scope,direct name overlap,Keep and normalize units,None if controlled values match
+verification_status,status,candidate only; enums differ,Map statuses through a reviewed state-transition table; reject unknown states,CONFLICTED absent in PR2; VALIDATED_CANDIDATE and SUPERSEDED absent in PR7
+evidence_grade,evidence_strength,similar intent but not assured equivalent,Preserve value plus rationale; map only controlled terms,Scale/meaning drift
+source_ids,source_id,one-to-many vs one-to-one,Use child provenance table or explicit ordered source_ids array; preserve locator/hash per source,Multiple sources collapse or provenance is lost
+related_ids,related_ids,direct name overlap,Keep; validate referenced IDs,None if relation semantics match
+contradiction_ids,contradiction_ids,direct name overlap,Keep plus explicit conflict resolution state,Open contradictions must block retrieval
+case_ids,missing,not represented,Retain case links in a separate relation table,Historical case traceability lost
+experiment_ids,missing,not represented,Retain experiment links in a separate relation table,Validation traceability lost
+record_path,record_path,direct name overlap,Keep and validate path,Record location may move
+created_at_utc,created_at_utc,direct name overlap,Keep ISO-8601 UTC timestamps,None if definition matches
+last_reviewed_at_utc,updated_at_utc,not equivalent by name or event,Add last_reviewed_at_utc separately; do not infer review from edit time,Review date can be fabricated by ordinary edits
+version,version,direct name exists only in PR7,Add/version explicitly in PR2 CSV,None in PR7; version history can be lost when mapping backward
+review_owner_or_pr,approval_reference,partial candidate mapping,"Separate reviewer identity; decision/PR reference; approval evidence",Reference is not necessarily owner identity or reviewed PR
+notes,notes,direct name overlap,Keep,Free text must not replace structured fields
+source_uri,missing,PR7-only,Preserve source URI in provenance table,Provenance becomes non-resolvable
+source_locator,missing,PR7-only,Preserve locator per source,Claim-to-source pinpointing lost
+source_snapshot_path,missing,PR7-only,Preserve immutable snapshot URI and hash,Source version cannot be verified
+source_sha256,missing,PR7-only,Preserve immutable hash per source,Source version cannot be verified
+source_line_start/source_line_end,missing,PR7-only,Preserve exact locator or equivalent timestamp/page,Claim-level evidence traceability lost
+applicability_conditions/exclusion_conditions,missing,PR7-only,Preserve as structured fields; align with explicit conditions_and_invalidation,Applicability gates lost
+retrieval_terms/required_features/excluded_features,missing,PR7-only,Keep as retrieval metadata,Retrieval behavior cannot be reproduced
+approval_reference/approved_by/approved_at_utc/approval_commit,missing,PR7-only,Preserve as separate approval audit fields,Approval evidence and actor/time/commit lost

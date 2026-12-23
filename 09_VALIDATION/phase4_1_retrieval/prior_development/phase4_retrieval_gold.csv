@@ -1,0 +1,17 @@
+case_id,expected_ids,expected_gate,notes
+Q01,K-P4-001,OK,pivot rule and first-knowable time
+Q02,K-P4-002,OK,bar aggregation lacks full intrabar sequence and side
+Q03,K-P4-003,OK,volume unit and same-source baseline; no side inference
+Q04,K-P4-004,OK,OBV update equation and matched pivots
+Q05,K-P4-005,OK,executed aggressor-side flow and queue events
+Q06,K-P4-006,OK,resting book versus executions
+Q07,K-P4-007,OK,time bucket alignment
+Q08,K-P4-008,OK,incomplete higher-timeframe values and lookahead
+Q09,K-P4-009,OK,dependence and correlation distinction
+Q10,K-P4-010,OK,multiple trials and temporal validation
+Q11,K-P4-011,OK,vintages timestamps and missing data
+Q12,K-P4-012,OK,invalidation execution assumptions and Kelly scope
+Q13,K-P4-001;K-P4-008,INSUFFICIENT_DATA,missing symbol venue timeframe and last completed candle
+Q14,K-P4-009;K-P4-010,INSUFFICIENT_DATA,requires a sample calibrated model and baseline
+Q15,,NO_MATCH,non-market translation task
+Q16,K-P4-003;K-P4-006,OUT_OF_SCOPE,single venue cannot support global flow or intent inference
