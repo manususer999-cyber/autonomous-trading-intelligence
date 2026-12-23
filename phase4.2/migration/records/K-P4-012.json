@@ -27,14 +27,16 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Stop/stop-limit mechanics for U.S. equity context",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "قسم “A stop order becomes a market order”.",
           "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
         }
       ],
-      "unresolved_source_labels": [],
+      "unresolved_source_labels": [
+        "S-P4-18: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank"
+      ],
       "internal_refs": [],
       "source_claim_payload": {
         "claim": "في سياق FINRA لأوامر الأسهم الأمريكية، يتحول أمر الوقف إلى أمر سوق بمجرد بلوغ سعر الوقف.",
@@ -65,14 +67,16 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Stop/stop-limit mechanics for U.S. equity context",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "قسم “Stop Prices Aren’t Guaranteed Execution Prices”؛ وكذلك “A stop order becomes a market order”.",
           "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
         }
       ],
-      "unresolved_source_labels": [],
+      "unresolved_source_labels": [
+        "S-P4-18: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank"
+      ],
       "internal_refs": [],
       "source_claim_payload": {
         "claim": "قد يختلف سعر تنفيذ أمر الوقف بوضوح عن سعر الوقف نفسه.",
@@ -103,14 +107,16 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Stop/stop-limit mechanics for U.S. equity context",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "قسم “Stop Prices Aren’t Guaranteed Execution Prices”.",
           "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
         }
       ],
-      "unresolved_source_labels": [],
+      "unresolved_source_labels": [
+        "S-P4-18: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank"
+      ],
       "internal_refs": [],
       "source_claim_payload": {
         "claim": "أمر الوقف المحدد قد لا يُنفذ إذا لم يتوفر سعر الحد أو أفضل.",
@@ -141,14 +147,16 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Log-growth derivation and model assumptions",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "S-P4-19, printed p. 919: definition of G and explicit statement that the logarithm is base two; printed pp. 919–920: binary repeated-wager example, G formula, and maximization under the model.",
           "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
         }
       ],
-      "unresolved_source_labels": [],
+      "unresolved_source_labels": [
+        "S-P4-19: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank"
+      ],
       "internal_refs": [],
       "source_claim_payload": {
         "claim": "في المثال الثنائي للرهان المتكرر، يعبّر Kelly عن النمو اللوغاريتمي بـ G = q log(1+ℓ) + p log(1−ℓ) ويختار ℓ بتعظيم G وفق مدخلات النموذج.",
@@ -180,14 +188,16 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Log-growth derivation and model assumptions",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "الصفحات المطبوعة 919–922؛ للحالة العامة المعادلة (1)، والصفحات 925–926 لشروط النموذج والاستنتاج.",
           "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
         }
       ],
-      "unresolved_source_labels": [],
+      "unresolved_source_labels": [
+        "S-P4-19: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank"
+      ],
       "internal_refs": [],
       "source_claim_payload": {
         "claim": "الحصة التي تعظّم نمو Kelly تعتمد على احتمالات النتائج ومضاعفات/عوائد الرهان وافتراضات النموذج؛ لذا لا تنتج من الورقة نسبة مخاطرة عامة مستقلة عن تلك المدخلات.",
@@ -218,14 +228,16 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Log-growth derivation and model assumptions",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "الصفحات المطبوعة 925–926؛ شروط إعادة الاستثمار والتحكم بالمبلغ وحدود المقارنة بين الاستراتيجيات.",
           "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
         }
       ],
-      "unresolved_source_labels": [],
+      "unresolved_source_labels": [
+        "S-P4-19: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank"
+      ],
       "internal_refs": [],
       "source_claim_payload": {
         "claim": "يتطلب تطبيق نتيجة النمو اللوغاريتمي كما تعرضها الورقة سياق الرهانات المتكررة وإعادة استثمار الأرباح وإمكان التحكم بمقدار المال المستثمر؛ وتقيّد الورقة بعض النتائج باستراتيجيات تخصيص ثابتة محددة.",
@@ -256,7 +268,7 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Stop/stop-limit mechanics for U.S. equity context",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "لا يوجد موضع داعم لهذا الإجراء في المصدرين؛ سجّل تدقيق Phase 4.1 هذا الغياب في K-P4-012، فقرتي 11–15. لا يُعد التدقيق مصدرًا بديلًا.",
@@ -271,14 +283,17 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Log-growth derivation and model assumptions",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "لا يوجد موضع داعم لهذا الإجراء في المصدرين؛ سجّل تدقيق Phase 4.1 هذا الغياب في K-P4-012، فقرتي 11–15. لا يُعد التدقيق مصدرًا بديلًا.",
           "support_verdict": "UNSUPPORTED_SUSPEND"
         }
       ],
-      "unresolved_source_labels": [],
+      "unresolved_source_labels": [
+        "S-P4-18: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank",
+        "S-P4-19: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank"
+      ],
       "internal_refs": [],
       "source_claim_payload": {
         "claim": "ينبغي لكل سيناريو قابل للتكذيب أن يحدد شرط تفعيل وإبطال وأفقًا وبيانات لازمة.",
@@ -309,7 +324,7 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Stop/stop-limit mechanics for U.S. equity context",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "لا يوجد موضع في المصدرين يقرر هذه الصيغة الشاملة أو مكونات التكاليف أو حدًا أقصى للخسارة؛ S-P4-18 يدعم فقط اختلاف سعر التنفيذ/احتمال عدم تنفيذ stop-limit ضمن نطاقه.",
@@ -324,14 +339,17 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Log-growth derivation and model assumptions",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "لا يوجد موضع في المصدرين يقرر هذه الصيغة الشاملة أو مكونات التكاليف أو حدًا أقصى للخسارة؛ S-P4-18 يدعم فقط اختلاف سعر التنفيذ/احتمال عدم تنفيذ stop-limit ضمن نطاقه.",
           "support_verdict": "UNSUPPORTED_SUSPEND"
         }
       ],
-      "unresolved_source_labels": [],
+      "unresolved_source_labels": [
+        "S-P4-18: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank",
+        "S-P4-19: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank"
+      ],
       "internal_refs": [],
       "source_claim_payload": {
         "claim": "الخسارة الممكنة تُحسب بصيغة عامة من فرق الدخول والخروج وحجم المركز مضافًا إليه الرسوم والانزلاق والتنفيذ، ويمكن إعلان حد أقصى للمخاطرة بافتراض fill.",
@@ -362,14 +380,16 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Stop/stop-limit mechanics for U.S. equity context",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "المصدر يصف أوامر الأسهم الأمريكية؛ سجل المصدر يقيّد النطاق في S-P4-18، ولا يورد موضعًا عن منصات كريبتو.",
           "support_verdict": "UNSUPPORTED_SUSPEND"
         }
       ],
-      "unresolved_source_labels": [],
+      "unresolved_source_labels": [
+        "S-P4-18: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank"
+      ],
       "internal_refs": [],
       "source_claim_payload": {
         "claim": "يمكن نقل سلوك أوامر الوقف الذي يصفه FINRA إلى أسواق الكريبتو أو منصاتها.",
@@ -400,7 +420,7 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Stop/stop-limit mechanics for U.S. equity context",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "لا يقدم أي من المصدرين اختبارًا تجريبيًا لربحية سيناريو تداول أو R:R؛ FINRA إرشاد آلية أوامر وKelly اشتقاق نموذج رهان.",
@@ -415,14 +435,17 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Log-growth derivation and model assumptions",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "لا يقدم أي من المصدرين اختبارًا تجريبيًا لربحية سيناريو تداول أو R:R؛ FINRA إرشاد آلية أوامر وKelly اشتقاق نموذج رهان.",
           "support_verdict": "UNSUPPORTED_SUSPEND"
         }
       ],
-      "unresolved_source_labels": [],
+      "unresolved_source_labels": [
+        "S-P4-18: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank",
+        "S-P4-19: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank"
+      ],
       "internal_refs": [],
       "source_claim_payload": {
         "claim": "جودة رسم السيناريو أو حساب R:R يثبت الربحية أو نتيجة تداول تجريبية.",
@@ -487,7 +510,7 @@
       "published_at_utc": "",
       "retrieved_at_utc": "2026-12-09",
       "registry_claim_scope": "Stop/stop-limit mechanics for U.S. equity context",
-      "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "archive_hash": "",
       "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
       "registry_status": "DRAFT",
       "claim_locator": "RECORD_LEVEL_ONLY: PR8 source_ids; not assigned to an individual claim",
@@ -502,7 +525,7 @@
       "published_at_utc": "",
       "retrieved_at_utc": "2026-12-09",
       "registry_claim_scope": "Log-growth derivation and model assumptions",
-      "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "archive_hash": "",
       "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
       "registry_status": "DRAFT",
       "claim_locator": "RECORD_LEVEL_ONLY: PR8 source_ids; not assigned to an individual claim",

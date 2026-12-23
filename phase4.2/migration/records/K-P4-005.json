@@ -27,14 +27,16 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Trade/aggregate trade fields and buyer-is-market-maker flag; trade-level flow versus Kline aggregate distinction",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "Spot WebSocket Market Streams: القسمان Trade Streams وAggregate Trade Streams؛ الحقول p,q,T,m ووصف m في تعريف الحدث.",
           "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
         }
       ],
-      "unresolved_source_labels": [],
+      "unresolved_source_labels": [
+        "S-P4-07: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank"
+      ],
       "internal_refs": [],
       "source_claim_payload": {
         "claim": "Binance يوثق في Trade Streams وAggregate Trade Streams حقول السعر p والكمية q والوقت T والعلم m الموصوف بأنه هل المشتري صانع السوق.",
@@ -66,14 +68,16 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Trade/aggregate trade fields and buyer-is-market-maker flag; trade-level flow versus Kline aggregate distinction",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "Spot WebSocket Market Streams: قسم Aggregate Trade Streams، تعريف التجميع؛ مقابلة قسم Trade Streams.",
           "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
         }
       ],
-      "unresolved_source_labels": [],
+      "unresolved_source_labels": [
+        "S-P4-07: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank"
+      ],
       "internal_refs": [],
       "source_claim_payload": {
         "claim": "Aggregate Trade Stream يجمع معلومات تداول لأمر taker واحد، ولا يساوي سجل كل صفقة خام فردية.",
@@ -105,14 +109,16 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Trade/aggregate trade fields and buyer-is-market-maker flag; trade-level flow versus Kline aggregate distinction",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "Spot WebSocket Market Streams: قسم Trade Streams، وصف m بأنه هل المشتري market maker؛ المصدر لا يعطي تحويلاً صريحاً إلى taker buy/sell ولا صيغة CVD.",
           "support_verdict": "PARTIAL_SUPPORT_NARROW"
         }
       ],
-      "unresolved_source_labels": [],
+      "unresolved_source_labels": [
+        "S-P4-07: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank"
+      ],
       "internal_refs": [],
       "source_claim_payload": {
         "claim": "يمكن تعريف تدفق موقّع بجمع كمية شراء taker وطرح كمية بيع taker إذا ثُبتت قاعدة تحويل m إلى جهة taker وتحققت، مع وحدة ورمز ونافذة متطابقة.",
@@ -144,8 +150,8 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "§2.1–2.3: OFI/event definition and model; §3.1: April 2010 TAQ sample; §3.2: empirical findings and footnote 3 caveat; §5: conclusion. Footnote 3 is located in §3.2, not §5.",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
-          "quality_notes": "Rechecked against the retained arXiv PDF response and layout-preserving text extraction; response sha256:40d1d5f0baf7944a1b9f4c12d3644038e657acf4a3dfb500b2057c2269edd25f, text sha256:6701dfbffcc25d088c57aad4c1ebe6add17073eef5600038fa4bfc75fc995651. The current tool-returned extraction hash is recorded in the batch-02 source note and is not a publisher-signed digest. §3.2 contains footnote 3; claims remain DRAFT.",
+          "archive_hash": "sha256:40d1d5f0baf7944a1b9f4c12d3644038e657acf4a3dfb500b2057c2269edd25f",
+          "quality_notes": "Rechecked against the retained arXiv PDF response and layout-preserving text extraction; response sha256:40d1d5f0baf7944a1b9f4c12d3644038e657acf4a3dfb500b2057c2269edd25f, text sha256:6701dfbffcc25d088c57aad4c1ebe6add17073eef5600038fa4bfc75fc995651. The current tool-returned extraction hash is recorded in the batch-02 source note and is not a publisher-signed digest. §3.2 contains footnote 3; claims remain DRAFT. Phase 4.2.5 archive-hash reconciliation: archive_hash now identifies the retained exact response bytes at phase4.2/provenance/phase4.2.4/source_captures/batch02/S-P4-08.response (SHA-256 40d1d5f0baf7944a1b9f4c12d3644038e657acf4a3dfb500b2057c2269edd25f); see phase4.2/provenance/phase4.2.5/source_registry_reconciliation.json. Original retrieval timestamp variants are preserved in the reconciliation; the record-level retrieved_at_utc value was not silently replaced.",
           "registry_status": "DRAFT",
           "claim_locator": "The Price Impact of Order Book Events، القسم 2.1: تعريف مساهمة الحدث e_n وتجميعها لتكوين OFI.",
           "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
@@ -183,8 +189,8 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "§2.1–2.3: OFI/event definition and model; §3.1: April 2010 TAQ sample; §3.2: empirical findings and footnote 3 caveat; §5: conclusion. Footnote 3 is located in §3.2, not §5.",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
-          "quality_notes": "Rechecked against the retained arXiv PDF response and layout-preserving text extraction; response sha256:40d1d5f0baf7944a1b9f4c12d3644038e657acf4a3dfb500b2057c2269edd25f, text sha256:6701dfbffcc25d088c57aad4c1ebe6add17073eef5600038fa4bfc75fc995651. The current tool-returned extraction hash is recorded in the batch-02 source note and is not a publisher-signed digest. §3.2 contains footnote 3; claims remain DRAFT.",
+          "archive_hash": "sha256:40d1d5f0baf7944a1b9f4c12d3644038e657acf4a3dfb500b2057c2269edd25f",
+          "quality_notes": "Rechecked against the retained arXiv PDF response and layout-preserving text extraction; response sha256:40d1d5f0baf7944a1b9f4c12d3644038e657acf4a3dfb500b2057c2269edd25f, text sha256:6701dfbffcc25d088c57aad4c1ebe6add17073eef5600038fa4bfc75fc995651. The current tool-returned extraction hash is recorded in the batch-02 source note and is not a publisher-signed digest. §3.2 contains footnote 3; claims remain DRAFT. Phase 4.2.5 archive-hash reconciliation: archive_hash now identifies the retained exact response bytes at phase4.2/provenance/phase4.2.4/source_captures/batch02/S-P4-08.response (SHA-256 40d1d5f0baf7944a1b9f4c12d3644038e657acf4a3dfb500b2057c2269edd25f); see phase4.2/provenance/phase4.2.5/source_registry_reconciliation.json. Original retrieval timestamp variants are preserved in the reconciliation; the record-level retrieved_at_utc value was not silently replaced.",
           "registry_status": "DRAFT",
           "claim_locator": "Cont, Kukanov & Stoikov, abstract; §3.1 for April 2010 / 50-stock random S&P 500 sample and separate TAQ consolidated quotes/trades databases; §§2.2–2.3, §5 and footnote 3 for result/caveat.",
           "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
@@ -222,8 +228,8 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "§2.1–2.3: OFI/event definition and model; §3.1: April 2010 TAQ sample; §3.2: empirical findings and footnote 3 caveat; §5: conclusion. Footnote 3 is located in §3.2, not §5.",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
-          "quality_notes": "Rechecked against the retained arXiv PDF response and layout-preserving text extraction; response sha256:40d1d5f0baf7944a1b9f4c12d3644038e657acf4a3dfb500b2057c2269edd25f, text sha256:6701dfbffcc25d088c57aad4c1ebe6add17073eef5600038fa4bfc75fc995651. The current tool-returned extraction hash is recorded in the batch-02 source note and is not a publisher-signed digest. §3.2 contains footnote 3; claims remain DRAFT.",
+          "archive_hash": "sha256:40d1d5f0baf7944a1b9f4c12d3644038e657acf4a3dfb500b2057c2269edd25f",
+          "quality_notes": "Rechecked against the retained arXiv PDF response and layout-preserving text extraction; response sha256:40d1d5f0baf7944a1b9f4c12d3644038e657acf4a3dfb500b2057c2269edd25f, text sha256:6701dfbffcc25d088c57aad4c1ebe6add17073eef5600038fa4bfc75fc995651. The current tool-returned extraction hash is recorded in the batch-02 source note and is not a publisher-signed digest. §3.2 contains footnote 3; claims remain DRAFT. Phase 4.2.5 archive-hash reconciliation: archive_hash now identifies the retained exact response bytes at phase4.2/provenance/phase4.2.4/source_captures/batch02/S-P4-08.response (SHA-256 40d1d5f0baf7944a1b9f4c12d3644038e657acf4a3dfb500b2057c2269edd25f); see phase4.2/provenance/phase4.2.5/source_registry_reconciliation.json. Original retrieval timestamp variants are preserved in the reconciliation; the record-level retrieved_at_utc value was not silently replaced.",
           "registry_status": "DRAFT",
           "claim_locator": "Abstract; §§2.2–2.3; §3.1 sample; §3.2 empirical findings and footnote 3 caveat; §5 conclusion. Footnote 3 is in §3.2.",
           "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
@@ -263,14 +269,16 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Binance Spot REST Kline schema and documented response field names only; no Binance-published candle-delta formula. Any consumer derivation Δ=2B−V is conditional on the consumer-defined Δ=B−S and explicit assumption V=B+S for matched fields, units, symbol, interval, and coverage.",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Rechecked 2026-12-15T11:53:54Z from the retained public-page extraction S-P4-03.extract.md (sha256:625411dde05fe0d99101dff25744954dd41ad62a54925ad4d5e8f52fc7f49e20); raw HTTP capture failed. [5] is Volume; [9] is Taker buy base asset volume; [10] is Taker buy quote asset volume; the documented timeZone notes were checked. The source does not state the proposed candle-delta formula. archive_hash continues to identify the older local evidence note, not upstream response bytes. Claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "Binance Spot REST GET /api/v3/klines, “Kline/Candlestick data” > “Responses”: [5] Volume and [9] Taker buy base asset volume. The source does not define the proposed candle-delta formula.",
           "support_verdict": "UNSUPPORTED_SUSPEND"
         }
       ],
-      "unresolved_source_labels": [],
+      "unresolved_source_labels": [
+        "S-P4-03: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank"
+      ],
       "internal_refs": [
         "phase4.2/provenance/phase4.2.4/batches/02_source_verification.md",
         "phase4.2/provenance/phase4.2.4-r1/batches/02_direct_source_passages.md"
@@ -305,7 +313,7 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Binance Spot REST Kline schema and documented response field names only; no Binance-published candle-delta formula. Any consumer derivation Δ=2B−V is conditional on the consumer-defined Δ=B−S and explicit assumption V=B+S for matched fields, units, symbol, interval, and coverage.",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Rechecked 2026-12-15T11:53:54Z from the retained public-page extraction S-P4-03.extract.md (sha256:625411dde05fe0d99101dff25744954dd41ad62a54925ad4d5e8f52fc7f49e20); raw HTTP capture failed. [5] is Volume; [9] is Taker buy base asset volume; [10] is Taker buy quote asset volume; the documented timeZone notes were checked. The source does not state the proposed candle-delta formula. archive_hash continues to identify the older local evidence note, not upstream response bytes. Claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "Binance Spot REST GET /api/v3/klines, Responses [0]–[11]; aggregate Kline fields, not event-by-event signed executions. This is a limited inference from the documented schema.",
@@ -320,7 +328,7 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Trade/aggregate trade fields and buyer-is-market-maker flag; trade-level flow versus Kline aggregate distinction",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "Binance Spot WebSocket Trade Streams, fields p/q/T/m and the description of m; execution-stream fields, not a claim that m directly supplies taker side.",
@@ -335,14 +343,17 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "§2.1–2.3: OFI/event definition and model; §3.1: April 2010 TAQ sample; §3.2: empirical findings and footnote 3 caveat; §5: conclusion. Footnote 3 is located in §3.2, not §5.",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
-          "quality_notes": "Rechecked against the retained arXiv PDF response and layout-preserving text extraction; response sha256:40d1d5f0baf7944a1b9f4c12d3644038e657acf4a3dfb500b2057c2269edd25f, text sha256:6701dfbffcc25d088c57aad4c1ebe6add17073eef5600038fa4bfc75fc995651. The current tool-returned extraction hash is recorded in the batch-02 source note and is not a publisher-signed digest. §3.2 contains footnote 3; claims remain DRAFT.",
+          "archive_hash": "sha256:40d1d5f0baf7944a1b9f4c12d3644038e657acf4a3dfb500b2057c2269edd25f",
+          "quality_notes": "Rechecked against the retained arXiv PDF response and layout-preserving text extraction; response sha256:40d1d5f0baf7944a1b9f4c12d3644038e657acf4a3dfb500b2057c2269edd25f, text sha256:6701dfbffcc25d088c57aad4c1ebe6add17073eef5600038fa4bfc75fc995651. The current tool-returned extraction hash is recorded in the batch-02 source note and is not a publisher-signed digest. §3.2 contains footnote 3; claims remain DRAFT. Phase 4.2.5 archive-hash reconciliation: archive_hash now identifies the retained exact response bytes at phase4.2/provenance/phase4.2.4/source_captures/batch02/S-P4-08.response (SHA-256 40d1d5f0baf7944a1b9f4c12d3644038e657acf4a3dfb500b2057c2269edd25f); see phase4.2/provenance/phase4.2.5/source_registry_reconciliation.json. Original retrieval timestamp variants are preserved in the reconciliation; the record-level retrieved_at_utc value was not silently replaced.",
           "registry_status": "DRAFT",
           "claim_locator": "Cont, Kukanov & Stoikov, §2.1: event contribution e_n and OFI constructed from best bid/ask prices and queue quantities.",
           "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
         }
       ],
-      "unresolved_source_labels": [],
+      "unresolved_source_labels": [
+        "S-P4-03: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank",
+        "S-P4-07: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank"
+      ],
       "internal_refs": [
         "phase4.2/provenance/phase4.2.4-r1/batches/02_direct_source_passages.md"
       ],
@@ -376,14 +387,16 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Trade/aggregate trade fields and buyer-is-market-maker flag; trade-level flow versus Kline aggregate distinction",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "Trade Streams/Aggregate Trade Streams توثق الحقول؛ لا يفرض المصدر إجراء التسجيل الكامل الوارد في الادعاء.",
           "support_verdict": "PARTIAL_SUPPORT_NARROW"
         }
       ],
-      "unresolved_source_labels": [],
+      "unresolved_source_labels": [
+        "S-P4-07: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank"
+      ],
       "internal_refs": [],
       "source_claim_payload": {
         "claim": "توثيق المنصة والسوق والزوج وقاعدة الإشارة والوحدة والنافذة والتغطية والانقطاعات إجراء مقترح لضبط قابلية إعادة الحساب.",
@@ -449,7 +462,7 @@
       "published_at_utc": "",
       "retrieved_at_utc": "2026-12-09",
       "registry_claim_scope": "Trade/aggregate trade fields and buyer-is-market-maker flag; trade-level flow versus Kline aggregate distinction",
-      "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "archive_hash": "",
       "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
       "registry_status": "DRAFT",
       "claim_locator": "RECORD_LEVEL_ONLY: PR8 source_ids; not assigned to an individual claim",
@@ -464,8 +477,8 @@
       "published_at_utc": "",
       "retrieved_at_utc": "2026-12-09",
       "registry_claim_scope": "§2.1–2.3: OFI/event definition and model; §3.1: April 2010 TAQ sample; §3.2: empirical findings and footnote 3 caveat; §5: conclusion. Footnote 3 is located in §3.2, not §5.",
-      "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
-      "quality_notes": "Rechecked against the retained arXiv PDF response and layout-preserving text extraction; response sha256:40d1d5f0baf7944a1b9f4c12d3644038e657acf4a3dfb500b2057c2269edd25f, text sha256:6701dfbffcc25d088c57aad4c1ebe6add17073eef5600038fa4bfc75fc995651. The current tool-returned extraction hash is recorded in the batch-02 source note and is not a publisher-signed digest. §3.2 contains footnote 3; claims remain DRAFT.",
+      "archive_hash": "sha256:40d1d5f0baf7944a1b9f4c12d3644038e657acf4a3dfb500b2057c2269edd25f",
+      "quality_notes": "Rechecked against the retained arXiv PDF response and layout-preserving text extraction; response sha256:40d1d5f0baf7944a1b9f4c12d3644038e657acf4a3dfb500b2057c2269edd25f, text sha256:6701dfbffcc25d088c57aad4c1ebe6add17073eef5600038fa4bfc75fc995651. The current tool-returned extraction hash is recorded in the batch-02 source note and is not a publisher-signed digest. §3.2 contains footnote 3; claims remain DRAFT. Phase 4.2.5 archive-hash reconciliation: archive_hash now identifies the retained exact response bytes at phase4.2/provenance/phase4.2.4/source_captures/batch02/S-P4-08.response (SHA-256 40d1d5f0baf7944a1b9f4c12d3644038e657acf4a3dfb500b2057c2269edd25f); see phase4.2/provenance/phase4.2.5/source_registry_reconciliation.json. Original retrieval timestamp variants are preserved in the reconciliation; the record-level retrieved_at_utc value was not silently replaced.",
       "registry_status": "DRAFT",
       "claim_locator": "RECORD_LEVEL_ONLY: PR8 source_ids; not assigned to an individual claim",
       "support_verdict": "UNASSIGNED_RECORD_LEVEL_SOURCE"
@@ -479,7 +492,7 @@
       "published_at_utc": "",
       "retrieved_at_utc": "2026-12-09",
       "registry_claim_scope": "Binance Spot REST Kline schema and documented response field names only; no Binance-published candle-delta formula. Any consumer derivation Δ=2B−V is conditional on the consumer-defined Δ=B−S and explicit assumption V=B+S for matched fields, units, symbol, interval, and coverage.",
-      "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "archive_hash": "",
       "quality_notes": "Rechecked 2026-12-15T11:53:54Z from the retained public-page extraction S-P4-03.extract.md (sha256:625411dde05fe0d99101dff25744954dd41ad62a54925ad4d5e8f52fc7f49e20); raw HTTP capture failed. [5] is Volume; [9] is Taker buy base asset volume; [10] is Taker buy quote asset volume; the documented timeZone notes were checked. The source does not state the proposed candle-delta formula. archive_hash continues to identify the older local evidence note, not upstream response bytes. Claims remain DRAFT.",
       "registry_status": "DRAFT",
       "claim_locator": "RECORD_LEVEL_ONLY: PR8 source_ids; not assigned to an individual claim",

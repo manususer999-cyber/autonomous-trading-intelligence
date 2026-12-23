@@ -1,0 +1,1603 @@
+{
+  "phase": "4.2.5",
+  "built_at_utc": "2026-12-23T05:56:50.960033Z",
+  "historical_snapshot_path": "phase4.2/migration/source_registry_snapshot.json",
+  "historical_snapshot_sha256": "700f777c81947e90980c4843c9711f19f9b1917ecbfb2d892dddc08a16b4e19f",
+  "historical_snapshot_modified": false,
+  "source_count": 19,
+  "record_count": 13,
+  "reference_count": 166,
+  "reconciliations": [
+    {
+      "source_id": "S-P4-01",
+      "historical_registry_entry": {
+        "source_id": "S-P4-01",
+        "title": "CME Chart Types",
+        "author_or_provider": "CME Group",
+        "url": "https://www.cmegroup.com/education/courses/technical-analysis/chart-types-candlestick-line-bar",
+        "source_type": "official_education",
+        "published_at_utc": "",
+        "retrieved_at_utc": "2026-12-09",
+        "claim_scope": "OHLC bar definitions; time-based versus trade-based charts",
+        "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+        "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+        "status": "DRAFT"
+      },
+      "original_published_location": "https://www.cmegroup.com/education/courses/technical-analysis/chart-types-candlestick-line-bar",
+      "reference_identity_and_linkage": {
+        "reference_count": 8,
+        "record_level_and_claim_level_references_included": true,
+        "record_ids": [
+          "K-P4-001",
+          "K-P4-002"
+        ],
+        "claim_ids": [
+          "K-P4-001-C01",
+          "K-P4-001-C02",
+          "K-P4-001-C05",
+          "K-P4-001-C09",
+          "K-P4-002-C01",
+          "K-P4-002-C03"
+        ],
+        "claim_locators_present_count": 8
+      },
+      "current_url_check": {
+        "source_id": "S-P4-01",
+        "title": "CME Chart Types",
+        "requested_url": "https://www.cmegroup.com/education/courses/technical-analysis/chart-types-candlestick-line-bar",
+        "final_url": "https://www.cmegroup.com/education/courses/technical-analysis/chart-types-candlestick-line-bar",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "content_encoding": "identity",
+        "bytes": 18831,
+        "is_pdf_magic": false,
+        "is_html": true,
+        "html_title": "Chart Types: candlestick, line, bar",
+        "denial_or_error_markers": false,
+        "availability": "AVAILABLE_HTML_BYTES",
+        "checked_at_utc": "2026-12-23T05:44:35.706120Z",
+        "response_hash_status": "TRANSIENT_DIAGNOSTIC_ONLY_NOT_DURABLE_ARCHIVE",
+        "captured_response_body_committed": false
+      },
+      "current_response_digest_not_archive": "sha256:7ad57bff063e9e8ab0325c4c50e2bc04d28c9d312c4119146fa54a998d66a27a",
+      "current_response_digest_label": "TRANSIENT_DIAGNOSTIC_ONLY_NOT_A_DURABLE_ARCHIVE_HASH",
+      "durable_artifact": null,
+      "archive_hash_reconciliation": {
+        "historical_registry_archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+        "record_reference_hashes_before": [
+          "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd"
+        ],
+        "record_reference_hashes_after": [
+          ""
+        ],
+        "historical_registry_hash_meaning": "local phase4_source_evidence.md note digest; not source bytes",
+        "effective_source_artifact_status": "UNRESOLVED_DURABLE_ARTIFACT_MISSING"
+      },
+      "retrieval_time_reconciliation": {
+        "historical_registry_retrieved_at_utc": "2026-12-09",
+        "record_reference_values": [
+          "2026-12-09"
+        ],
+        "capture_timestamp_variants": [],
+        "action": "Preserve original retrieval values; no new retrieval time inferred from transient check."
+      },
+      "scope_quality_registry_consistency": {
+        "record_scope_variant_count": 1,
+        "record_quality_note_variant_count": 1,
+        "claim_specific_scope_differences_preserved": true,
+        "quality_notes_preserved_except_evidence_supported_S08_S10_archive_correction": true,
+        "historical_registry_snapshot_modified": false
+      },
+      "remediation_status": "UNRESOLVED_DURABLE_ARTIFACT_MISSING"
+    },
+    {
+      "source_id": "S-P4-02",
+      "historical_registry_entry": {
+        "source_id": "S-P4-02",
+        "title": "Foundations of Technical Analysis",
+        "author_or_provider": "Lo, Mamaysky & Wang",
+        "url": "https://www.nber.org/system/files/working_papers/w7613/w7613.pdf",
+        "source_type": "academic_working_paper",
+        "published_at_utc": "",
+        "retrieved_at_utc": "2026-12-09",
+        "claim_scope": "Section II; automated geometric pattern definitions and detection limits",
+        "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+        "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+        "status": "DRAFT"
+      },
+      "original_published_location": "https://www.nber.org/system/files/working_papers/w7613/w7613.pdf",
+      "reference_identity_and_linkage": {
+        "reference_count": 10,
+        "record_level_and_claim_level_references_included": true,
+        "record_ids": [
+          "K-P4-001",
+          "K-P4-009"
+        ],
+        "claim_ids": [
+          "K-P4-001-C03",
+          "K-P4-001-C04",
+          "K-P4-001-C05",
+          "K-P4-001-C06",
+          "K-P4-001-C07",
+          "K-P4-001-C08",
+          "K-P4-001-C09",
+          "K-P4-009-C06"
+        ],
+        "claim_locators_present_count": 10
+      },
+      "current_url_check": {
+        "source_id": "S-P4-02",
+        "title": "Foundations of Technical Analysis",
+        "requested_url": "https://www.nber.org/system/files/working_papers/w7613/w7613.pdf",
+        "http_status": 403,
+        "final_url": "https://www.nber.org/system/files/working_papers/w7613/w7613.pdf",
+        "content_type": "text/html; charset=utf-8",
+        "body_prefix": "\n<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>403 Forbidden</title>\n",
+        "availability": "UNRESOLVED_HTTP_ERROR",
+        "checked_at_utc": "2026-12-23T05:44:35.706120Z",
+        "response_hash_status": "NO_RESPONSE_BODY_HASH",
+        "captured_response_body_committed": false
+      },
+      "current_response_digest_not_archive": "",
+      "current_response_digest_label": "NO_BODY_HASH_AVAILABLE",
+      "durable_artifact": null,
+      "archive_hash_reconciliation": {
+        "historical_registry_archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+        "record_reference_hashes_before": [
+          "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd"
+        ],
+        "record_reference_hashes_after": [
+          ""
+        ],
+        "historical_registry_hash_meaning": "local phase4_source_evidence.md note digest; not source bytes",
+        "effective_source_artifact_status": "UNRESOLVED_DURABLE_ARTIFACT_MISSING"
+      },
+      "retrieval_time_reconciliation": {
+        "historical_registry_retrieved_at_utc": "2026-12-09",
+        "record_reference_values": [
+          "2026-12-09",
+          "2026-12-16T13:29:35Z"
+        ],
+        "capture_timestamp_variants": [],
+        "action": "Preserve original retrieval values; no new retrieval time inferred from transient check."
+      },
+      "scope_quality_registry_consistency": {
+        "record_scope_variant_count": 2,
+        "record_quality_note_variant_count": 2,
+        "claim_specific_scope_differences_preserved": true,
+        "quality_notes_preserved_except_evidence_supported_S08_S10_archive_correction": true,
+        "historical_registry_snapshot_modified": false
+      },
+      "remediation_status": "UNRESOLVED_DURABLE_ARTIFACT_MISSING"
+    },
+    {
+      "source_id": "S-P4-03",
+      "historical_registry_entry": {
+        "source_id": "S-P4-03",
+        "title": "Spot REST Market API",
+        "author_or_provider": "Binance",
+        "url": "https://developers.binance.com/en/docs/catalog/core-trading-spot-trading/api/rest-api/market",
+        "source_type": "official_api_docs",
+        "published_at_utc": "",
+        "retrieved_at_utc": "2026-12-09",
+        "claim_scope": "Klines schema and documented aggregate taker-buy base/quote volumes; bar-level delta formula and limitations",
+        "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+        "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; candle-aggregate delta is source-specific, claims remain DRAFT.",
+        "status": "DRAFT"
+      },
+      "original_published_location": "https://developers.binance.com/en/docs/catalog/core-trading-spot-trading/api/rest-api/market",
+      "reference_identity_and_linkage": {
+        "reference_count": 34,
+        "record_level_and_claim_level_references_included": true,
+        "record_ids": [
+          "K-P4-002",
+          "K-P4-003",
+          "K-P4-004",
+          "K-P4-005",
+          "K-P4-007",
+          "K-P4-008",
+          "K-P4-013"
+        ],
+        "claim_ids": [
+          "K-P4-002-C02",
+          "K-P4-002-C03",
+          "K-P4-002-C04",
+          "K-P4-002-C05",
+          "K-P4-002-C06",
+          "K-P4-002-C07",
+          "K-P4-003-C03",
+          "K-P4-003-C05",
+          "K-P4-003-C06",
+          "K-P4-003-C08",
+          "K-P4-005-C07",
+          "K-P4-005-C08",
+          "K-P4-007-C05",
+          "K-P4-007-C06",
+          "K-P4-007-C08",
+          "K-P4-007-C09",
+          "K-P4-008-C04",
+          "K-P4-008-C06",
+          "K-P4-008-C07",
+          "K-P4-008-C08",
+          "K-P4-008-C09",
+          "K-P4-013-C01",
+          "K-P4-013-C02",
+          "K-P4-013-C03",
+          "K-P4-013-C04",
+          "K-P4-013-C07",
+          "K-P4-013-C08"
+        ],
+        "claim_locators_present_count": 34
+      },
+      "current_url_check": {
+        "source_id": "S-P4-03",
+        "title": "Spot REST Market API",
+        "requested_url": "https://developers.binance.com/en/docs/catalog/core-trading-spot-trading/api/rest-api/market",
+        "final_url": "https://developers.binance.com/en/docs/catalog/core-trading-spot-trading/api/rest-api/market",
+        "http_status": 202,
+        "content_type": "text/html; charset=UTF-8",
+        "content_encoding": "identity",
+        "bytes": 2105,
+        "is_pdf_magic": false,
+        "is_html": true,
+        "html_title": "",
+        "denial_or_error_markers": false,
+        "availability": "UNRESOLVED_RESPONSE",
+        "checked_at_utc": "2026-12-23T05:44:35.706120Z",
+        "response_hash_status": "TRANSIENT_DIAGNOSTIC_ONLY_NOT_DURABLE_ARCHIVE",
+        "captured_response_body_committed": false
+      },
+      "current_response_digest_not_archive": "sha256:4e90ed26d6a7ad91254ae9bfcf0348aebbc1e026316790bd050f61132d009575",
+      "current_response_digest_label": "TRANSIENT_DIAGNOSTIC_ONLY_NOT_A_DURABLE_ARCHIVE_HASH",
+      "durable_artifact": null,
+      "archive_hash_reconciliation": {
+        "historical_registry_archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+        "record_reference_hashes_before": [
+          "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd"
+        ],
+        "record_reference_hashes_after": [
+          ""
+        ],
+        "historical_registry_hash_meaning": "local phase4_source_evidence.md note digest; not source bytes",
+        "effective_source_artifact_status": "UNRESOLVED_DURABLE_ARTIFACT_MISSING"
+      },
+      "retrieval_time_reconciliation": {
+        "historical_registry_retrieved_at_utc": "2026-12-09",
+        "record_reference_values": [
+          "2026-12-09",
+          "2026-12-16T13:29:39Z"
+        ],
+        "capture_timestamp_variants": [],
+        "action": "Preserve original retrieval values; no new retrieval time inferred from transient check."
+      },
+      "scope_quality_registry_consistency": {
+        "record_scope_variant_count": 2,
+        "record_quality_note_variant_count": 2,
+        "claim_specific_scope_differences_preserved": true,
+        "quality_notes_preserved_except_evidence_supported_S08_S10_archive_correction": true,
+        "historical_registry_snapshot_modified": false
+      },
+      "remediation_status": "UNRESOLVED_DURABLE_ARTIFACT_MISSING"
+    },
+    {
+      "source_id": "S-P4-04",
+      "historical_registry_entry": {
+        "source_id": "S-P4-04",
+        "title": "DataFrame.resample",
+        "author_or_provider": "pandas",
+        "url": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.resample.html",
+        "source_type": "official_software_docs",
+        "published_at_utc": "",
+        "retrieved_at_utc": "2026-12-09",
+        "claim_scope": "closed/label/origin/offset resampling semantics",
+        "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+        "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+        "status": "DRAFT"
+      },
+      "original_published_location": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.resample.html",
+      "reference_identity_and_linkage": {
+        "reference_count": 10,
+        "record_level_and_claim_level_references_included": true,
+        "record_ids": [
+          "K-P4-007"
+        ],
+        "claim_ids": [
+          "K-P4-007-C01",
+          "K-P4-007-C02",
+          "K-P4-007-C03",
+          "K-P4-007-C04",
+          "K-P4-007-C06",
+          "K-P4-007-C07",
+          "K-P4-007-C08",
+          "K-P4-007-C09",
+          "K-P4-007-C10"
+        ],
+        "claim_locators_present_count": 10
+      },
+      "current_url_check": {
+        "source_id": "S-P4-04",
+        "title": "DataFrame.resample",
+        "requested_url": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.resample.html",
+        "final_url": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.resample.html",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "content_encoding": "identity",
+        "bytes": 88275,
+        "is_pdf_magic": false,
+        "is_html": true,
+        "html_title": "pandas.DataFrame.resample &#8212; pandas 3.1.2 documentation",
+        "denial_or_error_markers": false,
+        "availability": "AVAILABLE_HTML_BYTES",
+        "checked_at_utc": "2026-12-23T05:44:35.706120Z",
+        "response_hash_status": "TRANSIENT_DIAGNOSTIC_ONLY_NOT_DURABLE_ARCHIVE",
+        "captured_response_body_committed": false
+      },
+      "current_response_digest_not_archive": "sha256:39751a52a6687c1b7177648a7541b281dce61f6e6a9d892c3fa038d12ef9dc58",
+      "current_response_digest_label": "TRANSIENT_DIAGNOSTIC_ONLY_NOT_A_DURABLE_ARCHIVE_HASH",
+      "durable_artifact": null,
+      "archive_hash_reconciliation": {
+        "historical_registry_archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+        "record_reference_hashes_before": [
+          "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd"
+        ],
+        "record_reference_hashes_after": [
+          ""
+        ],
+        "historical_registry_hash_meaning": "local phase4_source_evidence.md note digest; not source bytes",
+        "effective_source_artifact_status": "UNRESOLVED_DURABLE_ARTIFACT_MISSING"
+      },
+      "retrieval_time_reconciliation": {
+        "historical_registry_retrieved_at_utc": "2026-12-09",
+        "record_reference_values": [
+          "2026-12-09"
+        ],
+        "capture_timestamp_variants": [],
+        "action": "Preserve original retrieval values; no new retrieval time inferred from transient check."
+      },
+      "scope_quality_registry_consistency": {
+        "record_scope_variant_count": 1,
+        "record_quality_note_variant_count": 1,
+        "claim_specific_scope_differences_preserved": true,
+        "quality_notes_preserved_except_evidence_supported_S08_S10_archive_correction": true,
+        "historical_registry_snapshot_modified": false
+      },
+      "remediation_status": "UNRESOLVED_DURABLE_ARTIFACT_MISSING"
+    },
+    {
+      "source_id": "S-P4-05",
+      "historical_registry_entry": {
+        "source_id": "S-P4-05",
+        "title": "What Is Volume?",
+        "author_or_provider": "CME Group",
+        "url": "https://www.cmegroup.com/education/courses/introduction-to-futures/what-is-volume",
+        "source_type": "official_education",
+        "published_at_utc": "",
+        "retrieved_at_utc": "2026-12-09",
+        "claim_scope": "Volume definition and its limits for identifying trader direction",
+        "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+        "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+        "status": "DRAFT"
+      },
+      "original_published_location": "https://www.cmegroup.com/education/courses/introduction-to-futures/what-is-volume",
+      "reference_identity_and_linkage": {
+        "reference_count": 8,
+        "record_level_and_claim_level_references_included": true,
+        "record_ids": [
+          "K-P4-003"
+        ],
+        "claim_ids": [
+          "K-P4-003-C01",
+          "K-P4-003-C02",
+          "K-P4-003-C04",
+          "K-P4-003-C05",
+          "K-P4-003-C06",
+          "K-P4-003-C07",
+          "K-P4-003-C08"
+        ],
+        "claim_locators_present_count": 8
+      },
+      "current_url_check": {
+        "source_id": "S-P4-05",
+        "title": "What Is Volume?",
+        "requested_url": "https://www.cmegroup.com/education/courses/introduction-to-futures/what-is-volume",
+        "final_url": "https://www.cmegroup.com/education/courses/introduction-to-futures/what-is-volume",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "content_encoding": "identity",
+        "bytes": 15122,
+        "is_pdf_magic": false,
+        "is_html": true,
+        "html_title": "What is Volume?",
+        "denial_or_error_markers": false,
+        "availability": "AVAILABLE_HTML_BYTES",
+        "checked_at_utc": "2026-12-23T05:44:35.706120Z",
+        "response_hash_status": "TRANSIENT_DIAGNOSTIC_ONLY_NOT_DURABLE_ARCHIVE",
+        "captured_response_body_committed": false
+      },
+      "current_response_digest_not_archive": "sha256:79cc2ec68e4645ab51753cd42fa3e0c693147fb1633a25022ac7a1dfb3f84b12",
+      "current_response_digest_label": "TRANSIENT_DIAGNOSTIC_ONLY_NOT_A_DURABLE_ARCHIVE_HASH",
+      "durable_artifact": null,
+      "archive_hash_reconciliation": {
+        "historical_registry_archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+        "record_reference_hashes_before": [
+          "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd"
+        ],
+        "record_reference_hashes_after": [
+          ""
+        ],
+        "historical_registry_hash_meaning": "local phase4_source_evidence.md note digest; not source bytes",
+        "effective_source_artifact_status": "UNRESOLVED_DURABLE_ARTIFACT_MISSING"
+      },
+      "retrieval_time_reconciliation": {
+        "historical_registry_retrieved_at_utc": "2026-12-09",
+        "record_reference_values": [
+          "2026-12-16T13:29:35Z"
+        ],
+        "capture_timestamp_variants": [],
+        "action": "Preserve original retrieval values; no new retrieval time inferred from transient check."
+      },
+      "scope_quality_registry_consistency": {
+        "record_scope_variant_count": 1,
+        "record_quality_note_variant_count": 1,
+        "claim_specific_scope_differences_preserved": true,
+        "quality_notes_preserved_except_evidence_supported_S08_S10_archive_correction": true,
+        "historical_registry_snapshot_modified": false
+      },
+      "remediation_status": "UNRESOLVED_DURABLE_ARTIFACT_MISSING"
+    },
+    {
+      "source_id": "S-P4-06",
+      "historical_registry_entry": {
+        "source_id": "S-P4-06",
+        "title": "On-Balance Volume",
+        "author_or_provider": "StockCharts ChartSchool",
+        "url": "https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-indicators/on-balance-volume-obv",
+        "source_type": "technical_reference",
+        "published_at_utc": "",
+        "retrieved_at_utc": "2026-12-09",
+        "claim_scope": "OBV calculation and chart interpretation sections",
+        "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+        "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+        "status": "DRAFT"
+      },
+      "original_published_location": "https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-indicators/on-balance-volume-obv",
+      "reference_identity_and_linkage": {
+        "reference_count": 10,
+        "record_level_and_claim_level_references_included": true,
+        "record_ids": [
+          "K-P4-004"
+        ],
+        "claim_ids": [
+          "K-P4-004-C01",
+          "K-P4-004-C02",
+          "K-P4-004-C03",
+          "K-P4-004-C04",
+          "K-P4-004-C05",
+          "K-P4-004-C06",
+          "K-P4-004-C07",
+          "K-P4-004-C08",
+          "K-P4-004-C09"
+        ],
+        "claim_locators_present_count": 10
+      },
+      "current_url_check": {
+        "source_id": "S-P4-06",
+        "title": "On-Balance Volume",
+        "requested_url": "https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-indicators/on-balance-volume-obv",
+        "final_url": "https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-indicators/on-balance-volume-obv",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "content_encoding": "identity",
+        "bytes": 775536,
+        "is_pdf_magic": false,
+        "is_html": true,
+        "html_title": "On Balance Volume (OBV) | ChartSchool | StockCharts.com",
+        "denial_or_error_markers": false,
+        "availability": "AVAILABLE_HTML_BYTES",
+        "checked_at_utc": "2026-12-23T05:44:35.706120Z",
+        "response_hash_status": "TRANSIENT_DIAGNOSTIC_ONLY_NOT_DURABLE_ARCHIVE",
+        "captured_response_body_committed": false
+      },
+      "current_response_digest_not_archive": "sha256:46eadaf5c3738abba4eccc82b89d98cb4e5a457806813f7f15e7e1488b557b1f",
+      "current_response_digest_label": "TRANSIENT_DIAGNOSTIC_ONLY_NOT_A_DURABLE_ARCHIVE_HASH",
+      "durable_artifact": null,
+      "archive_hash_reconciliation": {
+        "historical_registry_archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+        "record_reference_hashes_before": [
+          "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd"
+        ],
+        "record_reference_hashes_after": [
+          ""
+        ],
+        "historical_registry_hash_meaning": "local phase4_source_evidence.md note digest; not source bytes",
+        "effective_source_artifact_status": "UNRESOLVED_DURABLE_ARTIFACT_MISSING"
+      },
+      "retrieval_time_reconciliation": {
+        "historical_registry_retrieved_at_utc": "2026-12-09",
+        "record_reference_values": [
+          "2026-12-09"
+        ],
+        "capture_timestamp_variants": [],
+        "action": "Preserve original retrieval values; no new retrieval time inferred from transient check."
+      },
+      "scope_quality_registry_consistency": {
+        "record_scope_variant_count": 1,
+        "record_quality_note_variant_count": 1,
+        "claim_specific_scope_differences_preserved": true,
+        "quality_notes_preserved_except_evidence_supported_S08_S10_archive_correction": true,
+        "historical_registry_snapshot_modified": false
+      },
+      "remediation_status": "UNRESOLVED_DURABLE_ARTIFACT_MISSING"
+    },
+    {
+      "source_id": "S-P4-07",
+      "historical_registry_entry": {
+        "source_id": "S-P4-07",
+        "title": "Spot WebSocket Market Streams",
+        "author_or_provider": "Binance",
+        "url": "https://developers.binance.com/en/docs/catalog/core-trading-spot-trading/api/ws-streams/~",
+        "source_type": "official_api_docs",
+        "published_at_utc": "",
+        "retrieved_at_utc": "2026-12-09",
+        "claim_scope": "Trade/aggregate trade fields and buyer-is-market-maker flag; trade-level flow versus Kline aggregate distinction",
+        "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+        "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+        "status": "DRAFT"
+      },
+      "original_published_location": "https://developers.binance.com/en/docs/catalog/core-trading-spot-trading/api/ws-streams/~",
+      "reference_identity_and_linkage": {
+        "reference_count": 11,
+        "record_level_and_claim_level_references_included": true,
+        "record_ids": [
+          "K-P4-005",
+          "K-P4-013"
+        ],
+        "claim_ids": [
+          "K-P4-005-C01",
+          "K-P4-005-C02",
+          "K-P4-005-C03",
+          "K-P4-005-C08",
+          "K-P4-005-C09",
+          "K-P4-013-C04",
+          "K-P4-013-C05",
+          "K-P4-013-C06",
+          "K-P4-013-C08"
+        ],
+        "claim_locators_present_count": 11
+      },
+      "current_url_check": {
+        "source_id": "S-P4-07",
+        "title": "Spot WebSocket Market Streams",
+        "requested_url": "https://developers.binance.com/en/docs/catalog/core-trading-spot-trading/api/ws-streams/~",
+        "final_url": "https://developers.binance.com/en/docs/catalog/core-trading-spot-trading/api/ws-streams/~",
+        "http_status": 202,
+        "content_type": "text/html; charset=UTF-8",
+        "content_encoding": "identity",
+        "bytes": 2105,
+        "is_pdf_magic": false,
+        "is_html": true,
+        "html_title": "",
+        "denial_or_error_markers": false,
+        "availability": "UNRESOLVED_RESPONSE",
+        "checked_at_utc": "2026-12-23T05:44:35.706120Z",
+        "response_hash_status": "TRANSIENT_DIAGNOSTIC_ONLY_NOT_DURABLE_ARCHIVE",
+        "captured_response_body_committed": false
+      },
+      "current_response_digest_not_archive": "sha256:8f5ea927fb634438e00c5ae0d85b4aa123527529f880f482020072adcbabd35e",
+      "current_response_digest_label": "TRANSIENT_DIAGNOSTIC_ONLY_NOT_A_DURABLE_ARCHIVE_HASH",
+      "durable_artifact": null,
+      "archive_hash_reconciliation": {
+        "historical_registry_archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+        "record_reference_hashes_before": [
+          "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd"
+        ],
+        "record_reference_hashes_after": [
+          ""
+        ],
+        "historical_registry_hash_meaning": "local phase4_source_evidence.md note digest; not source bytes",
+        "effective_source_artifact_status": "UNRESOLVED_DURABLE_ARTIFACT_MISSING"
+      },
+      "retrieval_time_reconciliation": {
+        "historical_registry_retrieved_at_utc": "2026-12-09",
+        "record_reference_values": [
+          "2026-12-09"
+        ],
+        "capture_timestamp_variants": [],
+        "action": "Preserve original retrieval values; no new retrieval time inferred from transient check."
+      },
+      "scope_quality_registry_consistency": {
+        "record_scope_variant_count": 1,
+        "record_quality_note_variant_count": 1,
+        "claim_specific_scope_differences_preserved": true,
+        "quality_notes_preserved_except_evidence_supported_S08_S10_archive_correction": true,
+        "historical_registry_snapshot_modified": false
+      },
+      "remediation_status": "UNRESOLVED_DURABLE_ARTIFACT_MISSING"
+    },
+    {
+      "source_id": "S-P4-08",
+      "historical_registry_entry": {
+        "source_id": "S-P4-08",
+        "title": "The Price Impact of Order Book Events",
+        "author_or_provider": "Cont, Kukanov & Stoikov",
+        "url": "https://arxiv.org/abs/1011.6402",
+        "source_type": "academic_paper",
+        "published_at_utc": "",
+        "retrieved_at_utc": "2026-12-09",
+        "claim_scope": "Sections 2.1-2.3 and 5; OFI definition, sample-specific result and caveat",
+        "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+        "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+        "status": "DRAFT"
+      },
+      "original_published_location": "https://arxiv.org/abs/1011.6402",
+      "reference_identity_and_linkage": {
+        "reference_count": 12,
+        "record_level_and_claim_level_references_included": true,
+        "record_ids": [
+          "K-P4-005",
+          "K-P4-006"
+        ],
+        "claim_ids": [
+          "K-P4-005-C04",
+          "K-P4-005-C05",
+          "K-P4-005-C06",
+          "K-P4-005-C08",
+          "K-P4-006-C02",
+          "K-P4-006-C03",
+          "K-P4-006-C04",
+          "K-P4-006-C05",
+          "K-P4-006-C06",
+          "K-P4-006-C10"
+        ],
+        "claim_locators_present_count": 12
+      },
+      "current_url_check": {
+        "source_id": "S-P4-08",
+        "title": "The Price Impact of Order Book Events",
+        "requested_url": "https://arxiv.org/abs/1011.6402",
+        "final_url": "https://arxiv.org/abs/1011.6402",
+        "http_status": 200,
+        "content_type": "",
+        "content_encoding": "identity",
+        "bytes": 41965,
+        "is_pdf_magic": false,
+        "is_html": true,
+        "html_title": "[1011.6402] The Price Impact of Order Book Events",
+        "denial_or_error_markers": false,
+        "availability": "AVAILABLE_HTML_BYTES",
+        "checked_at_utc": "2026-12-23T05:44:35.706120Z",
+        "response_hash_status": "TRANSIENT_DIAGNOSTIC_ONLY_NOT_DURABLE_ARCHIVE",
+        "captured_response_body_committed": false
+      },
+      "current_response_digest_not_archive": "sha256:3ca960ce15edbbb7a40078f6b80c163a76aa01feb366a13d551f2b8750539917",
+      "current_response_digest_label": "TRANSIENT_DIAGNOSTIC_ONLY_NOT_A_DURABLE_ARCHIVE_HASH",
+      "durable_artifact": {
+        "path": "phase4.2/provenance/phase4.2.4/source_captures/batch02/S-P4-08.response",
+        "sha256": "40d1d5f0baf7944a1b9f4c12d3644038e657acf4a3dfb500b2057c2269edd25f",
+        "bytes": 741640,
+        "media_check": "PDF source response; retained response body verified in prior investigation",
+        "retrieved_at_variants": [
+          "2026-12-15T11:48:32Z",
+          "2026-12-15T11:48:17Z",
+          "2026-12-17T08:08:10Z"
+        ],
+        "actual_sha256": "40d1d5f0baf7944a1b9f4c12d3644038e657acf4a3dfb500b2057c2269edd25f",
+        "actual_bytes": 741640
+      },
+      "archive_hash_reconciliation": {
+        "historical_registry_archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+        "record_reference_hashes_before": [
+          "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd"
+        ],
+        "record_reference_hashes_after": [
+          "sha256:40d1d5f0baf7944a1b9f4c12d3644038e657acf4a3dfb500b2057c2269edd25f"
+        ],
+        "historical_registry_hash_meaning": "local phase4_source_evidence.md note digest; not source bytes",
+        "effective_source_artifact_status": "DURABLE_SOURCE_RESPONSE_VERIFIED"
+      },
+      "retrieval_time_reconciliation": {
+        "historical_registry_retrieved_at_utc": "2026-12-09",
+        "record_reference_values": [
+          "2026-12-09"
+        ],
+        "capture_timestamp_variants": [
+          "2026-12-15T11:48:32Z",
+          "2026-12-15T11:48:17Z",
+          "2026-12-17T08:08:10Z"
+        ],
+        "action": "Preserve existing record timestamps; historical capture variants remain explicitly unresolved where conflicting."
+      },
+      "scope_quality_registry_consistency": {
+        "record_scope_variant_count": 1,
+        "record_quality_note_variant_count": 1,
+        "claim_specific_scope_differences_preserved": true,
+        "quality_notes_preserved_except_evidence_supported_S08_S10_archive_correction": true,
+        "historical_registry_snapshot_modified": false
+      },
+      "remediation_status": "DURABLE_SOURCE_RESPONSE_VERIFIED"
+    },
+    {
+      "source_id": "S-P4-09",
+      "historical_registry_entry": {
+        "source_id": "S-P4-09",
+        "title": "Market by Order FAQ",
+        "author_or_provider": "CME Group",
+        "url": "https://www.cmegroup.com/articles/faqs/market-by-order-mbo.html",
+        "source_type": "official_market_data_docs",
+        "published_at_utc": "",
+        "retrieved_at_utc": "2026-12-09",
+        "claim_scope": "MBP versus MBO data structure and scope",
+        "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+        "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+        "status": "DRAFT"
+      },
+      "original_published_location": "https://www.cmegroup.com/articles/faqs/market-by-order-mbo.html",
+      "reference_identity_and_linkage": {
+        "reference_count": 5,
+        "record_level_and_claim_level_references_included": true,
+        "record_ids": [
+          "K-P4-006"
+        ],
+        "claim_ids": [
+          "K-P4-006-C01",
+          "K-P4-006-C07",
+          "K-P4-006-C08",
+          "K-P4-006-C09"
+        ],
+        "claim_locators_present_count": 5
+      },
+      "current_url_check": {
+        "source_id": "S-P4-09",
+        "title": "Market by Order FAQ",
+        "requested_url": "https://www.cmegroup.com/articles/faqs/market-by-order-mbo.html",
+        "final_url": "https://www.cmegroup.com/articles/faqs/market-by-order-mbo.html",
+        "http_status": 200,
+        "content_type": "text/html; charset=UTF-8",
+        "content_encoding": "identity",
+        "bytes": 146957,
+        "is_pdf_magic": false,
+        "is_html": true,
+        "html_title": "Market by Order (MBO) - CME Group",
+        "denial_or_error_markers": false,
+        "availability": "AVAILABLE_HTML_BYTES",
+        "checked_at_utc": "2026-12-23T05:44:35.706120Z",
+        "response_hash_status": "TRANSIENT_DIAGNOSTIC_ONLY_NOT_DURABLE_ARCHIVE",
+        "captured_response_body_committed": false
+      },
+      "current_response_digest_not_archive": "sha256:f6baa165f062d69c9b8862d292ceb4e5e1de9974c536c660ff1821847a129664",
+      "current_response_digest_label": "TRANSIENT_DIAGNOSTIC_ONLY_NOT_A_DURABLE_ARCHIVE_HASH",
+      "durable_artifact": null,
+      "archive_hash_reconciliation": {
+        "historical_registry_archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+        "record_reference_hashes_before": [
+          "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd"
+        ],
+        "record_reference_hashes_after": [
+          ""
+        ],
+        "historical_registry_hash_meaning": "local phase4_source_evidence.md note digest; not source bytes",
+        "effective_source_artifact_status": "UNRESOLVED_DURABLE_ARTIFACT_MISSING"
+      },
+      "retrieval_time_reconciliation": {
+        "historical_registry_retrieved_at_utc": "2026-12-09",
+        "record_reference_values": [
+          "2026-12-09"
+        ],
+        "capture_timestamp_variants": [],
+        "action": "Preserve original retrieval values; no new retrieval time inferred from transient check."
+      },
+      "scope_quality_registry_consistency": {
+        "record_scope_variant_count": 1,
+        "record_quality_note_variant_count": 1,
+        "claim_specific_scope_differences_preserved": true,
+        "quality_notes_preserved_except_evidence_supported_S08_S10_archive_correction": true,
+        "historical_registry_snapshot_modified": false
+      },
+      "remediation_status": "UNRESOLVED_DURABLE_ARTIFACT_MISSING"
+    },
+    {
+      "source_id": "S-P4-10",
+      "historical_registry_entry": {
+        "source_id": "S-P4-10",
+        "title": "Other Timeframes and Data",
+        "author_or_provider": "TradingView",
+        "url": "https://www.tradingview.com/pine-script-docs/concepts/other-timeframes-and-data/",
+        "source_type": "official_software_docs",
+        "published_at_utc": "",
+        "retrieved_at_utc": "2026-12-09",
+        "claim_scope": "Higher-timeframe values, repainting and lookahead behavior in Pine",
+        "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+        "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+        "status": "DRAFT"
+      },
+      "original_published_location": "https://www.tradingview.com/pine-script-docs/concepts/other-timeframes-and-data/",
+      "reference_identity_and_linkage": {
+        "reference_count": 8,
+        "record_level_and_claim_level_references_included": true,
+        "record_ids": [
+          "K-P4-008"
+        ],
+        "claim_ids": [
+          "K-P4-008-C01",
+          "K-P4-008-C02",
+          "K-P4-008-C03",
+          "K-P4-008-C05",
+          "K-P4-008-C07",
+          "K-P4-008-C08",
+          "K-P4-008-C09"
+        ],
+        "claim_locators_present_count": 8
+      },
+      "current_url_check": {
+        "source_id": "S-P4-10",
+        "title": "Other Timeframes and Data",
+        "requested_url": "https://www.tradingview.com/pine-script-docs/concepts/other-timeframes-and-data/",
+        "final_url": "https://www.tradingview.com/pine-script-docs/concepts/other-timeframes-and-data/",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "content_encoding": "gzip",
+        "bytes": 96193,
+        "is_pdf_magic": false,
+        "is_html": true,
+        "html_title": "",
+        "denial_or_error_markers": false,
+        "availability": "AVAILABLE_HTML_BYTES",
+        "checked_at_utc": "2026-12-23T05:44:35.706120Z",
+        "response_hash_status": "TRANSIENT_DIAGNOSTIC_ONLY_NOT_DURABLE_ARCHIVE",
+        "captured_response_body_committed": false
+      },
+      "current_response_digest_not_archive": "sha256:66316b922432d9b8e637bcfb0195b896a429283ddcd0006209c5dd02ba944362",
+      "current_response_digest_label": "TRANSIENT_DIAGNOSTIC_ONLY_NOT_A_DURABLE_ARCHIVE_HASH",
+      "durable_artifact": {
+        "path": "phase4.2/provenance/phase4.2.4/source_captures/batch02/S-P4-10.response",
+        "sha256": "1eb26a54ffd5b84ab5d06d6d99b9f3202299970a68ebcb53630c595a60b7b7d8",
+        "bytes": 96173,
+        "media_check": "gzip-compressed response bytes as received; not decompressed/rendered text",
+        "retrieved_at_variants": [
+          "2026-12-15T11:48:32Z",
+          "2026-12-15T11:48:17Z"
+        ],
+        "actual_sha256": "1eb26a54ffd5b84ab5d06d6d99b9f3202299970a68ebcb53630c595a60b7b7d8",
+        "actual_bytes": 96173
+      },
+      "archive_hash_reconciliation": {
+        "historical_registry_archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+        "record_reference_hashes_before": [
+          "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd"
+        ],
+        "record_reference_hashes_after": [
+          "sha256:1eb26a54ffd5b84ab5d06d6d99b9f3202299970a68ebcb53630c595a60b7b7d8"
+        ],
+        "historical_registry_hash_meaning": "local phase4_source_evidence.md note digest; not source bytes",
+        "effective_source_artifact_status": "DURABLE_SOURCE_RESPONSE_VERIFIED"
+      },
+      "retrieval_time_reconciliation": {
+        "historical_registry_retrieved_at_utc": "2026-12-09",
+        "record_reference_values": [
+          "2026-12-09"
+        ],
+        "capture_timestamp_variants": [
+          "2026-12-15T11:48:32Z",
+          "2026-12-15T11:48:17Z"
+        ],
+        "action": "Preserve existing record timestamps; historical capture variants remain explicitly unresolved where conflicting."
+      },
+      "scope_quality_registry_consistency": {
+        "record_scope_variant_count": 1,
+        "record_quality_note_variant_count": 1,
+        "claim_specific_scope_differences_preserved": true,
+        "quality_notes_preserved_except_evidence_supported_S08_S10_archive_correction": true,
+        "historical_registry_snapshot_modified": false
+      },
+      "remediation_status": "DURABLE_SOURCE_RESPONSE_VERIFIED"
+    },
+    {
+      "source_id": "S-P4-11",
+      "historical_registry_entry": {
+        "source_id": "S-P4-11",
+        "title": "The Correlation Coefficient",
+        "author_or_provider": "Penn State STAT 414",
+        "url": "https://online.stat.psu.edu/stat414/Lesson18.html",
+        "source_type": "university_course",
+        "published_at_utc": "",
+        "retrieved_at_utc": "2026-12-09",
+        "claim_scope": "Independence versus zero correlation, lesson 18.3-18.5",
+        "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+        "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+        "status": "DRAFT"
+      },
+      "original_published_location": "https://online.stat.psu.edu/stat414/Lesson18.html",
+      "reference_identity_and_linkage": {
+        "reference_count": 6,
+        "record_level_and_claim_level_references_included": true,
+        "record_ids": [
+          "K-P4-009"
+        ],
+        "claim_ids": [
+          "K-P4-009-C01",
+          "K-P4-009-C02",
+          "K-P4-009-C03",
+          "K-P4-009-C04",
+          "K-P4-009-C05"
+        ],
+        "claim_locators_present_count": 6
+      },
+      "current_url_check": {
+        "source_id": "S-P4-11",
+        "title": "The Correlation Coefficient",
+        "requested_url": "https://online.stat.psu.edu/stat414/Lesson18.html",
+        "availability": "UNRESOLVED_FETCH_ERROR",
+        "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1001)>",
+        "checked_at_utc": "2026-12-23T05:44:35.706120Z",
+        "response_hash_status": "NO_RESPONSE_BODY_HASH",
+        "captured_response_body_committed": false
+      },
+      "current_response_digest_not_archive": "",
+      "current_response_digest_label": "NO_BODY_HASH_AVAILABLE",
+      "durable_artifact": null,
+      "archive_hash_reconciliation": {
+        "historical_registry_archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+        "record_reference_hashes_before": [
+          "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd"
+        ],
+        "record_reference_hashes_after": [
+          ""
+        ],
+        "historical_registry_hash_meaning": "local phase4_source_evidence.md note digest; not source bytes",
+        "effective_source_artifact_status": "UNRESOLVED_DURABLE_ARTIFACT_MISSING"
+      },
+      "retrieval_time_reconciliation": {
+        "historical_registry_retrieved_at_utc": "2026-12-09",
+        "record_reference_values": [
+          "2026-12-09"
+        ],
+        "capture_timestamp_variants": [],
+        "action": "Preserve original retrieval values; no new retrieval time inferred from transient check."
+      },
+      "scope_quality_registry_consistency": {
+        "record_scope_variant_count": 1,
+        "record_quality_note_variant_count": 1,
+        "claim_specific_scope_differences_preserved": true,
+        "quality_notes_preserved_except_evidence_supported_S08_S10_archive_correction": true,
+        "historical_registry_snapshot_modified": false
+      },
+      "remediation_status": "UNRESOLVED_DURABLE_ARTIFACT_MISSING"
+    },
+    {
+      "source_id": "S-P4-12",
+      "historical_registry_entry": {
+        "source_id": "S-P4-12",
+        "title": "A Reality Check for Data Snooping",
+        "author_or_provider": "Halbert White",
+        "url": "https://www.ssc.wisc.edu/~bhansen/718/White2000.pdf",
+        "source_type": "academic_paper",
+        "published_at_utc": "",
+        "retrieved_at_utc": "2026-12-09",
+        "claim_scope": "Specification search adjustment and scope assumptions",
+        "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+        "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+        "status": "DRAFT"
+      },
+      "original_published_location": "https://www.ssc.wisc.edu/~bhansen/718/White2000.pdf",
+      "reference_identity_and_linkage": {
+        "reference_count": 5,
+        "record_level_and_claim_level_references_included": true,
+        "record_ids": [
+          "K-P4-010"
+        ],
+        "claim_ids": [
+          "K-P4-010-C01",
+          "K-P4-010-C02",
+          "K-P4-010-C05",
+          "K-P4-010-C08"
+        ],
+        "claim_locators_present_count": 5
+      },
+      "current_url_check": {
+        "source_id": "S-P4-12",
+        "title": "A Reality Check for Data Snooping",
+        "requested_url": "https://www.ssc.wisc.edu/~bhansen/718/White2000.pdf",
+        "final_url": "https://users.ssc.wisc.edu/~behansen/718/White2000.pdf",
+        "http_status": 200,
+        "content_type": "application/pdf",
+        "content_encoding": "identity",
+        "bytes": 259584,
+        "is_pdf_magic": true,
+        "is_html": false,
+        "html_title": "",
+        "denial_or_error_markers": false,
+        "availability": "AVAILABLE_PDF_BYTES",
+        "checked_at_utc": "2026-12-23T05:44:35.706120Z",
+        "response_hash_status": "TRANSIENT_DIAGNOSTIC_ONLY_NOT_DURABLE_ARCHIVE",
+        "captured_response_body_committed": false
+      },
+      "current_response_digest_not_archive": "sha256:675eb3226dee3af4dfa8089410f9bbf0a2798c7b58985c8334c42fb4983a9743",
+      "current_response_digest_label": "TRANSIENT_DIAGNOSTIC_ONLY_NOT_A_DURABLE_ARCHIVE_HASH",
+      "durable_artifact": null,
+      "archive_hash_reconciliation": {
+        "historical_registry_archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+        "record_reference_hashes_before": [
+          "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd"
+        ],
+        "record_reference_hashes_after": [
+          ""
+        ],
+        "historical_registry_hash_meaning": "local phase4_source_evidence.md note digest; not source bytes",
+        "effective_source_artifact_status": "UNRESOLVED_DURABLE_ARTIFACT_MISSING"
+      },
+      "retrieval_time_reconciliation": {
+        "historical_registry_retrieved_at_utc": "2026-12-09",
+        "record_reference_values": [
+          "2026-12-09"
+        ],
+        "capture_timestamp_variants": [],
+        "action": "Preserve original retrieval values; no new retrieval time inferred from transient check."
+      },
+      "scope_quality_registry_consistency": {
+        "record_scope_variant_count": 1,
+        "record_quality_note_variant_count": 1,
+        "claim_specific_scope_differences_preserved": true,
+        "quality_notes_preserved_except_evidence_supported_S08_S10_archive_correction": true,
+        "historical_registry_snapshot_modified": false
+      },
+      "remediation_status": "UNRESOLVED_DURABLE_ARTIFACT_MISSING"
+    },
+    {
+      "source_id": "S-P4-13",
+      "historical_registry_entry": {
+        "source_id": "S-P4-13",
+        "title": "The Probability of Backtest Overfitting",
+        "author_or_provider": "Bailey et al.",
+        "url": "https://www.davidhbailey.com/dhbpapers/backtest-prob.pdf",
+        "source_type": "academic_paper",
+        "published_at_utc": "",
+        "retrieved_at_utc": "2026-12-09",
+        "claim_scope": "PBO definitions and CSCV procedure",
+        "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+        "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+        "status": "DRAFT"
+      },
+      "original_published_location": "https://www.davidhbailey.com/dhbpapers/backtest-prob.pdf",
+      "reference_identity_and_linkage": {
+        "reference_count": 7,
+        "record_level_and_claim_level_references_included": true,
+        "record_ids": [
+          "K-P4-010"
+        ],
+        "claim_ids": [
+          "K-P4-010-C03",
+          "K-P4-010-C04",
+          "K-P4-010-C05",
+          "K-P4-010-C06",
+          "K-P4-010-C07",
+          "K-P4-010-C08"
+        ],
+        "claim_locators_present_count": 7
+      },
+      "current_url_check": {
+        "source_id": "S-P4-13",
+        "title": "The Probability of Backtest Overfitting",
+        "requested_url": "https://www.davidhbailey.com/dhbpapers/backtest-prob.pdf",
+        "final_url": "https://www.davidhbailey.com/dhbpapers/backtest-prob.pdf",
+        "http_status": 200,
+        "content_type": "application/pdf",
+        "content_encoding": "identity",
+        "bytes": 1145522,
+        "is_pdf_magic": true,
+        "is_html": false,
+        "html_title": "",
+        "denial_or_error_markers": false,
+        "availability": "AVAILABLE_PDF_BYTES",
+        "checked_at_utc": "2026-12-23T05:44:35.706120Z",
+        "response_hash_status": "TRANSIENT_DIAGNOSTIC_ONLY_NOT_DURABLE_ARCHIVE",
+        "captured_response_body_committed": false
+      },
+      "current_response_digest_not_archive": "sha256:d8bfbadaaedb430d9dec929646d92f3580fdf18238f34121ae7738fa1c69a63d",
+      "current_response_digest_label": "TRANSIENT_DIAGNOSTIC_ONLY_NOT_A_DURABLE_ARCHIVE_HASH",
+      "durable_artifact": null,
+      "archive_hash_reconciliation": {
+        "historical_registry_archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+        "record_reference_hashes_before": [
+          "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd"
+        ],
+        "record_reference_hashes_after": [
+          ""
+        ],
+        "historical_registry_hash_meaning": "local phase4_source_evidence.md note digest; not source bytes",
+        "effective_source_artifact_status": "UNRESOLVED_DURABLE_ARTIFACT_MISSING"
+      },
+      "retrieval_time_reconciliation": {
+        "historical_registry_retrieved_at_utc": "2026-12-09",
+        "record_reference_values": [
+          "2026-12-09"
+        ],
+        "capture_timestamp_variants": [],
+        "action": "Preserve original retrieval values; no new retrieval time inferred from transient check."
+      },
+      "scope_quality_registry_consistency": {
+        "record_scope_variant_count": 1,
+        "record_quality_note_variant_count": 1,
+        "claim_specific_scope_differences_preserved": true,
+        "quality_notes_preserved_except_evidence_supported_S08_S10_archive_correction": true,
+        "historical_registry_snapshot_modified": false
+      },
+      "remediation_status": "UNRESOLVED_DURABLE_ARTIFACT_MISSING"
+    },
+    {
+      "source_id": "S-P4-14",
+      "historical_registry_entry": {
+        "source_id": "S-P4-14",
+        "title": "ALFRED API",
+        "author_or_provider": "Federal Reserve Bank of St. Louis",
+        "url": "https://fred.stlouisfed.org/docs/api/fred/alfred.html",
+        "source_type": "official_data_docs",
+        "published_at_utc": "",
+        "retrieved_at_utc": "2026-12-09",
+        "claim_scope": "Real-time periods and revised economic-data vintages",
+        "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+        "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+        "status": "DRAFT"
+      },
+      "original_published_location": "https://fred.stlouisfed.org/docs/api/fred/alfred.html",
+      "reference_identity_and_linkage": {
+        "reference_count": 5,
+        "record_level_and_claim_level_references_included": true,
+        "record_ids": [
+          "K-P4-011"
+        ],
+        "claim_ids": [
+          "K-P4-011-C01",
+          "K-P4-011-C05",
+          "K-P4-011-C06",
+          "K-P4-011-C07"
+        ],
+        "claim_locators_present_count": 5
+      },
+      "current_url_check": {
+        "source_id": "S-P4-14",
+        "title": "ALFRED API",
+        "requested_url": "https://fred.stlouisfed.org/docs/api/fred/alfred.html",
+        "final_url": "https://fred.stlouisfed.org/docs/api/fred/alfred.html",
+        "http_status": 200,
+        "content_type": "text/html",
+        "content_encoding": "identity",
+        "bytes": 31742,
+        "is_pdf_magic": false,
+        "is_html": true,
+        "html_title": "St. Louis Fed Web Services: ALFRED&reg;",
+        "denial_or_error_markers": false,
+        "availability": "AVAILABLE_HTML_BYTES",
+        "checked_at_utc": "2026-12-23T05:44:35.706120Z",
+        "response_hash_status": "TRANSIENT_DIAGNOSTIC_ONLY_NOT_DURABLE_ARCHIVE",
+        "captured_response_body_committed": false
+      },
+      "current_response_digest_not_archive": "sha256:cbdf98a8a30758ab3e79287835f775ae3ee3da68335ba70f2d60eec703e62789",
+      "current_response_digest_label": "TRANSIENT_DIAGNOSTIC_ONLY_NOT_A_DURABLE_ARCHIVE_HASH",
+      "durable_artifact": null,
+      "archive_hash_reconciliation": {
+        "historical_registry_archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+        "record_reference_hashes_before": [
+          "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd"
+        ],
+        "record_reference_hashes_after": [
+          ""
+        ],
+        "historical_registry_hash_meaning": "local phase4_source_evidence.md note digest; not source bytes",
+        "effective_source_artifact_status": "UNRESOLVED_DURABLE_ARTIFACT_MISSING"
+      },
+      "retrieval_time_reconciliation": {
+        "historical_registry_retrieved_at_utc": "2026-12-09",
+        "record_reference_values": [
+          "2026-12-09"
+        ],
+        "capture_timestamp_variants": [],
+        "action": "Preserve original retrieval values; no new retrieval time inferred from transient check."
+      },
+      "scope_quality_registry_consistency": {
+        "record_scope_variant_count": 1,
+        "record_quality_note_variant_count": 1,
+        "claim_specific_scope_differences_preserved": true,
+        "quality_notes_preserved_except_evidence_supported_S08_S10_archive_correction": true,
+        "historical_registry_snapshot_modified": false
+      },
+      "remediation_status": "UNRESOLVED_DURABLE_ARTIFACT_MISSING"
+    },
+    {
+      "source_id": "S-P4-15",
+      "historical_registry_entry": {
+        "source_id": "S-P4-15",
+        "title": "Common Fields, Enums and Types",
+        "author_or_provider": "Databento",
+        "url": "https://databento.com/docs/conventions/common-fields-enums-types",
+        "source_type": "official_vendor_docs",
+        "published_at_utc": "",
+        "retrieved_at_utc": "2026-12-09",
+        "claim_scope": "Event/send/receive timestamps and provider-specific guarantees",
+        "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+        "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+        "status": "DRAFT"
+      },
+      "original_published_location": "https://databento.com/docs/conventions/common-fields-enums-types",
+      "reference_identity_and_linkage": {
+        "reference_count": 4,
+        "record_level_and_claim_level_references_included": true,
+        "record_ids": [
+          "K-P4-011"
+        ],
+        "claim_ids": [
+          "K-P4-011-C02",
+          "K-P4-011-C05",
+          "K-P4-011-C07"
+        ],
+        "claim_locators_present_count": 4
+      },
+      "current_url_check": {
+        "source_id": "S-P4-15",
+        "title": "Common Fields, Enums and Types",
+        "requested_url": "https://databento.com/docs/conventions/common-fields-enums-types",
+        "final_url": "https://databento.com/docs/conventions/common-fields-enums-types",
+        "http_status": 200,
+        "content_type": "text/html",
+        "content_encoding": "identity",
+        "bytes": 351902,
+        "is_pdf_magic": false,
+        "is_html": true,
+        "html_title": "Common fields, enums, and types | Databento Docs",
+        "denial_or_error_markers": false,
+        "availability": "AVAILABLE_HTML_BYTES",
+        "checked_at_utc": "2026-12-23T05:44:35.706120Z",
+        "response_hash_status": "TRANSIENT_DIAGNOSTIC_ONLY_NOT_DURABLE_ARCHIVE",
+        "captured_response_body_committed": false
+      },
+      "current_response_digest_not_archive": "sha256:198803e74ea6c77d5df2998fad61687b37ba82b0a1879c880b7280f4596bc901",
+      "current_response_digest_label": "TRANSIENT_DIAGNOSTIC_ONLY_NOT_A_DURABLE_ARCHIVE_HASH",
+      "durable_artifact": null,
+      "archive_hash_reconciliation": {
+        "historical_registry_archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+        "record_reference_hashes_before": [
+          "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd"
+        ],
+        "record_reference_hashes_after": [
+          ""
+        ],
+        "historical_registry_hash_meaning": "local phase4_source_evidence.md note digest; not source bytes",
+        "effective_source_artifact_status": "UNRESOLVED_DURABLE_ARTIFACT_MISSING"
+      },
+      "retrieval_time_reconciliation": {
+        "historical_registry_retrieved_at_utc": "2026-12-09",
+        "record_reference_values": [
+          "2026-12-09"
+        ],
+        "capture_timestamp_variants": [],
+        "action": "Preserve original retrieval values; no new retrieval time inferred from transient check."
+      },
+      "scope_quality_registry_consistency": {
+        "record_scope_variant_count": 1,
+        "record_quality_note_variant_count": 1,
+        "claim_specific_scope_differences_preserved": true,
+        "quality_notes_preserved_except_evidence_supported_S08_S10_archive_correction": true,
+        "historical_registry_snapshot_modified": false
+      },
+      "remediation_status": "UNRESOLVED_DURABLE_ARTIFACT_MISSING"
+    },
+    {
+      "source_id": "S-P4-16",
+      "historical_registry_entry": {
+        "source_id": "S-P4-16",
+        "title": "Missing Data, a Statistical Framework for Practice",
+        "author_or_provider": "Carpenter & Smuk",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7615108/",
+        "source_type": "academic_review",
+        "published_at_utc": "",
+        "retrieved_at_utc": "2026-12-09",
+        "claim_scope": "MCAR/MAR/MNAR definitions and limits of observed-data diagnostics",
+        "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+        "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+        "status": "DRAFT"
+      },
+      "original_published_location": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7615108/",
+      "reference_identity_and_linkage": {
+        "reference_count": 4,
+        "record_level_and_claim_level_references_included": true,
+        "record_ids": [
+          "K-P4-011"
+        ],
+        "claim_ids": [
+          "K-P4-011-C03",
+          "K-P4-011-C05",
+          "K-P4-011-C07"
+        ],
+        "claim_locators_present_count": 4
+      },
+      "current_url_check": {
+        "source_id": "S-P4-16",
+        "title": "Missing Data, a Statistical Framework for Practice",
+        "requested_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7615108/",
+        "final_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7615108/",
+        "http_status": 200,
+        "content_type": "",
+        "content_encoding": "identity",
+        "bytes": 378247,
+        "is_pdf_magic": false,
+        "is_html": true,
+        "html_title": "Missing data: A statistical framework for practice - PMC",
+        "denial_or_error_markers": false,
+        "availability": "AVAILABLE_HTML_BYTES",
+        "checked_at_utc": "2026-12-23T05:44:35.706120Z",
+        "response_hash_status": "TRANSIENT_DIAGNOSTIC_ONLY_NOT_DURABLE_ARCHIVE",
+        "captured_response_body_committed": false
+      },
+      "current_response_digest_not_archive": "sha256:acdac237b0617354594a7aed7bb80e3ab9a1a411f7a6b10743769693566ef8b5",
+      "current_response_digest_label": "TRANSIENT_DIAGNOSTIC_ONLY_NOT_A_DURABLE_ARCHIVE_HASH",
+      "durable_artifact": null,
+      "archive_hash_reconciliation": {
+        "historical_registry_archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+        "record_reference_hashes_before": [
+          "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd"
+        ],
+        "record_reference_hashes_after": [
+          ""
+        ],
+        "historical_registry_hash_meaning": "local phase4_source_evidence.md note digest; not source bytes",
+        "effective_source_artifact_status": "UNRESOLVED_DURABLE_ARTIFACT_MISSING"
+      },
+      "retrieval_time_reconciliation": {
+        "historical_registry_retrieved_at_utc": "2026-12-09",
+        "record_reference_values": [
+          "2026-12-09"
+        ],
+        "capture_timestamp_variants": [],
+        "action": "Preserve original retrieval values; no new retrieval time inferred from transient check."
+      },
+      "scope_quality_registry_consistency": {
+        "record_scope_variant_count": 1,
+        "record_quality_note_variant_count": 1,
+        "claim_specific_scope_differences_preserved": true,
+        "quality_notes_preserved_except_evidence_supported_S08_S10_archive_correction": true,
+        "historical_registry_snapshot_modified": false
+      },
+      "remediation_status": "UNRESOLVED_DURABLE_ARTIFACT_MISSING"
+    },
+    {
+      "source_id": "S-P4-17",
+      "historical_registry_entry": {
+        "source_id": "S-P4-17",
+        "title": "PROV-DM",
+        "author_or_provider": "W3C",
+        "url": "https://www.w3.org/TR/prov-dm/",
+        "source_type": "technical_standard",
+        "published_at_utc": "",
+        "retrieved_at_utc": "2026-12-09",
+        "claim_scope": "Entities, activities, agents and derivations in provenance",
+        "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+        "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+        "status": "DRAFT"
+      },
+      "original_published_location": "https://www.w3.org/TR/prov-dm/",
+      "reference_identity_and_linkage": {
+        "reference_count": 4,
+        "record_level_and_claim_level_references_included": true,
+        "record_ids": [
+          "K-P4-011"
+        ],
+        "claim_ids": [
+          "K-P4-011-C04",
+          "K-P4-011-C05",
+          "K-P4-011-C07"
+        ],
+        "claim_locators_present_count": 4
+      },
+      "current_url_check": {
+        "source_id": "S-P4-17",
+        "title": "PROV-DM",
+        "requested_url": "https://www.w3.org/TR/prov-dm/",
+        "final_url": "https://www.w3.org/TR/prov-dm/",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "content_encoding": "identity",
+        "bytes": 271572,
+        "is_pdf_magic": false,
+        "is_html": true,
+        "html_title": "PROV-DM: The PROV Data Model",
+        "denial_or_error_markers": false,
+        "availability": "AVAILABLE_HTML_BYTES",
+        "checked_at_utc": "2026-12-23T05:44:35.706120Z",
+        "response_hash_status": "TRANSIENT_DIAGNOSTIC_ONLY_NOT_DURABLE_ARCHIVE",
+        "captured_response_body_committed": false
+      },
+      "current_response_digest_not_archive": "sha256:5c925c21bc96c285b25017c3b90d82cf74251d07713b71fcb81ca60f873c9e88",
+      "current_response_digest_label": "TRANSIENT_DIAGNOSTIC_ONLY_NOT_A_DURABLE_ARCHIVE_HASH",
+      "durable_artifact": null,
+      "archive_hash_reconciliation": {
+        "historical_registry_archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+        "record_reference_hashes_before": [
+          "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd"
+        ],
+        "record_reference_hashes_after": [
+          ""
+        ],
+        "historical_registry_hash_meaning": "local phase4_source_evidence.md note digest; not source bytes",
+        "effective_source_artifact_status": "UNRESOLVED_DURABLE_ARTIFACT_MISSING"
+      },
+      "retrieval_time_reconciliation": {
+        "historical_registry_retrieved_at_utc": "2026-12-09",
+        "record_reference_values": [
+          "2026-12-09"
+        ],
+        "capture_timestamp_variants": [],
+        "action": "Preserve original retrieval values; no new retrieval time inferred from transient check."
+      },
+      "scope_quality_registry_consistency": {
+        "record_scope_variant_count": 1,
+        "record_quality_note_variant_count": 1,
+        "claim_specific_scope_differences_preserved": true,
+        "quality_notes_preserved_except_evidence_supported_S08_S10_archive_correction": true,
+        "historical_registry_snapshot_modified": false
+      },
+      "remediation_status": "UNRESOLVED_DURABLE_ARTIFACT_MISSING"
+    },
+    {
+      "source_id": "S-P4-18",
+      "historical_registry_entry": {
+        "source_id": "S-P4-18",
+        "title": "Stop Orders in Volatile Markets",
+        "author_or_provider": "FINRA",
+        "url": "https://www.finra.org/investors/insights/stop-orders-factors-consider-during-volatile-markets",
+        "source_type": "official_investor_guidance",
+        "published_at_utc": "",
+        "retrieved_at_utc": "2026-12-09",
+        "claim_scope": "Stop/stop-limit mechanics for U.S. equity context",
+        "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+        "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+        "status": "DRAFT"
+      },
+      "original_published_location": "https://www.finra.org/investors/insights/stop-orders-factors-consider-during-volatile-markets",
+      "reference_identity_and_linkage": {
+        "reference_count": 8,
+        "record_level_and_claim_level_references_included": true,
+        "record_ids": [
+          "K-P4-012"
+        ],
+        "claim_ids": [
+          "K-P4-012-C01",
+          "K-P4-012-C02",
+          "K-P4-012-C03",
+          "K-P4-012-C07",
+          "K-P4-012-C08",
+          "K-P4-012-C09",
+          "K-P4-012-C10"
+        ],
+        "claim_locators_present_count": 8
+      },
+      "current_url_check": {
+        "source_id": "S-P4-18",
+        "title": "Stop Orders in Volatile Markets",
+        "requested_url": "https://www.finra.org/investors/insights/stop-orders-factors-consider-during-volatile-markets",
+        "final_url": "https://www.finra.org/investors/insights/stop-orders-factors-consider-during-volatile-markets",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "content_encoding": "identity",
+        "bytes": 90774,
+        "is_pdf_magic": false,
+        "is_html": true,
+        "html_title": "Stop Orders: Factors to Consider During Volatile Markets | FINRA.org",
+        "denial_or_error_markers": false,
+        "availability": "AVAILABLE_HTML_BYTES",
+        "checked_at_utc": "2026-12-23T05:44:35.706120Z",
+        "response_hash_status": "TRANSIENT_DIAGNOSTIC_ONLY_NOT_DURABLE_ARCHIVE",
+        "captured_response_body_committed": false
+      },
+      "current_response_digest_not_archive": "sha256:31e97792bd91bfa760784b1f595991a6a4baa31c8c338e198a18b4829674f670",
+      "current_response_digest_label": "TRANSIENT_DIAGNOSTIC_ONLY_NOT_A_DURABLE_ARCHIVE_HASH",
+      "durable_artifact": null,
+      "archive_hash_reconciliation": {
+        "historical_registry_archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+        "record_reference_hashes_before": [
+          "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd"
+        ],
+        "record_reference_hashes_after": [
+          ""
+        ],
+        "historical_registry_hash_meaning": "local phase4_source_evidence.md note digest; not source bytes",
+        "effective_source_artifact_status": "UNRESOLVED_DURABLE_ARTIFACT_MISSING"
+      },
+      "retrieval_time_reconciliation": {
+        "historical_registry_retrieved_at_utc": "2026-12-09",
+        "record_reference_values": [
+          "2026-12-09"
+        ],
+        "capture_timestamp_variants": [],
+        "action": "Preserve original retrieval values; no new retrieval time inferred from transient check."
+      },
+      "scope_quality_registry_consistency": {
+        "record_scope_variant_count": 1,
+        "record_quality_note_variant_count": 1,
+        "claim_specific_scope_differences_preserved": true,
+        "quality_notes_preserved_except_evidence_supported_S08_S10_archive_correction": true,
+        "historical_registry_snapshot_modified": false
+      },
+      "remediation_status": "UNRESOLVED_DURABLE_ARTIFACT_MISSING"
+    },
+    {
+      "source_id": "S-P4-19",
+      "historical_registry_entry": {
+        "source_id": "S-P4-19",
+        "title": "A New Interpretation of Information Rate",
+        "author_or_provider": "J. L. Kelly Jr.",
+        "url": "https://www.princeton.edu/~wbialek/rome/refs/kelly_56.pdf",
+        "source_type": "academic_paper",
+        "published_at_utc": "",
+        "retrieved_at_utc": "2026-12-09",
+        "claim_scope": "Log-growth derivation and model assumptions",
+        "archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+        "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
+        "status": "DRAFT"
+      },
+      "original_published_location": "https://www.princeton.edu/~wbialek/rome/refs/kelly_56.pdf",
+      "reference_identity_and_linkage": {
+        "reference_count": 7,
+        "record_level_and_claim_level_references_included": true,
+        "record_ids": [
+          "K-P4-012"
+        ],
+        "claim_ids": [
+          "K-P4-012-C04",
+          "K-P4-012-C05",
+          "K-P4-012-C06",
+          "K-P4-012-C07",
+          "K-P4-012-C08",
+          "K-P4-012-C10"
+        ],
+        "claim_locators_present_count": 7
+      },
+      "current_url_check": {
+        "source_id": "S-P4-19",
+        "title": "A New Interpretation of Information Rate",
+        "requested_url": "https://www.princeton.edu/~wbialek/rome/refs/kelly_56.pdf",
+        "final_url": "https://www.princeton.edu/~wbialek/rome/refs/kelly_56.pdf",
+        "http_status": 200,
+        "content_type": "application/pdf",
+        "content_encoding": "identity",
+        "bytes": 102470,
+        "is_pdf_magic": true,
+        "is_html": false,
+        "html_title": "",
+        "denial_or_error_markers": false,
+        "availability": "AVAILABLE_PDF_BYTES",
+        "checked_at_utc": "2026-12-23T05:44:35.706120Z",
+        "response_hash_status": "TRANSIENT_DIAGNOSTIC_ONLY_NOT_DURABLE_ARCHIVE",
+        "captured_response_body_committed": false
+      },
+      "current_response_digest_not_archive": "sha256:d422b93805694672f64a1daacbc7396504d4718f55d115c45cd29afbc5a477bb",
+      "current_response_digest_label": "TRANSIENT_DIAGNOSTIC_ONLY_NOT_A_DURABLE_ARCHIVE_HASH",
+      "durable_artifact": null,
+      "archive_hash_reconciliation": {
+        "historical_registry_archive_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+        "record_reference_hashes_before": [
+          "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd"
+        ],
+        "record_reference_hashes_after": [
+          ""
+        ],
+        "historical_registry_hash_meaning": "local phase4_source_evidence.md note digest; not source bytes",
+        "effective_source_artifact_status": "UNRESOLVED_DURABLE_ARTIFACT_MISSING"
+      },
+      "retrieval_time_reconciliation": {
+        "historical_registry_retrieved_at_utc": "2026-12-09",
+        "record_reference_values": [
+          "2026-12-09"
+        ],
+        "capture_timestamp_variants": [],
+        "action": "Preserve original retrieval values; no new retrieval time inferred from transient check."
+      },
+      "scope_quality_registry_consistency": {
+        "record_scope_variant_count": 1,
+        "record_quality_note_variant_count": 1,
+        "claim_specific_scope_differences_preserved": true,
+        "quality_notes_preserved_except_evidence_supported_S08_S10_archive_correction": true,
+        "historical_registry_snapshot_modified": false
+      },
+      "remediation_status": "UNRESOLVED_DURABLE_ARTIFACT_MISSING"
+    }
+  ]
+}

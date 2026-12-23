@@ -27,14 +27,16 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Real-time periods and revised economic-data vintages",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "ALFRED API documentation, example paragraph under ALFRED: January 1990 US unemployment rate reported as 5.3% on 1990-02-02 and revised to 5.4% on 1996-03-08; retrieved primary-page passage in phase4.2/provenance/phase4.2.4/source_captures/batch03/verified_source_passages.md.",
           "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
         }
       ],
-      "unresolved_source_labels": [],
+      "unresolved_source_labels": [
+        "S-P4-14: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank"
+      ],
       "internal_refs": [],
       "source_claim_payload": {
         "claim": "ALFRED يؤرشف القيم مع فترات زمنية واقعية/نسخ الإصدار، ويعرض مثالاً لقيمة اقتصادية نُشرت ثم نُقحت؛ هذا مثال لبيانات اقتصادية محددة لا قاعدة لبيانات الأسواق.",
@@ -65,14 +67,16 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Event/send/receive timestamps and provider-specific guarantees",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "phase4_source_evidence.md، S-P4-15، السطور 91–95: “Timestamps” وحقول ts_event وts_in_delta وts_recv؛ تقرير Phase 4.1، السطور 39–40 يحدد مواضع الحقول دون أن يحل محل المرجع.",
           "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
         }
       ],
-      "unresolved_source_labels": [],
+      "unresolved_source_labels": [
+        "S-P4-15: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank"
+      ],
       "internal_refs": [],
       "source_claim_payload": {
         "claim": "Databento يميز حقول ts_event وts_in_delta وts_recv، وتختلف دلالة/نقطة قياس وقت الحدث بحسب بنية السوق؛ ضمانات هذه الحقول تخص Databento ولا تعرّف وقت استلام العميل.",
@@ -103,14 +107,16 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "MCAR/MAR/MNAR definitions and limits of observed-data diagnostics",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "phase4_source_evidence.md، S-P4-16، السطور 97–101: “Missing Data Mechanisms”، الجدول 1 والملحق A.1؛ تقرير Phase 4.1، السطور 40–41 يحدد الفقرة الخاصة بحدود التشخيص المرصود.",
           "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
         }
       ],
-      "unresolved_source_labels": [],
+      "unresolved_source_labels": [
+        "S-P4-16: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank"
+      ],
       "internal_refs": [],
       "source_claim_payload": {
         "claim": "MCAR وMAR وMNAR تصنيفات لآليات فقد معرفة بالنسبة إلى متغيرات محددة؛ لا تكفي اختبارات البيانات المرصودة وحدها لإثبات MAR.",
@@ -141,14 +147,16 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Entities, activities, agents and derivations in provenance",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "phase4_source_evidence.md، S-P4-17، السطور 103–107؛ الأقسام 5.1–5.2 من PROV-DM، و5.2.1 و5.3 كما حددها تقرير Phase 4.1، السطر 42.",
           "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
         }
       ],
-      "unresolved_source_labels": [],
+      "unresolved_source_labels": [
+        "S-P4-17: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank"
+      ],
       "internal_refs": [],
       "source_claim_payload": {
         "claim": "PROV-DM يتيح تمثيل الكيانات والأنشطة والوكلاء والاشتقاق/المسؤولية، ولا يجعل كل تفاصيل النشاط أو الاستخدام والتوليد إلزامية في أبسط تمثيل.",
@@ -179,7 +187,7 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Real-time periods and revised economic-data vintages",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "ALFRED API, description of real-time periods/vintages and the January 1990 unemployment example; captured passage in phase4.2/provenance/phase4.2.4/source_captures/batch03/verified_source_passages.md. Supports the economic-data vintage concept only, not local-receipt logging or a universal procedure.",
@@ -194,7 +202,7 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Event/send/receive timestamps and provider-specific guarantees",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "Databento, Common Fields, Enums and Types, “Timestamps” and the definitions of ts_event, ts_in_delta and ts_recv; supports provider-specific timestamp meanings only, not user-side receipt logging or a universal procedure.",
@@ -209,7 +217,7 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "MCAR/MAR/MNAR definitions and limits of observed-data diagnostics",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "Carpenter & Smuk, “Missing Data Mechanisms,” Table 1 and Appendix A.1; supports the model-dependent missingness concepts only, not an artifact-retention or point-in-time procedure.",
@@ -224,14 +232,19 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Entities, activities, agents and derivations in provenance",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "W3C PROV-DM, §§5.1–5.3, including §5.2.1; supports the provenance representation model only, not a mandatory complete record or performance guarantee.",
           "support_verdict": "PARTIAL_SUPPORT_NARROW"
         }
       ],
-      "unresolved_source_labels": [],
+      "unresolved_source_labels": [
+        "S-P4-14: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank",
+        "S-P4-15: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank",
+        "S-P4-16: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank",
+        "S-P4-17: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank"
+      ],
       "internal_refs": [],
       "source_claim_payload": {
         "claim": "حفظ نسخة/معرّف artifact عند القرار وتسجيل وقت الاستلام المحلي وطريقة الاشتقاق إجراء ضبط مقترح؛ لا تنص المراجع على وجوبه العام ولا تثبت وحدها أنه يضمن سلامة اختبار point-in-time.",
@@ -263,14 +276,16 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Real-time periods and revised economic-data vintages",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "pr8_source_registry.csv، صف S-P4-14، حقلا archive_hash وquality_notes؛ ويكرر سجل الأدلة المحلي هذا التحذير في السطر 3.",
           "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
         }
       ],
-      "unresolved_source_labels": [],
+      "unresolved_source_labels": [
+        "S-P4-14: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank"
+      ],
       "internal_refs": [],
       "source_claim_payload": {
         "claim": "البصمة SHA-256 المدرجة في سجل PR #8 تخص مذكرة الأدلة المحلية، لا بايتات المصدر الخارجي.",
@@ -301,7 +316,7 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Real-time periods and revised economic-data vintages",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "ALFRED API, description of real-time periods/vintages and the January 1990 unemployment example; captured passage in phase4.2/provenance/phase4.2.4/source_captures/batch03/verified_source_passages.md. Supports the economic-data vintage concept only, not local-receipt logging or a universal procedure.",
@@ -316,7 +331,7 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Event/send/receive timestamps and provider-specific guarantees",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "Databento, Common Fields, Enums and Types, “Timestamps” and the definitions of ts_event, ts_in_delta and ts_recv; supports provider-specific timestamp meanings only, not user-side receipt logging or a universal procedure.",
@@ -331,7 +346,7 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "MCAR/MAR/MNAR definitions and limits of observed-data diagnostics",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "Carpenter & Smuk, “Missing Data Mechanisms,” Table 1 and Appendix A.1; supports the model-dependent missingness concepts only, not an artifact-retention or point-in-time procedure.",
@@ -346,14 +361,19 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Entities, activities, agents and derivations in provenance",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "W3C PROV-DM, §§5.1–5.3, including §5.2.1; supports the provenance representation model only, not a mandatory complete record or performance guarantee.",
           "support_verdict": "PARTIAL_SUPPORT_NARROW"
         }
       ],
-      "unresolved_source_labels": [],
+      "unresolved_source_labels": [
+        "S-P4-14: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank",
+        "S-P4-15: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank",
+        "S-P4-16: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank",
+        "S-P4-17: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank"
+      ],
       "internal_refs": [],
       "source_claim_payload": {
         "claim": "المراجع الأربعة لا تقدم مخططاً موحداً لكل منصات السوق/الكريبتو ولا نتيجة تحقق تجريبية تثبت أثر هذه الممارسات على الأداء أو الربحية.",
@@ -426,7 +446,7 @@
       "published_at_utc": "",
       "retrieved_at_utc": "2026-12-09",
       "registry_claim_scope": "Real-time periods and revised economic-data vintages",
-      "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "archive_hash": "",
       "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
       "registry_status": "DRAFT",
       "claim_locator": "RECORD_LEVEL_ONLY: PR8 source_ids; not assigned to an individual claim",
@@ -441,7 +461,7 @@
       "published_at_utc": "",
       "retrieved_at_utc": "2026-12-09",
       "registry_claim_scope": "Event/send/receive timestamps and provider-specific guarantees",
-      "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "archive_hash": "",
       "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
       "registry_status": "DRAFT",
       "claim_locator": "RECORD_LEVEL_ONLY: PR8 source_ids; not assigned to an individual claim",
@@ -456,7 +476,7 @@
       "published_at_utc": "",
       "retrieved_at_utc": "2026-12-09",
       "registry_claim_scope": "MCAR/MAR/MNAR definitions and limits of observed-data diagnostics",
-      "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "archive_hash": "",
       "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
       "registry_status": "DRAFT",
       "claim_locator": "RECORD_LEVEL_ONLY: PR8 source_ids; not assigned to an individual claim",
@@ -471,7 +491,7 @@
       "published_at_utc": "",
       "retrieved_at_utc": "2026-12-09",
       "registry_claim_scope": "Entities, activities, agents and derivations in provenance",
-      "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "archive_hash": "",
       "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
       "registry_status": "DRAFT",
       "claim_locator": "RECORD_LEVEL_ONLY: PR8 source_ids; not assigned to an individual claim",

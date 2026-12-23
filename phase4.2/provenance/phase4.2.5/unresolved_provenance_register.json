@@ -1,0 +1,510 @@
+{
+  "phase": "4.2.5",
+  "source_count": 17,
+  "affected_reference_count": 146,
+  "entries": [
+    {
+      "source_id": "S-P4-01",
+      "title": "CME Chart Types",
+      "published_location": "https://www.cmegroup.com/education/courses/technical-analysis/chart-types-candlestick-line-bar",
+      "current_availability": "AVAILABLE_HTML_BYTES",
+      "current_http_status": 200,
+      "current_check_at_utc": "2026-12-23T05:44:35.706120Z",
+      "transient_response_digest": "sha256:7ad57bff063e9e8ab0325c4c50e2bc04d28c9d312c4119146fa54a998d66a27a",
+      "transient_digest_is_not_archive": true,
+      "historical_registry_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+      "historical_registry_hash_meaning": "local evidence-note digest; not publisher bytes",
+      "archive_hash_after": "",
+      "affected_reference_count": 8,
+      "affected_record_ids": [
+        "K-P4-001",
+        "K-P4-002"
+      ],
+      "affected_claim_ids": [
+        "K-P4-001-C01",
+        "K-P4-001-C02",
+        "K-P4-001-C05",
+        "K-P4-001-C09",
+        "K-P4-002-C01",
+        "K-P4-002-C03"
+      ],
+      "claim_unresolved_label_representation": "source_id and explicit non-archival reason in schema-valid unresolved_source_labels string array",
+      "reason_unresolved": "No retained exact publisher response bytes support a publisher-byte SHA-256. Current fetch metadata is a transient check only; any body hash is not copied into archive_hash.",
+      "next_evidence_needed": "Retain and validate exact publisher response bytes or an authenticated, durable source artifact with a documented representation and timestamp. A screenshot/excerpt/local note alone does not qualify as publisher-byte archive evidence."
+    },
+    {
+      "source_id": "S-P4-02",
+      "title": "Foundations of Technical Analysis",
+      "published_location": "https://www.nber.org/system/files/working_papers/w7613/w7613.pdf",
+      "current_availability": "UNRESOLVED_HTTP_ERROR",
+      "current_http_status": 403,
+      "current_check_at_utc": "2026-12-23T05:44:35.706120Z",
+      "transient_response_digest": "",
+      "transient_digest_is_not_archive": true,
+      "historical_registry_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+      "historical_registry_hash_meaning": "local evidence-note digest; not publisher bytes",
+      "archive_hash_after": "",
+      "affected_reference_count": 10,
+      "affected_record_ids": [
+        "K-P4-001",
+        "K-P4-009"
+      ],
+      "affected_claim_ids": [
+        "K-P4-001-C03",
+        "K-P4-001-C04",
+        "K-P4-001-C05",
+        "K-P4-001-C06",
+        "K-P4-001-C07",
+        "K-P4-001-C08",
+        "K-P4-001-C09",
+        "K-P4-009-C06"
+      ],
+      "claim_unresolved_label_representation": "source_id and explicit non-archival reason in schema-valid unresolved_source_labels string array",
+      "reason_unresolved": "No retained exact publisher response bytes support a publisher-byte SHA-256. Current fetch metadata is a transient check only; any body hash is not copied into archive_hash.",
+      "next_evidence_needed": "Retain and validate exact publisher response bytes or an authenticated, durable source artifact with a documented representation and timestamp. A screenshot/excerpt/local note alone does not qualify as publisher-byte archive evidence."
+    },
+    {
+      "source_id": "S-P4-03",
+      "title": "Spot REST Market API",
+      "published_location": "https://developers.binance.com/en/docs/catalog/core-trading-spot-trading/api/rest-api/market",
+      "current_availability": "UNRESOLVED_RESPONSE",
+      "current_http_status": 202,
+      "current_check_at_utc": "2026-12-23T05:44:35.706120Z",
+      "transient_response_digest": "sha256:4e90ed26d6a7ad91254ae9bfcf0348aebbc1e026316790bd050f61132d009575",
+      "transient_digest_is_not_archive": true,
+      "historical_registry_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+      "historical_registry_hash_meaning": "local evidence-note digest; not publisher bytes",
+      "archive_hash_after": "",
+      "affected_reference_count": 34,
+      "affected_record_ids": [
+        "K-P4-002",
+        "K-P4-003",
+        "K-P4-004",
+        "K-P4-005",
+        "K-P4-007",
+        "K-P4-008",
+        "K-P4-013"
+      ],
+      "affected_claim_ids": [
+        "K-P4-002-C02",
+        "K-P4-002-C03",
+        "K-P4-002-C04",
+        "K-P4-002-C05",
+        "K-P4-002-C06",
+        "K-P4-002-C07",
+        "K-P4-003-C03",
+        "K-P4-003-C05",
+        "K-P4-003-C06",
+        "K-P4-003-C08",
+        "K-P4-005-C07",
+        "K-P4-005-C08",
+        "K-P4-007-C05",
+        "K-P4-007-C06",
+        "K-P4-007-C08",
+        "K-P4-007-C09",
+        "K-P4-008-C04",
+        "K-P4-008-C06",
+        "K-P4-008-C07",
+        "K-P4-008-C08",
+        "K-P4-008-C09",
+        "K-P4-013-C01",
+        "K-P4-013-C02",
+        "K-P4-013-C03",
+        "K-P4-013-C04",
+        "K-P4-013-C07",
+        "K-P4-013-C08"
+      ],
+      "claim_unresolved_label_representation": "source_id and explicit non-archival reason in schema-valid unresolved_source_labels string array",
+      "reason_unresolved": "No retained exact publisher response bytes support a publisher-byte SHA-256. Current fetch metadata is a transient check only; any body hash is not copied into archive_hash.",
+      "next_evidence_needed": "Retain and validate exact publisher response bytes or an authenticated, durable source artifact with a documented representation and timestamp. A screenshot/excerpt/local note alone does not qualify as publisher-byte archive evidence."
+    },
+    {
+      "source_id": "S-P4-04",
+      "title": "DataFrame.resample",
+      "published_location": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.resample.html",
+      "current_availability": "AVAILABLE_HTML_BYTES",
+      "current_http_status": 200,
+      "current_check_at_utc": "2026-12-23T05:44:35.706120Z",
+      "transient_response_digest": "sha256:39751a52a6687c1b7177648a7541b281dce61f6e6a9d892c3fa038d12ef9dc58",
+      "transient_digest_is_not_archive": true,
+      "historical_registry_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+      "historical_registry_hash_meaning": "local evidence-note digest; not publisher bytes",
+      "archive_hash_after": "",
+      "affected_reference_count": 10,
+      "affected_record_ids": [
+        "K-P4-007"
+      ],
+      "affected_claim_ids": [
+        "K-P4-007-C01",
+        "K-P4-007-C02",
+        "K-P4-007-C03",
+        "K-P4-007-C04",
+        "K-P4-007-C06",
+        "K-P4-007-C07",
+        "K-P4-007-C08",
+        "K-P4-007-C09",
+        "K-P4-007-C10"
+      ],
+      "claim_unresolved_label_representation": "source_id and explicit non-archival reason in schema-valid unresolved_source_labels string array",
+      "reason_unresolved": "No retained exact publisher response bytes support a publisher-byte SHA-256. Current fetch metadata is a transient check only; any body hash is not copied into archive_hash.",
+      "next_evidence_needed": "Retain and validate exact publisher response bytes or an authenticated, durable source artifact with a documented representation and timestamp. A screenshot/excerpt/local note alone does not qualify as publisher-byte archive evidence."
+    },
+    {
+      "source_id": "S-P4-05",
+      "title": "What Is Volume?",
+      "published_location": "https://www.cmegroup.com/education/courses/introduction-to-futures/what-is-volume",
+      "current_availability": "AVAILABLE_HTML_BYTES",
+      "current_http_status": 200,
+      "current_check_at_utc": "2026-12-23T05:44:35.706120Z",
+      "transient_response_digest": "sha256:79cc2ec68e4645ab51753cd42fa3e0c693147fb1633a25022ac7a1dfb3f84b12",
+      "transient_digest_is_not_archive": true,
+      "historical_registry_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+      "historical_registry_hash_meaning": "local evidence-note digest; not publisher bytes",
+      "archive_hash_after": "",
+      "affected_reference_count": 8,
+      "affected_record_ids": [
+        "K-P4-003"
+      ],
+      "affected_claim_ids": [
+        "K-P4-003-C01",
+        "K-P4-003-C02",
+        "K-P4-003-C04",
+        "K-P4-003-C05",
+        "K-P4-003-C06",
+        "K-P4-003-C07",
+        "K-P4-003-C08"
+      ],
+      "claim_unresolved_label_representation": "source_id and explicit non-archival reason in schema-valid unresolved_source_labels string array",
+      "reason_unresolved": "No retained exact publisher response bytes support a publisher-byte SHA-256. Current fetch metadata is a transient check only; any body hash is not copied into archive_hash.",
+      "next_evidence_needed": "Retain and validate exact publisher response bytes or an authenticated, durable source artifact with a documented representation and timestamp. A screenshot/excerpt/local note alone does not qualify as publisher-byte archive evidence."
+    },
+    {
+      "source_id": "S-P4-06",
+      "title": "On-Balance Volume",
+      "published_location": "https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-indicators/on-balance-volume-obv",
+      "current_availability": "AVAILABLE_HTML_BYTES",
+      "current_http_status": 200,
+      "current_check_at_utc": "2026-12-23T05:44:35.706120Z",
+      "transient_response_digest": "sha256:46eadaf5c3738abba4eccc82b89d98cb4e5a457806813f7f15e7e1488b557b1f",
+      "transient_digest_is_not_archive": true,
+      "historical_registry_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+      "historical_registry_hash_meaning": "local evidence-note digest; not publisher bytes",
+      "archive_hash_after": "",
+      "affected_reference_count": 10,
+      "affected_record_ids": [
+        "K-P4-004"
+      ],
+      "affected_claim_ids": [
+        "K-P4-004-C01",
+        "K-P4-004-C02",
+        "K-P4-004-C03",
+        "K-P4-004-C04",
+        "K-P4-004-C05",
+        "K-P4-004-C06",
+        "K-P4-004-C07",
+        "K-P4-004-C08",
+        "K-P4-004-C09"
+      ],
+      "claim_unresolved_label_representation": "source_id and explicit non-archival reason in schema-valid unresolved_source_labels string array",
+      "reason_unresolved": "No retained exact publisher response bytes support a publisher-byte SHA-256. Current fetch metadata is a transient check only; any body hash is not copied into archive_hash.",
+      "next_evidence_needed": "Retain and validate exact publisher response bytes or an authenticated, durable source artifact with a documented representation and timestamp. A screenshot/excerpt/local note alone does not qualify as publisher-byte archive evidence."
+    },
+    {
+      "source_id": "S-P4-07",
+      "title": "Spot WebSocket Market Streams",
+      "published_location": "https://developers.binance.com/en/docs/catalog/core-trading-spot-trading/api/ws-streams/~",
+      "current_availability": "UNRESOLVED_RESPONSE",
+      "current_http_status": 202,
+      "current_check_at_utc": "2026-12-23T05:44:35.706120Z",
+      "transient_response_digest": "sha256:8f5ea927fb634438e00c5ae0d85b4aa123527529f880f482020072adcbabd35e",
+      "transient_digest_is_not_archive": true,
+      "historical_registry_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+      "historical_registry_hash_meaning": "local evidence-note digest; not publisher bytes",
+      "archive_hash_after": "",
+      "affected_reference_count": 11,
+      "affected_record_ids": [
+        "K-P4-005",
+        "K-P4-013"
+      ],
+      "affected_claim_ids": [
+        "K-P4-005-C01",
+        "K-P4-005-C02",
+        "K-P4-005-C03",
+        "K-P4-005-C08",
+        "K-P4-005-C09",
+        "K-P4-013-C04",
+        "K-P4-013-C05",
+        "K-P4-013-C06",
+        "K-P4-013-C08"
+      ],
+      "claim_unresolved_label_representation": "source_id and explicit non-archival reason in schema-valid unresolved_source_labels string array",
+      "reason_unresolved": "No retained exact publisher response bytes support a publisher-byte SHA-256. Current fetch metadata is a transient check only; any body hash is not copied into archive_hash.",
+      "next_evidence_needed": "Retain and validate exact publisher response bytes or an authenticated, durable source artifact with a documented representation and timestamp. A screenshot/excerpt/local note alone does not qualify as publisher-byte archive evidence."
+    },
+    {
+      "source_id": "S-P4-09",
+      "title": "Market by Order FAQ",
+      "published_location": "https://www.cmegroup.com/articles/faqs/market-by-order-mbo.html",
+      "current_availability": "AVAILABLE_HTML_BYTES",
+      "current_http_status": 200,
+      "current_check_at_utc": "2026-12-23T05:44:35.706120Z",
+      "transient_response_digest": "sha256:f6baa165f062d69c9b8862d292ceb4e5e1de9974c536c660ff1821847a129664",
+      "transient_digest_is_not_archive": true,
+      "historical_registry_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+      "historical_registry_hash_meaning": "local evidence-note digest; not publisher bytes",
+      "archive_hash_after": "",
+      "affected_reference_count": 5,
+      "affected_record_ids": [
+        "K-P4-006"
+      ],
+      "affected_claim_ids": [
+        "K-P4-006-C01",
+        "K-P4-006-C07",
+        "K-P4-006-C08",
+        "K-P4-006-C09"
+      ],
+      "claim_unresolved_label_representation": "source_id and explicit non-archival reason in schema-valid unresolved_source_labels string array",
+      "reason_unresolved": "No retained exact publisher response bytes support a publisher-byte SHA-256. Current fetch metadata is a transient check only; any body hash is not copied into archive_hash.",
+      "next_evidence_needed": "Retain and validate exact publisher response bytes or an authenticated, durable source artifact with a documented representation and timestamp. A screenshot/excerpt/local note alone does not qualify as publisher-byte archive evidence."
+    },
+    {
+      "source_id": "S-P4-11",
+      "title": "The Correlation Coefficient",
+      "published_location": "https://online.stat.psu.edu/stat414/Lesson18.html",
+      "current_availability": "UNRESOLVED_FETCH_ERROR",
+      "current_http_status": "",
+      "current_check_at_utc": "2026-12-23T05:44:35.706120Z",
+      "transient_response_digest": "",
+      "transient_digest_is_not_archive": true,
+      "historical_registry_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+      "historical_registry_hash_meaning": "local evidence-note digest; not publisher bytes",
+      "archive_hash_after": "",
+      "affected_reference_count": 6,
+      "affected_record_ids": [
+        "K-P4-009"
+      ],
+      "affected_claim_ids": [
+        "K-P4-009-C01",
+        "K-P4-009-C02",
+        "K-P4-009-C03",
+        "K-P4-009-C04",
+        "K-P4-009-C05"
+      ],
+      "claim_unresolved_label_representation": "source_id and explicit non-archival reason in schema-valid unresolved_source_labels string array",
+      "reason_unresolved": "No retained exact publisher response bytes support a publisher-byte SHA-256. Current fetch metadata is a transient check only; any body hash is not copied into archive_hash.",
+      "next_evidence_needed": "Retain and validate exact publisher response bytes or an authenticated, durable source artifact with a documented representation and timestamp. A screenshot/excerpt/local note alone does not qualify as publisher-byte archive evidence."
+    },
+    {
+      "source_id": "S-P4-12",
+      "title": "A Reality Check for Data Snooping",
+      "published_location": "https://www.ssc.wisc.edu/~bhansen/718/White2000.pdf",
+      "current_availability": "AVAILABLE_PDF_BYTES",
+      "current_http_status": 200,
+      "current_check_at_utc": "2026-12-23T05:44:35.706120Z",
+      "transient_response_digest": "sha256:675eb3226dee3af4dfa8089410f9bbf0a2798c7b58985c8334c42fb4983a9743",
+      "transient_digest_is_not_archive": true,
+      "historical_registry_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+      "historical_registry_hash_meaning": "local evidence-note digest; not publisher bytes",
+      "archive_hash_after": "",
+      "affected_reference_count": 5,
+      "affected_record_ids": [
+        "K-P4-010"
+      ],
+      "affected_claim_ids": [
+        "K-P4-010-C01",
+        "K-P4-010-C02",
+        "K-P4-010-C05",
+        "K-P4-010-C08"
+      ],
+      "claim_unresolved_label_representation": "source_id and explicit non-archival reason in schema-valid unresolved_source_labels string array",
+      "reason_unresolved": "No retained exact publisher response bytes support a publisher-byte SHA-256. Current fetch metadata is a transient check only; any body hash is not copied into archive_hash.",
+      "next_evidence_needed": "Retain and validate exact publisher response bytes or an authenticated, durable source artifact with a documented representation and timestamp. A screenshot/excerpt/local note alone does not qualify as publisher-byte archive evidence."
+    },
+    {
+      "source_id": "S-P4-13",
+      "title": "The Probability of Backtest Overfitting",
+      "published_location": "https://www.davidhbailey.com/dhbpapers/backtest-prob.pdf",
+      "current_availability": "AVAILABLE_PDF_BYTES",
+      "current_http_status": 200,
+      "current_check_at_utc": "2026-12-23T05:44:35.706120Z",
+      "transient_response_digest": "sha256:d8bfbadaaedb430d9dec929646d92f3580fdf18238f34121ae7738fa1c69a63d",
+      "transient_digest_is_not_archive": true,
+      "historical_registry_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+      "historical_registry_hash_meaning": "local evidence-note digest; not publisher bytes",
+      "archive_hash_after": "",
+      "affected_reference_count": 7,
+      "affected_record_ids": [
+        "K-P4-010"
+      ],
+      "affected_claim_ids": [
+        "K-P4-010-C03",
+        "K-P4-010-C04",
+        "K-P4-010-C05",
+        "K-P4-010-C06",
+        "K-P4-010-C07",
+        "K-P4-010-C08"
+      ],
+      "claim_unresolved_label_representation": "source_id and explicit non-archival reason in schema-valid unresolved_source_labels string array",
+      "reason_unresolved": "No retained exact publisher response bytes support a publisher-byte SHA-256. Current fetch metadata is a transient check only; any body hash is not copied into archive_hash.",
+      "next_evidence_needed": "Retain and validate exact publisher response bytes or an authenticated, durable source artifact with a documented representation and timestamp. A screenshot/excerpt/local note alone does not qualify as publisher-byte archive evidence."
+    },
+    {
+      "source_id": "S-P4-14",
+      "title": "ALFRED API",
+      "published_location": "https://fred.stlouisfed.org/docs/api/fred/alfred.html",
+      "current_availability": "AVAILABLE_HTML_BYTES",
+      "current_http_status": 200,
+      "current_check_at_utc": "2026-12-23T05:44:35.706120Z",
+      "transient_response_digest": "sha256:cbdf98a8a30758ab3e79287835f775ae3ee3da68335ba70f2d60eec703e62789",
+      "transient_digest_is_not_archive": true,
+      "historical_registry_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+      "historical_registry_hash_meaning": "local evidence-note digest; not publisher bytes",
+      "archive_hash_after": "",
+      "affected_reference_count": 5,
+      "affected_record_ids": [
+        "K-P4-011"
+      ],
+      "affected_claim_ids": [
+        "K-P4-011-C01",
+        "K-P4-011-C05",
+        "K-P4-011-C06",
+        "K-P4-011-C07"
+      ],
+      "claim_unresolved_label_representation": "source_id and explicit non-archival reason in schema-valid unresolved_source_labels string array",
+      "reason_unresolved": "No retained exact publisher response bytes support a publisher-byte SHA-256. Current fetch metadata is a transient check only; any body hash is not copied into archive_hash.",
+      "next_evidence_needed": "Retain and validate exact publisher response bytes or an authenticated, durable source artifact with a documented representation and timestamp. A screenshot/excerpt/local note alone does not qualify as publisher-byte archive evidence."
+    },
+    {
+      "source_id": "S-P4-15",
+      "title": "Common Fields, Enums and Types",
+      "published_location": "https://databento.com/docs/conventions/common-fields-enums-types",
+      "current_availability": "AVAILABLE_HTML_BYTES",
+      "current_http_status": 200,
+      "current_check_at_utc": "2026-12-23T05:44:35.706120Z",
+      "transient_response_digest": "sha256:198803e74ea6c77d5df2998fad61687b37ba82b0a1879c880b7280f4596bc901",
+      "transient_digest_is_not_archive": true,
+      "historical_registry_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+      "historical_registry_hash_meaning": "local evidence-note digest; not publisher bytes",
+      "archive_hash_after": "",
+      "affected_reference_count": 4,
+      "affected_record_ids": [
+        "K-P4-011"
+      ],
+      "affected_claim_ids": [
+        "K-P4-011-C02",
+        "K-P4-011-C05",
+        "K-P4-011-C07"
+      ],
+      "claim_unresolved_label_representation": "source_id and explicit non-archival reason in schema-valid unresolved_source_labels string array",
+      "reason_unresolved": "No retained exact publisher response bytes support a publisher-byte SHA-256. Current fetch metadata is a transient check only; any body hash is not copied into archive_hash.",
+      "next_evidence_needed": "Retain and validate exact publisher response bytes or an authenticated, durable source artifact with a documented representation and timestamp. A screenshot/excerpt/local note alone does not qualify as publisher-byte archive evidence."
+    },
+    {
+      "source_id": "S-P4-16",
+      "title": "Missing Data, a Statistical Framework for Practice",
+      "published_location": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7615108/",
+      "current_availability": "AVAILABLE_HTML_BYTES",
+      "current_http_status": 200,
+      "current_check_at_utc": "2026-12-23T05:44:35.706120Z",
+      "transient_response_digest": "sha256:acdac237b0617354594a7aed7bb80e3ab9a1a411f7a6b10743769693566ef8b5",
+      "transient_digest_is_not_archive": true,
+      "historical_registry_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+      "historical_registry_hash_meaning": "local evidence-note digest; not publisher bytes",
+      "archive_hash_after": "",
+      "affected_reference_count": 4,
+      "affected_record_ids": [
+        "K-P4-011"
+      ],
+      "affected_claim_ids": [
+        "K-P4-011-C03",
+        "K-P4-011-C05",
+        "K-P4-011-C07"
+      ],
+      "claim_unresolved_label_representation": "source_id and explicit non-archival reason in schema-valid unresolved_source_labels string array",
+      "reason_unresolved": "No retained exact publisher response bytes support a publisher-byte SHA-256. Current fetch metadata is a transient check only; any body hash is not copied into archive_hash.",
+      "next_evidence_needed": "Retain and validate exact publisher response bytes or an authenticated, durable source artifact with a documented representation and timestamp. A screenshot/excerpt/local note alone does not qualify as publisher-byte archive evidence."
+    },
+    {
+      "source_id": "S-P4-17",
+      "title": "PROV-DM",
+      "published_location": "https://www.w3.org/TR/prov-dm/",
+      "current_availability": "AVAILABLE_HTML_BYTES",
+      "current_http_status": 200,
+      "current_check_at_utc": "2026-12-23T05:44:35.706120Z",
+      "transient_response_digest": "sha256:5c925c21bc96c285b25017c3b90d82cf74251d07713b71fcb81ca60f873c9e88",
+      "transient_digest_is_not_archive": true,
+      "historical_registry_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+      "historical_registry_hash_meaning": "local evidence-note digest; not publisher bytes",
+      "archive_hash_after": "",
+      "affected_reference_count": 4,
+      "affected_record_ids": [
+        "K-P4-011"
+      ],
+      "affected_claim_ids": [
+        "K-P4-011-C04",
+        "K-P4-011-C05",
+        "K-P4-011-C07"
+      ],
+      "claim_unresolved_label_representation": "source_id and explicit non-archival reason in schema-valid unresolved_source_labels string array",
+      "reason_unresolved": "No retained exact publisher response bytes support a publisher-byte SHA-256. Current fetch metadata is a transient check only; any body hash is not copied into archive_hash.",
+      "next_evidence_needed": "Retain and validate exact publisher response bytes or an authenticated, durable source artifact with a documented representation and timestamp. A screenshot/excerpt/local note alone does not qualify as publisher-byte archive evidence."
+    },
+    {
+      "source_id": "S-P4-18",
+      "title": "Stop Orders in Volatile Markets",
+      "published_location": "https://www.finra.org/investors/insights/stop-orders-factors-consider-during-volatile-markets",
+      "current_availability": "AVAILABLE_HTML_BYTES",
+      "current_http_status": 200,
+      "current_check_at_utc": "2026-12-23T05:44:35.706120Z",
+      "transient_response_digest": "sha256:31e97792bd91bfa760784b1f595991a6a4baa31c8c338e198a18b4829674f670",
+      "transient_digest_is_not_archive": true,
+      "historical_registry_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+      "historical_registry_hash_meaning": "local evidence-note digest; not publisher bytes",
+      "archive_hash_after": "",
+      "affected_reference_count": 8,
+      "affected_record_ids": [
+        "K-P4-012"
+      ],
+      "affected_claim_ids": [
+        "K-P4-012-C01",
+        "K-P4-012-C02",
+        "K-P4-012-C03",
+        "K-P4-012-C07",
+        "K-P4-012-C08",
+        "K-P4-012-C09",
+        "K-P4-012-C10"
+      ],
+      "claim_unresolved_label_representation": "source_id and explicit non-archival reason in schema-valid unresolved_source_labels string array",
+      "reason_unresolved": "No retained exact publisher response bytes support a publisher-byte SHA-256. Current fetch metadata is a transient check only; any body hash is not copied into archive_hash.",
+      "next_evidence_needed": "Retain and validate exact publisher response bytes or an authenticated, durable source artifact with a documented representation and timestamp. A screenshot/excerpt/local note alone does not qualify as publisher-byte archive evidence."
+    },
+    {
+      "source_id": "S-P4-19",
+      "title": "A New Interpretation of Information Rate",
+      "published_location": "https://www.princeton.edu/~wbialek/rome/refs/kelly_56.pdf",
+      "current_availability": "AVAILABLE_PDF_BYTES",
+      "current_http_status": 200,
+      "current_check_at_utc": "2026-12-23T05:44:35.706120Z",
+      "transient_response_digest": "sha256:d422b93805694672f64a1daacbc7396504d4718f55d115c45cd29afbc5a477bb",
+      "transient_digest_is_not_archive": true,
+      "historical_registry_hash": "sha256:572ce9e24f22697fcc39aa29c907549a8c29724764585a5bf4d14a2f9a16a4f6",
+      "historical_registry_hash_meaning": "local evidence-note digest; not publisher bytes",
+      "archive_hash_after": "",
+      "affected_reference_count": 7,
+      "affected_record_ids": [
+        "K-P4-012"
+      ],
+      "affected_claim_ids": [
+        "K-P4-012-C04",
+        "K-P4-012-C05",
+        "K-P4-012-C06",
+        "K-P4-012-C07",
+        "K-P4-012-C08",
+        "K-P4-012-C10"
+      ],
+      "claim_unresolved_label_representation": "source_id and explicit non-archival reason in schema-valid unresolved_source_labels string array",
+      "reason_unresolved": "No retained exact publisher response bytes support a publisher-byte SHA-256. Current fetch metadata is a transient check only; any body hash is not copied into archive_hash.",
+      "next_evidence_needed": "Retain and validate exact publisher response bytes or an authenticated, durable source artifact with a documented representation and timestamp. A screenshot/excerpt/local note alone does not qualify as publisher-byte archive evidence."
+    }
+  ]
+}

@@ -27,14 +27,16 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "OHLC bar definitions; time-based versus trade-based charts",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "CME, “Bar Charts” (كما في سجل المصدر ومذكرة الأدلة؛ لا رقم صفحة/سطر مسجل).",
           "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
         }
       ],
-      "unresolved_source_labels": [],
+      "unresolved_source_labels": [
+        "S-P4-01: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank"
+      ],
       "internal_refs": [],
       "source_claim_payload": {
         "claim": "يقدم مخطط bar أربعة مقادير لكل فترة: الافتتاح والأعلى والأدنى والإغلاق.",
@@ -65,14 +67,16 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "OHLC bar definitions; time-based versus trade-based charts",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "CME, “Time-Based Charts” و“Trade-Based Charts”.",
           "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
         }
       ],
-      "unresolved_source_labels": [],
+      "unresolved_source_labels": [
+        "S-P4-01: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank"
+      ],
       "internal_refs": [],
       "source_claim_payload": {
         "claim": "قد تكون حدود الـbar زمنية أو مبنية على عدد الصفقات.",
@@ -103,14 +107,16 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Section II; automated geometric pattern definitions and detection limits",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "القسم II، فقرة الخطوات الثلاث التي تبدأ “Specifically, our algorithm contains three steps”; القسم II.A لتعريف الأنماط؛ II.B لخوارزمية التعرف.",
           "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
         }
       ],
-      "unresolved_source_labels": [],
+      "unresolved_source_labels": [
+        "S-P4-02: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank"
+      ],
       "internal_refs": [],
       "source_claim_payload": {
         "claim": "تصف ورقة Lo وMamaysky وWang إجراءً يعرّف النمط هندسياً، بما في ذلك extrema، ثم يتبعه باستخراج/كشف خوارزمي.",
@@ -141,14 +147,16 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-16T13:29:35Z",
           "registry_claim_scope": "Targeted supplement for K-P4-001-C04 only: Section II.B paper-specific moving-window detection procedure defines d as the number of days after pattern completion before detection; Section III example uses l=35 and d=3 in a 38-trading-day window. This does not replace broader historical registry scope for other claims and is not a universal pivot or crypto rule.",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "R1 primary-source passages are preserved at phase4.2/provenance/phase4.2.4-r1/source_captures/batch01_primary_source_passages.md (local excerpt-bundle SHA-256 3d033c228c846312dc18129a3aa3b9cb4590c774428eff0cd75eac52b5df8170); this is a hash of locally retained excerpts/extracted Markdown, not publisher bytes. The NBER raw-PDF download attempt returned HTTP 403; no publisher PDF bytes were captured. Claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "S-P4-02, §II.B moving-window/delay paragraph defining d; Section III example l=35, d=3 and a 38-trading-day window; exact passage retained in phase4.2/provenance/phase4.2.4-r1/source_captures/batch01_primary_source_passages.md",
           "support_verdict": "DIRECT_SUPPORT_WITHIN_SCOPE"
         }
       ],
-      "unresolved_source_labels": [],
+      "unresolved_source_labels": [
+        "S-P4-02: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank"
+      ],
       "internal_refs": [
         "phase4.2/provenance/phase4.2.4-r1/source_captures/batch01_primary_source_passages.md"
       ],
@@ -181,7 +189,7 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "OHLC bar definitions; time-based versus trade-based charts",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "CME “Bar Charts”: OHLC fields for a defined period; the source does not define general BOS/CHoCH or pivot nomenclature.",
@@ -196,14 +204,17 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Section II; automated geometric pattern definitions and detection limits",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "Lo, Mamaysky & Wang §§II/II.A: paper-specific geometric pattern definitions and detection procedure; not a general BOS/CHoCH or pivot rule.",
           "support_verdict": "PARTIAL_SUPPORT_NARROW"
         }
       ],
-      "unresolved_source_labels": [],
+      "unresolved_source_labels": [
+        "S-P4-01: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank",
+        "S-P4-02: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank"
+      ],
       "internal_refs": [],
       "source_claim_payload": {
         "claim": "تسميات مثل القمة/القاع المحوري أو اتجاه/كسر/استعادة تصنيفات تحليلية وليست ضمن مقادير OHLC الأربعة المعروضة؛ والتعريف يتوقف على القاعدة المختارة.",
@@ -234,14 +245,16 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Section II; automated geometric pattern definitions and detection limits",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "II.B يشرح استخراج extrema بخوارزمية الورقة؛ لا يضع المصدر تعريف pivot متناظراً من high خام، ولا يحدد n لهذه القاعدة.",
           "support_verdict": "PARTIAL_SUPPORT_NARROW"
         }
       ],
-      "unresolved_source_labels": [],
+      "unresolved_source_labels": [
+        "S-P4-02: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank"
+      ],
       "internal_refs": [],
       "source_claim_payload": {
         "claim": "إذا عُرّف pivot-high بأنه أعلى high في نافذة متناظرة مركزها الشمعة، فلا يمكن التحقق من شرط النافذة قبل اكتمال أشرطة الجانب الأيمن المحددة.",
@@ -272,14 +285,16 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Section II; automated geometric pattern definitions and detection limits",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "II.B، وصف تأخر d؛ لا تحدد الورقة سجلّاً معيارياً لوقت وصول بيانات منصة كريبتو.",
           "support_verdict": "PARTIAL_SUPPORT_NARROW"
         }
       ],
-      "unresolved_source_labels": [],
+      "unresolved_source_labels": [
+        "S-P4-02: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank"
+      ],
       "internal_refs": [],
       "source_claim_payload": {
         "claim": "يوصى بتسجيل تعريف الوسم وأول وقت صار فيه قابلاً للحساب من البيانات المكتملة لمنع إسناد معرفة لاحقة إلى وقت سابق.",
@@ -310,14 +325,16 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Section II; automated geometric pattern definitions and detection limits",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "II–II.B للنطاق المنهجي؛ نطاق العينة التاريخية في وصف الدراسة/الملخص كما سجله التدقيق؛ لا يوجد اختبار كريبتو في السجل.",
           "support_verdict": "UNSUPPORTED_SUSPEND"
         }
       ],
-      "unresolved_source_labels": [],
+      "unresolved_source_labels": [
+        "S-P4-02: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank"
+      ],
       "internal_refs": [],
       "source_claim_payload": {
         "claim": "تثبت نتائج خوارزمية الورقة أو تعريفاتها صحة/أداء تسمية محاور عامة في أسواق الكريبتو أو على منصات ومنتجات مختلفة.",
@@ -348,7 +365,7 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "OHLC bar definitions; time-based versus trade-based charts",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "المواضع المسجلة للمصدرين لا تتضمن تعريفاً لـBOS/CHoCH أو قياساً لتدفق/نية مؤسسية؛ لا يوجد موضع مصدر دقيق يسند هذا الربط.",
@@ -363,14 +380,17 @@
           "published_at_utc": "",
           "retrieved_at_utc": "2026-12-09",
           "registry_claim_scope": "Section II; automated geometric pattern definitions and detection limits",
-          "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+          "archive_hash": "",
           "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
           "registry_status": "DRAFT",
           "claim_locator": "المواضع المسجلة للمصدرين لا تتضمن تعريفاً لـBOS/CHoCH أو قياساً لتدفق/نية مؤسسية؛ لا يوجد موضع مصدر دقيق يسند هذا الربط.",
           "support_verdict": "UNSUPPORTED_SUSPEND"
         }
       ],
-      "unresolved_source_labels": [],
+      "unresolved_source_labels": [
+        "S-P4-01: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank",
+        "S-P4-02: publisher-response bytes are not durably archived or verified; archive_hash intentionally blank"
+      ],
       "internal_refs": [],
       "source_claim_payload": {
         "claim": "تسمية BOS/CHoCH وحدها تثبت أمراً مؤسسياً أو تدفقاً/نية محددة.",
@@ -435,7 +455,7 @@
       "published_at_utc": "",
       "retrieved_at_utc": "2026-12-09",
       "registry_claim_scope": "OHLC bar definitions; time-based versus trade-based charts",
-      "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "archive_hash": "",
       "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
       "registry_status": "DRAFT",
       "claim_locator": "RECORD_LEVEL_ONLY: PR8 source_ids; not assigned to an individual claim",
@@ -450,7 +470,7 @@
       "published_at_utc": "",
       "retrieved_at_utc": "2026-12-09",
       "registry_claim_scope": "Section II; automated geometric pattern definitions and detection limits",
-      "archive_hash": "sha256:6d6f13e498db7fb3d0fb8e84e29e8c26dfd7bca852899774539f93dfb51312cd",
+      "archive_hash": "",
       "quality_notes": "Hash covers local phase4_source_evidence.md note, not upstream source bytes; source URL/locator checked; claims remain DRAFT.",
       "registry_status": "DRAFT",
       "claim_locator": "RECORD_LEVEL_ONLY: PR8 source_ids; not assigned to an individual claim",
