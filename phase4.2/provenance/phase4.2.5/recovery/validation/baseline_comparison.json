@@ -1,0 +1,85 @@
+{
+  "baseline_artifact": "phase4.2/provenance/phase4.2.5/validation/after_validator_runs.json",
+  "baseline_sha256": "39820c5aae46e5e60f2a3dda713512dcac2e13f2ecf97fb7582a966c024c8732",
+  "baseline_matches_temporary_execution_copy_byte_for_byte": true,
+  "baseline_capture_type": "post_remediation_current_candidate_run",
+  "baseline_captured_at_utc": "2026-12-23T05:57:07.567241Z",
+  "candidate_base_commit": "bfe72dd24be10ff4789851912c2ecb012de5d596",
+  "comparisons": [
+    {
+      "name": "schema",
+      "baseline_exit_code": 0,
+      "current_exit_code": 0,
+      "baseline_metrics": {
+        "status": "PASS",
+        "records_checked": 13,
+        "error_count": 0
+      },
+      "current_metrics": {
+        "status": "PASS",
+        "records_checked": 13,
+        "error_count": 0
+      },
+      "stdout_identical": true,
+      "stderr_identical": true,
+      "exit_code_unchanged": true
+    },
+    {
+      "name": "semantic",
+      "baseline_exit_code": 1,
+      "current_exit_code": 1,
+      "baseline_metrics": {
+        "status": "FAIL",
+        "error_count": 255,
+        "negative_tests_passed": 8,
+        "negative_tests_total": 9
+      },
+      "current_metrics": {
+        "status": "FAIL",
+        "error_count": 255,
+        "negative_tests_passed": 8,
+        "negative_tests_total": 9
+      },
+      "stdout_identical": true,
+      "stderr_identical": true,
+      "exit_code_unchanged": true
+    },
+    {
+      "name": "consistency",
+      "baseline_exit_code": 1,
+      "current_exit_code": 1,
+      "baseline_metrics": {
+        "status": "FAIL",
+        "positive_error_count": 50,
+        "negative_tests_passed": 7,
+        "negative_tests_total": 7
+      },
+      "current_metrics": {
+        "status": "FAIL",
+        "positive_error_count": 50,
+        "negative_tests_passed": 7,
+        "negative_tests_total": 7
+      },
+      "stdout_identical": true,
+      "stderr_identical": true,
+      "exit_code_unchanged": true
+    },
+    {
+      "name": "migration",
+      "baseline_exit_code": 1,
+      "current_exit_code": 1,
+      "baseline_metrics": {
+        "status": "FAIL",
+        "error_text": "Traceback (most recent call last):\n  File \"/home/ubuntu/ati-provenance-remediation/phase4.2/migration/validate_phase4_2_migration.py\", line 163, in <module>\n    raise SystemExit(main())\n                     ^^^^^^\n  File \"/home/ubuntu/ati-provenance-remediation/phase4.2/migration/validate_phase4_2_migration.py\", line 113, in main\n    require(not canonical_claim[\"unresolved_source_labels\"], f\"unresolved source label: {kid}/{canonical_claim['claim_id']}\")\n  File \"/home/ubuntu/ati-provenance-remediation/phase4.2/migration/validate_phase4_2_migration.py\", line 49, in require\n    raise ValueError(message)\nValueError: unresolved source label: K-P4-001/K-P4-001-C01\n"
+      },
+      "current_metrics": {
+        "status": "FAIL",
+        "error_text": "Traceback (most recent call last):\n  File \"/home/ubuntu/ati-provenance-remediation/phase4.2/migration/validate_phase4_2_migration.py\", line 163, in <module>\n    raise SystemExit(main())\n                     ^^^^^^\n  File \"/home/ubuntu/ati-provenance-remediation/phase4.2/migration/validate_phase4_2_migration.py\", line 113, in main\n    require(not canonical_claim[\"unresolved_source_labels\"], f\"unresolved source label: {kid}/{canonical_claim['claim_id']}\")\n  File \"/home/ubuntu/ati-provenance-remediation/phase4.2/migration/validate_phase4_2_migration.py\", line 49, in require\n    raise ValueError(message)\nValueError: unresolved source label: K-P4-001/K-P4-001-C01\n"
+      },
+      "stdout_identical": true,
+      "stderr_identical": true,
+      "exit_code_unchanged": true
+    }
+  ],
+  "interpretation": "Any remaining errors are reported; no PASS is claimed for validators that exit nonzero."
+}

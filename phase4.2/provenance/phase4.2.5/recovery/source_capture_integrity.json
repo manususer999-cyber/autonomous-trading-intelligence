@@ -1,0 +1,325 @@
+{
+  "phase": "4.2.5 recovery follow-up",
+  "capture_count": 9,
+  "all_captures_new_not_historical": true,
+  "captures": [
+    {
+      "source_id": "S-P4-04",
+      "title": "DataFrame.resample",
+      "requested_url": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.resample.html",
+      "final_url": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.resample.html",
+      "redirect_status_chain": [
+        200
+      ],
+      "redirect_locations": [],
+      "final_http_status": 200,
+      "content_type_final": "text/html; charset=utf-8",
+      "response_date_headers": [
+        "Wed, 23 Dec 2026 06:40:04 GMT"
+      ],
+      "content_encoding_and_transfer_notes": "Raw response body saved as received; no decompression or textual normalization was applied by the bundle builder.",
+      "path": "phase4.2/provenance/phase4.2.5/recovery/source_captures/S-P4-04.response.html",
+      "headers_path": "phase4.2/provenance/phase4.2.5/recovery/source_captures/S-P4-04.headers.txt",
+      "bytes": 88275,
+      "sha256": "sha256:39751a52a6687c1b7177648a7541b281dce61f6e6a9d892c3fa038d12ef9dc58",
+      "identity_validation": {
+        "media_signature_valid": true,
+        "expected_identity_terms": [
+          "pandas.DataFrame.resample"
+        ],
+        "matched_identity_terms": [
+          "pandas.DataFrame.resample"
+        ],
+        "extraction_used_for_validation": "HTML title/body search"
+      },
+      "new_retrieval_observed_at_utc": "2026-12-23T06:40:05.071404209Z",
+      "historical_capture_timestamp": null,
+      "historical_evidence_note": "This is a new exact publisher response capture. It does not establish any historical capture time.",
+      "retrieval_time_basis": "Investigator-recorded exact-URL request/check timestamp; not a historical retrieval time."
+    },
+    {
+      "source_id": "S-P4-06",
+      "title": "On-Balance Volume",
+      "requested_url": "https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-indicators/on-balance-volume-obv",
+      "final_url": "https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-indicators/on-balance-volume-obv",
+      "redirect_status_chain": [
+        200
+      ],
+      "redirect_locations": [],
+      "final_http_status": 200,
+      "content_type_final": "text/html; charset=utf-8",
+      "response_date_headers": [
+        "Wed, 23 Dec 2026 06:40:17 GMT"
+      ],
+      "content_encoding_and_transfer_notes": "Raw response body saved as received; no decompression or textual normalization was applied by the bundle builder.",
+      "path": "phase4.2/provenance/phase4.2.5/recovery/source_captures/S-P4-06.response.html",
+      "headers_path": "phase4.2/provenance/phase4.2.5/recovery/source_captures/S-P4-06.headers.txt",
+      "bytes": 775536,
+      "sha256": "sha256:46eadaf5c3738abba4eccc82b89d98cb4e5a457806813f7f15e7e1488b557b1f",
+      "identity_validation": {
+        "media_signature_valid": true,
+        "expected_identity_terms": [
+          "On Balance Volume (OBV)"
+        ],
+        "matched_identity_terms": [
+          "On Balance Volume (OBV)"
+        ],
+        "extraction_used_for_validation": "HTML title/body search"
+      },
+      "new_retrieval_observed_at_utc": "2026-12-23T06:40:15.900084322Z",
+      "historical_capture_timestamp": null,
+      "historical_evidence_note": "This is a new exact publisher response capture. It does not establish any historical capture time.",
+      "capture_completed_at_utc": "2026-12-23T06:40:20.808807833Z",
+      "retrieval_time_basis": "Investigator-recorded exact-URL request/check timestamp; not a historical retrieval time."
+    },
+    {
+      "source_id": "S-P4-12",
+      "title": "A Reality Check for Data Snooping",
+      "requested_url": "https://www.ssc.wisc.edu/~bhansen/718/White2000.pdf",
+      "final_url": "https://users.ssc.wisc.edu/~behansen/718/White2000.pdf",
+      "redirect_status_chain": [
+        302,
+        301,
+        200
+      ],
+      "redirect_locations": [
+        "https://users.ssc.wisc.edu/~bhansen/718/White2000.pdf",
+        "https://users.ssc.wisc.edu/~behansen/718/White2000.pdf"
+      ],
+      "final_http_status": 200,
+      "content_type_final": "application/pdf",
+      "response_date_headers": [
+        "Wed, 23 Dec 2026 06:40:09 GMT",
+        "Wed, 23 Dec 2026 06:40:11 GMT",
+        "Wed, 23 Dec 2026 06:40:11 GMT"
+      ],
+      "content_encoding_and_transfer_notes": "Raw response body saved as received; no decompression or textual normalization was applied by the bundle builder.",
+      "path": "phase4.2/provenance/phase4.2.5/recovery/source_captures/S-P4-12.response.pdf",
+      "headers_path": "phase4.2/provenance/phase4.2.5/recovery/source_captures/S-P4-12.headers.txt",
+      "bytes": 259584,
+      "sha256": "sha256:675eb3226dee3af4dfa8089410f9bbf0a2798c7b58985c8334c42fb4983a9743",
+      "identity_validation": {
+        "media_signature_valid": true,
+        "expected_identity_terms": [
+          "A REALITY CHECK FOR DATA SNOOPING"
+        ],
+        "matched_identity_terms": [
+          "A REALITY CHECK FOR DATA SNOOPING"
+        ],
+        "extraction_used_for_validation": "pdftotext first three pages"
+      },
+      "new_retrieval_observed_at_utc": "2026-12-23T06:40:13.253931383Z",
+      "historical_capture_timestamp": null,
+      "historical_evidence_note": "This is a new exact publisher response capture. It does not establish any historical capture time.",
+      "retrieval_time_basis": "Investigator-recorded exact-URL request/check timestamp; not a historical retrieval time."
+    },
+    {
+      "source_id": "S-P4-13",
+      "title": "The Probability of Backtest Overfitting",
+      "requested_url": "https://www.davidhbailey.com/dhbpapers/backtest-prob.pdf",
+      "final_url": "https://www.davidhbailey.com/dhbpapers/backtest-prob.pdf",
+      "redirect_status_chain": [
+        200
+      ],
+      "redirect_locations": [],
+      "final_http_status": 200,
+      "content_type_final": "application/pdf",
+      "response_date_headers": [
+        "Wed, 23 Dec 2026 06:40:23 GMT"
+      ],
+      "content_encoding_and_transfer_notes": "Raw response body saved as received; no decompression or textual normalization was applied by the bundle builder.",
+      "path": "phase4.2/provenance/phase4.2.5/recovery/source_captures/S-P4-13.response.pdf",
+      "headers_path": "phase4.2/provenance/phase4.2.5/recovery/source_captures/S-P4-13.headers.txt",
+      "bytes": 1145522,
+      "sha256": "sha256:d8bfbadaaedb430d9dec929646d92f3580fdf18238f34121ae7738fa1c69a63d",
+      "identity_validation": {
+        "media_signature_valid": true,
+        "expected_identity_terms": [
+          "THE PROBABILITY OF BACKTEST OVERFITTING"
+        ],
+        "matched_identity_terms": [
+          "THE PROBABILITY OF BACKTEST OVERFITTING"
+        ],
+        "extraction_used_for_validation": "pdftotext first three pages"
+      },
+      "new_retrieval_observed_at_utc": "2026-12-23T06:40:26.314236496Z",
+      "historical_capture_timestamp": null,
+      "historical_evidence_note": "This is a new exact publisher response capture. It does not establish any historical capture time.",
+      "retrieval_time_basis": "Investigator-recorded exact-URL request/check timestamp; not a historical retrieval time."
+    },
+    {
+      "source_id": "S-P4-14",
+      "title": "ALFRED API",
+      "requested_url": "https://fred.stlouisfed.org/docs/api/fred/alfred.html",
+      "final_url": "https://fred.stlouisfed.org/docs/api/fred/alfred.html",
+      "redirect_status_chain": [
+        200
+      ],
+      "redirect_locations": [],
+      "final_http_status": 200,
+      "content_type_final": "text/html",
+      "response_date_headers": [
+        "Wed, 23 Dec 2026 06:40:15 GMT"
+      ],
+      "content_encoding_and_transfer_notes": "Raw response body saved as received; no decompression or textual normalization was applied by the bundle builder.",
+      "path": "phase4.2/provenance/phase4.2.5/recovery/source_captures/S-P4-14.response.html",
+      "headers_path": "phase4.2/provenance/phase4.2.5/recovery/source_captures/S-P4-14.headers.txt",
+      "bytes": 31742,
+      "sha256": "sha256:cbdf98a8a30758ab3e79287835f775ae3ee3da68335ba70f2d60eec703e62789",
+      "identity_validation": {
+        "media_signature_valid": true,
+        "expected_identity_terms": [
+          "St. Louis Fed Web Services"
+        ],
+        "matched_identity_terms": [
+          "St. Louis Fed Web Services"
+        ],
+        "extraction_used_for_validation": "HTML title/body search"
+      },
+      "new_retrieval_observed_at_utc": "2026-12-23T06:40:14.190736659Z",
+      "historical_capture_timestamp": null,
+      "historical_evidence_note": "This is a new exact publisher response capture. It does not establish any historical capture time.",
+      "capture_completed_at_utc": "2026-12-23T06:40:15.750616597Z",
+      "retrieval_time_basis": "Investigator-recorded exact-URL request/check timestamp; not a historical retrieval time."
+    },
+    {
+      "source_id": "S-P4-15",
+      "title": "Common Fields, Enums and Types",
+      "requested_url": "https://databento.com/docs/conventions/common-fields-enums-types",
+      "final_url": "https://databento.com/docs/conventions/common-fields-enums-types",
+      "redirect_status_chain": [
+        200
+      ],
+      "redirect_locations": [],
+      "final_http_status": 200,
+      "content_type_final": "text/html",
+      "response_date_headers": [
+        "Wed, 23 Dec 2026 06:39:55 GMT"
+      ],
+      "content_encoding_and_transfer_notes": "Raw response body saved as received; no decompression or textual normalization was applied by the bundle builder.",
+      "path": "phase4.2/provenance/phase4.2.5/recovery/source_captures/S-P4-15.response.html",
+      "headers_path": "phase4.2/provenance/phase4.2.5/recovery/source_captures/S-P4-15.headers.txt",
+      "bytes": 351902,
+      "sha256": "sha256:198803e74ea6c77d5df2998fad61687b37ba82b0a1879c880b7280f4596bc901",
+      "identity_validation": {
+        "media_signature_valid": true,
+        "expected_identity_terms": [
+          "Common fields, enums, and types"
+        ],
+        "matched_identity_terms": [
+          "Common fields, enums, and types"
+        ],
+        "extraction_used_for_validation": "HTML title/body search"
+      },
+      "new_retrieval_observed_at_utc": "2026-12-23T06:39:52.660972323Z",
+      "historical_capture_timestamp": null,
+      "historical_evidence_note": "This is a new exact publisher response capture. It does not establish any historical capture time.",
+      "capture_completed_at_utc": "2026-12-23T06:39:56.199200879Z",
+      "retrieval_time_basis": "Investigator-recorded exact-URL request/check timestamp; not a historical retrieval time."
+    },
+    {
+      "source_id": "S-P4-17",
+      "title": "PROV-DM",
+      "requested_url": "https://www.w3.org/TR/prov-dm/",
+      "final_url": "https://www.w3.org/TR/prov-dm/",
+      "redirect_status_chain": [
+        200
+      ],
+      "redirect_locations": [],
+      "final_http_status": 200,
+      "content_type_final": "text/html; charset=utf-8",
+      "response_date_headers": [
+        "Wed, 23 Dec 2026 06:40:05 GMT"
+      ],
+      "content_encoding_and_transfer_notes": "Raw response body saved as received; no decompression or textual normalization was applied by the bundle builder.",
+      "path": "phase4.2/provenance/phase4.2.5/recovery/source_captures/S-P4-17.response.html",
+      "headers_path": "phase4.2/provenance/phase4.2.5/recovery/source_captures/S-P4-17.headers.txt",
+      "bytes": 271572,
+      "sha256": "sha256:5c925c21bc96c285b25017c3b90d82cf74251d07713b71fcb81ca60f873c9e88",
+      "identity_validation": {
+        "media_signature_valid": true,
+        "expected_identity_terms": [
+          "PROV-DM: The PROV Data Model"
+        ],
+        "matched_identity_terms": [
+          "PROV-DM: The PROV Data Model"
+        ],
+        "extraction_used_for_validation": "HTML title/body search"
+      },
+      "new_retrieval_observed_at_utc": "2026-12-23T06:40:04.917349530Z",
+      "historical_capture_timestamp": null,
+      "historical_evidence_note": "This is a new exact publisher response capture. It does not establish any historical capture time.",
+      "capture_completed_at_utc": "2026-12-23T06:40:06.599702218Z",
+      "retrieval_time_basis": "Recorded exact-URL request start and completion times; not a historical retrieval time."
+    },
+    {
+      "source_id": "S-P4-18",
+      "title": "Stop Orders in Volatile Markets",
+      "requested_url": "https://www.finra.org/investors/insights/stop-orders-factors-consider-during-volatile-markets",
+      "final_url": "https://www.finra.org/investors/insights/stop-orders-factors-consider-during-volatile-markets",
+      "redirect_status_chain": [
+        200
+      ],
+      "redirect_locations": [],
+      "final_http_status": 200,
+      "content_type_final": "text/html; charset=utf-8",
+      "response_date_headers": [
+        "Wed, 23 Dec 2026 06:40:04 GMT"
+      ],
+      "content_encoding_and_transfer_notes": "Raw response body saved as received; no decompression or textual normalization was applied by the bundle builder.",
+      "path": "phase4.2/provenance/phase4.2.5/recovery/source_captures/S-P4-18.response.html",
+      "headers_path": "phase4.2/provenance/phase4.2.5/recovery/source_captures/S-P4-18.headers.txt",
+      "bytes": 90774,
+      "sha256": "sha256:5b107252724dd2710734c1df0fb860100a040c2e1e7ef00f228fc4ba1172a358",
+      "identity_validation": {
+        "media_signature_valid": true,
+        "expected_identity_terms": [
+          "Stop Orders: Factors to Consider During Volatile Markets"
+        ],
+        "matched_identity_terms": [
+          "Stop Orders: Factors to Consider During Volatile Markets"
+        ],
+        "extraction_used_for_validation": "HTML title/body search"
+      },
+      "new_retrieval_observed_at_utc": "2026-12-23T06:40:03.145432916Z",
+      "historical_capture_timestamp": null,
+      "historical_evidence_note": "This is a new exact publisher response capture. It does not establish any historical capture time.",
+      "capture_completed_at_utc": "2026-12-23T06:40:05.784856514Z",
+      "retrieval_time_basis": "Investigator-recorded exact-URL request/check timestamp; not a historical retrieval time."
+    },
+    {
+      "source_id": "S-P4-19",
+      "title": "A New Interpretation of Information Rate",
+      "requested_url": "https://www.princeton.edu/~wbialek/rome/refs/kelly_56.pdf",
+      "final_url": "https://www.princeton.edu/~wbialek/rome/refs/kelly_56.pdf",
+      "redirect_status_chain": [
+        200
+      ],
+      "redirect_locations": [],
+      "final_http_status": 200,
+      "content_type_final": "application/pdf",
+      "response_date_headers": [
+        "Wed, 23 Dec 2026 06:40:05 GMT"
+      ],
+      "content_encoding_and_transfer_notes": "Raw response body saved as received; no decompression or textual normalization was applied by the bundle builder.",
+      "path": "phase4.2/provenance/phase4.2.5/recovery/source_captures/S-P4-19.response.pdf",
+      "headers_path": "phase4.2/provenance/phase4.2.5/recovery/source_captures/S-P4-19.headers.txt",
+      "bytes": 102470,
+      "sha256": "sha256:d422b93805694672f64a1daacbc7396504d4718f55d115c45cd29afbc5a477bb",
+      "identity_validation": {
+        "media_signature_valid": true,
+        "expected_identity_terms": [
+          "A New Interpretation of Information Rate"
+        ],
+        "matched_identity_terms": [
+          "A New Interpretation of Information Rate"
+        ],
+        "extraction_used_for_validation": "pdftotext first three pages"
+      },
+      "new_retrieval_observed_at_utc": "2026-12-23T06:40:06Z",
+      "historical_capture_timestamp": null,
+      "historical_evidence_note": "This is a new exact publisher response capture. It does not establish any historical capture time.",
+      "retrieval_time_basis": "Investigator-recorded exact-URL request/check timestamp; not a historical retrieval time."
+    }
+  ]
+}

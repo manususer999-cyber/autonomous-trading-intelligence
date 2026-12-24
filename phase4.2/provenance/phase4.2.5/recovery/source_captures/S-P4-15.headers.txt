@@ -1,0 +1,19 @@
+HTTP/2 200 
+content-type: text/html
+content-length: 351902
+server: AmazonS3
+last-modified: Wed, 23 Dec 2026 01:47:24 GMT
+date: Wed, 23 Dec 2026 06:39:55 GMT
+cache-control: public, max-age=60, s-maxage=300, stale-while-revalidate=3600
+etag: "2c89474d00f8b44965bff4ec94ec68da"
+x-cache: RefreshHit from cloudfront
+via: 1.1 4526bc83cd6f3c1a137edd54b19c6a06.cloudfront.net (CloudFront)
+x-amz-cf-pop: CDG52-P3
+x-amz-cf-id: svmLUcKw3ch2lwYsP6gozGZLhO535eAm8BFoeStdK4y2ETwZAqpu0w==
+x-frame-options: SAMEORIGIN
+referrer-policy: strict-origin-when-cross-origin
+content-security-policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://assets.calendly.com https://widget.intercom.io https://js.intercomcdn.com https://googleads.g.doubleclick.net/ https://www.googletagmanager.com/ https://*.js.stripe.com https://js.stripe.com https://maps.googleapis.com https://*.posthog.com https://api.databento.com https://player.vimeo.com/api/player.js https://fpnpmcdn.net; style-src 'self' 'unsafe-inline' https://assets.calendly.com https://*.posthog.com; img-src 'self' data: https://*.posthog.com https: blob:; font-src 'self' data: https://fonts.gstatic.com https://*.intercomcdn.com https://*.posthog.com; media-src 'self' blob: data: https://*.posthog.com; connect-src 'self' https://api.stripe.com https://maps.googleapis.com https://*.posthog.com https://ad.doubleclick.net https: wss:; frame-src https://*.js.stripe.com https://js.stripe.com https://hooks.stripe.com https://calendly.com https://intercom-sheets.com https://www.intercom-reporting.com https://player.vimeo.com/; frame-ancestors 'self'; worker-src 'self' blob: data:; object-src 'none'; base-uri 'self'
+x-content-type-options: nosniff
+strict-transport-security: max-age=604800; includeSubDomains
+vary: Origin
+

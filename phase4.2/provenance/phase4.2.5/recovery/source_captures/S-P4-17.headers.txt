@@ -1,0 +1,22 @@
+HTTP/2 200 
+date: Wed, 23 Dec 2026 06:40:05 GMT
+content-type: text/html; charset=utf-8
+content-location: Overview.html
+last-modified: Fri, 10 May 2024 16:34:56 GMT
+set-cookie: __cf_bm=q7cQ52aiN8xlOgbQZOzQ8FD4Xu9_oil0edweVij3Xuo-1798008005.6179085-1.0.1.1-t.Piefv0Ip6vKp7rGrR2dDiDb8k11JGyywd2rXqLcCx176h0Ei5afZvdVsRch7aO3eVZTyEjG3nhooOX_9T3ZXr6vQIlKr6L_iYgXhjqupfDxUgAab9RohnSDmBrgE.r; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=w3.org; Expires=Wed, 23 Dec 2026 07:10:05 GMT
+cache-control: max-age=31536000, s-maxage=2592001
+expires: Tue, 23 Nov 2027 10:57:05 GMT
+vary: Accept-Encoding,Origin
+link: <https://www.w3.org/TR/prov-dm/>;rel="canonical"
+access-control-allow-origin: *
+x-backend: www-mirrors
+x-request-id: a5efa6aa0a2247fc
+strict-transport-security: max-age=15552000; includeSubdomains; preload
+content-security-policy: frame-ancestors 'self' https://cms.w3.org/ https://cms-dev.w3.org/; upgrade-insecure-requests
+x-content-type-options: nosniff
+age: 2576579
+cf-cache-status: HIT
+server: cloudflare
+cf-ray: a6e55f731841d2bc-CDG
+alt-svc: h3=":443"; ma=86400
+
