@@ -1,0 +1,4 @@
+
+HTTP_CODE=000
+FINAL_URL=https://www.cmegroup.com/education/courses/introduction-to-futures/what-is-volume
+SIZE_DOWNLOAD=0

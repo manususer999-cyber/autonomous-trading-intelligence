@@ -1,0 +1,32 @@
+{
+  "validator": "Phase 4.2.6 provenance manifest and evidence-integrity check",
+  "scope_limit": "Verifies manifest/reference consistency, local file fingerprints, carried-forward artifact presence, and unchanged candidate records. Does not validate claim correctness, source semantics beyond documented identity checks, approval authenticity, or trading performance.",
+  "base_commit": "d30b634f9a1268272647535a33f37cb45ac18392",
+  "status": "PASS",
+  "checks": {
+    "unique_17_source_entries": true,
+    "source_outcome_counts_match": true,
+    "all_nine_prior_verified_preserved": true,
+    "only_three_evidence_supported_status_changes": true,
+    "146_reference_occurrences": true,
+    "matrix_source_set_matches_manifest": true,
+    "reference_outcome_counts_match": true,
+    "all_manifest_evidence_files_exist_and_hash_match": true,
+    "evidence_files_checked": 33,
+    "manifest_evidence_paths_unique": true,
+    "evidence_directory_matches_manifest": true,
+    "unindexed_evidence_files": [],
+    "manifest_paths_without_evidence_file": [],
+    "canonical_records_unchanged_from_base": true,
+    "candidate_lifecycle_counts": {
+      "knowledge_state": {
+        "DRAFT": 13
+      },
+      "approval_state": {
+        "PENDING": 13
+      }
+    },
+    "all_13_records_remain_draft_pending": true
+  },
+  "errors": []
+}

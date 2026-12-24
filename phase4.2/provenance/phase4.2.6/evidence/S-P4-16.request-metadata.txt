@@ -1,0 +1,4 @@
+
+CURL_HTTP_CODE=200
+CURL_EFFECTIVE_URL=https://pmc.ncbi.nlm.nih.gov/articles/PMC7615108/
+CURL_SIZE_DOWNLOAD=21354

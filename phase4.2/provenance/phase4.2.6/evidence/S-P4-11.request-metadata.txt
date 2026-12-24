@@ -1,0 +1,3 @@
+http_status=000
+final_url=https://online.stat.psu.edu/stat414/Lesson18.html
+size_download=0
