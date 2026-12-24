@@ -1,0 +1,16 @@
+HTTP/2 302 
+content-type: text/html
+content-length: 138
+date: Thu, 24 Dec 2026 17:35:26 GMT
+strict-transport-security: max-age=31536000; includeSubdomains
+content-security-policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://bin.bnbstatic.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://bin.bnbstatic.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: https: www.googletagmanager.com; connect-src 'self' https: wss:; frame-src 'self' https://www.googletagmanager.com;
+location: /en/docs/catalog/core-trading-spot-trading/api/ws-streams/~
+x-service-name: binance-dev-docs
+x-frame-options: SAMEORIGIN
+x-content-type-options: nosniff
+referrer-policy: origin-when-cross-origin
+x-cache: Miss from cloudfront
+via: 1.1 b5f46e8d9cb5e5a88396a25f5c62c0ac.cloudfront.net (CloudFront)
+x-amz-cf-pop: MRS53-P5
+x-amz-cf-id: ge0INmvEL7jJjwQXq1nGDrn-nWFbaQKyhxM6ZIQ5h8aq93aePeP7uQ==
+

@@ -1,0 +1,3 @@
+http_code=200
+url_effective=https://web.archive.org/cdx/search/cdx?url=www.cmegroup.com%2Farticles%2Ffaqs%2Fmarket-by-order-mbo.html&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cstatuscode%2Cdigest%2Clength&collapse=digest
+size_download=1138

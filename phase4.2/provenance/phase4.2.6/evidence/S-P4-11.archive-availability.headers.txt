@@ -1,0 +1,30 @@
+HTTP/1.1 200 OK
+Server: nginx/1.26.3
+Date: Thu, 24 Dec 2026 17:35:53 GMT
+Content-Type: application/json
+Content-Length: 86
+Connection: keep-alive
+access-control-allow-credentials: true
+access-control-allow-origin: *
+x-app-server: nomad-api2
+x-ts: 200
+x-tr: 225
+server-timing: TR;dur=0,Tw;dur=0,Tc;dur=0
+set-cookie: wb-api-SERVER=; Expires=Thu, 01-Jan-1970 00:00:01 GMT; path=/
+X-location: available
+X-IP: 102.158.186.24
+X-RL: 0
+X-NA: 0
+X-Page-Cache: MISS
+Server-Timing: MISS
+X-NID: Internet Archive
+Referrer-Policy: no-referrer-when-downgrade
+Permissions-Policy: interest-cohort=()
+X-sd: 0
+Strict-Transport-Security: max-age=15724800
+Onion-Location: https://archivep75mbjunhxc6x4j5mwjmomyxb573v42baldlqu56ruil2oiad.onion/wayback/available?url=https%3A%2F%2Fonline.stat.psu.edu%2Fstat414%2FLesson18.html
+Content-Security-Policy: report-uri https://archive.org/services/csp-report; default-src *; img-src * data: blob:; object-src 'none'; media-src * blob:; connect-src * data:; style-src 'unsafe-inline' https://archive.org/ https://archive.org https://esm.archive.org/ https://esm.ext.archive.org/ https://offshoot.prod.archive.org/ https://av.archive.org/css/ https://av.dev.archive.org/css/ https://accounts.google.com/gsi/ https://synerg.adp.com/; script-src 'nonce-4169fc1b7f23aa419cb0e1bc3b8a7e1c' https://archive.org/includes/ https://archive.org/includes/ https://archive.org/components/ https://archive.org/components/ https://archive.org/v/ https://archive.org/v/ https://archive.org/upload/app/ https://archive.org/offshoot_assets/ https://archive.org/offshoot_assets/ https://esm.archive.org/ https://esm.ext.archive.org/ https://polyfill.archive.org/v3/polyfill.min.js https://offshoot.prod.archive.org/ https://av.archive.org/ https://av.dev.archive.org/ https://openlibrary.org/query.json https://emularity-engine.ux-b.archive.org/ https://emularity-config.ux-b.archive.org/ https://emularity-bios.ux-b.archive.org/ https://archive.org/services/emularity/ https://archive.org/services/emularity/ 'wasm-unsafe-eval' 'sha256-CoX53XgCdkM1zegYEEpMUeYIZnv663inNm8bQv2VRbM=' https://accounts.google.com/gsi/ https://www.google.com/recaptcha/ https://www.recaptcha.net/recaptcha/ https://www.gstatic.com/recaptcha/ https://workforcenow.adp.com/ https://synerg.adp.com/ https://apollo.archive.org
+Expires: Thu, 24 Dec 2026 23:35:53 GMT
+Cache-Control: max-age=21600
+Referrer-Policy: no-referrer-when-downgrade
+

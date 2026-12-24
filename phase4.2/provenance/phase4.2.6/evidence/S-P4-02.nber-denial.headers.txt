@@ -1,0 +1,14 @@
+HTTP/2 403 
+server: Varnish
+retry-after: 0
+content-type: text/html; charset=utf-8
+accept-ranges: bytes
+via: 1.1 varnish, 1.1 varnish
+strict-transport-security: max-age=300; includeSubDomains;
+date: Thu, 24 Dec 2026 17:35:15 GMT
+x-served-by: cache-lin1730059-LIN, cache-lin1730059-LIN
+x-cache: MISS, MISS
+x-cache-hits: 0, 0
+x-timer: S1798133715.180683,VS0,VE3
+content-length: 420
+

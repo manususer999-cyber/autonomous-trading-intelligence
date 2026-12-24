@@ -1,0 +1,1037 @@
+{
+  "manifest_schema": "phase4.2.6-source-outcome-manifest/v1",
+  "phase": "4.2.6",
+  "repository": "https://github.com/manususer999-cyber/autonomous-trading-intelligence",
+  "assessment_timestamp_utc": "2026-12-24T17:45:28Z",
+  "base": {
+    "branch": "phase4.2.5/provenance-recovery-20261224",
+    "commit": "d30b634f9a1268272647535a33f37cb45ac18392"
+  },
+  "scope": {
+    "unresolved_source_count": 17,
+    "reference_occurrence_count": 146,
+    "note": "This 17-source set is the unresolved subset from Phase 4.2.5. S-P4-08 and S-P4-10 were recovered earlier and are outside this unresolved set; no status or records for them were changed."
+  },
+  "prior_phase4_2_5": {
+    "branch": "phase4.2.5/provenance-reconciliation-20261223",
+    "commit": "bfe72dd24be10ff4789851912c2ecb012de5d596",
+    "pull_request": 16,
+    "report_path": "phase4.2/provenance/phase4.2.5/remediation_report.md",
+    "report_sha256": "e86deea7185c13589824b4ff01cd9f55f8093af0f0bf5eae1d50beda5faa6d4e",
+    "source_outcome_register_path": "phase4.2/provenance/phase4.2.5/recovery/source_outcome_register.json",
+    "source_outcome_register_sha256": "6cf7037a026c3bc9aa8507cc394df5c36c40200f4b3f29d7e3d2d8acc2f1e202",
+    "source_outcome_counts": {
+      "PARTIALLY_RECOVERED": 8,
+      "UNRECOVERABLE_WITH_CURRENT_EVIDENCE": 0,
+      "VERIFIED_AND_RECOVERED": 9
+    }
+  },
+  "classification_vocabulary": [
+    "PARTIALLY_RECOVERED",
+    "UNRECOVERABLE_WITH_CURRENT_EVIDENCE",
+    "VERIFIED_AND_RECOVERED"
+  ],
+  "classification_rule": {
+    "verified": "Source identity and recovered source content are supported by inspectable original publisher bytes or an official publisher repository/archival capture, with exact URL/revision/capture metadata and hash. A challenge/denial/transport body is never treated as source content.",
+    "partial": "Some identity or official equivalent evidence exists, but original/claimed source content, exact page equivalence, raw bytes, or required provenance is incomplete.",
+    "unrecoverable": "Not assigned where current evidence still supports identity or further legitimate recovery remains possible."
+  },
+  "counts": {
+    "phase4_2_5_by_source": {
+      "PARTIALLY_RECOVERED": 8,
+      "UNRECOVERABLE_WITH_CURRENT_EVIDENCE": 0,
+      "VERIFIED_AND_RECOVERED": 9
+    },
+    "phase4_2_6_by_source": {
+      "PARTIALLY_RECOVERED": 5,
+      "UNRECOVERABLE_WITH_CURRENT_EVIDENCE": 0,
+      "VERIFIED_AND_RECOVERED": 12
+    },
+    "phase4_2_5_by_reference_occurrence": {
+      "PARTIALLY_RECOVERED": 86,
+      "VERIFIED_AND_RECOVERED": 60
+    },
+    "phase4_2_6_by_reference_occurrence": {
+      "PARTIALLY_RECOVERED": 62,
+      "VERIFIED_AND_RECOVERED": 84
+    },
+    "unrecoverable_source_count": 0,
+    "unrecoverable_reference_occurrence_count": 0
+  },
+  "status_changes": [
+    {
+      "source_id": "S-P4-01",
+      "from": "PARTIALLY_RECOVERED",
+      "to": "VERIFIED_AND_RECOVERED",
+      "basis": "Exact-url CME page recovered from Internet Archive; original URL, Memento capture date, response metadata, title/canonical identity and raw gzip-body hash independently verified. Direct live retrieval unavailable does not negate archived source recovery; same archive rule applied to S-P4-09."
+    },
+    {
+      "source_id": "S-P4-07",
+      "from": "PARTIALLY_RECOVERED",
+      "to": "VERIFIED_AND_RECOVERED",
+      "basis": "Exact WebSocket documentation file recovered from Binance-maintained official repository at pinned immutable commit; repository identity, content title, commit metadata, byte count and SHA-256 verified. Canonical developer portal remains challenged; caveat retained."
+    },
+    {
+      "source_id": "S-P4-09",
+      "from": "PARTIALLY_RECOVERED",
+      "to": "VERIFIED_AND_RECOVERED",
+      "basis": "Exact-url CME FAQ recovered from Internet Archive; original URL, archive capture date, original server/content-encoding metadata, title/canonical identity and raw gzip-body hash independently verified."
+    }
+  ],
+  "candidate_records": {
+    "count": 13,
+    "knowledge_status": "DRAFT",
+    "approval_status": "PENDING",
+    "modified": false,
+    "no_owner_approval_events_created": true
+  },
+  "entries": [
+    {
+      "source_id": "S-P4-01",
+      "title": "CME Chart Types",
+      "canonical_url": "https://www.cmegroup.com/education/courses/technical-analysis/chart-types-candlestick-line-bar",
+      "phase4_2_5_outcome": "PARTIALLY_RECOVERED",
+      "phase4_2_6_outcome": "VERIFIED_AND_RECOVERED",
+      "affected_reference_count": 8,
+      "affected_record_ids": [
+        "K-P4-001",
+        "K-P4-002"
+      ],
+      "affected_claim_ids": [
+        "K-P4-001-C01",
+        "K-P4-001-C02",
+        "K-P4-001-C05",
+        "K-P4-001-C09",
+        "K-P4-002-C01",
+        "K-P4-002-C03"
+      ],
+      "prior_phase4_2_5_gaps": [
+        "No durable, exact CME publisher-response bytes or integrity-verified prior artifact for S-P4-01 were found in the checked repository at bfe72dd24be10ff4789851912c2ecb012de5d596 or in the declared input artifacts.",
+        "Current exact-byte retrieval was blocked by transport failures: initial HTTP/2 stream error 92 and HTTP/1.1 empty reply error 52; no response headers/body were returned and no current successful HTTP status/content type can be reported.",
+        "The registry’s historical retrieved_at_utc value is only date-precision metadata (2026-12-09); reconciliation lists no capture timestamp variants, so no exact old retrieval time is established.",
+        "The separate page extraction corroborates page identity and content but does not provide retained exact publisher response bytes or publisher-byte integrity validation."
+      ],
+      "phase4_2_6_assessment": {
+        "observed_utc": "2026-12-24T17:36:53Z",
+        "response_status": "200 (Internet Archive replay)",
+        "response_url": "https://web.archive.org/web/20261203062831id_/https://www.cmegroup.com/education/courses/technical-analysis/chart-types-candlestick-line-bar",
+        "source_artifact": "evidence/S-P4-01.archive-replay.body.bin",
+        "header_artifact": "evidence/S-P4-01.archive-replay.headers.txt",
+        "source_bytes": 6153,
+        "source_sha256": "650e28234f833bd8b70bd647741ae5d4f02bf514724022d73e01479a2401ca0a",
+        "archive_capture_utc": "2026-12-03T06:28:31Z",
+        "publication_date": null,
+        "identity": "Decompressed in memory for review; HTML title is “Chart Types: candlestick, line, bar”; canonical URL is the exact claimed CME URL; content includes Candlestick Charts. Saved gzip-encoded archive replay body is unchanged and hashed as received.",
+        "gaps": [
+          "No successful fresh direct CME response in this investigation; current direct attempts failed before receiving a response.",
+          "The archived body is an Internet Archive replay, not a newly served direct CME response.",
+          "The prior 2026-12-23 transient 18,831-byte response was not retained and cannot be compared byte-for-byte."
+        ],
+        "next_action": "Retain the exact archived source capture. If a future direct CME fetch succeeds, preserve it as a separate version; do not replace the archive artifact.",
+        "evidence_files": [
+          {
+            "path": "phase4.2/provenance/phase4.2.6/evidence/S-P4-01.archive-replay.body.bin",
+            "role": "recovered_source_bytes",
+            "bytes": 6153,
+            "sha256": "650e28234f833bd8b70bd647741ae5d4f02bf514724022d73e01479a2401ca0a"
+          },
+          {
+            "path": "phase4.2/provenance/phase4.2.6/evidence/S-P4-01.archive-replay.headers.txt",
+            "role": "response_headers",
+            "bytes": 7047,
+            "sha256": "f43dc783b58bb6d7e4b08ff5261a2ca169d9653be6b8501b2bfbeb02576f97b6"
+          }
+        ],
+        "source_capture_verified": true
+      }
+    },
+    {
+      "source_id": "S-P4-02",
+      "title": "Foundations of Technical Analysis",
+      "canonical_url": "https://www.nber.org/system/files/working_papers/w7613/w7613.pdf",
+      "phase4_2_5_outcome": "PARTIALLY_RECOVERED",
+      "phase4_2_6_outcome": "PARTIALLY_RECOVERED",
+      "affected_reference_count": 10,
+      "affected_record_ids": [
+        "K-P4-001",
+        "K-P4-009"
+      ],
+      "affected_claim_ids": [
+        "K-P4-001-C03",
+        "K-P4-001-C04",
+        "K-P4-001-C05",
+        "K-P4-001-C06",
+        "K-P4-001-C07",
+        "K-P4-001-C08",
+        "K-P4-001-C09",
+        "K-P4-009-C06"
+      ],
+      "prior_phase4_2_5_gaps": [
+        "No exact PDF bytes from the NBER endpoint were obtained or found in the checked project artifacts.",
+        "No historical publisher-byte capture or independently verified original retrieval timestamp is available; historical dates are only those documented in the supplied local records.",
+        "The supplied candidate commit could not be inspected because it is absent from the available Git checkout; available checkout HEAD is 933a96db2e64f8b248d1b8992bfa99f1173bb117.",
+        "The local extracted Markdown and excerpt bundle are derivatives, not durable publisher-response bytes."
+      ],
+      "phase4_2_6_assessment": {
+        "observed_utc": "2026-12-24T17:35:15Z",
+        "response_status": "403",
+        "response_url": "https://www.nber.org/system/files/working_papers/w7613/w7613.pdf",
+        "transport_artifact": "evidence/S-P4-02.nber-denial.body.html",
+        "header_artifact": "evidence/S-P4-02.nber-denial.headers.txt",
+        "transport_bytes": 420,
+        "transport_sha256": "50bca554a5c753d9f437efec34adbdc001c9d631ba95cb4bdf217ebdaffbe2a4",
+        "source_artifact": null,
+        "publication_date": {
+          "value": "2000-03",
+          "type": "NBER issue date",
+          "precision": "month",
+          "source": "https://www.nber.org/papers/w7613"
+        },
+        "identity": "The official NBER landing record identifies Working Paper 7613 and its title/authors/DOI. The captured 420-byte body is a Varnish 403 denial page, not PDF content.",
+        "gaps": [
+          "No exact NBER PDF bytes recovered; the official PDF routes and DOI resolver were denied.",
+          "No historical publisher-byte capture or independently verified old retrieval timestamp."
+        ],
+        "next_action": "Keep PARTIALLY_RECOVERED. Retry only through ordinary authorized access or a publisher-designated official archive; do not use the denial page as source bytes.",
+        "evidence_files": [
+          {
+            "path": "phase4.2/provenance/phase4.2.6/evidence/S-P4-02.nber-denial.headers.txt",
+            "role": "response_headers",
+            "bytes": 394,
+            "sha256": "cf64288d0123bb19c525a18016e5130c054d2622e1cba5d5c6ffb5a8d6c10ccf"
+          },
+          {
+            "path": "phase4.2/provenance/phase4.2.6/evidence/S-P4-02.nber-denial.body.html",
+            "role": "negative_transport_response",
+            "bytes": 420,
+            "sha256": "50bca554a5c753d9f437efec34adbdc001c9d631ba95cb4bdf217ebdaffbe2a4"
+          }
+        ],
+        "source_capture_verified": false
+      }
+    },
+    {
+      "source_id": "S-P4-03",
+      "title": "Spot REST Market API",
+      "canonical_url": "https://developers.binance.com/en/docs/catalog/core-trading-spot-trading/api/rest-api/market",
+      "phase4_2_5_outcome": "PARTIALLY_RECOVERED",
+      "phase4_2_6_outcome": "PARTIALLY_RECOVERED",
+      "affected_reference_count": 34,
+      "affected_record_ids": [
+        "K-P4-002",
+        "K-P4-003",
+        "K-P4-004",
+        "K-P4-005",
+        "K-P4-007",
+        "K-P4-008",
+        "K-P4-013"
+      ],
+      "affected_claim_ids": [
+        "K-P4-002-C02",
+        "K-P4-002-C03",
+        "K-P4-002-C04",
+        "K-P4-002-C05",
+        "K-P4-002-C06",
+        "K-P4-002-C07",
+        "K-P4-003-C03",
+        "K-P4-003-C05",
+        "K-P4-003-C06",
+        "K-P4-003-C08",
+        "K-P4-005-C07",
+        "K-P4-005-C08",
+        "K-P4-007-C05",
+        "K-P4-007-C06",
+        "K-P4-007-C08",
+        "K-P4-007-C09",
+        "K-P4-008-C04",
+        "K-P4-008-C06",
+        "K-P4-008-C07",
+        "K-P4-008-C08",
+        "K-P4-008-C09",
+        "K-P4-013-C01",
+        "K-P4-013-C02",
+        "K-P4-013-C03",
+        "K-P4-013-C04",
+        "K-P4-013-C07",
+        "K-P4-013-C08"
+      ],
+      "prior_phase4_2_5_gaps": [
+        "No exact, non-challenge publisher-response bytes were obtained or validated from the cited URL; the only new saved body is empty and the headers identify a WAF challenge.",
+        "The page-linked `1.0.0/schema.yaml` is a distinct official OpenAPI schema, not the exact response body of the cited Market documentation page; no saved raw schema bytes are claimed.",
+        "Historical material consists of extracted Markdown and local notes rather than a durable exact publisher-response artifact. The historical registry’s 2026-12-09 retrieval value and the excerpt’s 2026-12-16T13:29:39Z retrieval/extraction value are retained as separately reported evidence, not reconciled by inference.",
+        "The specified candidate commit was absent from the checked-out repository, limiting the repository check to the available working checkout and its tracked artifacts."
+      ],
+      "phase4_2_6_assessment": {
+        "observed_utc": "2026-12-24T17:41:42Z",
+        "response_status": "200 for immutable Binance repository artifact; canonical page was HTTP 202 WAF challenge with zero bytes in the recorded check",
+        "response_url": "https://raw.githubusercontent.com/binance/binance-spot-api-docs/95ee7ad7cb206007aa11ff0326258ae2c2315cd8/rest-api.md",
+        "source_artifact": "evidence/S-P4-03.binance-rest-95ee7ad.md",
+        "header_artifact": "evidence/S-P4-03.binance-rest-95ee7ad.headers.txt",
+        "source_bytes": 211890,
+        "source_sha256": "4929c0b0b48f59f636997304364a22a974da331223b7f7ab43fc2989669a5740",
+        "canonical_transport_artifact": "evidence/S-P4-03.canonical-challenge.empty-body.bin",
+        "canonical_headers_artifact": "evidence/S-P4-03.canonical-challenge.headers.txt",
+        "canonical_response_bytes": 0,
+        "repository_commit_sha": "95ee7ad7cb206007aa11ff0326258ae2c2315cd8",
+        "repository_commit_utc": "2026-12-03T00:47:44Z",
+        "publication_date": null,
+        "identity": "The binance/binance-spot-api-docs repository is identified by GitHub as official Binance Spot API documentation. Pinned raw REST docs contain “Public Rest API for Binance” and a Market Data endpoints section; the pinned file hash matches the earlier master-branch capture exactly.",
+        "gaps": [
+          "Captured official repository file is broader than the cited developers.binance.com Market page, so exact canonical-page equivalence is not established.",
+          "Canonical documentation URL returned HTTP 202 WAF challenge with zero response bytes; no challenge bypassed.",
+          "Publication date is not established; commit date is revision metadata only."
+        ],
+        "next_action": "Keep PARTIALLY_RECOVERED. Preserve the official pinned repository substitute, but do not claim exact recovery of the challenged canonical page.",
+        "evidence_files": [
+          {
+            "path": "phase4.2/provenance/phase4.2.6/evidence/S-P4-03.binance-rest-95ee7ad.md",
+            "role": "recovered_source_bytes",
+            "bytes": 211890,
+            "sha256": "4929c0b0b48f59f636997304364a22a974da331223b7f7ab43fc2989669a5740"
+          },
+          {
+            "path": "phase4.2/provenance/phase4.2.6/evidence/S-P4-03.binance-rest-95ee7ad.headers.txt",
+            "role": "response_headers",
+            "bytes": 909,
+            "sha256": "6d8aeda8b537155101dca582394090aa824035332bf3df22f6262805441b208c"
+          },
+          {
+            "path": "phase4.2/provenance/phase4.2.6/evidence/S-P4-03.canonical-challenge.empty-body.bin",
+            "role": "canonical_endpoint_response",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          {
+            "path": "phase4.2/provenance/phase4.2.6/evidence/S-P4-03.canonical-challenge.headers.txt",
+            "role": "canonical_endpoint_headers",
+            "bytes": 556,
+            "sha256": "88d3332ad5a3e0f921de107af8b60bbde16a4b8513cec6ba0c88c85a748ad970"
+          }
+        ],
+        "source_capture_verified": true
+      }
+    },
+    {
+      "source_id": "S-P4-04",
+      "title": "DataFrame.resample",
+      "canonical_url": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.resample.html",
+      "phase4_2_5_outcome": "VERIFIED_AND_RECOVERED",
+      "phase4_2_6_outcome": "VERIFIED_AND_RECOVERED",
+      "affected_reference_count": 10,
+      "affected_record_ids": [
+        "K-P4-007"
+      ],
+      "affected_claim_ids": [
+        "K-P4-007-C01",
+        "K-P4-007-C02",
+        "K-P4-007-C03",
+        "K-P4-007-C04",
+        "K-P4-007-C06",
+        "K-P4-007-C07",
+        "K-P4-007-C08",
+        "K-P4-007-C09",
+        "K-P4-007-C10"
+      ],
+      "prior_phase4_2_5_gaps": [
+        "The exact bytes and precise retrieval timestamp of the prior 2026-12-09 capture are not available; only the date-level registry/note evidence is recorded.",
+        "The requested base candidate commit bfe72dd24be10ff4789851912c2ecb012de5d596 is not available in the inspected local checkout, so its tree could not be independently examined. Supplied reconciliation records durable_artifact as null for S-P4-04.",
+        "The fresh capture documents availability at the reported retrieval time only; it does not establish historical content identity beyond the inspected text extraction and recorded metadata."
+      ],
+      "phase4_2_6_assessment": {
+        "review_type": "carried_forward_from_phase4_2_5",
+        "new_source_fetch_performed": false,
+        "evidence_basis": "Phase 4.2.5 source_outcome_register and committed source captures; unchanged from prior classification.",
+        "prior_evidence_files": [
+          "phase4.2/provenance/phase4.2.5/recovery/source_captures/S-P4-04.headers.txt",
+          "phase4.2/provenance/phase4.2.5/recovery/source_captures/S-P4-04.response.html"
+        ],
+        "gaps": [
+          "The exact bytes and precise retrieval timestamp of the prior 2026-12-09 capture are not available; only the date-level registry/note evidence is recorded.",
+          "The requested base candidate commit bfe72dd24be10ff4789851912c2ecb012de5d596 is not available in the inspected local checkout, so its tree could not be independently examined. Supplied reconciliation records durable_artifact as null for S-P4-04.",
+          "The fresh capture documents availability at the reported retrieval time only; it does not establish historical content identity beyond the inspected text extraction and recorded metadata."
+        ],
+        "next_action": "No new retrieval in Phase 4.2.6; retain previous verified result."
+      }
+    },
+    {
+      "source_id": "S-P4-05",
+      "title": "What Is Volume?",
+      "canonical_url": "https://www.cmegroup.com/education/courses/introduction-to-futures/what-is-volume",
+      "phase4_2_5_outcome": "PARTIALLY_RECOVERED",
+      "phase4_2_6_outcome": "PARTIALLY_RECOVERED",
+      "affected_reference_count": 8,
+      "affected_record_ids": [
+        "K-P4-003"
+      ],
+      "affected_claim_ids": [
+        "K-P4-003-C01",
+        "K-P4-003-C02",
+        "K-P4-003-C04",
+        "K-P4-003-C05",
+        "K-P4-003-C06",
+        "K-P4-003-C07",
+        "K-P4-003-C08"
+      ],
+      "prior_phase4_2_5_gaps": [
+        "No exact raw publisher response bytes retained.",
+        "Historical publisher capture time remains unverified."
+      ],
+      "phase4_2_6_assessment": {
+        "observed_utc": "2026-12-24T17:35:54Z",
+        "response_status": "000 (HTTP/2 stream error; HTTP/1.1 timeout after 35.002s)",
+        "response_url": "https://www.cmegroup.com/education/courses/introduction-to-futures/what-is-volume",
+        "diagnostic_artifacts": [
+          "evidence/S-P4-05.http2-error.txt",
+          "evidence/S-P4-05.http11-error.txt",
+          "evidence/S-P4-05.http2-metadata.txt",
+          "evidence/S-P4-05.http11-metadata.txt",
+          "evidence/S-P4-05.attempt-start-utc.txt"
+        ],
+        "source_artifact": null,
+        "publication_date": null,
+        "identity": "Exact-URL CME page extraction corroborates the title “What is Volume?” and lesson content/video metadata, but extraction is transformed text, not original response bytes.",
+        "gaps": [
+          "No raw response headers or body; both current transport attempts ended before receiving bytes.",
+          "Historical publisher capture time remains unverified."
+        ],
+        "next_action": "Keep PARTIALLY_RECOVERED. Revisit only if an unmodified CME body and headers become available.",
+        "evidence_files": [
+          {
+            "path": "phase4.2/provenance/phase4.2.6/evidence/S-P4-05.http2-error.txt",
+            "role": "retrieval_diagnostic",
+            "bytes": 74,
+            "sha256": "9788a582299ed82a13d4004ca53eae6358f6c5dd736771f6d49348415a5e1880"
+          },
+          {
+            "path": "phase4.2/provenance/phase4.2.6/evidence/S-P4-05.http11-error.txt",
+            "role": "retrieval_diagnostic",
+            "bytes": 78,
+            "sha256": "9fadc20a720174eeccc016efaa6950b78555140fa5baac92fc3db67098ddf941"
+          },
+          {
+            "path": "phase4.2/provenance/phase4.2.6/evidence/S-P4-05.http2-metadata.txt",
+            "role": "retrieval_diagnostic",
+            "bytes": 123,
+            "sha256": "b8d517dc5069e6fedba646b15b510c16a8bff7af310e5a2e97e6802bd6c430a4"
+          },
+          {
+            "path": "phase4.2/provenance/phase4.2.6/evidence/S-P4-05.http11-metadata.txt",
+            "role": "retrieval_diagnostic",
+            "bytes": 123,
+            "sha256": "b8d517dc5069e6fedba646b15b510c16a8bff7af310e5a2e97e6802bd6c430a4"
+          },
+          {
+            "path": "phase4.2/provenance/phase4.2.6/evidence/S-P4-05.attempt-start-utc.txt",
+            "role": "retrieval_diagnostic",
+            "bytes": 21,
+            "sha256": "996951910baac4de7e8b2337efd70b9aa1565a6a706a56621fb32189e183b78f"
+          }
+        ],
+        "source_capture_verified": false
+      }
+    },
+    {
+      "source_id": "S-P4-06",
+      "title": "On-Balance Volume",
+      "canonical_url": "https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-indicators/on-balance-volume-obv",
+      "phase4_2_5_outcome": "VERIFIED_AND_RECOVERED",
+      "phase4_2_6_outcome": "VERIFIED_AND_RECOVERED",
+      "affected_reference_count": 10,
+      "affected_record_ids": [
+        "K-P4-004"
+      ],
+      "affected_claim_ids": [
+        "K-P4-004-C01",
+        "K-P4-004-C02",
+        "K-P4-004-C03",
+        "K-P4-004-C04",
+        "K-P4-004-C05",
+        "K-P4-004-C06",
+        "K-P4-004-C07",
+        "K-P4-004-C08",
+        "K-P4-004-C09"
+      ],
+      "prior_phase4_2_5_gaps": [
+        "No retained exact publisher-response bytes or precise historical raw-response timestamp were found for the earlier retrievals. The 2026-12-09 metadata is date-only; the 2026-12-17 timestamp applies approximately to a non-byte Markdown extraction.",
+        "No historical capture time is inferred from the transient 2026-12-23 05:44:35.706120Z check or from this new 2026-12-23 capture."
+      ],
+      "phase4_2_6_assessment": {
+        "review_type": "carried_forward_from_phase4_2_5",
+        "new_source_fetch_performed": false,
+        "evidence_basis": "Phase 4.2.5 source_outcome_register and committed source captures; unchanged from prior classification.",
+        "prior_evidence_files": [
+          "phase4.2/provenance/phase4.2.5/recovery/source_captures/S-P4-06.headers.txt",
+          "phase4.2/provenance/phase4.2.5/recovery/source_captures/S-P4-06.response.html"
+        ],
+        "gaps": [
+          "No retained exact publisher-response bytes or precise historical raw-response timestamp were found for the earlier retrievals. The 2026-12-09 metadata is date-only; the 2026-12-17 timestamp applies approximately to a non-byte Markdown extraction.",
+          "No historical capture time is inferred from the transient 2026-12-23 05:44:35.706120Z check or from this new 2026-12-23 capture."
+        ],
+        "next_action": "No new retrieval in Phase 4.2.6; retain previous verified result."
+      }
+    },
+    {
+      "source_id": "S-P4-07",
+      "title": "Spot WebSocket Market Streams",
+      "canonical_url": "https://developers.binance.com/en/docs/catalog/core-trading-spot-trading/api/ws-streams/~",
+      "phase4_2_5_outcome": "PARTIALLY_RECOVERED",
+      "phase4_2_6_outcome": "VERIFIED_AND_RECOVERED",
+      "affected_reference_count": 11,
+      "affected_record_ids": [
+        "K-P4-005",
+        "K-P4-013"
+      ],
+      "affected_claim_ids": [
+        "K-P4-005-C01",
+        "K-P4-005-C02",
+        "K-P4-005-C03",
+        "K-P4-005-C08",
+        "K-P4-005-C09",
+        "K-P4-013-C04",
+        "K-P4-013-C05",
+        "K-P4-013-C06",
+        "K-P4-013-C08"
+      ],
+      "prior_phase4_2_5_gaps": [
+        "No durable, exact publisher-response bytes or verifiable historical source artifact for S-P4-07 were found in the supplied project artifacts.",
+        "The old 2026-12-09 retrieval entry has no exact capture time or retained response bytes; no historical capture time or hash can be inferred.",
+        "Raw HTTP access was challenged (202 with zero body bytes), despite the separate page-text extraction returning source content; that extraction is not byte-preserving.",
+        "An initial terminal invocation was rejected due to malformed tool-call arguments before executing; the corrected command ran successfully (curl exit code 0), but the HTTP response was the WAF challenge described above.",
+        "No claims about content correctness were adjudicated."
+      ],
+      "phase4_2_6_assessment": {
+        "observed_utc": "2026-12-24T17:41:42Z",
+        "response_status": "200 for immutable Binance repository artifact; canonical endpoint challenge was reported as HTTP 202 with zero bytes; alternate docs route returned 302",
+        "response_url": "https://raw.githubusercontent.com/binance/binance-spot-api-docs/d0ff69f3fb08dfe1bedc293a014a17e342c78099/web-socket-streams.md",
+        "source_artifact": "evidence/S-P4-07.binance-websocket-d0ff69f.md",
+        "header_artifact": "evidence/S-P4-07.binance-websocket-d0ff69f.headers.txt",
+        "source_bytes": 27021,
+        "source_sha256": "d1182b1c4524c66f927399b631cbb66c447c2f9790c2bec961a5dc1b08d6f193",
+        "redirect_artifact": "evidence/S-P4-07.docs-route-redirect.body.html",
+        "redirect_headers_artifact": "evidence/S-P4-07.docs-route-redirect.headers.txt",
+        "repository_commit_sha": "d0ff69f3fb08dfe1bedc293a014a17e342c78099",
+        "repository_commit_utc": "2026-11-24T08:19:11Z",
+        "publication_date": null,
+        "identity": "The official Binance repository identifies itself as documentation for Spot APIs and Streams. The pinned file is titled “WebSocket Streams for Binance”, contains the relevant streams, and its bytes/hash match the earlier master capture exactly. Exact immutable commit and raw file response are retained.",
+        "gaps": [
+          "The recovered official repository artifact is not byte-identical evidence for a prior response from the challenged developers.binance.com page.",
+          "The source repository commit timestamp is revision metadata, not an asserted publication date."
+        ],
+        "next_action": "Classify VERIFIED_AND_RECOVERED as the official, exact WebSocket documentation artifact was recovered from Binance’s maintained repository at a pinned revision; retain the canonical-page challenge caveat.",
+        "evidence_files": [
+          {
+            "path": "phase4.2/provenance/phase4.2.6/evidence/S-P4-07.binance-websocket-d0ff69f.md",
+            "role": "recovered_source_bytes",
+            "bytes": 27021,
+            "sha256": "d1182b1c4524c66f927399b631cbb66c447c2f9790c2bec961a5dc1b08d6f193"
+          },
+          {
+            "path": "phase4.2/provenance/phase4.2.6/evidence/S-P4-07.binance-websocket-d0ff69f.headers.txt",
+            "role": "response_headers",
+            "bytes": 899,
+            "sha256": "35e3e77c436c92fb4e0097d9b6542d6065b9eb91c7f4d02280c6cd37e025c08e"
+          },
+          {
+            "path": "phase4.2/provenance/phase4.2.6/evidence/S-P4-07.docs-route-redirect.body.html",
+            "role": "redirect_response",
+            "bytes": 138,
+            "sha256": "753e0dd54f28c4f7009b9c0b18a68aed175416bd8b7d134858264586eaac56f0"
+          },
+          {
+            "path": "phase4.2/provenance/phase4.2.6/evidence/S-P4-07.docs-route-redirect.headers.txt",
+            "role": "redirect_headers",
+            "bytes": 984,
+            "sha256": "a698be7771ec75f79740c434d70064bfcd14808f1cace9874cd62cd94fcfeae6"
+          }
+        ],
+        "source_capture_verified": true
+      }
+    },
+    {
+      "source_id": "S-P4-09",
+      "title": "Market by Order FAQ",
+      "canonical_url": "https://www.cmegroup.com/articles/faqs/market-by-order-mbo.html",
+      "phase4_2_5_outcome": "PARTIALLY_RECOVERED",
+      "phase4_2_6_outcome": "VERIFIED_AND_RECOVERED",
+      "affected_reference_count": 5,
+      "affected_record_ids": [
+        "K-P4-006"
+      ],
+      "affected_claim_ids": [
+        "K-P4-006-C01",
+        "K-P4-006-C07",
+        "K-P4-006-C08",
+        "K-P4-006-C09"
+      ],
+      "prior_phase4_2_5_gaps": [
+        "No exact raw publisher response bytes retained.",
+        "Historical publisher capture time remains unverified."
+      ],
+      "phase4_2_6_assessment": {
+        "observed_utc": "2026-12-24T17:36:36Z",
+        "response_status": "200 (Internet Archive replay; direct CME origin did not return a response)",
+        "response_url": "https://web.archive.org/web/20261214142437id_/https://www.cmegroup.com/articles/faqs/market-by-order-mbo.html",
+        "source_artifact": "evidence/S-P4-09.archive-replay.body.bin",
+        "header_artifact": "evidence/S-P4-09.archive-replay.headers.txt",
+        "source_bytes": 29764,
+        "source_sha256": "c69225a6425c0890bf23011e1832e0139b84b6f3508ee5ad0e8e39b582369019",
+        "archive_capture_utc": "2026-12-14T14:24:37Z",
+        "archive_index_artifact": "evidence/S-P4-09.archive-index.json",
+        "publication_date": null,
+        "identity": "Decompressed only in memory for review; HTML title “Market by Order (MBO) - CME Group”, canonical URL matches the exact claimed CME FAQ, and archive-origin headers record original server Apache, original content encoding gzip, original content length, and original date.",
+        "gaps": [
+          "Fresh direct CME response unavailable; exact original source is recovered through the official Internet Archive replay.",
+          "Archive capture time and replay retrieval time are distinct."
+        ],
+        "next_action": "Retain the archived raw response and archive index; keep the archive timestamp separate from retrieval time.",
+        "evidence_files": [
+          {
+            "path": "phase4.2/provenance/phase4.2.6/evidence/S-P4-09.archive-replay.body.bin",
+            "role": "recovered_source_bytes",
+            "bytes": 29764,
+            "sha256": "c69225a6425c0890bf23011e1832e0139b84b6f3508ee5ad0e8e39b582369019"
+          },
+          {
+            "path": "phase4.2/provenance/phase4.2.6/evidence/S-P4-09.archive-replay.headers.txt",
+            "role": "response_headers",
+            "bytes": 6981,
+            "sha256": "99fa3e088bd74c016ec42db4c8971ab1d0cfdd7a8e797ace1690d60bf7e16fff"
+          },
+          {
+            "path": "phase4.2/provenance/phase4.2.6/evidence/S-P4-09.archive-index.json",
+            "role": "archive_index",
+            "bytes": 1138,
+            "sha256": "58bd81ce461b51dcbf67cefc5035f36cf17d0639e48682683cc1c84441da8cc9"
+          },
+          {
+            "path": "phase4.2/provenance/phase4.2.6/evidence/S-P4-09.archive-index.headers.txt",
+            "role": "archive_index_headers",
+            "bytes": 574,
+            "sha256": "6f28e58a6348593e786cc194fb5bebefb1c2ab4df69386a0c43925e7e58ebeae"
+          },
+          {
+            "path": "phase4.2/provenance/phase4.2.6/evidence/S-P4-09.archive-replay-metadata.txt",
+            "role": "archive_replay_metadata",
+            "bytes": 158,
+            "sha256": "f3b70b5755773255f79979dc7db48780eb7d0873879eb2c12754e4af46b1d3b3"
+          },
+          {
+            "path": "phase4.2/provenance/phase4.2.6/evidence/S-P4-09.archive-query-metadata.txt",
+            "role": "archive_query_metadata",
+            "bytes": 259,
+            "sha256": "058cb62f6b686aef6891bac3353466b29cfd00ce67e589b5eafa40273cb2628c"
+          }
+        ],
+        "source_capture_verified": true
+      }
+    },
+    {
+      "source_id": "S-P4-11",
+      "title": "The Correlation Coefficient",
+      "canonical_url": "https://online.stat.psu.edu/stat414/Lesson18.html",
+      "phase4_2_5_outcome": "PARTIALLY_RECOVERED",
+      "phase4_2_6_outcome": "PARTIALLY_RECOVERED",
+      "affected_reference_count": 6,
+      "affected_record_ids": [
+        "K-P4-009"
+      ],
+      "affected_claim_ids": [
+        "K-P4-009-C01",
+        "K-P4-009-C02",
+        "K-P4-009-C03",
+        "K-P4-009-C04",
+        "K-P4-009-C05"
+      ],
+      "prior_phase4_2_5_gaps": [
+        "No retained exact Penn State publisher response bytes or integrity-verified durable source artifact was found in the declared project evidence.",
+        "Direct curl failed TLS verification (curl exit 60), leaving HTTP status, actual response content type, redirects, and response body unavailable.",
+        "The historical registry has only a recorded retrieval date, 2026-12-09, with no time-of-day or retained capture; no old retrieval time is inferred.",
+        "The successful page extraction is rendered/extracted text only, not exact publisher-response bytes; it cannot supply a publisher-byte SHA-256."
+      ],
+      "phase4_2_6_assessment": {
+        "observed_utc": "2026-12-24T17:35:18Z (request attempt; no HTTP response)",
+        "response_status": "000; curl exit 60 TLS certificate verification failure; no bypass attempted",
+        "response_url": "https://online.stat.psu.edu/stat414/Lesson18.html",
+        "diagnostic_artifacts": [
+          "evidence/S-P4-11.tls-error.txt",
+          "evidence/S-P4-11.request-metadata.txt",
+          "evidence/S-P4-11.attempt-utc.txt",
+          "evidence/S-P4-11.archive-availability.json",
+          "evidence/S-P4-11.archive-availability.headers.txt",
+          "evidence/S-P4-11.archive-cdx.json",
+          "evidence/S-P4-11.archive-cdx.headers.txt"
+        ],
+        "source_artifact": null,
+        "publication_date": null,
+        "identity": "Prior page extraction corroborated the exact lesson identity/content; the official Penn State Section04 overview corroborates topic only. Current direct TLS failed and official Internet Archive CDX/availability searches found no snapshot.",
+        "gaps": [
+          "No retained exact target-page bytes or successful TLS response.",
+          "No HTTP status, target-page body, source hash, or archive snapshot.",
+          "No claim that the target lesson content was re-verified from publisher bytes."
+        ],
+        "next_action": "Keep PARTIALLY_RECOVERED. Retry only with ordinary trusted TLS or an independently available official archive; do not bypass certificate verification.",
+        "evidence_files": [
+          {
+            "path": "phase4.2/provenance/phase4.2.6/evidence/S-P4-11.tls-error.txt",
+            "role": "retrieval_diagnostic",
+            "bytes": 339,
+            "sha256": "a7cf2e0f1e2c02353e588d337e1b9378d18957894a889a9fe7d5828c8d85d18a"
+          },
+          {
+            "path": "phase4.2/provenance/phase4.2.6/evidence/S-P4-11.request-metadata.txt",
+            "role": "retrieval_diagnostic",
+            "bytes": 92,
+            "sha256": "f20b76b57a395580834b750f570ff1cdfaf25339e88916afb34ad066c908d2e9"
+          },
+          {
+            "path": "phase4.2/provenance/phase4.2.6/evidence/S-P4-11.attempt-utc.txt",
+            "role": "retrieval_diagnostic",
+            "bytes": 21,
+            "sha256": "4626724f7a1bf6e4ffdaee6fda188833f357b019fdc896b2c36366f52119a1bf"
+          },
+          {
+            "path": "phase4.2/provenance/phase4.2.6/evidence/S-P4-11.archive-availability.json",
+            "role": "retrieval_diagnostic",
+            "bytes": 86,
+            "sha256": "b4145e2e85e00ff655c2548e6d1898a896a500762f3c86de0a69cb54ba0df758"
+          },
+          {
+            "path": "phase4.2/provenance/phase4.2.6/evidence/S-P4-11.archive-availability.headers.txt",
+            "role": "retrieval_diagnostic",
+            "bytes": 2446,
+            "sha256": "0c220096de9247dfef4d24da9aa00eb1ca426dd97ed9ac1b89e7b4484148eb0c"
+          },
+          {
+            "path": "phase4.2/provenance/phase4.2.6/evidence/S-P4-11.archive-cdx.json",
+            "role": "retrieval_diagnostic",
+            "bytes": 3,
+            "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+          },
+          {
+            "path": "phase4.2/provenance/phase4.2.6/evidence/S-P4-11.archive-cdx.headers.txt",
+            "role": "retrieval_diagnostic",
+            "bytes": 573,
+            "sha256": "1396b8e44db42c22b6ca0bebb236fcdcd27c9830558ca8b92045e871c71458cd"
+          }
+        ],
+        "source_capture_verified": false
+      }
+    },
+    {
+      "source_id": "S-P4-12",
+      "title": "A Reality Check for Data Snooping",
+      "canonical_url": "https://www.ssc.wisc.edu/~bhansen/718/White2000.pdf",
+      "phase4_2_5_outcome": "VERIFIED_AND_RECOVERED",
+      "phase4_2_6_outcome": "VERIFIED_AND_RECOVERED",
+      "affected_reference_count": 5,
+      "affected_record_ids": [
+        "K-P4-010"
+      ],
+      "affected_claim_ids": [
+        "K-P4-010-C01",
+        "K-P4-010-C02",
+        "K-P4-010-C05",
+        "K-P4-010-C08"
+      ],
+      "prior_phase4_2_5_gaps": [
+        "No exact historical publisher-byte capture predating this fresh request was found in the checked candidate commit or supplied provenance records.",
+        "The registry's 2026-12-09 retrieval metadata has date precision only; no more precise old retrieval time is established. The repository extraction capture has its own 2026-12-15T12:04Z timestamp but is not raw publisher bytes.",
+        "The earlier direct raw-byte capture attempt failed TLS certificate validation according to the batch03 manifest; no historical raw-response hash or retained response bytes were available to integrity-verify."
+      ],
+      "phase4_2_6_assessment": {
+        "review_type": "carried_forward_from_phase4_2_5",
+        "new_source_fetch_performed": false,
+        "evidence_basis": "Phase 4.2.5 source_outcome_register and committed source captures; unchanged from prior classification.",
+        "prior_evidence_files": [
+          "phase4.2/provenance/phase4.2.5/recovery/source_captures/S-P4-12.headers.txt",
+          "phase4.2/provenance/phase4.2.5/recovery/source_captures/S-P4-12.response.pdf"
+        ],
+        "gaps": [
+          "No exact historical publisher-byte capture predating this fresh request was found in the checked candidate commit or supplied provenance records.",
+          "The registry's 2026-12-09 retrieval metadata has date precision only; no more precise old retrieval time is established. The repository extraction capture has its own 2026-12-15T12:04Z timestamp but is not raw publisher bytes.",
+          "The earlier direct raw-byte capture attempt failed TLS certificate validation according to the batch03 manifest; no historical raw-response hash or retained response bytes were available to integrity-verify."
+        ],
+        "next_action": "No new retrieval in Phase 4.2.6; retain previous verified result."
+      }
+    },
+    {
+      "source_id": "S-P4-13",
+      "title": "The Probability of Backtest Overfitting",
+      "canonical_url": "https://www.davidhbailey.com/dhbpapers/backtest-prob.pdf",
+      "phase4_2_5_outcome": "VERIFIED_AND_RECOVERED",
+      "phase4_2_6_outcome": "VERIFIED_AND_RECOVERED",
+      "affected_reference_count": 7,
+      "affected_record_ids": [
+        "K-P4-010"
+      ],
+      "affected_claim_ids": [
+        "K-P4-010-C03",
+        "K-P4-010-C04",
+        "K-P4-010-C05",
+        "K-P4-010-C06",
+        "K-P4-010-C07",
+        "K-P4-010-C08"
+      ],
+      "prior_phase4_2_5_gaps": [
+        "No prior durable exact publisher-response capture or precise historical capture timestamp was found. The historical source registry provides only the retrieval date 2026-12-09, while the 2026-12-23T05:44:35.706120Z response is documented as transient and not committed."
+      ],
+      "phase4_2_6_assessment": {
+        "review_type": "carried_forward_from_phase4_2_5",
+        "new_source_fetch_performed": false,
+        "evidence_basis": "Phase 4.2.5 source_outcome_register and committed source captures; unchanged from prior classification.",
+        "prior_evidence_files": [
+          "phase4.2/provenance/phase4.2.5/recovery/source_captures/S-P4-13.headers.txt",
+          "phase4.2/provenance/phase4.2.5/recovery/source_captures/S-P4-13.response.pdf"
+        ],
+        "gaps": [
+          "No prior durable exact publisher-response capture or precise historical capture timestamp was found. The historical source registry provides only the retrieval date 2026-12-09, while the 2026-12-23T05:44:35.706120Z response is documented as transient and not committed."
+        ],
+        "next_action": "No new retrieval in Phase 4.2.6; retain previous verified result."
+      }
+    },
+    {
+      "source_id": "S-P4-14",
+      "title": "ALFRED API",
+      "canonical_url": "https://fred.stlouisfed.org/docs/api/fred/alfred.html",
+      "phase4_2_5_outcome": "VERIFIED_AND_RECOVERED",
+      "phase4_2_6_outcome": "VERIFIED_AND_RECOVERED",
+      "affected_reference_count": 5,
+      "affected_record_ids": [
+        "K-P4-011"
+      ],
+      "affected_claim_ids": [
+        "K-P4-011-C01",
+        "K-P4-011-C05",
+        "K-P4-011-C06",
+        "K-P4-011-C07"
+      ],
+      "prior_phase4_2_5_gaps": [
+        "No retained exact publisher-response artifact or exact historical capture timestamp was found in the supplied project artifacts or candidate commit.",
+        "The only historical retrieval date established in the available evidence is 2026-12-09; no time of day is recorded for that retrieval."
+      ],
+      "phase4_2_6_assessment": {
+        "review_type": "carried_forward_from_phase4_2_5",
+        "new_source_fetch_performed": false,
+        "evidence_basis": "Phase 4.2.5 source_outcome_register and committed source captures; unchanged from prior classification.",
+        "prior_evidence_files": [
+          "phase4.2/provenance/phase4.2.5/recovery/source_captures/S-P4-14.headers.txt",
+          "phase4.2/provenance/phase4.2.5/recovery/source_captures/S-P4-14.response.html"
+        ],
+        "gaps": [
+          "No retained exact publisher-response artifact or exact historical capture timestamp was found in the supplied project artifacts or candidate commit.",
+          "The only historical retrieval date established in the available evidence is 2026-12-09; no time of day is recorded for that retrieval."
+        ],
+        "next_action": "No new retrieval in Phase 4.2.6; retain previous verified result."
+      }
+    },
+    {
+      "source_id": "S-P4-15",
+      "title": "Common Fields, Enums and Types",
+      "canonical_url": "https://databento.com/docs/conventions/common-fields-enums-types",
+      "phase4_2_5_outcome": "VERIFIED_AND_RECOVERED",
+      "phase4_2_6_outcome": "VERIFIED_AND_RECOVERED",
+      "affected_reference_count": 4,
+      "affected_record_ids": [
+        "K-P4-011"
+      ],
+      "affected_claim_ids": [
+        "K-P4-011-C02",
+        "K-P4-011-C05",
+        "K-P4-011-C07"
+      ],
+      "prior_phase4_2_5_gaps": [
+        "No retained historical publisher-byte capture or durable artifact was found in the provided provenance inputs; historical retrieval metadata beyond the recorded date 2026-12-09 and the transient check timestamp is unavailable.",
+        "No historical response headers or publisher-byte digest from a retained prior capture were available."
+      ],
+      "phase4_2_6_assessment": {
+        "review_type": "carried_forward_from_phase4_2_5",
+        "new_source_fetch_performed": false,
+        "evidence_basis": "Phase 4.2.5 source_outcome_register and committed source captures; unchanged from prior classification.",
+        "prior_evidence_files": [
+          "phase4.2/provenance/phase4.2.5/recovery/source_captures/S-P4-15.headers.txt",
+          "phase4.2/provenance/phase4.2.5/recovery/source_captures/S-P4-15.response.html"
+        ],
+        "gaps": [
+          "No retained historical publisher-byte capture or durable artifact was found in the provided provenance inputs; historical retrieval metadata beyond the recorded date 2026-12-09 and the transient check timestamp is unavailable.",
+          "No historical response headers or publisher-byte digest from a retained prior capture were available."
+        ],
+        "next_action": "No new retrieval in Phase 4.2.6; retain previous verified result."
+      }
+    },
+    {
+      "source_id": "S-P4-16",
+      "title": "Missing Data, a Statistical Framework for Practice",
+      "canonical_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7615108/",
+      "phase4_2_5_outcome": "PARTIALLY_RECOVERED",
+      "phase4_2_6_outcome": "PARTIALLY_RECOVERED",
+      "affected_reference_count": 4,
+      "affected_record_ids": [
+        "K-P4-011"
+      ],
+      "affected_claim_ids": [
+        "K-P4-011-C03",
+        "K-P4-011-C05",
+        "K-P4-011-C07"
+      ],
+      "prior_phase4_2_5_gaps": [
+        "No genuine exact publisher HTML response bytes could be retrieved from the cited PMC URL; HTTP 200 was a reCAPTCHA challenge response.",
+        "No durable exact publisher response artifact exists for S-P4-16 in the inspected candidate commit or supplied capture files.",
+        "The historical registry provides only the date 2026-12-09; it contains no capture timestamp variants or archived publisher response, so no more precise old retrieval time can be asserted.",
+        "The baseline check at 2026-12-23T05:44:35.706120Z is recorded only as a transient check, not a retained body."
+      ],
+      "phase4_2_6_assessment": {
+        "observed_utc": "2026-12-24T17:35:19Z",
+        "response_status": "200, but body is a reCAPTCHA challenge",
+        "response_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7615108/",
+        "transport_artifact": "evidence/S-P4-16.recaptcha-challenge.body.html",
+        "header_artifact": "evidence/S-P4-16.recaptcha-challenge.headers.txt",
+        "transport_bytes": 21354,
+        "transport_sha256": "4648f1c04b7ae5c53e83188d0ec0163272432ad051f50c9dec244ffc723bbc70",
+        "source_artifact": null,
+        "publication_date": null,
+        "identity": "The exact endpoint returned a 21,354-byte HTML body titled “Checking your browser - reCAPTCHA”; it contains neither the claimed article content nor its title. Prior official NCBI metadata supports bibliographic identity only.",
+        "gaps": [
+          "No original PMC article bytes recovered.",
+          "HTTP 200 is a challenge response, not article content.",
+          "No publication/archive date established from this retrieval."
+        ],
+        "next_action": "Keep PARTIALLY_RECOVERED; retry only through ordinary access or an official publisher-controlled alternative if available.",
+        "evidence_files": [
+          {
+            "path": "phase4.2/provenance/phase4.2.6/evidence/S-P4-16.recaptcha-challenge.headers.txt",
+            "role": "response_headers",
+            "bytes": 1659,
+            "sha256": "5f91bd8002500cad43939b83252ca363130591c1b90d377ded0c86ca6a7c509c"
+          },
+          {
+            "path": "phase4.2/provenance/phase4.2.6/evidence/S-P4-16.recaptcha-challenge.body.html",
+            "role": "negative_transport_response",
+            "bytes": 21354,
+            "sha256": "4648f1c04b7ae5c53e83188d0ec0163272432ad051f50c9dec244ffc723bbc70"
+          },
+          {
+            "path": "phase4.2/provenance/phase4.2.6/evidence/S-P4-16.request-metadata.txt",
+            "role": "retrieval_diagnostic",
+            "bytes": 114,
+            "sha256": "c84bd8a8b3fd67b8538fd333aeb24a034d1cb4b050bd1591494d83637297cc73"
+          }
+        ],
+        "source_capture_verified": false
+      }
+    },
+    {
+      "source_id": "S-P4-17",
+      "title": "PROV-DM",
+      "canonical_url": "https://www.w3.org/TR/prov-dm/",
+      "phase4_2_5_outcome": "VERIFIED_AND_RECOVERED",
+      "phase4_2_6_outcome": "VERIFIED_AND_RECOVERED",
+      "affected_reference_count": 4,
+      "affected_record_ids": [
+        "K-P4-011"
+      ],
+      "affected_claim_ids": [
+        "K-P4-011-C04",
+        "K-P4-011-C05",
+        "K-P4-011-C07"
+      ],
+      "prior_phase4_2_5_gaps": [
+        "Historical source registry gives retrieved_at_utc only as 2026-12-09; an exact historical retrieval time and historical publisher-byte artifact were not found.",
+        "The new capture is retained only at the specified temporary path and is not a repository artifact; no commit or archival provenance record was created, as prohibited."
+      ],
+      "phase4_2_6_assessment": {
+        "review_type": "carried_forward_from_phase4_2_5",
+        "new_source_fetch_performed": false,
+        "evidence_basis": "Phase 4.2.5 source_outcome_register and committed source captures; unchanged from prior classification.",
+        "prior_evidence_files": [
+          "phase4.2/provenance/phase4.2.5/recovery/source_captures/S-P4-17.headers.txt",
+          "phase4.2/provenance/phase4.2.5/recovery/source_captures/S-P4-17.response.html"
+        ],
+        "gaps": [
+          "Historical source registry gives retrieved_at_utc only as 2026-12-09; an exact historical retrieval time and historical publisher-byte artifact were not found.",
+          "The new capture is retained only at the specified temporary path and is not a repository artifact; no commit or archival provenance record was created, as prohibited."
+        ],
+        "next_action": "No new retrieval in Phase 4.2.6; retain previous verified result."
+      }
+    },
+    {
+      "source_id": "S-P4-18",
+      "title": "Stop Orders in Volatile Markets",
+      "canonical_url": "https://www.finra.org/investors/insights/stop-orders-factors-consider-during-volatile-markets",
+      "phase4_2_5_outcome": "VERIFIED_AND_RECOVERED",
+      "phase4_2_6_outcome": "VERIFIED_AND_RECOVERED",
+      "affected_reference_count": 8,
+      "affected_record_ids": [
+        "K-P4-012"
+      ],
+      "affected_claim_ids": [
+        "K-P4-012-C01",
+        "K-P4-012-C02",
+        "K-P4-012-C03",
+        "K-P4-012-C07",
+        "K-P4-012-C08",
+        "K-P4-012-C09",
+        "K-P4-012-C10"
+      ],
+      "prior_phase4_2_5_gaps": [
+        "No durable historical raw publisher response or independently verifiable historical raw-byte digest was found; the older available evidence consists of a local note, excerpt, and transient metadata.",
+        "The historical registry records 2026-12-09 at date-only precision; no more precise raw-response retrieval time can be established from the reviewed evidence."
+      ],
+      "phase4_2_6_assessment": {
+        "review_type": "carried_forward_from_phase4_2_5",
+        "new_source_fetch_performed": false,
+        "evidence_basis": "Phase 4.2.5 source_outcome_register and committed source captures; unchanged from prior classification.",
+        "prior_evidence_files": [
+          "phase4.2/provenance/phase4.2.5/recovery/source_captures/S-P4-18.headers.txt",
+          "phase4.2/provenance/phase4.2.5/recovery/source_captures/S-P4-18.response.html"
+        ],
+        "gaps": [
+          "No durable historical raw publisher response or independently verifiable historical raw-byte digest was found; the older available evidence consists of a local note, excerpt, and transient metadata.",
+          "The historical registry records 2026-12-09 at date-only precision; no more precise raw-response retrieval time can be established from the reviewed evidence."
+        ],
+        "next_action": "No new retrieval in Phase 4.2.6; retain previous verified result."
+      }
+    },
+    {
+      "source_id": "S-P4-19",
+      "title": "A New Interpretation of Information Rate",
+      "canonical_url": "https://www.princeton.edu/~wbialek/rome/refs/kelly_56.pdf",
+      "phase4_2_5_outcome": "VERIFIED_AND_RECOVERED",
+      "phase4_2_6_outcome": "VERIFIED_AND_RECOVERED",
+      "affected_reference_count": 7,
+      "affected_record_ids": [
+        "K-P4-012"
+      ],
+      "affected_claim_ids": [
+        "K-P4-012-C04",
+        "K-P4-012-C05",
+        "K-P4-012-C06",
+        "K-P4-012-C07",
+        "K-P4-012-C08",
+        "K-P4-012-C10"
+      ],
+      "prior_phase4_2_5_gaps": [
+        "No historical exact publisher-response bytes or precise historical capture timestamp were found; the 2026-12-09 retrieval entry is date-only, and the 2026-12-23T05:44:35.706120Z check is explicitly transient.",
+        "The fresh response is a 2026-12-23 capture and must not be described as the historical artifact."
+      ],
+      "phase4_2_6_assessment": {
+        "review_type": "carried_forward_from_phase4_2_5",
+        "new_source_fetch_performed": false,
+        "evidence_basis": "Phase 4.2.5 source_outcome_register and committed source captures; unchanged from prior classification.",
+        "prior_evidence_files": [
+          "phase4.2/provenance/phase4.2.5/recovery/source_captures/S-P4-19.headers.txt",
+          "phase4.2/provenance/phase4.2.5/recovery/source_captures/S-P4-19.response.pdf"
+        ],
+        "gaps": [
+          "No historical exact publisher-response bytes or precise historical capture timestamp were found; the 2026-12-09 retrieval entry is date-only, and the 2026-12-23T05:44:35.706120Z check is explicitly transient.",
+          "The fresh response is a 2026-12-23 capture and must not be described as the historical artifact."
+        ],
+        "next_action": "No new retrieval in Phase 4.2.6; retain previous verified result."
+      }
+    }
+  ],
+  "artifacts": {
+    "reference_matrix": "phase4.2/provenance/phase4.2.6/reference_recovery_matrix.csv",
+    "validation_runs": "phase4.2/provenance/phase4.2.6/validation/validator_runs.json",
+    "manifest_integrity_script": "phase4.2/provenance/phase4.2.6/validation/validate_phase4_2_6_manifest.py"
+  }
+}
