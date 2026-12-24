@@ -57,7 +57,7 @@ The smallest safe follow-up is a separate, reviewed contract change that defines
 
 The evidence bundle is ready for staged independent source/content review of the nine recovered publisher responses. It is not ready for whole-corpus acceptance or knowledge approval: eight sources remain partial, and the new hashes have not been applied to the canonical corpus. Claims that depend on S-P4-01/02/03/05/07/09/11/16 still need source-byte recovery or a separately approved source substitution before complete provenance review.
 
-The recovery branch is `phase4.2.5/provenance-recovery-20261224`, based on `bfe72dd24be10ff4789851912c2ecb012de5d596`. The follow-up is intended as a separate draft PR targeting `phase4.2.5/provenance-reconciliation-20261223`, not `main`. PR #16 remains open, draft, and unmerged. This work creates no owner approval, makes no lifecycle-state changes, and starts no automated task.
+The recovery branch is `phase4.2.5/provenance-recovery-20261224`, based on `bfe72dd24be10ff4789851912c2ecb012de5d596`. Draft PR [#17](https://github.com/manususer999-cyber/autonomous-trading-intelligence/pull/17) targets `phase4.2.5/provenance-reconciliation-20261223`, not `main`. Its initial evidence-bundle commit is `74087441853d30f6b9ba0a38dbea9cb6a849706f`; the branch may contain a subsequent report-link commit. PR #16 remains open, draft, and unmerged. This work creates no owner approval, makes no lifecycle-state changes, and starts no automated task.
 
 ## Deliverable index
 
