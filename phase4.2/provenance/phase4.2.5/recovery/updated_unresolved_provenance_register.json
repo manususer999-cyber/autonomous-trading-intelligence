@@ -1,0 +1,593 @@
+{
+  "phase": "4.2.5 provenance recovery follow-up",
+  "status": "PARTIAL_REFERENCES_RECOVERED",
+  "base_commit": "bfe72dd24be10ff4789851912c2ecb012de5d596",
+  "branch": "phase4.2.5/provenance-recovery-20261224",
+  "source_entry_count": 17,
+  "reference_occurrence_count": 146,
+  "source_evidence_outcome_counts": {
+    "PARTIALLY_RECOVERED": 8,
+    "VERIFIED_AND_RECOVERED": 9
+  },
+  "verified_recovered_reference_occurrences": 60,
+  "partially_recovered_reference_occurrences": 86,
+  "remaining_source_evidence_gap_source_ids": [
+    "S-P4-01",
+    "S-P4-02",
+    "S-P4-03",
+    "S-P4-05",
+    "S-P4-07",
+    "S-P4-09",
+    "S-P4-11",
+    "S-P4-16"
+  ],
+  "canonical_unresolved_label_entry_count": 120,
+  "canonical_claims_with_unresolved_labels": 97,
+  "candidate_corpus_changed": false,
+  "all_13_records_remain_DRAFT_PENDING": true,
+  "note": "Source-level evidence recovery is recorded separately from candidate corpus resolution. The new captures are not yet written into canonical record or registry fields; do not infer that verified source bytes establish claim-level support.",
+  "entries": [
+    {
+      "source_id": "S-P4-01",
+      "title": "CME Chart Types",
+      "published_location": "https://www.cmegroup.com/education/courses/technical-analysis/chart-types-candlestick-line-bar",
+      "evidence_outcome": "PARTIALLY_RECOVERED",
+      "affected_reference_occurrences": 8,
+      "affected_record_ids": [
+        "K-P4-001",
+        "K-P4-002"
+      ],
+      "affected_claim_ids": [
+        "K-P4-001-C01",
+        "K-P4-001-C02",
+        "K-P4-001-C05",
+        "K-P4-001-C09",
+        "K-P4-002-C01",
+        "K-P4-002-C03"
+      ],
+      "candidate_reference_state": "UNCHANGED_UNRESOLVED_IN_CANONICAL_CORPUS",
+      "candidate_reference_fields_updated": false,
+      "historical_archive_hash_meaning": "local evidence-note digest; not publisher bytes",
+      "new_capture": null,
+      "source_identity_evidence": "The exact cited URL is on the official cmegroup.com domain. A separate public-page extraction from that same URL returned the title “Chart Types: candlestick, line, bar” and meaningful CME chart content, including sections “Candlestick Charts,” “Line Charts,” “Bar Charts,” “Time-Based Charts,” and “Trade-Based Charts.” The supplied earlier response reconciliation likewise records title “Chart Types: candlestick, line, bar,” HTML, no denial/error markers, and the same final URL. This corroborates the original-source identity/content, but neither extraction output nor the earlier transient check is retained exact publisher-response evidence.",
+      "outcome_rationale": "The official publisher URL and source identity/content are corroborated by the exact-URL page extraction and supplied reconciliation evidence, but no durable exact publisher bytes could be recovered or verified. This satisfies partial recovery only; the newer extraction is not represented as a raw capture or historical artifact.",
+      "remaining_gaps": [
+        "No durable, exact CME publisher-response bytes or integrity-verified prior artifact for S-P4-01 were found in the checked repository at bfe72dd24be10ff4789851912c2ecb012de5d596 or in the declared input artifacts.",
+        "Current exact-byte retrieval was blocked by transport failures: initial HTTP/2 stream error 92 and HTTP/1.1 empty reply error 52; no response headers/body were returned and no current successful HTTP status/content type can be reported.",
+        "The registry’s historical retrieved_at_utc value is only date-precision metadata (2026-12-09); reconciliation lists no capture timestamp variants, so no exact old retrieval time is established.",
+        "The separate page extraction corroborates page identity and content but does not provide retained exact publisher response bytes or publisher-byte integrity validation."
+      ]
+    },
+    {
+      "source_id": "S-P4-02",
+      "title": "Foundations of Technical Analysis",
+      "published_location": "https://www.nber.org/system/files/working_papers/w7613/w7613.pdf",
+      "evidence_outcome": "PARTIALLY_RECOVERED",
+      "affected_reference_occurrences": 10,
+      "affected_record_ids": [
+        "K-P4-001",
+        "K-P4-009"
+      ],
+      "affected_claim_ids": [
+        "K-P4-001-C03",
+        "K-P4-001-C04",
+        "K-P4-001-C05",
+        "K-P4-001-C06",
+        "K-P4-001-C07",
+        "K-P4-001-C08",
+        "K-P4-001-C09",
+        "K-P4-009-C06"
+      ],
+      "candidate_reference_state": "UNCHANGED_UNRESOLVED_IN_CANONICAL_CORPUS",
+      "candidate_reference_fields_updated": false,
+      "historical_archive_hash_meaning": "local evidence-note digest; not publisher bytes",
+      "new_capture": null,
+      "source_identity_evidence": "The official NBER record at https://www.nber.org/papers/w7613 identifies Working Paper 7613 as ‘Foundations of Technical Analysis: Computational Algorithms, Statistical Inference, and Empirical Implementation’ by Andrew W. Lo, Harry Mamaysky, and Jiang Wang, DOI 10.3386/w7613, issue date March 2000. This corroborates bibliographic identity, but the direct PDF request returned an NBER Varnish 403 denial; the PDF content itself was not verified from returned bytes. No redirect occurred.",
+      "outcome_rationale": "The official NBER record corroborates the work's identity and bibliographic metadata, and local historical excerpt records document extracted passage text and a prior failed raw-byte attempt. However, the fresh exact-URL request returned only a 403 denial, and project artifacts contain no durable exact NBER PDF response. The error-body capture is not a source artifact.",
+      "remaining_gaps": [
+        "No exact PDF bytes from the NBER endpoint were obtained or found in the checked project artifacts.",
+        "No historical publisher-byte capture or independently verified original retrieval timestamp is available; historical dates are only those documented in the supplied local records.",
+        "The supplied candidate commit could not be inspected because it is absent from the available Git checkout; available checkout HEAD is 933a96db2e64f8b248d1b8992bfa99f1173bb117.",
+        "The local extracted Markdown and excerpt bundle are derivatives, not durable publisher-response bytes."
+      ]
+    },
+    {
+      "source_id": "S-P4-03",
+      "title": "Spot REST Market API",
+      "published_location": "https://developers.binance.com/en/docs/catalog/core-trading-spot-trading/api/rest-api/market",
+      "evidence_outcome": "PARTIALLY_RECOVERED",
+      "affected_reference_occurrences": 34,
+      "affected_record_ids": [
+        "K-P4-002",
+        "K-P4-003",
+        "K-P4-004",
+        "K-P4-005",
+        "K-P4-007",
+        "K-P4-008",
+        "K-P4-013"
+      ],
+      "affected_claim_ids": [
+        "K-P4-002-C02",
+        "K-P4-002-C03",
+        "K-P4-002-C04",
+        "K-P4-002-C05",
+        "K-P4-002-C06",
+        "K-P4-002-C07",
+        "K-P4-003-C03",
+        "K-P4-003-C05",
+        "K-P4-003-C06",
+        "K-P4-003-C08",
+        "K-P4-005-C07",
+        "K-P4-005-C08",
+        "K-P4-007-C05",
+        "K-P4-007-C06",
+        "K-P4-007-C08",
+        "K-P4-007-C09",
+        "K-P4-008-C04",
+        "K-P4-008-C06",
+        "K-P4-008-C07",
+        "K-P4-008-C08",
+        "K-P4-008-C09",
+        "K-P4-013-C01",
+        "K-P4-013-C02",
+        "K-P4-013-C03",
+        "K-P4-013-C04",
+        "K-P4-013-C07",
+        "K-P4-013-C08"
+      ],
+      "candidate_reference_state": "UNCHANGED_UNRESOLVED_IN_CANONICAL_CORPUS",
+      "candidate_reference_fields_updated": false,
+      "historical_archive_hash_meaning": "local evidence-note digest; not publisher bytes",
+      "new_capture": null,
+      "source_identity_evidence": "The exact cited Binance Developer Docs URL was also directly text-extracted at https://developers.binance.com/en/docs/catalog/core-trading-spot-trading/api/rest-api/market; the extraction identifies the page as ‘Market - Spot REST API | Binance Developer Docs’ and includes the Kline/Candlestick data section and response tuple fields [5], [7], [9], and [10]. The cited URL did not redirect in the raw request. The page links to Binance’s versioned official schema at https://developers.binance.com/en/docs/catalog/core-trading-spot-trading/api/rest-api/1.0.0/schema.yaml; that separate schema identifies itself as Spot REST API version 1.0.0 and includes the `/api/v3/klines` definition. Binance’s official documentation repository is https://github.com/binance/binance-spot-api-docs, with `rest-api.md` a distinct documentation artifact. These corroborate publisher and source identity, but neither the schema nor repository Markdown is the exact HTTP response bytes of the cited Market page.",
+      "outcome_rationale": "The original publisher-page identity and relevant page content are corroborated by direct page extraction, supplied provenance history, and the page’s linked official versioned schema. However, the exact-URL raw request at the recorded UTC time received a CloudFront/WAF HTTP 202 challenge with an empty body; no durable exact publisher-response artifact was found in the checked project files. The versioned schema and official GitHub documentation are distinct artifacts and do not silently replace the cited page.",
+      "remaining_gaps": [
+        "No exact, non-challenge publisher-response bytes were obtained or validated from the cited URL; the only new saved body is empty and the headers identify a WAF challenge.",
+        "The page-linked `1.0.0/schema.yaml` is a distinct official OpenAPI schema, not the exact response body of the cited Market documentation page; no saved raw schema bytes are claimed.",
+        "Historical material consists of extracted Markdown and local notes rather than a durable exact publisher-response artifact. The historical registry’s 2026-12-09 retrieval value and the excerpt’s 2026-12-16T13:29:39Z retrieval/extraction value are retained as separately reported evidence, not reconciled by inference.",
+        "The specified candidate commit was absent from the checked-out repository, limiting the repository check to the available working checkout and its tracked artifacts."
+      ]
+    },
+    {
+      "source_id": "S-P4-04",
+      "title": "DataFrame.resample",
+      "published_location": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.resample.html",
+      "evidence_outcome": "VERIFIED_AND_RECOVERED",
+      "affected_reference_occurrences": 10,
+      "affected_record_ids": [
+        "K-P4-007"
+      ],
+      "affected_claim_ids": [
+        "K-P4-007-C01",
+        "K-P4-007-C02",
+        "K-P4-007-C03",
+        "K-P4-007-C04",
+        "K-P4-007-C06",
+        "K-P4-007-C07",
+        "K-P4-007-C08",
+        "K-P4-007-C09",
+        "K-P4-007-C10"
+      ],
+      "candidate_reference_state": "UNCHANGED_UNRESOLVED_IN_CANONICAL_CORPUS",
+      "candidate_reference_fields_updated": false,
+      "historical_archive_hash_meaning": "local evidence-note digest; not publisher bytes",
+      "new_capture": {
+        "path": "phase4.2/provenance/phase4.2.5/recovery/source_captures/S-P4-04.response.html",
+        "sha256": "sha256:39751a52a6687c1b7177648a7541b281dce61f6e6a9d892c3fa038d12ef9dc58",
+        "bytes": 88275,
+        "retrieved_at_utc": "2026-12-23T06:40:05.071404209Z"
+      },
+      "source_identity_evidence": "The exact cited URL returned HTTP 200 and did not redirect; final URL is identical to the original. The saved HTML begins as HTML and contains the meaningful title ‘pandas.DataFrame.resample — pandas 3.1.2 documentation’ plus documentation text, including the expected closed, label, origin, and offset terms. Validation found no challenge/error/generic-page indicators. This establishes the identity of the newly captured response as the pandas documentation page, not the identity or bytes of any past capture.",
+      "outcome_rationale": "Genuine response bytes from the cited pandas publisher URL were saved to the authorized temporary path and validated by status, final URL, MIME type, HTML title, relevant documentation text, byte count, and a newly computed SHA-256. The existing dated Markdown extraction is not treated as the publisher-byte artifact; the newly fetched bytes alone satisfy recovery.",
+      "remaining_gaps": [
+        "The exact bytes and precise retrieval timestamp of the prior 2026-12-09 capture are not available; only the date-level registry/note evidence is recorded.",
+        "The requested base candidate commit bfe72dd24be10ff4789851912c2ecb012de5d596 is not available in the inspected local checkout, so its tree could not be independently examined. Supplied reconciliation records durable_artifact as null for S-P4-04.",
+        "The fresh capture documents availability at the reported retrieval time only; it does not establish historical content identity beyond the inspected text extraction and recorded metadata."
+      ]
+    },
+    {
+      "source_id": "S-P4-05",
+      "title": "What Is Volume?",
+      "published_location": "https://www.cmegroup.com/education/courses/introduction-to-futures/what-is-volume",
+      "evidence_outcome": "PARTIALLY_RECOVERED",
+      "affected_reference_occurrences": 8,
+      "affected_record_ids": [
+        "K-P4-003"
+      ],
+      "affected_claim_ids": [
+        "K-P4-003-C01",
+        "K-P4-003-C02",
+        "K-P4-003-C04",
+        "K-P4-003-C05",
+        "K-P4-003-C06",
+        "K-P4-003-C07",
+        "K-P4-003-C08"
+      ],
+      "candidate_reference_state": "UNCHANGED_UNRESOLVED_IN_CANONICAL_CORPUS",
+      "candidate_reference_fields_updated": false,
+      "historical_archive_hash_meaning": "local evidence-note digest; not publisher bytes",
+      "new_capture": null,
+      "source_identity_evidence": "The extracted official CME page title is “What is Volume?” and the page contains CME-authored futures-volume content, including the stated limitation that volume does not identify whether participants are buying/selling or opening/closing positions.",
+      "outcome_rationale": "Publisher identity and substantive page content were corroborated through extraction and prior transient metadata, but no raw response bytes were obtained or retained.",
+      "remaining_gaps": [
+        "No exact raw publisher response bytes retained.",
+        "Historical publisher capture time remains unverified."
+      ]
+    },
+    {
+      "source_id": "S-P4-06",
+      "title": "On-Balance Volume",
+      "published_location": "https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-indicators/on-balance-volume-obv",
+      "evidence_outcome": "VERIFIED_AND_RECOVERED",
+      "affected_reference_occurrences": 10,
+      "affected_record_ids": [
+        "K-P4-004"
+      ],
+      "affected_claim_ids": [
+        "K-P4-004-C01",
+        "K-P4-004-C02",
+        "K-P4-004-C03",
+        "K-P4-004-C04",
+        "K-P4-004-C05",
+        "K-P4-004-C06",
+        "K-P4-004-C07",
+        "K-P4-004-C08",
+        "K-P4-004-C09"
+      ],
+      "candidate_reference_state": "UNCHANGED_UNRESOLVED_IN_CANONICAL_CORPUS",
+      "candidate_reference_fields_updated": false,
+      "historical_archive_hash_meaning": "local evidence-note digest; not publisher bytes",
+      "new_capture": {
+        "path": "phase4.2/provenance/phase4.2.5/recovery/source_captures/S-P4-06.response.html",
+        "sha256": "sha256:46eadaf5c3738abba4eccc82b89d98cb4e5a457806813f7f15e7e1488b557b1f",
+        "bytes": 775536,
+        "retrieved_at_utc": "2026-12-23T06:40:15.900084322Z"
+      },
+      "source_identity_evidence": "Fresh GET to the exact cited StockCharts ChartSchool URL returned HTTP 200 with no URL change or redirect. The saved HTML title is ‘On Balance Volume (OBV) | ChartSchool | StockCharts.com’; its canonical link matches the cited URL. Publisher branding and substantive OBV calculation, interpretation, and divergence content are present, and challenge/error-template checks passed.",
+      "outcome_rationale": "The exact cited publisher URL currently returned a genuine StockCharts OBV HTML page; the response body was saved only in the permitted temporary path and its content, metadata, byte count, and SHA-256 were verified. This satisfies verified recovery using a new capture; it does not convert the missing historical raw capture into a historical artifact.",
+      "remaining_gaps": [
+        "No retained exact publisher-response bytes or precise historical raw-response timestamp were found for the earlier retrievals. The 2026-12-09 metadata is date-only; the 2026-12-17 timestamp applies approximately to a non-byte Markdown extraction.",
+        "No historical capture time is inferred from the transient 2026-12-23 05:44:35.706120Z check or from this new 2026-12-23 capture."
+      ]
+    },
+    {
+      "source_id": "S-P4-07",
+      "title": "Spot WebSocket Market Streams",
+      "published_location": "https://developers.binance.com/en/docs/catalog/core-trading-spot-trading/api/ws-streams/~",
+      "evidence_outcome": "PARTIALLY_RECOVERED",
+      "affected_reference_occurrences": 11,
+      "affected_record_ids": [
+        "K-P4-005",
+        "K-P4-013"
+      ],
+      "affected_claim_ids": [
+        "K-P4-005-C01",
+        "K-P4-005-C02",
+        "K-P4-005-C03",
+        "K-P4-005-C08",
+        "K-P4-005-C09",
+        "K-P4-013-C04",
+        "K-P4-013-C05",
+        "K-P4-013-C06",
+        "K-P4-013-C08"
+      ],
+      "candidate_reference_state": "UNCHANGED_UNRESOLVED_IN_CANONICAL_CORPUS",
+      "candidate_reference_fields_updated": false,
+      "historical_archive_hash_meaning": "local evidence-note digest; not publisher bytes",
+      "new_capture": null,
+      "source_identity_evidence": "A page-text extraction addressed the exact cited Binance URL and returned the heading 'Spot WebSocket Market Streams' plus Aggregate Trade Streams content, including fields p, q, T, and m; it also contains Trade Streams. The raw curl attempt to that same URL instead received HTTP 202 from CloudFront with x-amzn-waf-action: challenge and an empty body, so no original-source bytes were recovered. Binance's official Spot API documentation repository README states its stream docs are official/supported and lists web-socket-streams.md as 'Spot Market Data WebSocket streams'; that document describes Aggregate Trade Streams and Trade Streams with matching fields. No mismatch was observed between the exact cited URL's extracted page identity and the named source. The GitHub document is corroboration only, not a replacement capture or silently substituted original URL.",
+      "outcome_rationale": "The source identity and relevant stream-document content are corroborated from a page-text extraction of the exact Binance publisher URL and Binance's own official Spot API docs repository, but no durable exact publisher-response artifact was obtained. The fresh raw request received a CloudFront/WAF 202 challenge with zero body bytes; the empty file cannot satisfy the recovery criterion.",
+      "remaining_gaps": [
+        "No durable, exact publisher-response bytes or verifiable historical source artifact for S-P4-07 were found in the supplied project artifacts.",
+        "The old 2026-12-09 retrieval entry has no exact capture time or retained response bytes; no historical capture time or hash can be inferred.",
+        "Raw HTTP access was challenged (202 with zero body bytes), despite the separate page-text extraction returning source content; that extraction is not byte-preserving.",
+        "An initial terminal invocation was rejected due to malformed tool-call arguments before executing; the corrected command ran successfully (curl exit code 0), but the HTTP response was the WAF challenge described above.",
+        "No claims about content correctness were adjudicated."
+      ]
+    },
+    {
+      "source_id": "S-P4-09",
+      "title": "Market by Order FAQ",
+      "published_location": "https://www.cmegroup.com/articles/faqs/market-by-order-mbo.html",
+      "evidence_outcome": "PARTIALLY_RECOVERED",
+      "affected_reference_occurrences": 5,
+      "affected_record_ids": [
+        "K-P4-006"
+      ],
+      "affected_claim_ids": [
+        "K-P4-006-C01",
+        "K-P4-006-C07",
+        "K-P4-006-C08",
+        "K-P4-006-C09"
+      ],
+      "candidate_reference_state": "UNCHANGED_UNRESOLVED_IN_CANONICAL_CORPUS",
+      "candidate_reference_fields_updated": false,
+      "historical_archive_hash_meaning": "local evidence-note digest; not publisher bytes",
+      "new_capture": null,
+      "source_identity_evidence": "The extracted official CME page contains the Market by Order FAQ and substantive MBO/MBP descriptions, including individual order granularity and full depth versus aggregated price-level information.",
+      "outcome_rationale": "Publisher identity and substantive FAQ content were corroborated through extraction and prior transient metadata, but no raw response bytes were obtained or retained.",
+      "remaining_gaps": [
+        "No exact raw publisher response bytes retained.",
+        "Historical publisher capture time remains unverified."
+      ]
+    },
+    {
+      "source_id": "S-P4-11",
+      "title": "The Correlation Coefficient",
+      "published_location": "https://online.stat.psu.edu/stat414/Lesson18.html",
+      "evidence_outcome": "PARTIALLY_RECOVERED",
+      "affected_reference_occurrences": 6,
+      "affected_record_ids": [
+        "K-P4-009"
+      ],
+      "affected_claim_ids": [
+        "K-P4-009-C01",
+        "K-P4-009-C02",
+        "K-P4-009-C03",
+        "K-P4-009-C04",
+        "K-P4-009-C05"
+      ],
+      "candidate_reference_state": "UNCHANGED_UNRESOLVED_IN_CANONICAL_CORPUS",
+      "candidate_reference_fields_updated": false,
+      "historical_archive_hash_meaning": "local evidence-note digest; not publisher bytes",
+      "new_capture": null,
+      "source_identity_evidence": "The public-page extraction for the exact cited URL succeeded and returned the heading ‘18 The Correlation Coefficient’ plus substantive lesson text, including STAT 414 lesson objectives and sections; the supplied historical registry identifies the provider as Penn State STAT 414 and the same title and URL. This corroborates the page’s identity/content, but the extraction is not exact publisher-response bytes. Direct curl could not verify TLS, so it did not receive an HTTP response or establish redirect behavior.",
+      "outcome_rationale": "The exact publisher URL’s page identity and meaningful lesson content are corroborated by a successful public-page extraction and the supplied Penn State STAT 414 source record, but neither the prior evidence nor this attempt produced durable exact publisher-response bytes. The direct request failed TLS certificate verification, so no byte-level validation or HTTP response metadata is available.",
+      "remaining_gaps": [
+        "No retained exact Penn State publisher response bytes or integrity-verified durable source artifact was found in the declared project evidence.",
+        "Direct curl failed TLS verification (curl exit 60), leaving HTTP status, actual response content type, redirects, and response body unavailable.",
+        "The historical registry has only a recorded retrieval date, 2026-12-09, with no time-of-day or retained capture; no old retrieval time is inferred.",
+        "The successful page extraction is rendered/extracted text only, not exact publisher-response bytes; it cannot supply a publisher-byte SHA-256."
+      ]
+    },
+    {
+      "source_id": "S-P4-12",
+      "title": "A Reality Check for Data Snooping",
+      "published_location": "https://www.ssc.wisc.edu/~bhansen/718/White2000.pdf",
+      "evidence_outcome": "VERIFIED_AND_RECOVERED",
+      "affected_reference_occurrences": 5,
+      "affected_record_ids": [
+        "K-P4-010"
+      ],
+      "affected_claim_ids": [
+        "K-P4-010-C01",
+        "K-P4-010-C02",
+        "K-P4-010-C05",
+        "K-P4-010-C08"
+      ],
+      "candidate_reference_state": "UNCHANGED_UNRESOLVED_IN_CANONICAL_CORPUS",
+      "candidate_reference_fields_updated": false,
+      "historical_archive_hash_meaning": "local evidence-note digest; not publisher bytes",
+      "new_capture": {
+        "path": "phase4.2/provenance/phase4.2.5/recovery/source_captures/S-P4-12.response.pdf",
+        "sha256": "sha256:675eb3226dee3af4dfa8089410f9bbf0a2798c7b58985c8334c42fb4983a9743",
+        "bytes": 259584,
+        "retrieved_at_utc": "2026-12-23T06:40:13.253931383Z"
+      },
+      "source_identity_evidence": "Fresh request to the cited URL returned HTTP 302 to https://users.ssc.wisc.edu/~bhansen/718/White2000.pdf, then HTTP 301 to the final URL https://users.ssc.wisc.edu/~behansen/718/White2000.pdf, followed by HTTP 200 application/pdf. The final response begins with valid %PDF-1.3 magic; PDF text on page 1 gives the title ‘A REALITY CHECK FOR DATA SNOOPING,’ ‘BY HALBERT WHITE,’ and Econometrica, Vol. 68, No. 5 (September 2000), pages 1097–1126. This corroborates that the redirected UW–Madison SSC-hosted response is the cited work; the cited original URL is retained here rather than silently replaced.",
+      "outcome_rationale": "The exact response bytes from the cited publisher URL's successful final response were saved in the unique authorized temporary path and validated as the expected Halbert White paper. The original URL's two-step redirect to the final UW–Madison SSC URL is documented. This satisfies recovery through a new exact publisher-response capture; it does not convert the old transient check, local note digest, or text-extraction artifact into historical publisher bytes.",
+      "remaining_gaps": [
+        "No exact historical publisher-byte capture predating this fresh request was found in the checked candidate commit or supplied provenance records.",
+        "The registry's 2026-12-09 retrieval metadata has date precision only; no more precise old retrieval time is established. The repository extraction capture has its own 2026-12-15T12:04Z timestamp but is not raw publisher bytes.",
+        "The earlier direct raw-byte capture attempt failed TLS certificate validation according to the batch03 manifest; no historical raw-response hash or retained response bytes were available to integrity-verify."
+      ]
+    },
+    {
+      "source_id": "S-P4-13",
+      "title": "The Probability of Backtest Overfitting",
+      "published_location": "https://www.davidhbailey.com/dhbpapers/backtest-prob.pdf",
+      "evidence_outcome": "VERIFIED_AND_RECOVERED",
+      "affected_reference_occurrences": 7,
+      "affected_record_ids": [
+        "K-P4-010"
+      ],
+      "affected_claim_ids": [
+        "K-P4-010-C03",
+        "K-P4-010-C04",
+        "K-P4-010-C05",
+        "K-P4-010-C06",
+        "K-P4-010-C07",
+        "K-P4-010-C08"
+      ],
+      "candidate_reference_state": "UNCHANGED_UNRESOLVED_IN_CANONICAL_CORPUS",
+      "candidate_reference_fields_updated": false,
+      "historical_archive_hash_meaning": "local evidence-note digest; not publisher bytes",
+      "new_capture": {
+        "path": "phase4.2/provenance/phase4.2.5/recovery/source_captures/S-P4-13.response.pdf",
+        "sha256": "sha256:d8bfbadaaedb430d9dec929646d92f3580fdf18238f34121ae7738fa1c69a63d",
+        "bytes": 1145522,
+        "retrieved_at_utc": "2026-12-23T06:40:26.314236496Z"
+      },
+      "source_identity_evidence": "Direct retrieval from the exact cited URL returned HTTP 200 with application/pdf and no redirect. The saved bytes begin with %PDF-1.5; pdfinfo identifies a 34-page PDF, and first-page text reads THE PROBABILITY OF BACKTEST OVERFITTING and names David H. Bailey, Jonathan M. Borwein, Marcos López de Prado, and Qiji Jim Zhu. This corroborates the cited paper identity and is not a challenge/error/generic page.",
+      "outcome_rationale": "Exact response bytes from the cited publisher URL were saved in the unique authorized temporary location and validated as the expected Bailey et al. PDF. The new capture is distinguishable from the earlier transient check and from the historical local-note digest; no old retrieval time was inferred.",
+      "remaining_gaps": [
+        "No prior durable exact publisher-response capture or precise historical capture timestamp was found. The historical source registry provides only the retrieval date 2026-12-09, while the 2026-12-23T05:44:35.706120Z response is documented as transient and not committed."
+      ]
+    },
+    {
+      "source_id": "S-P4-14",
+      "title": "ALFRED API",
+      "published_location": "https://fred.stlouisfed.org/docs/api/fred/alfred.html",
+      "evidence_outcome": "VERIFIED_AND_RECOVERED",
+      "affected_reference_occurrences": 5,
+      "affected_record_ids": [
+        "K-P4-011"
+      ],
+      "affected_claim_ids": [
+        "K-P4-011-C01",
+        "K-P4-011-C05",
+        "K-P4-011-C06",
+        "K-P4-011-C07"
+      ],
+      "candidate_reference_state": "UNCHANGED_UNRESOLVED_IN_CANONICAL_CORPUS",
+      "candidate_reference_fields_updated": false,
+      "historical_archive_hash_meaning": "local evidence-note digest; not publisher bytes",
+      "new_capture": {
+        "path": "phase4.2/provenance/phase4.2.5/recovery/source_captures/S-P4-14.response.html",
+        "sha256": "sha256:cbdf98a8a30758ab3e79287835f775ae3ee3da68335ba70f2d60eec703e62789",
+        "bytes": 31742,
+        "retrieved_at_utc": "2026-12-23T06:40:14.190736659Z"
+      },
+      "source_identity_evidence": "The exact cited URL returned HTTP 200 without redirect. The saved HTML begins with an HTML doctype, has the meaningful title ‘St. Louis Fed Web Services: ALFRED®’, and its body contains ALFRED and St. Louis Fed/FRED identifiers. No challenge or generic error page markers were found. The publisher identity is corroborated by the registered provider ‘Federal Reserve Bank of St. Louis’ in the supplied source reconciliation.",
+      "outcome_rationale": "Genuine exact publisher response bytes from the original cited URL have been saved in the authorized temporary path, integrity-hashed, and validated as the expected St. Louis Fed ALFRED HTML. The source artifact is recovered now; the existing historical capture remains unavailable, and the new retrieval must not be treated as historical.",
+      "remaining_gaps": [
+        "No retained exact publisher-response artifact or exact historical capture timestamp was found in the supplied project artifacts or candidate commit.",
+        "The only historical retrieval date established in the available evidence is 2026-12-09; no time of day is recorded for that retrieval."
+      ]
+    },
+    {
+      "source_id": "S-P4-15",
+      "title": "Common Fields, Enums and Types",
+      "published_location": "https://databento.com/docs/conventions/common-fields-enums-types",
+      "evidence_outcome": "VERIFIED_AND_RECOVERED",
+      "affected_reference_occurrences": 4,
+      "affected_record_ids": [
+        "K-P4-011"
+      ],
+      "affected_claim_ids": [
+        "K-P4-011-C02",
+        "K-P4-011-C05",
+        "K-P4-011-C07"
+      ],
+      "candidate_reference_state": "UNCHANGED_UNRESOLVED_IN_CANONICAL_CORPUS",
+      "candidate_reference_fields_updated": false,
+      "historical_archive_hash_meaning": "local evidence-note digest; not publisher bytes",
+      "new_capture": {
+        "path": "phase4.2/provenance/phase4.2.5/recovery/source_captures/S-P4-15.response.html",
+        "sha256": "sha256:198803e74ea6c77d5df2998fad61687b37ba82b0a1879c880b7280f4596bc901",
+        "bytes": 351902,
+        "retrieved_at_utc": "2026-12-23T06:39:52.660972323Z"
+      },
+      "source_identity_evidence": "Fetched the exact cited Databento URL. It returned HTTP 200 with no redirect (final URL equals requested URL). The saved HTML has title ‘Common fields, enums, and types | Databento Docs’; its body contains Databento, Common Fields, ts_event, ts_recv, and Timestamps, and tested error/challenge markers were absent. These identify the expected publisher documentation page rather than a challenge, error, or generic page.",
+      "outcome_rationale": "A new exact publisher response was saved in the authorized temporary location and validated as the expected Databento HTML documentation. This meets the recovery criterion via newly captured genuine publisher bytes; it does not establish that these bytes were archived at any earlier date.",
+      "remaining_gaps": [
+        "No retained historical publisher-byte capture or durable artifact was found in the provided provenance inputs; historical retrieval metadata beyond the recorded date 2026-12-09 and the transient check timestamp is unavailable.",
+        "No historical response headers or publisher-byte digest from a retained prior capture were available."
+      ]
+    },
+    {
+      "source_id": "S-P4-16",
+      "title": "Missing Data, a Statistical Framework for Practice",
+      "published_location": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7615108/",
+      "evidence_outcome": "PARTIALLY_RECOVERED",
+      "affected_reference_occurrences": 4,
+      "affected_record_ids": [
+        "K-P4-011"
+      ],
+      "affected_claim_ids": [
+        "K-P4-011-C03",
+        "K-P4-011-C05",
+        "K-P4-011-C07"
+      ],
+      "candidate_reference_state": "UNCHANGED_UNRESOLVED_IN_CANONICAL_CORPUS",
+      "candidate_reference_fields_updated": false,
+      "historical_archive_hash_meaning": "local evidence-note digest; not publisher bytes",
+      "new_capture": null,
+      "source_identity_evidence": "Official NCBI E-utilities PMC summary metadata identifies PMC7615108 as \"Missing data: A statistical framework for practice.\" by Carpenter JR and Smuk M, DOI 10.1002/bimj.202000196 (https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pmc&id=7615108&retmode=json; queried read-only, HTTP 200). The supplied evidence note also links the same PMC ID and names Carpenter & Smuk. The cited PMC URL returned HTTP 200 at the same final URL, but its response was a reCAPTCHA challenge, not article content; therefore identity is corroborated by NCBI metadata and project records, not by the newly captured body.",
+      "outcome_rationale": "The genuine article identity is corroborated by official NCBI E-utilities metadata and project provenance records, but the cited PMC page served a browser-verification challenge on both fresh requests. No existing durable exact publisher-response artifact was found, and the diagnostic challenge body cannot count as one.",
+      "remaining_gaps": [
+        "No genuine exact publisher HTML response bytes could be retrieved from the cited PMC URL; HTTP 200 was a reCAPTCHA challenge response.",
+        "No durable exact publisher response artifact exists for S-P4-16 in the inspected candidate commit or supplied capture files.",
+        "The historical registry provides only the date 2026-12-09; it contains no capture timestamp variants or archived publisher response, so no more precise old retrieval time can be asserted.",
+        "The baseline check at 2026-12-23T05:44:35.706120Z is recorded only as a transient check, not a retained body."
+      ]
+    },
+    {
+      "source_id": "S-P4-17",
+      "title": "PROV-DM",
+      "published_location": "https://www.w3.org/TR/prov-dm/",
+      "evidence_outcome": "VERIFIED_AND_RECOVERED",
+      "affected_reference_occurrences": 4,
+      "affected_record_ids": [
+        "K-P4-011"
+      ],
+      "affected_claim_ids": [
+        "K-P4-011-C04",
+        "K-P4-011-C05",
+        "K-P4-011-C07"
+      ],
+      "candidate_reference_state": "UNCHANGED_UNRESOLVED_IN_CANONICAL_CORPUS",
+      "candidate_reference_fields_updated": false,
+      "historical_archive_hash_meaning": "local evidence-note digest; not publisher bytes",
+      "new_capture": {
+        "path": "phase4.2/provenance/phase4.2.5/recovery/source_captures/S-P4-17.response.html",
+        "sha256": "sha256:5c925c21bc96c285b25017c3b90d82cf74251d07713b71fcb81ca60f873c9e88",
+        "bytes": 271572,
+        "retrieved_at_utc": "2026-12-23T06:40:04.917349530Z"
+      },
+      "source_identity_evidence": "Direct retrieval from the cited HTTPS W3C URL returned HTTP/2 200 with no redirect; final URL remained https://www.w3.org/TR/prov-dm/. Captured headers contain the canonical link to the same URL and Content-Location: Overview.html. The body is HTML with title 'PROV-DM: The PROV Data Model', W3C Recommendation text, and meaningful PROV-DM content including derivation and agent terms; 129,971 extracted text characters. Checks confirmed HTML, expected publisher title, meaningful source text, and no challenge/error markers. This is the current W3C publisher response, distinct from historical checks.",
+      "outcome_rationale": "The exact cited W3C publisher URL currently returns a validated, genuine PROV-DM HTML response, and the response body was saved at the uniquely authorized temporary path with observed HTTP metadata, byte count, retrieval-command UTC time, and computed SHA-256. This meets the recovery criterion. It does not retroactively establish an exact historical capture time or make the new response a historical artifact.",
+      "remaining_gaps": [
+        "Historical source registry gives retrieved_at_utc only as 2026-12-09; an exact historical retrieval time and historical publisher-byte artifact were not found.",
+        "The new capture is retained only at the specified temporary path and is not a repository artifact; no commit or archival provenance record was created, as prohibited."
+      ]
+    },
+    {
+      "source_id": "S-P4-18",
+      "title": "Stop Orders in Volatile Markets",
+      "published_location": "https://www.finra.org/investors/insights/stop-orders-factors-consider-during-volatile-markets",
+      "evidence_outcome": "VERIFIED_AND_RECOVERED",
+      "affected_reference_occurrences": 8,
+      "affected_record_ids": [
+        "K-P4-012"
+      ],
+      "affected_claim_ids": [
+        "K-P4-012-C01",
+        "K-P4-012-C02",
+        "K-P4-012-C03",
+        "K-P4-012-C07",
+        "K-P4-012-C08",
+        "K-P4-012-C09",
+        "K-P4-012-C10"
+      ],
+      "candidate_reference_state": "UNCHANGED_UNRESOLVED_IN_CANONICAL_CORPUS",
+      "candidate_reference_fields_updated": false,
+      "historical_archive_hash_meaning": "local evidence-note digest; not publisher bytes",
+      "new_capture": {
+        "path": "phase4.2/provenance/phase4.2.5/recovery/source_captures/S-P4-18.response.html",
+        "sha256": "sha256:5b107252724dd2710734c1df0fb860100a040c2e1e7ef00f228fc4ba1172a358",
+        "bytes": 90774,
+        "retrieved_at_utc": "2026-12-23T06:40:03.145432916Z"
+      },
+      "source_identity_evidence": "Fresh direct HTTPS GET of the cited FINRA URL returned HTTP 200 with no redirect (final URL is identical). Saved HTML title is ‘Stop Orders: Factors to Consider During Volatile Markets | FINRA.org’; document contains FINRA branding and the expected article sections, including ‘Stop Prices Aren’t Guaranteed Execution Prices’ and ‘Short-Lived, Dramatic Price Changes Might Trigger Your Stop Order’. No challenge, access-denied, or generic error markers were detected. This verifies the current response as the expected FINRA article, not its historical bytes.",
+      "outcome_rationale": "A fresh exact publisher response was saved in the authorized temporary path and validated as the FINRA article, with its observed metadata, retrieval-command timestamps, and computed SHA-256. This satisfies recovery through a validated exact publisher response. The new capture is distinct from the older registry date and excerpt extraction; no claim is made that it is historical.",
+      "remaining_gaps": [
+        "No durable historical raw publisher response or independently verifiable historical raw-byte digest was found; the older available evidence consists of a local note, excerpt, and transient metadata.",
+        "The historical registry records 2026-12-09 at date-only precision; no more precise raw-response retrieval time can be established from the reviewed evidence."
+      ]
+    },
+    {
+      "source_id": "S-P4-19",
+      "title": "A New Interpretation of Information Rate",
+      "published_location": "https://www.princeton.edu/~wbialek/rome/refs/kelly_56.pdf",
+      "evidence_outcome": "VERIFIED_AND_RECOVERED",
+      "affected_reference_occurrences": 7,
+      "affected_record_ids": [
+        "K-P4-012"
+      ],
+      "affected_claim_ids": [
+        "K-P4-012-C04",
+        "K-P4-012-C05",
+        "K-P4-012-C06",
+        "K-P4-012-C07",
+        "K-P4-012-C08",
+        "K-P4-012-C10"
+      ],
+      "candidate_reference_state": "UNCHANGED_UNRESOLVED_IN_CANONICAL_CORPUS",
+      "candidate_reference_fields_updated": false,
+      "historical_archive_hash_meaning": "local evidence-note digest; not publisher bytes",
+      "new_capture": {
+        "path": "phase4.2/provenance/phase4.2.5/recovery/source_captures/S-P4-19.response.pdf",
+        "sha256": "sha256:d422b93805694672f64a1daacbc7396504d4718f55d115c45cd29afbc5a477bb",
+        "bytes": 102470,
+        "retrieved_at_utc": "2026-12-23T06:40:06Z"
+      },
+      "source_identity_evidence": "Fresh response from the cited Princeton URL was a valid 10-page PDF (PDF 1.2; magic bytes %PDF-). Extracted first-page text identifies the exact title, “reproduced with permission of AT&T,” author J. L. Kelly, Jr., and manuscript date March 21, 1956; the pages identify The Bell System Technical Journal, July 1956, with printed pages 917–926. No challenge, error, or generic page observed. Requested and final URLs are identical; no redirect occurred.",
+      "outcome_rationale": "The exact response from the cited Princeton URL was saved at the authorized temporary path and validated as the expected Kelly paper PDF; byte count and SHA-256 were computed from that saved body. This is a new capture, not a historical capture. The available project artifact was only extracted text, so it was not relied on as publisher-byte evidence.",
+      "remaining_gaps": [
+        "No historical exact publisher-response bytes or precise historical capture timestamp were found; the 2026-12-09 retrieval entry is date-only, and the 2026-12-23T05:44:35.706120Z check is explicitly transient.",
+        "The fresh response is a 2026-12-23 capture and must not be described as the historical artifact."
+      ]
+    }
+  ]
+}

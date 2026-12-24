@@ -1,0 +1,23 @@
+HTTP/1.1 302 Found
+Date: Wed, 23 Dec 2026 06:40:09 GMT
+Server: Apache/2.4.37 (AlmaLinux) OpenSSL/1.1.1k mod_jk/1.2.48 mod_fcgid/2.3.9
+Location: https://users.ssc.wisc.edu/~bhansen/718/White2000.pdf
+Content-Length: 237
+Content-Type: text/html; charset=iso-8859-1
+
+HTTP/1.1 301 Moved Permanently
+Date: Wed, 23 Dec 2026 06:40:11 GMT
+Server: Apache/2.4.37 (AlmaLinux) OpenSSL/1.1.1k mod_fcgid/2.3.9
+Location: https://users.ssc.wisc.edu/~behansen/718/White2000.pdf
+Content-Length: 262
+Content-Type: text/html; charset=iso-8859-1
+
+HTTP/1.1 200 OK
+Date: Wed, 23 Dec 2026 06:40:11 GMT
+Server: Apache/2.4.37 (AlmaLinux) OpenSSL/1.1.1k mod_fcgid/2.3.9
+Last-Modified: Thu, 27 Feb 2003 20:19:25 GMT
+ETag: "3f600-3b7acab388d40"
+Accept-Ranges: bytes
+Content-Length: 259584
+Content-Type: application/pdf
+

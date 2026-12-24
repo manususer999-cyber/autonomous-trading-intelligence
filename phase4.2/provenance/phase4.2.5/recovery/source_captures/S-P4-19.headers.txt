@@ -1,0 +1,12 @@
+HTTP/2 200 
+date: Wed, 23 Dec 2026 06:40:05 GMT
+content-type: application/pdf
+content-length: 102470
+server: cloudflare
+last-modified: Sat, 22 Mar 2008 17:42:19 GMT
+etag: "19046-4490a1fdaea9c"
+accept-ranges: bytes
+set-cookie: pu-cookie-encrypted=!R6rfNMCD3tQM58rLTCsN0zzj3UP006DLQfIII4r0UC7BfVAgWZD2PLxBUNKAqrdKuKnuMA5OJFeG/+K69HclGEiHKy4f8e/BhcHvC3Qm; path=/; Httponly; Secure
+cf-cache-status: DYNAMIC
+cf-ray: a6e55f71ea3ee037-CDG
+
