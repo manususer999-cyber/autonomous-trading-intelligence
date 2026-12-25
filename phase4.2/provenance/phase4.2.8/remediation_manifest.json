@@ -275,11 +275,19 @@
     "scope_note": "Consistency remains FAIL; no record/card edits or validator relaxation were used to force PASS."
   },
   "remote_publication": {
-    "draft_pr_url": "PENDING_DRAFT_PR_CREATION",
-    "commit_sha": "PENDING_FIRST_PHASE4_2_8_COMMIT",
+    "draft_pr_url": "https://github.com/manususer999-cyber/autonomous-trading-intelligence/pull/20",
+    "pr_number": 20,
+    "pr_state": "OPEN",
+    "is_draft": true,
+    "head_branch": "phase4.2.8/semantic-consistency-20261225",
+    "head_commit_at_open": "53076805dd2f2f6739cf34da85ed6f6b8a9212fc",
     "base_branch": "phase4.2.7/migration-contract-20261224",
-    "merge_performed": false,
+    "implementation_commit_sha": "53076805dd2f2f6739cf34da85ed6f6b8a9212fc",
+    "main_sha_rechecked": "7cd2c09840a898d75aa5b3da7550eba292be50a7",
     "main_modified": false,
-    "pr19_modified": false
+    "pr19_url": "https://github.com/manususer999-cyber/autonomous-trading-intelligence/pull/19",
+    "pr19_state_rechecked": "OPEN_DRAFT",
+    "pr19_modified": false,
+    "merge_performed": false
   }
 }

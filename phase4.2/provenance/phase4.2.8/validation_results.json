@@ -153,8 +153,14 @@
     "main_modified": false,
     "pr19_modified": false,
     "merge_performed": false,
-    "commit_sha": "PENDING_FIRST_PHASE4_2_8_COMMIT",
-    "draft_pr_url": "PENDING_DRAFT_PR_CREATION"
+    "commit_sha": "53076805dd2f2f6739cf34da85ed6f6b8a9212fc",
+    "draft_pr_url": "https://github.com/manususer999-cyber/autonomous-trading-intelligence/pull/20",
+    "implementation_commit_sha": "53076805dd2f2f6739cf34da85ed6f6b8a9212fc",
+    "draft_pr_number": 20,
+    "draft_pr_state": "OPEN_DRAFT",
+    "base_branch": "phase4.2.7/migration-contract-20261224",
+    "head_branch": "phase4.2.8/semantic-consistency-20261225",
+    "main_sha_rechecked": "7cd2c09840a898d75aa5b3da7550eba292be50a7"
   },
   "completion_outcome": "PARTIAL_EVIDENCE_BASED_REMEDIATION",
   "interpretation": "The evidence-supported validator/provenance root cause was corrected and major mismatch counts fell, but two consistency findings remain. Completion is partial; no candidate knowledge was approved or promoted.",
@@ -330,5 +336,25 @@
       }
     },
     "scope_note": "Consistency is intentionally recorded as FAIL with K-P4-001 and K-P4-003 unresolved; all other listed technical and provenance checks passed. This does not establish claim truth, retrieval performance, or trading performance."
+  },
+  "remote_publication_verification": {
+    "checked_utc": "2026-12-25T08:32:26Z",
+    "pr_number": 20,
+    "pr_url": "https://github.com/manususer999-cyber/autonomous-trading-intelligence/pull/20",
+    "state": "OPEN",
+    "is_draft": true,
+    "head_branch": "phase4.2.8/semantic-consistency-20261225",
+    "head_sha": "53076805dd2f2f6739cf34da85ed6f6b8a9212fc",
+    "base_branch": "phase4.2.7/migration-contract-20261224",
+    "main_sha": "7cd2c09840a898d75aa5b3da7550eba292be50a7",
+    "pr19": {
+      "url": "https://github.com/manususer999-cyber/autonomous-trading-intelligence/pull/19",
+      "state": "OPEN",
+      "is_draft": true,
+      "head": "phase4.2.7/migration-contract-20261224",
+      "base": "phase4.2.6/evidence-recovery-20261224"
+    },
+    "merge_performed": false,
+    "main_modified": false
   }
 }
