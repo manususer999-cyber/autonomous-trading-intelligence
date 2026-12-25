@@ -1,0 +1,56 @@
+{
+  "phase": "4.2.7",
+  "decision_id": "MIGRATION-CONTRACT-UNRESOLVED-LABELS-01",
+  "decision_status": "IMPLEMENTED_PENDING_REVIEW",
+  "selected_option": "A_PRESERVE_UNRESOLVED_PROVENANCE",
+  "decision_scope": "Migration contract and downstream lifecycle gate only",
+  "rationale": "The schema already represents unresolved_source_labels as a claim-level string array. Phase 4.2.5 intentionally preserved 120 labels across 97 claims for 17 sources. Requiring an empty array rejects faithful migration output; preserving the labels and blocking operational retrieval keeps incompleteness explicit without changing claim-support verdicts.",
+  "alternatives": {
+    "A_PRESERVE_UNRESOLVED_PROVENANCE": {
+      "decision": "SELECTED",
+      "technical_impact": "Validate the label grammar, source-registry linkage, claim-reference linkage, blank-hash consistency, and preservation; deny operational retrieval while any claim label remains.",
+      "compatibility_impact": "Existing schema and empty-label records remain valid. No knowledge-record schema or corpus rewrite is required.",
+      "data_integrity": "Unresolved labels and blank claim-reference hashes remain intact; no unresolved reference is reclassified as verified.",
+      "risk": "Future label formats outside the current S-P4-XX-prefixed format need an explicit validator revision; labels must not be silently normalized."
+    },
+    "B_BLOCK_MIGRATION_UNTIL_RESOLVED": {
+      "decision": "NOT_SELECTED",
+      "technical_impact": "Would make any unresolved publisher-response artifact block migration validation even though the schema can represent that state.",
+      "compatibility_impact": "Would conflate migration/round-trip integrity with evidence completeness and prevent validation of the preserved candidate corpus.",
+      "data_integrity": "Safe only if every downstream consumer requires fully archived source bytes; inspected consumers did not express that requirement, and the runtime gate is now explicitly fail-closed on labels.",
+      "risk": "Encourages either discarding valid provenance context or weakening the validator to obtain a pass."
+    },
+    "C_ADD_A_NEW_MIGRATION_STATE": {
+      "decision": "NOT_SELECTED",
+      "technical_impact": "Would add a new status or schema branch for a condition already represented by the claim-level unresolved labels.",
+      "compatibility_impact": "Would expand schema and consumer scope without a demonstrated representation gap.",
+      "data_integrity": "No additional distinction is needed for this corpus: MAPPED describes field mapping, while the labels separately preserve unresolved source-response evidence.",
+      "risk": "Broader migration and retrieval changes exceed this phase's narrow contract scope."
+    }
+  },
+  "contract_rules": [
+    "An empty unresolved_source_labels array is accepted when every claim-level source reference has a nonblank archive_hash.",
+    "Each nonempty label must match S-P4-XX followed by a colon and a nonempty reason.",
+    "Each label source ID must exist in the source registry and the same claim's source_refs.",
+    "Duplicate labels are rejected.",
+    "A label stating archive_hash intentionally blank is rejected when that claim reference contains a hash.",
+    "Any claim-level source reference with a blank archive_hash must have a corresponding unresolved label.",
+    "The canonical consumer rejects operational retrieval if any claim has a nonempty unresolved_source_labels array, even if an approval-shaped test fixture is supplied.",
+    "Migration validation does not change knowledge_state, approval_state, knowledge_layer, migration_state, claim text, support verdicts, or source-recovery records."
+  ],
+  "lifecycle_invariants": {
+    "candidate_records_remain_DRAFT": true,
+    "candidate_records_remain_PENDING": true,
+    "owner_approval_created": false,
+    "canonical_promotion_performed": false,
+    "schema_changed": false,
+    "source_or_candidate_records_rewritten": false,
+    "main_modified": false,
+    "merge_performed": false
+  },
+  "interpretation_limits": [
+    "PASS means provenance-preserving migration and lifecycle checks passed; it does not mean source evidence is complete.",
+    "PASS does not establish content correctness, conceptual-test validity, retrieval quality, market-data validity, predictive performance, or trading performance.",
+    "The zero unresolved-label value in migration_report.json is retained as its historical pre-reconciliation snapshot; the current count is recomputed from canonical records."
+  ]
+}
