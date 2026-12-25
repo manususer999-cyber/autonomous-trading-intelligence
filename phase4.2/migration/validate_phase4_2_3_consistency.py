@@ -3,9 +3,11 @@
 from __future__ import annotations
 import copy, csv, hashlib, json, re, sys
 from pathlib import Path
+from provenance_contract import archive_reference_errors, load_reference_registry
 ROOT=Path(__file__).resolve().parents[2]
 PH=ROOT/'phase4.2'; CARDS=PH/'cards'; RECS=PH/'migration'/'records'
 CAN=PH/'migration'/'canonical_records.jsonl'; REG=PH/'migration'/'fixtures'/'pr8_source_registry.csv'
+REFERENCE_REGISTRY=PH/'provenance'/'phase4.2.8'/'reference_provenance_registry.json'
 PROV=PH/'provenance'/'phase4.2.3'; BEFORE=PROV/'before'; REVIEW=PH/'provenance'/'reviewer'/'phase4.2.3_initial_independent_reviews.json'; LOG=PROV/'change_log.json'
 
 def sha(p): return hashlib.sha256(p.read_bytes()).hexdigest()
@@ -25,6 +27,7 @@ def load():
 
 def validate(records,registry,cards,manifest,log,reviews):
     errors=[]; byid={r['knowledge_id']:r for r in records}
+    reference_registry,reference_registry_errors=load_reference_registry(); errors.extend(reference_registry_errors)
     # 1. Scope-gated retrieval; every gate must name real registered sources.
     for r in records:
         kid=r['knowledge_id']; allowed={x['source_id'] for x in r.get('record_sources',[])}
@@ -52,8 +55,10 @@ def validate(records,registry,cards,manifest,log,reviews):
                 sid=ref.get('source_id'); reg=registry.get(sid)
                 if not reg: errors.append(f"{kid}/{c.get('claim_id')}: unresolved source {sid}"); continue
                 if not ref.get('claim_locator','').strip(): errors.append(f"{kid}/{c.get('claim_id')}: empty locator for {sid}")
-                for field,expected in [('uri',reg['url']),('title',reg['title']),('archive_hash',reg['archive_hash']),('registry_status',reg['status'])]:
+                for field,expected in [('uri',reg['url']),('title',reg['title']),('registry_status',reg['status'])]:
                     if ref.get(field)!=expected: errors.append(f"{kid}/{c.get('claim_id')}: registry mismatch {sid}.{field}")
+                errors.extend(f"{kid}/{c.get('claim_id')}: {e}" for e in archive_reference_errors(
+                    ref,kid,c.get('claim_id',''),'claim_source_ref',reference_registry))
     # 3. Suspended/rejected claims may not be presented as active retrieval facts.
     for r in records:
         searchable=' '.join(f.get('value','') for f in r.get('retrieval',{}).get('search_fields',[])).lower()
@@ -125,8 +130,11 @@ def main():
     neg('05 hypothetical market example unlabelled',unmarked)
     neg('06 duplicate retrieval path',lambda rs,rg,cs,mf,lg: rs[0]['retrieval'].update({'search_terms':['OHLC','bar charts']}))
     neg('07 missing before/change history',lambda rs,rg,cs,mf,lg: mf.pop(rs[0]['knowledge_id']))
+    def bad_archive_hash(rs,rg,cs,mf,lg):
+        rs[0]['claims'][0]['source_refs'][0]['archive_hash']='sha256:'+'f'*64
+    neg('08 archive hash not linked to retained bytes',bad_archive_hash)
     failed=[t for t in tests if t['result']!='PASS']
-    out={'validator':'Phase 4.2.3 cross-artifact/retrieval consistency; separate from JSON Schema, legacy semantic, and migration validators','positive_dataset_status':'PASS' if not base else 'FAIL','positive_errors':base[:50],'negative_tests':{'passed':len(tests)-len(failed),'total':len(tests),'cases':tests},'checks':{'retrieval_scope_gates':'covered','active_claim_attribution':'covered','suspended_rejected_retrieval':'covered','card_record_scope_alignment':'covered','hypothetical_example_labels':'covered','duplicate_retrieval':'covered','history_and_provenance':'covered'},'interpretation_limit':'Passing these consistency checks does not establish source truth, conceptual correctness, predictive ability, or trading performance.'}
+    out={'validator':'Phase 4.2.3 cross-artifact/retrieval consistency; separate from JSON Schema, semantic, and migration validators','positive_dataset_status':'PASS' if not base else 'FAIL','total_error_count':len(base),'displayed_error_count':len(base),'positive_errors':base,'negative_tests':{'passed':len(tests)-len(failed),'total':len(tests),'cases':tests},'checks':{'retrieval_scope_gates':'covered','active_claim_attribution':'covered','reference_level_archive_lineage':'covered','suspended_rejected_retrieval':'covered','card_record_scope_alignment':'covered','hypothetical_example_labels':'covered','duplicate_retrieval':'covered','history_and_provenance':'covered'},'interpretation_limit':'Passing these consistency checks does not establish source truth, conceptual correctness, predictive ability, or trading performance.'}
     print(json.dumps(out,ensure_ascii=False,indent=2))
     return 1 if base or failed else 0
 if __name__=='__main__': sys.exit(main())

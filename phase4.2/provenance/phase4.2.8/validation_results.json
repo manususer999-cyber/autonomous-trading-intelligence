@@ -1,0 +1,334 @@
+{
+  "results_schema": "ati.phase4.2.8.validation-results/v1",
+  "phase": "4.2.8",
+  "baseline": {
+    "starting_branch": "phase4.2.7/migration-contract-20261224",
+    "starting_head": "0d4d59a989e854f78f0e2233ad09c85bf55f7e69",
+    "parent_phase4_2_7_commit": "5144cab4a50d9aedf08a4630e63227d146336e82",
+    "main_sha_at_start": "7cd2c09840a898d75aa5b3da7550eba292be50a7",
+    "pr19_state_at_start": "OPEN_DRAFT",
+    "semantic_errors": 255,
+    "consistency_total_errors": 99,
+    "consistency_legacy_displayed_errors": 50,
+    "schema": "13/13 PASS",
+    "migration": "PASS",
+    "phase4_2_6_integrity": "PASS",
+    "python_tests": "15/15 at Phase 4.2.7 baseline"
+  },
+  "provenance_contract_audit": {
+    "status": "PASS",
+    "reference_rows_in_registry": 166,
+    "actual_record_source_and_claim_source_occurrences_checked": 166,
+    "record_count": 13,
+    "source_count": 19,
+    "required_reference_metadata_fields_present": 166,
+    "registry_claim_scope_matches_records": 166,
+    "all_reference_metadata_matches_records_and_reconciliation": 166,
+    "input_sha256_pins_checked": 4,
+    "nonblank_archive_hashes_verified_against_linked_bytes": true,
+    "errors": []
+  },
+  "validation_layers": {
+    "json_schema": {
+      "status": "PASS",
+      "records_checked": 13,
+      "errors": [],
+      "scope_limit": "Structural JSON Schema only; does not establish cross-artifact semantics, source support, or knowledge approval."
+    },
+    "semantic": {
+      "status": "PASS",
+      "baseline_errors": 255,
+      "current_errors": 0,
+      "change": -255,
+      "negative_and_protocol_tests": {
+        "passed": 10,
+        "total": 10
+      },
+      "actual_owner_approval_events": 0,
+      "live_owner_approval_authenticity_checked": false,
+      "scope_limit": "PASS establishes record/source attribution and reference provenance consistency under the new evidence-backed contract, not claim truth, source completeness, conceptual correctness, prediction, or trading performance."
+    },
+    "record_registry_consistency": {
+      "status": "FAIL_WITH_TWO_UNRESOLVED_FINDINGS",
+      "baseline_full_errors": 99,
+      "legacy_baseline_display_cap": 50,
+      "post_change_errors": 2,
+      "change": -97,
+      "negative_tests": {
+        "passed": 8,
+        "total": 8
+      },
+      "remaining_errors": [
+        "K-P4-001: card scope marker differs from record.scope",
+        "K-P4-003: market/indicator example lacks hypothetical/untested label"
+      ],
+      "scope_limit": "The two existing data/content issues were preserved; neither records nor cards nor the consistency rule were changed to force PASS."
+    },
+    "migration": {
+      "status": "PASS",
+      "field_mapping_entries_covered_and_ordered": 92,
+      "candidate_records": 13,
+      "all_knowledge_states_DRAFT": true,
+      "all_approval_states_PENDING": true,
+      "current_unresolved_source_labels": 120,
+      "claims_with_unresolved_source_labels": 97,
+      "unique_unresolved_sources": 17,
+      "PR2_PR7_actual_rows_tested": 0,
+      "limitations": [
+        "PR2 and PR7 have zero source records in the inspected migration inputs; the validator checked field mapping coverage but not actual migrated records from those PRs.",
+        "PASS means lifecycle/provenance preservation and migration invariants only."
+      ]
+    },
+    "phase4_2_6_evidence_integrity": {
+      "status": "PASS",
+      "evidence_files_checked": 33,
+      "manifest_consistency": true,
+      "canonical_records_unchanged_from_base": true,
+      "all_13_records_remain_draft_pending": true,
+      "errors": []
+    },
+    "python_test_suite": {
+      "status": "PASS",
+      "command": "python3 -m pytest -q",
+      "tests_passed": 73,
+      "subtests_passed": 66,
+      "tests_failed": 0,
+      "runtime_suite": "tests/test_canonical_retrieval_runtime.py ran using throwaway synthetic TEST_FIXTURE repositories; no retrieval was run against live main.",
+      "migration_contract_suite": "tests/test_migration_contract.py ran.",
+      "scope_limit": "Unit/integration tests do not establish conceptual claim accuracy or market performance."
+    },
+    "python_compile": {
+      "status": "PASS",
+      "scope": "Relevant migration, Phase 4.2.6 validation and tests Python files compiled."
+    },
+    "git_diff_check": {
+      "status": "PASS",
+      "command": "git diff --check"
+    }
+  },
+  "runtime_consumer_audit": {
+    "status": "SCOPED_SOURCE_SCAN_AND_RUNTIME_TESTS_COMPLETED",
+    "production_entry_points_reviewed": [
+      {
+        "path": "scripts/retrieve_knowledge.py",
+        "role": "CLI retrieval entry point; requires exact --main-commit and calls the pinned-main loader; no legacy fallback."
+      },
+      {
+        "path": "scripts/knowledge_core.py",
+        "role": "Pinned origin/main loader, per-record/canonical parity validation, and lifecycle/provenance gate requiring APPROVED states, operational layer, no unresolved labels, and authenticated owner approval."
+      }
+    ],
+    "other_source_matches_reviewed": [
+      "phase4.2/migration/build_phase4_2_records.py (record generation, not runtime retrieval)",
+      "phase4.2/migration/align_phase4_2_3.py (historical alignment/copy utility)",
+      "phase4.2/migration/validate_phase4_2_migration.py (validator)",
+      "phase4.2/migration/validate_phase4_2_semantics.py (validator)",
+      "phase4.2/migration/validate_phase4_2_3_consistency.py (validator)",
+      "phase4.2/provenance/phase4.2.4-r1 isolated/historical validation and retrieval harnesses"
+    ],
+    "tests": [
+      "tests/test_canonical_retrieval_runtime.py",
+      "tests/test_migration_contract.py"
+    ],
+    "claim_limit": "No other production retrieval entry point was found in the source-code scan. This is a repository-scoped audit, not proof about external consumers or untracked deployments."
+  },
+  "record_integrity": {
+    "candidate_records_modified": 0,
+    "canonical_records_jsonl_modified": false,
+    "cards_modified": false,
+    "phase4_2_6_evidence_modified": false,
+    "phase4_2_7_historical_report_modified": false,
+    "knowledge_state_counts": {
+      "DRAFT": 13
+    },
+    "approval_state_counts": {
+      "PENDING": 13
+    },
+    "unresolved_source_labels_removed": false,
+    "source_recovery_classifications_changed": false,
+    "approval_events_created": false
+  },
+  "change_integrity": {
+    "branch": "phase4.2.8/semantic-consistency-20261225",
+    "main_modified": false,
+    "pr19_modified": false,
+    "merge_performed": false,
+    "commit_sha": "PENDING_FIRST_PHASE4_2_8_COMMIT",
+    "draft_pr_url": "PENDING_DRAFT_PR_CREATION"
+  },
+  "completion_outcome": "PARTIAL_EVIDENCE_BASED_REMEDIATION",
+  "interpretation": "The evidence-supported validator/provenance root cause was corrected and major mismatch counts fell, but two consistency findings remain. Completion is partial; no candidate knowledge was approved or promoted.",
+  "final_precommit_validation": {
+    "timestamp_utc": "2026-12-25T08:30:14Z",
+    "aggregate_status": "PASS_WITH_TWO_DOCUMENTED_CONSISTENCY_FAILURES",
+    "results": {
+      "schema": {
+        "command": "python3 phase4.2/migration/validate_phase4_2_schema.py",
+        "exit_code": 0,
+        "status": "PASS",
+        "log_sha256": "74ad8289af8822e0955254d5b8b04d80eb1de5ad1bc73507a7e74c49abd273cb",
+        "tail": [
+          "  \"schema_file_valid\": true,",
+          "  \"records_checked\": 13,",
+          "  \"status\": \"PASS\",",
+          "  \"errors\": [],",
+          "  \"not_tested_here\": [",
+          "    \"cross-record or source-registry semantics\",",
+          "    \"migration round-trip or losslessness\",",
+          "    \"claim correctness or source support\",",
+          "    \"conceptual test validity\",",
+          "    \"market-data or trading performance\"",
+          "  ]",
+          "}"
+        ],
+        "validator_status": "PASS",
+        "records_checked": 13
+      },
+      "semantic": {
+        "command": "python3 phase4.2/migration/validate_phase4_2_semantics.py",
+        "exit_code": 0,
+        "status": "PASS",
+        "log_sha256": "d932889e922f966407de42bb113a1f0b31018ec3522ab34c1c3d21dc8e947bba",
+        "tail": [
+          "        \"matching_error\": \"\"",
+          "      }",
+          "    ]",
+          "  },",
+          "  \"errors\": [],",
+          "  \"limitations\": [",
+          "    \"Actual records contain no OWNER_APPROVAL events; therefore no real owner approval was authenticated or claimed.\",",
+          "    \"Approval authenticity is checked live against the repository owner's GitHub identity and exact PR comment only when an approval event exists; offline runs reject such events.\",",
+          "    \"The approval comment protocol used by synthetic unit tests is not an approval and is never persisted as project data.\",",
+          "    \"Schema validation and migration validation are separate test layers and are not run or inferred by this script.\"",
+          "  ]",
+          "}"
+        ],
+        "validator_status": "PASS",
+        "errors": 0,
+        "negative_tests": 10,
+        "negative_total": 10
+      },
+      "consistency": {
+        "command": "python3 phase4.2/migration/validate_phase4_2_3_consistency.py",
+        "exit_code": 1,
+        "status": "FAIL",
+        "log_sha256": "fe57b25eaba0ceca1d530834b5203b10035437da197404bb50d842c5110ffb4e",
+        "tail": [
+          "  \"checks\": {",
+          "    \"retrieval_scope_gates\": \"covered\",",
+          "    \"active_claim_attribution\": \"covered\",",
+          "    \"reference_level_archive_lineage\": \"covered\",",
+          "    \"suspended_rejected_retrieval\": \"covered\",",
+          "    \"card_record_scope_alignment\": \"covered\",",
+          "    \"hypothetical_example_labels\": \"covered\",",
+          "    \"duplicate_retrieval\": \"covered\",",
+          "    \"history_and_provenance\": \"covered\"",
+          "  },",
+          "  \"interpretation_limit\": \"Passing these consistency checks does not establish source truth, conceptual correctness, predictive ability, or trading performance.\"",
+          "}"
+        ],
+        "validator_status": "FAIL",
+        "errors": 2,
+        "negative_tests": 8,
+        "negative_total": 8
+      },
+      "migration": {
+        "command": "python3 phase4.2/migration/validate_phase4_2_migration.py",
+        "exit_code": 0,
+        "status": "PASS",
+        "log_sha256": "6e1b801cf0731010581539fa8579761c095c81c7e38743f86b22043536a42c71",
+        "tail": [
+          "  \"field_mapping_entries_covered_and_ordered\": 92,",
+          "  \"PR2_PR7_rows_tested\": 0,",
+          "  \"all_DRAFT\": true,",
+          "  \"all_approval_PENDING\": true,",
+          "  \"schema_validation_also_run\": true,",
+          "  \"limitations\": [",
+          "    \"PR2 and PR7 have zero records, so only headers and mapping coverage were checked.\",",
+          "    \"The migration report's zero unresolved-label count is a pre-reconciliation snapshot; current labels are counted from canonical records and preserved as unresolved provenance.\",",
+          "    \"A migration PASS verifies provenance preservation and lifecycle invariants only; it does not imply approval, canonical readiness, or evidence completeness.\",",
+          "    \"This migration validator does not grade conceptual tests or independent content-review outcomes; those are reported separately.\"",
+          "  ]",
+          "}"
+        ],
+        "validator_status": null,
+        "field_mapping_entries": 92,
+        "unresolved_source_labels": 120,
+        "claims_with_unresolved_labels": 97,
+        "pr2_pr7_rows_tested": 0
+      },
+      "phase426_integrity": {
+        "command": "python3 phase4.2/provenance/phase4.2.6/validation/validate_phase4_2_6_manifest.py",
+        "exit_code": 0,
+        "status": "PASS",
+        "log_sha256": "b2793ed413cb45223d914c8d1cdcb197248d322ad791db1dd3881fd608d58b07",
+        "tail": [
+          "    \"candidate_lifecycle_counts\": {",
+          "      \"knowledge_state\": {",
+          "        \"DRAFT\": 13",
+          "      },",
+          "      \"approval_state\": {",
+          "        \"PENDING\": 13",
+          "      }",
+          "    },",
+          "    \"all_13_records_remain_draft_pending\": true",
+          "  },",
+          "  \"errors\": []",
+          "}"
+        ],
+        "validator_status": "PASS",
+        "evidence_files_checked": 33,
+        "canonical_records_unchanged": true
+      },
+      "python_tests": {
+        "command": "python3 -m pytest -q",
+        "exit_code": 0,
+        "status": "PASS",
+        "log_sha256": "be8eca622deb3ccbe906bfd8618987f4cc2837d811eb42d53e6c4aa4897c10b3",
+        "tail": [
+          ".........................................................................      [100%]",
+          "73 passed, 66 subtests passed in 8.75s"
+        ],
+        "passed": 73,
+        "subtests_passed": 66
+      },
+      "python_compile": {
+        "command": "python3 -m compileall -q phase4.2/migration phase4.2/provenance/phase4.2.6/validation tests",
+        "exit_code": 0,
+        "status": "PASS",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "tail": []
+      },
+      "diff_check": {
+        "command": "git diff --check",
+        "exit_code": 0,
+        "status": "PASS",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "tail": []
+      },
+      "reference_registry_full_join": {
+        "status": "PASS",
+        "references_checked": 166,
+        "registry_entries": 166,
+        "errors": []
+      },
+      "candidate_and_historical_files_unchanged": {
+        "status": "PASS",
+        "exit_code": 0
+      },
+      "inventories": {
+        "status": "PASS",
+        "semantic_findings": 255,
+        "consistency_findings": 99,
+        "json_files_parsed": {
+          "reference_provenance_registry.json": true,
+          "semantic_failure_inventory.json": true,
+          "consistency_mismatch_inventory.json": true,
+          "remediation_manifest.json": true,
+          "validation_results.json": true
+        }
+      }
+    },
+    "scope_note": "Consistency is intentionally recorded as FAIL with K-P4-001 and K-P4-003 unresolved; all other listed technical and provenance checks passed. This does not establish claim truth, retrieval performance, or trading performance."
+  }
+}

@@ -18,6 +18,8 @@ from pathlib import Path
 from typing import Any, Callable
 from urllib.parse import urlparse
 
+from provenance_contract import load_reference_registry, reference_errors
+
 ROOT = Path(__file__).resolve().parents[2]
 PHASE = ROOT / "phase4.2"
 MIGRATION = PHASE / "migration"
@@ -36,9 +38,6 @@ REGISTRY_FIELD_MAP = {
     "uri": "url",
     "source_type": "source_type",
     "published_at_utc": "published_at_utc",
-    "retrieved_at_utc": "retrieved_at_utc",
-    "archive_hash": "archive_hash",
-    "quality_notes": "quality_notes",
     "registry_status": "status",
 }
 
@@ -173,8 +172,12 @@ def validate_records(
     root: Path,
     owner: dict[str, Any] | None = None,
     comment_fetcher: Callable[[str, int], dict[str, Any]] | None = None,
+    reference_registry: dict[str, dict[str, Any]] | None = None,
 ) -> list[str]:
     errors: list[str] = []
+    if reference_registry is None:
+        reference_registry, reference_registry_errors = load_reference_registry()
+        errors.extend(reference_registry_errors)
     registry_by_id: dict[str, dict[str, str]] = {}
     for row in registry_rows:
         source_id = row.get("source_id", "")
@@ -223,6 +226,7 @@ def validate_records(
                 errors.append(f"{kid}: record source {source_id} missing from source registry")
                 continue
             errors.extend(source_field_errors(source, row, f"{kid} record_sources/{source_id}"))
+            errors.extend(reference_errors(source, kid, "", "record_source", row, reference_registry))
             for field in ("title", "provider_or_author", "uri", "source_type", "claim_locator", "support_verdict"):
                 if not nonempty(source.get(field)):
                     errors.append(f"{kid}: record source {source_id} has empty attribution field {field}")
@@ -249,6 +253,7 @@ def validate_records(
                     errors.append(f"{kid}/{cid}: source {source_id} missing from source registry")
                     continue
                 errors.extend(source_field_errors(ref, row, f"{kid}/{cid} source_refs/{source_id}"))
+                errors.extend(reference_errors(ref, kid, cid, "claim_source_ref", row, reference_registry))
                 if source_id not in record_source_ids:
                     errors.append(f"{kid}/{cid}: cited source {source_id} absent from record_sources")
                 for field in ("title", "provider_or_author", "uri", "source_type", "claim_locator", "support_verdict"):
@@ -380,6 +385,10 @@ def run_negative_tests(records: list[dict[str, Any]], registry: list[dict[str, s
     mismatch[0]["claims"][0]["source_refs"][0]["title"] = "Forged source title"
     expect_reject("source_registry_attribution_mismatch", mismatch, "attribution mismatch for title")
 
+    forged_archive = copy.deepcopy(base)
+    forged_archive[0]["claims"][0]["source_refs"][0]["archive_hash"] = "sha256:" + "f" * 64
+    expect_reject("archive_hash_without_matching_reference_lineage", forged_archive, "reference_registry_mismatch")
+
     blank_locator = copy.deepcopy(base)
     blank_locator[0]["claims"][0]["source_refs"][0]["claim_locator"] = "   "
     expect_reject("empty_claim_locator", blank_locator, "empty attribution field claim_locator")
@@ -419,7 +428,9 @@ def run_negative_tests(records: list[dict[str, Any]], registry: list[dict[str, s
 def main() -> int:
     records = load_records()
     registry = load_registry()
-    errors = validate_records(records, registry, ROOT)
+    reference_registry, reference_registry_errors = load_reference_registry()
+    errors = validate_records(records, registry, ROOT, reference_registry=reference_registry)
+    errors.extend(reference_registry_errors)
 
     jsonl_records = [json.loads(line) for line in JSONL_PATH.read_text(encoding="utf-8").splitlines() if line.strip()]
     jsonl_by_id = {record.get("knowledge_id"): record for record in jsonl_records}
@@ -449,6 +460,7 @@ def main() -> int:
             "unique_record_claim_and_event_ids": "PASS" if not any("duplicate" in error for error in errors) else "FAIL",
             "claim_record_relationship_links": "PASS" if not any("unresolved" in error for error in errors) else "FAIL",
             "source_registry_attribution": "PASS" if not any("attribution mismatch" in error or "missing from source registry" in error for error in errors) else "FAIL",
+            "reference_level_provenance_lineage": "PASS" if not any("reference_registry" in error or "archive_hash_" in error or "reference_missing_from_phase4_2_8" in error for error in errors) else "FAIL",
             "nonempty_claim_locators_and_attribution": "PASS" if not any("empty attribution" in error or "no claim-level" in error for error in errors) else "FAIL",
             "lifecycle_and_approval_state_consistency": "PASS" if not any("state" in error or "transition" in error or "OWNER_APPROVAL" in error or "REVOCATION" in error for error in errors) else "FAIL",
             "internal_reference_resolution": "PASS" if not any("internal reference" in error for error in errors) else "FAIL",
