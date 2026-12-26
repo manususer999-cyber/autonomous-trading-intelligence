@@ -1,0 +1,135 @@
+{
+  "phase": "4.2.9",
+  "verified_start": {
+    "branch": "phase4.2.8/semantic-consistency-20261225",
+    "branch_head": "a4074495dfe2d2e225a09384084e3f2ab04c7d31",
+    "implementation_commit_ancestor": "53076805dd2f2f6739cf34da85ed6f6b8a9212fc",
+    "main": "7cd2c09840a898d75aa5b3da7550eba292be50a7",
+    "pr19": "OPEN_DRAFT",
+    "pr20": {
+      "state": "OPEN_DRAFT",
+      "head": "a4074495dfe2d2e225a09384084e3f2ab04c7d31",
+      "base": "phase4.2.7/migration-contract-20261224"
+    }
+  },
+  "baseline": {
+    "schema": "13/13 PASS",
+    "semantic_errors": 0,
+    "consistency_errors": 2,
+    "migration": "PASS",
+    "provenance_references": "166/166 PASS",
+    "phase4_2_6_integrity": "PASS; 33 evidence files",
+    "pytest": {"tests_passed": 73, "subtests_passed": 66}
+  },
+  "results_after_validator_fix": [
+    {
+      "layer": "JSON Schema",
+      "result": "PASS",
+      "records_checked": 13,
+      "errors": 0,
+      "limitations": ["Structure only; does not prove source support or conceptual correctness."]
+    },
+    {
+      "layer": "Semantic / source and lifecycle integrity",
+      "result": "PASS",
+      "errors": 0,
+      "registry_reference_rows": 166,
+      "source_rows": 19,
+      "records": 13,
+      "candidate_states": {"knowledge_state": {"DRAFT": 13}, "approval_state": {"PENDING": 13}},
+      "internal_negative_protocol_tests": {"passed": 10, "total": 10}
+    },
+    {
+      "layer": "Card/record/retrieval consistency",
+      "result": "FAIL_WITH_TWO_KNOWN_FINDINGS",
+      "errors": [
+        "K-P4-001: card scope marker differs from record.scope (RC-02)",
+        "K-P4-003: market/indicator example lacks hypothetical/untested label (RC-03)"
+      ],
+      "internal_negative_tests": {"passed": 8, "total": 8},
+      "note": "The two candidate corrections were not applied. A disposable-copy simulation of both proposals returned 0 errors and 8/8 negative tests."
+    },
+    {
+      "layer": "Migration and record/registry consistency",
+      "result": "PASS_PROVENANCE_PRESERVED_DRAFT_PENDING",
+      "pr8_records_roundtripped": 13,
+      "historical_source_registry_rows": 19,
+      "claim_level_source_links_preserved": 137,
+      "unresolved_source_labels": 120,
+      "claims_with_unresolved_source_labels": 97,
+      "mapping_entries_covered": 92,
+      "pr2_rows": 0,
+      "pr7_rows": 0,
+      "limitation": "PR #2 and PR #7 artifacts contain headers/mapping only in this snapshot; actual legacy records are absent, so end-to-end migration of those source records remains unverified."
+    },
+    {
+      "layer": "Phase 4.2.8 provenance registry",
+      "result": "PASS",
+      "reference_rows": 166,
+      "sha256_pin": "cc3edd61b1a9db98d0de7f3f33a36e71a81462b7f4d7b844f62d9624c51567bf",
+      "actual_cli_negative_cases": {"rejected": 8, "total_negative": 8},
+      "legitimate_reference_level_variation_control": "ACCEPTED"
+    },
+    {
+      "layer": "Phase 4.2.6 evidence integrity",
+      "result": "PASS",
+      "evidence_files_checked": 33,
+      "unindexed_evidence_files": 0,
+      "candidate_records_unchanged_from_base": true
+    },
+    {
+      "layer": "Phase 4.2.7 migration contract tests",
+      "result": "PASS",
+      "test_methods_passed": 5,
+      "runner": "pytest full applicable suite"
+    },
+    {
+      "layer": "Canonical retrieval runtime tests",
+      "result": "PASS",
+      "test_methods_passed": 10,
+      "runner": "pytest full applicable suite"
+    },
+    {
+      "layer": "Scope contract tests",
+      "result": "PASS_FOR_CONTRACT",
+      "baseline_mismatch_detected": true,
+      "proposed_scope_copy_matches_exactly": true,
+      "candidate_scope_modified": false
+    },
+    {
+      "layer": "Search-example classification tests",
+      "result": "PASS_FOR_CONTRACT",
+      "unmarked_example_rejected": true,
+      "marked_hypothetical_untested_copy_accepted": true,
+      "candidate_record_modified": false
+    },
+    {
+      "layer": "Full applicable Python suite",
+      "result": "PASS",
+      "pytest_test_cases": 84,
+      "pytest_subtests": 66,
+      "prior_baseline_test_cases": 73,
+      "change_in_test_cases": 11,
+      "unittest_discover_test_methods": 26,
+      "new_phase4_2_9_integration_tests": 11
+    },
+    {
+      "layer": "Compile checks",
+      "result": "PASS",
+      "command": "python3 -B -m compileall -q phase4.2 scripts tests"
+    },
+    {
+      "layer": "Diff whitespace check",
+      "result": "PASS",
+      "command": "git diff --check"
+    }
+  ],
+  "validator_change": {
+    "file": "phase4.2/migration/provenance_contract.py",
+    "change": "Pin the exact Phase 4.2.8 reference_provenance_registry.json bytes and fail closed if they differ.",
+    "scope": "Prevents a coordinated reference-registry plus record metadata edit from redefining the expected retrieval timestamp while validator code remains trusted.",
+    "candidate_records_modified": false
+  },
+  "performance_or_market_validation": "NOT_RUN_AND_NOT_CLAIMED",
+  "final_remote_state": "The report records the verified starting state; final branch, commit, and draft PR references are provided in the task closeout. Main, PR #19, and PR #20 remain out of scope."
+}

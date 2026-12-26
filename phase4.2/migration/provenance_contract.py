@@ -4,7 +4,9 @@
 The PR8 registry remains an immutable historical source-identity snapshot. This
 module validates stable identity against that snapshot, while treating retrieval
 observations, archive hashes, and quality notes as reference-level data governed
-by the Phase 4.2.8 reconciled-reference registry and retained artifact bytes.
+by the Phase 4.2.8 reconciled-reference registry and retained artifact bytes. The
+reconciled-reference registry itself is pinned to a reviewed digest so coordinated
+record/registry edits cannot redefine expected provenance during validation.
 """
 from __future__ import annotations
 
@@ -15,6 +17,9 @@ from typing import Any
 
 ROOT = Path(__file__).resolve().parents[2]
 REFERENCE_REGISTRY = ROOT / "phase4.2/provenance/phase4.2.8/reference_provenance_registry.json"
+# Reviewed Phase 4.2.8 provenance trust anchor. Updating the registry requires an
+# intentional validator change and a new independent validation pass.
+REFERENCE_REGISTRY_SHA256 = "cc3edd61b1a9db98d0de7f3f33a36e71a81462b7f4d7b844f62d9624c51567bf"
 
 
 def reference_key(record_id: str, claim_id: str, reference_kind: str, source_id: str) -> str:
@@ -22,12 +27,18 @@ def reference_key(record_id: str, claim_id: str, reference_kind: str, source_id:
 
 
 def load_reference_registry() -> tuple[dict[str, dict[str, Any]], list[str]]:
-    """Load and self-check the versioned registry and its pinned input digests."""
+    """Load the pinned registry and self-check its versioned input digests."""
     if not REFERENCE_REGISTRY.is_file():
         return {}, ["phase4_2_8_reference_registry_missing"]
     try:
-        doc = json.loads(REFERENCE_REGISTRY.read_text(encoding="utf-8"))
-    except (OSError, json.JSONDecodeError) as exc:
+        registry_bytes = REFERENCE_REGISTRY.read_bytes()
+    except OSError as exc:
+        return {}, [f"phase4_2_8_reference_registry_unreadable:{type(exc).__name__}"]
+    if hashlib.sha256(registry_bytes).hexdigest() != REFERENCE_REGISTRY_SHA256:
+        return {}, ["phase4_2_8_reference_registry_sha256_mismatch"]
+    try:
+        doc = json.loads(registry_bytes)
+    except (json.JSONDecodeError, UnicodeDecodeError) as exc:
         return {}, [f"phase4_2_8_reference_registry_unreadable:{type(exc).__name__}"]
     errors: list[str] = []
     if doc.get("registry_version") != "ati.reference-provenance/4.2.8.1":
