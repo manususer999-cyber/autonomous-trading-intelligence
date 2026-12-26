@@ -1,0 +1,88 @@
+{
+  "phase": "4.2.9",
+  "status": "PROPOSALS_ONLY_AWAITING_AUTHORIZATION",
+  "applied": false,
+  "candidate_record_or_card_changes_in_working_branch": 0,
+  "canonical_records_jsonl_modified": false,
+  "corrections": [
+    {
+      "record_id": "K-P4-001",
+      "finding_id": "RC-02 / CON-0098",
+      "target": [
+        {
+          "file": "phase4.2/migration/records/K-P4-001.json",
+          "field": "/scope/timeframe",
+          "current_value": "Claim-specific source intervals. For K-P4-001-C04 only, d counts trading days after pattern completion before detection in the paper-specific algorithm.",
+          "proposed_value": "source-defined bars; for K-P4-001-C04 only, l=35 and d=3 in the Section III example, giving a 38-trading-day window; d is the paper-specific post-completion detection delay"
+        },
+        {
+          "file": "phase4.2/migration/records/K-P4-001.json",
+          "field": "/scope/units",
+          "current_value": [
+            "OHLC price fields",
+            "For K-P4-001-C04 only, d is counted in trading days as defined in the paper-specific procedure."
+          ],
+          "proposed_value": [
+            "OHLC price fields",
+            "For K-P4-001-C04 only, d is measured in trading days in the named paper-specific procedure."
+          ]
+        },
+        {
+          "file": "phase4.2/migration/canonical_records.jsonl",
+          "field": "JSONL row where knowledge_id=K-P4-001; mirror /scope/timeframe and /scope/units after regeneration",
+          "current_value": "Current row matches the unchanged per-record K-P4-001.json.",
+          "proposed_value": "Regenerate from the authorized corrected per-record JSON; do not hand-edit as a separate source of truth."
+        }
+      ],
+      "reason": "The full JSON scope marker is a generated mirror of record.scope. Every other scope field matches. The marker and existing card prose preserve the more specific, C04-only l=35/d=3/38-trading-day example; the record currently omits l and the window and uses an editorially different but semantically equivalent units phrase.",
+      "supporting_evidence": [
+        "phase4.2/cards/K-P4-001.md#L7-L15",
+        "phase4.2/migration/records/K-P4-001.json#/claims/K-P4-001-C04",
+        "phase4.2/migration/align_phase4_2_3.py#L200-L206",
+        "scripts/knowledge_core.py#L433-L460",
+        "phase4.2/provenance/phase4.2.4-r1/source_captures/batch01_primary_source_passages.md",
+        "phase4.2/provenance/phase4.2.8/consistency_mismatch_inventory.json#CON-0098"
+      ],
+      "expected_validator_effect": "Exact card-marker/record.scope equality; RC-02 removed without weakening the consistency validator. JSON Schema and semantic validation remain PASS in the isolated proposal simulation.",
+      "semantic_impact": "Makes the canonical structured scope more precise for the already-existing paper-specific C04 example; does not create a universal pivot rule or crypto applicability. The time-unit wording changes from counted to measured, with the same stated unit. The claim remains bounded to the cited procedure and example.",
+      "authorization_required": true
+    },
+    {
+      "record_id": "K-P4-003",
+      "finding_id": "RC-03 / CON-0099",
+      "target": [
+        {
+          "file": "phase4.2/migration/records/K-P4-003.json",
+          "field": "/retrieval/search_fields[field=search_examples]/value",
+          "current_value": "Positive: describe CME’s bounded higher-volume activity/interest wording without turning it into participant counts or net direction. Counterexample: infer buying versus selling, opening versus closing, unique participant count, or crypto/Bybit performance from the cited source statements.",
+          "proposed_value": "Positive: describe CME’s bounded higher-volume activity/interest wording without turning it into participant counts or net direction. Hypothetical, untested counterexample: infer buying versus selling, opening versus closing, unique participant count, or crypto/Bybit performance from the cited source statements."
+        },
+        {
+          "file": "phase4.2/migration/canonical_records.jsonl",
+          "field": "JSONL row where knowledge_id=K-P4-003; mirror /retrieval/search_fields[field=search_examples]/value after regeneration",
+          "current_value": "Current row matches the unchanged per-record K-P4-003.json.",
+          "proposed_value": "Regenerate from the authorized corrected per-record JSON; do not hand-edit as a separate source of truth."
+        }
+      ],
+      "reason": "The example is an instructional counterexample, not a historical market observation or a reproducible/independently tested result. It refers to crypto/Bybit performance but supplies no pair, data, timeframe, protocol, or result; the validator requires explicit hypothetical/untested classification.",
+      "supporting_evidence": [
+        "phase4.2/migration/records/K-P4-003.json#/retrieval/search_fields",
+        "phase4.2/cards/K-P4-003.md",
+        "phase4.2/migration/validate_phase4_2_3_consistency.py#L74-L79",
+        "phase4.2/migration/records/K-P4-009.json#/retrieval/search_fields",
+        "phase4.2/provenance/phase4.2.8/consistency_mismatch_inventory.json#CON-0099"
+      ],
+      "expected_validator_effect": "The example's market-specific wording is explicitly classified; RC-03 removed without changing the validator rule. The proposed prefix passed the consistency CLI in a disposable copy.",
+      "expected_validator_effect": "The example's counterexample-only wording is explicitly classified; RC-03 removed without changing the validator rule. The minimal label insertion passed the consistency CLI in a disposable copy.",
+      "semantic_impact": "Editorial classification only: makes clear this is hypothetical and untested. Does not assert any Bybit/Crypto performance, add evidence, change the underlying counterexample, or promote the record.",
+      "authorization_required": true
+    }
+  ],
+  "prohibited_changes_preserved": [
+    "No card or candidate record changed.",
+    "No canonical_records.jsonl change.",
+    "No historical source registry or source-recovery classification change.",
+    "No unresolved-source label, support verdict, lifecycle state, or approval state change.",
+    "All 13 candidate records remain DRAFT/PENDING."
+  ]
+}

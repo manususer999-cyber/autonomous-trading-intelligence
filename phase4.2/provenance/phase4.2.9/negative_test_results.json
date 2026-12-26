@@ -1,0 +1,63 @@
+{
+  "phase": "4.2.9",
+  "tested_base_commit": "a4074495dfe2d2e225a09384084e3f2ab04c7d31",
+  "test_method": "Actual validator CLI entry points run against disposable repository copies; no candidate file in the working branch was mutated.",
+  "pre_fix_reproduction": [
+    {
+      "case": "unsupported_retrieved_at_utc_record_only",
+      "expected": "REJECT",
+      "observed": "REJECT",
+      "exit_code": 1,
+      "evidence": "reference_registry_mismatch:K-P4-001|K-P4-001-C04|claim_source_ref|S-P4-02:retrieved_at_utc"
+    },
+    {
+      "case": "coordinated_record_and_reference_registry_unsupported_timestamp",
+      "expected": "REJECT",
+      "observed": "ACCEPTED_BEFORE_FIX",
+      "exit_code": 0,
+      "evidence": "Semantic CLI returned status PASS and zero errors after both the record and its matching reference_registry metadata were set to not-a-timestamp."
+    }
+  ],
+  "post_fix_provenance_cli_cases": [
+    {"case": "fabricated_archive_hash", "expected": "REJECT", "observed": "REJECT", "test": "test_fabricated_archive_hash_is_rejected"},
+    {"case": "archive_hash_mismatching_retained_artifact_bytes", "expected": "REJECT", "observed": "REJECT", "test": "test_archive_hash_mismatching_retained_artifact_bytes_is_rejected"},
+    {"case": "wrong_source_identity", "expected": "REJECT", "observed": "REJECT", "test": "test_wrong_source_identity_is_rejected"},
+    {"case": "record_only_unsupported_retrieval_timestamp", "expected": "REJECT", "observed": "REJECT", "test": "test_record_only_unsupported_retrieval_timestamp_is_rejected"},
+    {"case": "coordinated_record_and_registry_tampering", "expected": "REJECT", "observed": "REJECT", "error": "phase4_2_8_reference_registry_sha256_mismatch", "test": "test_coordinated_record_and_reference_registry_tampering_is_rejected"},
+    {"case": "wrong_source_to_claim_association", "expected": "REJECT", "observed": "REJECT", "test": "test_wrong_source_to_claim_association_is_rejected"},
+    {"case": "missing_required_claim_provenance", "expected": "REJECT", "observed": "REJECT", "test": "test_missing_required_claim_provenance_is_rejected"},
+    {"case": "contradictory_reference_metadata", "expected": "REJECT", "observed": "REJECT", "test": "test_contradictory_reference_metadata_is_rejected"},
+    {"case": "legitimate_reference_level_timestamp_variation", "expected": "ACCEPT", "observed": "ACCEPT", "test": "test_legitimate_reference_level_timestamp_difference_is_accepted"}
+  ],
+  "post_fix_candidate_consistency_cli_cases": [
+    {
+      "case": "untouched_phase_4_2_8_candidate_corpus",
+      "expected": "2 known findings and 8/8 validator negative tests pass",
+      "observed": "2 findings: RC-02 K-P4-001 scope marker mismatch; RC-03 K-P4-003 missing hypothetical/untested label; internal negative tests 8/8",
+      "test": "test_baseline_entry_point_reports_only_rc02_and_rc03"
+    },
+    {
+      "case": "proposed_rc02_and_rc03_corrections_in_temporary_copy_only",
+      "expected": "0 consistency errors and 8/8 validator negative tests pass",
+      "observed": "PASS; total_error_count=0; negative tests 8/8",
+      "test": "test_proposed_rc02_and_rc03_corrections_clear_only_the_two_findings"
+    }
+  ],
+  "phase4_2_8_internal_negative_baselines": {
+    "semantic_negative_and_protocol_tests": {"passed": 10, "total": 10},
+    "consistency_negative_tests": {"passed": 8, "total": 8}
+  },
+  "phase4_2_9_integration_suite": {
+    "passed": 11,
+    "failed": 0,
+    "provenance_cli_cases": 9,
+    "adversarial_rejections": 8,
+    "legitimate_positive_control": 1,
+    "consistency_cli_cases": 2
+  },
+  "limitations": [
+    "Mutations were performed only on disposable copies; these tests do not authenticate a malicious simultaneous change to both validator source code and the embedded registry digest.",
+    "Timestamp acceptance is pinned-reference equality, not a general ISO-8601 format parser.",
+    "Passing these tests does not establish source-claim truth, conceptual validity, retrieval quality, or market/trading performance."
+  ]
+}
