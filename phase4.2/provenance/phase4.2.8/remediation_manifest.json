@@ -1,0 +1,293 @@
+{
+  "manifest_schema": "ati.phase4.2.8.remediation-manifest/v1",
+  "phase": "4.2.8",
+  "base_branch": "phase4.2.7/migration-contract-20261224",
+  "base_commit": "0d4d59a989e854f78f0e2233ad09c85bf55f7e69",
+  "phase4_2_7_head_at_start": "0d4d59a989e854f78f0e2233ad09c85bf55f7e69",
+  "main_sha_at_start": "7cd2c09840a898d75aa5b3da7550eba292be50a7",
+  "pr19": {
+    "url": "https://github.com/manususer999-cyber/autonomous-trading-intelligence/pull/19",
+    "state_at_start": "OPEN",
+    "draft": true,
+    "head": "phase4.2.7/migration-contract-20261224",
+    "base": "phase4.2.6/evidence-recovery-20261224",
+    "modified_by_phase4_2_8": false
+  },
+  "input_evidence": {
+    "baseline_semantic_full_errors": "phase4.2/provenance/phase4.2.8/baseline/semantic_validator_output.json",
+    "baseline_consistency_full_errors": "phase4.2/provenance/phase4.2.8/baseline/consistency_validator_full_return.json",
+    "baseline_semantic_errors": 255,
+    "baseline_consistency_errors": 99,
+    "legacy_consistency_display_limit": 50,
+    "phase4_2_5_reconciliation_matrix": "phase4.2/provenance/phase4.2.5/record_to_source_reconciliation_matrix.csv",
+    "phase4_2_5_source_registry_reconciliation": "phase4.2/provenance/phase4.2.5/source_registry_reconciliation.json",
+    "phase4_2_6_source_outcome_manifest": "phase4.2/provenance/phase4.2.6/source_outcome_manifest.json",
+    "baseline_artifacts": {
+      "baseline/semantic_validator_output.json": {
+        "sha256": "46372bf961c19e6a87ac32182d133adf6aefd7de9f42e77c00fe1b9db955fcea",
+        "bytes": 33357
+      },
+      "baseline/consistency_validator_legacy_output.json": {
+        "sha256": "cc94c37b34380317ff527c5c44239cb38106635ead7e35f52320e3a16dd4040a",
+        "bytes": 6942
+      },
+      "baseline/consistency_validator_full_return.json": {
+        "sha256": "ab3facf16111d66d47ee59cc03c6c56e50a7c3cdc3964cd693441752a6df4867",
+        "bytes": 6940
+      }
+    }
+  },
+  "changes": [
+    {
+      "change_id": "REM-01",
+      "path": "phase4.2/provenance/phase4.2.8/reference_provenance_registry.json",
+      "change_type": "new_reference-level_evidence_registry",
+      "original_condition": "Historical source registry holds source-level identity and a shared/local-note archive digest; individual record/claim references have different retrieval observations, locators, quality notes, support verdicts and artifact lineage.",
+      "corrected_condition": "166 explicit record/source-reference rows keyed by record, claim, reference kind and source; 13 records and 19 sources; each row retains stable identity, reference metadata and artifact lineage separately.",
+      "evidence": [
+        "phase4.2/provenance/phase4.2.5/record_to_source_reconciliation_matrix.csv",
+        "phase4.2/provenance/phase4.2.5/source_registry_reconciliation.json",
+        "phase4.2/provenance/phase4.2.6/source_outcome_manifest.json"
+      ],
+      "input_sha256_pins": {
+        "record_to_source_reconciliation_matrix.csv": "c11ded5f11832a2fe229ddf824d9993e424655d2c1bbf4ca681911aa29d79224",
+        "pr8_source_registry.csv": "066ea75343cce9619b2a0c022d301a65fee9b4cdf0ac8fa2fb04349cc0730689",
+        "source_registry_reconciliation.json": "da495bb7b52d02e7df59041d10faeabec66368c5bf781cc0d72b7835f49cfbbb",
+        "source_outcome_manifest.json": "aeb87340e5990b447c5806bf5a7ed34dab0d09dedab5e629e015a0944185b774"
+      },
+      "affected_references": 166,
+      "candidate_records_modified": false,
+      "claim_verdicts_changed": false,
+      "source_recovery_states_changed": false,
+      "downstream_effect": "Makes per-reference retrieval observations and hashes checkable without rewriting source identity or lifecycle data."
+    },
+    {
+      "change_id": "REM-02",
+      "path": "phase4.2/migration/provenance_contract.py",
+      "change_type": "new_fail_closed_provenance_contract",
+      "original_condition": "No shared runtime check for the reference-level registry, its pinned inputs, metadata completeness, cardinality, identity, or retained bytes existed in these validators.",
+      "corrected_condition": "Checks pinned input SHA-256 values, registry version/cardinalities, unique keys/reference IDs, required metadata, stable identity against historical registry, all nine reference metadata fields, and any nonblank archive hash against the explicitly linked retained bytes.",
+      "evidence": [
+        "phase4.2/provenance/phase4.2.8/reference_provenance_registry.json",
+        "phase4.2/provenance/phase4.2.5/record_to_source_reconciliation_matrix.csv",
+        "phase4.2/provenance/phase4.2.5/source_registry_reconciliation.json"
+      ],
+      "affected_references": 166,
+      "candidate_records_modified": false,
+      "downstream_effect": "Fail-closed provenance verification; a missing/mutated registry, changed input, metadata mismatch, or unlinked hash becomes an error."
+    },
+    {
+      "change_id": "REM-03",
+      "path": "phase4.2/migration/validate_phase4_2_semantics.py",
+      "change_type": "validator_contract_correction_and_negative_regression",
+      "original_condition": "Stable-source comparison incorrectly included archive_hash, retrieved_at_utc and quality_notes as exact source-registry identity fields, creating 255 false comparison failures.",
+      "corrected_condition": "Stable identity remains checked against the historical source registry; reference-level metadata and archive lineage are checked against the new evidence-backed registry. Added a negative case for a forged archive hash.",
+      "evidence": [
+        "phase4.2/provenance/phase4.2.5/record_to_source_reconciliation_matrix.csv",
+        "phase4.2/provenance/phase4.2.5/source_registry_reconciliation.json",
+        "phase4.2/provenance/phase4.2.8/reference_provenance_registry.json"
+      ],
+      "baseline_errors": 255,
+      "post_change_errors": 0,
+      "negative_tests_before": "8/9",
+      "negative_tests_after": "10/10",
+      "candidate_records_modified": false,
+      "downstream_effect": "Semantic validation now detects provenance drift at the correct reference level; PASS does not establish source truth or claim correctness."
+    },
+    {
+      "change_id": "REM-04",
+      "path": "phase4.2/migration/validate_phase4_2_3_consistency.py",
+      "change_type": "validator_contract_correction_and_complete_error_reporting",
+      "original_condition": "Compared claim reference archive hashes with a source-level historical digest, and emitted only positive_errors[:50] without total count.",
+      "corrected_condition": "Compares archive hashes with per-reference provenance and retained bytes, displays all positive findings, and includes total/displayed counts. Baseline full-return enumeration established 99 errors; after change, 97 provenance mismatches are removed and the two unrelated record/card issues remain.",
+      "evidence": [
+        "phase4.2/provenance/phase4.2.5/record_to_source_reconciliation_matrix.csv",
+        "phase4.2/provenance/phase4.2.5/source_registry_reconciliation.json",
+        "phase4.2/provenance/phase4.2.8/reference_provenance_registry.json",
+        "phase4.2/cards/K-P4-001.md",
+        "phase4.2/migration/records/K-P4-001.json",
+        "phase4.2/migration/records/K-P4-003.json"
+      ],
+      "baseline_errors_full": 99,
+      "legacy_displayed_errors": 50,
+      "post_change_errors": 2,
+      "negative_tests_before": "7/7",
+      "negative_tests_after": "8/8",
+      "candidate_records_modified": false,
+      "downstream_effect": "No finding is hidden; unresolved card/record scope and example-label mismatches remain visible."
+    },
+    {
+      "change_id": "REM-05",
+      "path": "phase4.2/provenance/phase4.2.8/semantic_failure_inventory.json",
+      "change_type": "new_complete_inventory",
+      "original_condition": "Semantic pre-edit output contained 255 findings.",
+      "corrected_condition": "All 255 original findings are indexed with record, claim, source, field, exact message, actual/expected values, evidence, classification and disposition.",
+      "evidence": [
+        "phase4.2/provenance/phase4.2.8/baseline/semantic_validator_output.json"
+      ],
+      "candidate_records_modified": false
+    },
+    {
+      "change_id": "REM-06",
+      "path": "phase4.2/provenance/phase4.2.8/consistency_mismatch_inventory.json",
+      "change_type": "new_complete_inventory",
+      "original_condition": "The prior validator displayed 50 findings, although its full return contained 99.",
+      "corrected_condition": "All 99 baseline findings are indexed; 97 validator/provenance mismatches are dispositioned and two separate unresolved findings are preserved.",
+      "evidence": [
+        "phase4.2/provenance/phase4.2.8/baseline/consistency_validator_full_return.json",
+        "phase4.2/provenance/phase4.2.8/baseline/consistency_validator_legacy_output.json"
+      ],
+      "candidate_records_modified": false
+    },
+    {
+      "change_id": "REM-07",
+      "path": "phase4.2/provenance/phase4.2.8/root_cause_analysis.md",
+      "change_type": "new_root_cause_report",
+      "original_condition": "255 semantic failures and a displayed 50/unknown-total consistency result.",
+      "corrected_condition": "Documents three distinct causes, evidence, safe/unsafe corrections, overlap, remaining blockers and limits.",
+      "evidence": [
+        "phase4.2/provenance/phase4.2.5/record_to_source_reconciliation_matrix.csv",
+        "phase4.2/provenance/phase4.2.5/source_registry_reconciliation.json",
+        "phase4.2/provenance/phase4.2.6/source_outcome_manifest.json"
+      ],
+      "candidate_records_modified": false
+    },
+    {
+      "change_id": "REM-08",
+      "path": "phase4.2/migration/build_phase4_2_8_inventories.py",
+      "change_type": "reproducible_inventory_builder",
+      "original_condition": "The baseline outputs were preserved, but no committed utility rebuilt the complete semantic and consistency inventories from those artifacts.",
+      "corrected_condition": "A deterministic builder regenerates both inventories from pinned raw baseline outputs and validates expected counts and finding identifiers.",
+      "evidence": [
+        "phase4.2/provenance/phase4.2.8/baseline/semantic_validator_output.json",
+        "phase4.2/provenance/phase4.2.8/baseline/consistency_validator_full_return.json"
+      ],
+      "candidate_records_modified": false
+    },
+    {
+      "change_id": "REM-09",
+      "path": "phase4.2/provenance/phase4.2.8/baseline/",
+      "change_type": "immutable_baseline_artifacts",
+      "original_condition": "The legacy consistency display showed only 50 findings; a complete saved return was required to establish the true baseline total.",
+      "corrected_condition": "Full semantic output, legacy display output and full 99-error consistency return are retained with SHA-256 pins in this manifest.",
+      "evidence": [
+        "baseline/semantic_validator_output.json",
+        "baseline/consistency_validator_legacy_output.json",
+        "baseline/consistency_validator_full_return.json"
+      ],
+      "candidate_records_modified": false
+    },
+    {
+      "change_id": "REM-10",
+      "path": "phase4.2/provenance/phase4.2.8/validation_results.json",
+      "change_type": "layered_final_validation_report",
+      "original_condition": "Validation details did not yet reflect the final rerun after the inventory builder and complete deliverables were present.",
+      "corrected_condition": "Records final schema, semantic, consistency, migration, Phase 4.2.6 integrity, pytest, compile, provenance join, unchanged-file and inventory checks; the two consistency errors remain explicit.",
+      "evidence": [
+        "phase4.2/provenance/phase4.2.8/validation_results.json"
+      ],
+      "candidate_records_modified": false
+    },
+    {
+      "change_id": "REM-11",
+      "path": "phase4.2/provenance/phase4.2.8/remediation_report.md",
+      "change_type": "phase_completion_report",
+      "original_condition": "A user-readable phase report did not include the final pre-commit validation state or verified PR/commit identifiers.",
+      "corrected_condition": "Documents baseline, evidence-backed remediations, unresolved findings, technical limits and pending commit/PR fields to be filled after publishing the independent draft.",
+      "evidence": [
+        "phase4.2/provenance/phase4.2.8/validation_results.json",
+        "phase4.2/provenance/phase4.2.8/root_cause_analysis.md"
+      ],
+      "candidate_records_modified": false
+    }
+  ],
+  "record_and_knowledge_controls": {
+    "candidate_record_count": 13,
+    "knowledge_state": "DRAFT",
+    "approval_state": "PENDING",
+    "record_json_files_modified": false,
+    "canonical_records_jsonl_modified": false,
+    "cards_modified": false,
+    "claim_verdicts_modified": false,
+    "unresolved_source_labels_removed": false,
+    "approval_events_created": false,
+    "approval_or_canonical_promotion_performed": false,
+    "source_recovery_classifications_changed": false,
+    "historical_reports_modified": false,
+    "main_modified": false,
+    "pr19_modified": false,
+    "merge_performed": false
+  },
+  "remaining_findings": [
+    {
+      "record_id": "K-P4-001",
+      "issue": "card ATI_SCOPE_V1 marker differs from canonical record.scope",
+      "classification": "SCHEMA_SEMANTIC_MISMATCH",
+      "status": "UNRESOLVED",
+      "reason_not_corrected": "Would require a candidate card/record change or an explicitly justified equivalence rule; neither was applied."
+    },
+    {
+      "record_id": "K-P4-003",
+      "issue": "market/indicator retrieval example lacks an explicit hypothetical/untested label",
+      "classification": "DATA_ERROR",
+      "status": "UNRESOLVED",
+      "reason_not_corrected": "Corrective wording would modify candidate record content; record modifications were prohibited for this phase."
+    }
+  ],
+  "result_summary": {
+    "semantic": {
+      "baseline": 255,
+      "current": 0
+    },
+    "consistency": {
+      "baseline_full": 99,
+      "legacy_display_cap": 50,
+      "current": 2
+    },
+    "overlap_between_baseline_validator_reports": 97,
+    "distinct_underlying_baseline_findings_after_deduplication": 257,
+    "records_modified": 0
+  },
+  "phase4_2_7_ancestor_commit": "5144cab4a50d9aedf08a4630e63227d146336e82",
+  "deliverables": [
+    "phase4.2/provenance/phase4.2.8/semantic_failure_inventory.json",
+    "phase4.2/provenance/phase4.2.8/consistency_mismatch_inventory.json",
+    "phase4.2/provenance/phase4.2.8/root_cause_analysis.md",
+    "phase4.2/provenance/phase4.2.8/remediation_manifest.json",
+    "phase4.2/provenance/phase4.2.8/validation_results.json",
+    "phase4.2/provenance/phase4.2.8/remediation_report.md"
+  ],
+  "final_precommit_validation": {
+    "timestamp_utc": "2026-12-25T08:30:14Z",
+    "aggregate_status": "PASS_WITH_TWO_DOCUMENTED_CONSISTENCY_FAILURES",
+    "semantic_errors": 0,
+    "consistency_errors": 2,
+    "schema_records_checked": 13,
+    "migration_field_entries": 92,
+    "unresolved_source_labels": 120,
+    "claims_with_unresolved_labels": 97,
+    "phase4_2_6_evidence_files_checked": 33,
+    "pytest_passed": 73,
+    "pytest_subtests_passed": 66,
+    "reference_rows_checked": 166,
+    "reference_registry_errors": 0,
+    "candidate_and_historical_files_unchanged": true,
+    "scope_note": "Consistency remains FAIL; no record/card edits or validator relaxation were used to force PASS."
+  },
+  "remote_publication": {
+    "draft_pr_url": "https://github.com/manususer999-cyber/autonomous-trading-intelligence/pull/20",
+    "pr_number": 20,
+    "pr_state": "OPEN",
+    "is_draft": true,
+    "head_branch": "phase4.2.8/semantic-consistency-20261225",
+    "head_commit_at_open": "53076805dd2f2f6739cf34da85ed6f6b8a9212fc",
+    "base_branch": "phase4.2.7/migration-contract-20261224",
+    "implementation_commit_sha": "53076805dd2f2f6739cf34da85ed6f6b8a9212fc",
+    "main_sha_rechecked": "7cd2c09840a898d75aa5b3da7550eba292be50a7",
+    "main_modified": false,
+    "pr19_url": "https://github.com/manususer999-cyber/autonomous-trading-intelligence/pull/19",
+    "pr19_state_rechecked": "OPEN_DRAFT",
+    "pr19_modified": false,
+    "merge_performed": false
+  }
+}
