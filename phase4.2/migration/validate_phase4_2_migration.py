@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import csv
 import json
+import re
 import sys
 from pathlib import Path
 from typing import Any
@@ -29,6 +30,7 @@ EXPECTED_RANKS = {
     "K-P4-012": 5,
 }
 EXPECTED_COUNTS = {"PR2": (20, 0), "PR7": (35, 0), "PR8": (26, 13), "PR8_SOURCE_REGISTRY": (11, 19)}
+SOURCE_LABEL_PATTERN = re.compile(r"(?P<source_id>S-P4-\d{2}): (?P<reason>\S(?:.*\S)?)")
 
 
 def read_csv(path: Path) -> tuple[list[str], list[dict[str, str]]]:
@@ -47,6 +49,49 @@ def load_json(path: Path) -> Any:
 def require(condition: bool, message: str) -> None:
     if not condition:
         raise ValueError(message)
+
+
+def validate_unresolved_source_labels(record_id: str, claim: dict[str, Any],
+                                      source_by_id: dict[str, dict[str, str]]) -> set[str]:
+    labels = claim.get("unresolved_source_labels")
+    require(isinstance(labels, list), f"{record_id}/{claim.get('claim_id')}: unresolved_source_labels is not a list")
+    refs = claim.get("source_refs")
+    require(isinstance(refs, list), f"{record_id}/{claim.get('claim_id')}: source_refs is not a list")
+    ref_by_id: dict[str, dict[str, Any]] = {}
+    for ref in refs:
+        require(isinstance(ref, dict), f"{record_id}/{claim.get('claim_id')}: invalid source_ref")
+        sid = ref.get("source_id")
+        require(isinstance(sid, str) and sid not in ref_by_id,
+                f"{record_id}/{claim.get('claim_id')}: missing or duplicate claim source ID {sid!r}")
+        ref_by_id[sid] = ref
+
+    label_source_ids: set[str] = set()
+    seen_labels: set[str] = set()
+    for label in labels:
+        require(isinstance(label, str) and label == label.strip(),
+                f"{record_id}/{claim.get('claim_id')}: malformed unresolved source label")
+        match = SOURCE_LABEL_PATTERN.fullmatch(label)
+        require(match is not None,
+                f"{record_id}/{claim.get('claim_id')}: malformed unresolved source label {label!r}")
+        require(label not in seen_labels,
+                f"{record_id}/{claim.get('claim_id')}: duplicate unresolved source label {label!r}")
+        seen_labels.add(label)
+        sid = match.group("source_id")
+        reason = match.group("reason")
+        require(sid in source_by_id,
+                f"{record_id}/{claim.get('claim_id')}: unresolved label source missing from registry {sid}")
+        require(sid in ref_by_id,
+                f"{record_id}/{claim.get('claim_id')}: unresolved label source missing from claim refs {sid}")
+        if "archive_hash intentionally blank" in reason:
+            require(not ref_by_id[sid].get("archive_hash"),
+                    f"{record_id}/{claim.get('claim_id')}: label says archive_hash blank but claim ref has a hash for {sid}")
+        label_source_ids.add(sid)
+
+    for sid, ref in ref_by_id.items():
+        if not ref.get("archive_hash"):
+            require(sid in label_source_ids,
+                    f"{record_id}/{claim.get('claim_id')}: blank archive_hash lacks unresolved label for {sid}")
+    return label_source_ids
 
 
 def main() -> int:
@@ -88,6 +133,9 @@ def main() -> int:
 
     validation_errors: list[str] = []
     claim_ref_count = 0
+    unresolved_label_count = 0
+    claims_with_unresolved_labels = 0
+    unresolved_source_ids: set[str] = set()
     for record in jsonl_records:
         kid = record["knowledge_id"]
         per_record = load_json(RECORDS / f"{kid}.json")
@@ -110,7 +158,11 @@ def main() -> int:
         raw_claims = load_json(REVIEWER / f"{kid}.json")["source_claims"]
         for canonical_claim, raw_claim in zip(record["claims"], raw_claims):
             require(canonical_claim["source_claim_payload"] == raw_claim, f"raw reviewer claim altered: {kid}/{canonical_claim['claim_id']}")
-            require(not canonical_claim["unresolved_source_labels"], f"unresolved source label: {kid}/{canonical_claim['claim_id']}")
+            label_source_ids = validate_unresolved_source_labels(kid, canonical_claim, source_by_id)
+            if canonical_claim["unresolved_source_labels"]:
+                claims_with_unresolved_labels += 1
+                unresolved_label_count += len(canonical_claim["unresolved_source_labels"])
+                unresolved_source_ids.update(label_source_ids)
             for ref in canonical_claim["source_refs"]:
                 require(ref["source_id"] in source_by_id, f"claim source missing from registry: {kid}/{ref['source_id']}")
                 claim_ref_count += 1
@@ -137,14 +189,18 @@ def main() -> int:
     require(report["all_knowledge_states_remain_DRAFT"] is True, "migration report does not confirm DRAFT")
     require(report["all_approval_states_pending"] is True, "migration report does not confirm PENDING")
     require(report["source_reference_links_claim_level"] == claim_ref_count, "claim source link count mismatch")
-    require(report["unresolved_claim_source_labels"] == 0, "migration report unresolved source-label count is nonzero")
     result = {
-        "result": "PASS_MIGRATION_ROUNDTRIP_AND_CANONICAL_CONSISTENCY",
+        "result": "PASS_PROVENANCE_PRESERVED_DRAFT_PENDING",
         "snapshots": {name: {"columns": len(cols), "rows": len(rows)} for name, (cols, rows) in snapshots.items()},
         "canonical_records_schema_validated": len(jsonl_records),
         "PR8_exact_row_roundtrips": len(pr8_rows),
         "source_registry_exact_rows": len(source_rows),
-        "claim_level_source_links_resolved": claim_ref_count,
+        "claim_level_source_links_preserved": claim_ref_count,
+        "current_unresolved_source_labels": unresolved_label_count,
+        "claims_with_unresolved_source_labels": claims_with_unresolved_labels,
+        "unique_unresolved_source_ids": sorted(unresolved_source_ids),
+        "historical_migration_report_unresolved_label_count": report["unresolved_claim_source_labels"],
+        "migration_report_counter_is_historical_snapshot": True,
         "field_mapping_entries_covered_and_ordered": len(mapping_rows),
         "PR2_PR7_rows_tested": 0,
         "all_DRAFT": all(record["knowledge_state"] == "DRAFT" for record in jsonl_records),
@@ -152,6 +208,8 @@ def main() -> int:
         "schema_validation_also_run": True,
         "limitations": [
             "PR2 and PR7 have zero records, so only headers and mapping coverage were checked.",
+            "The migration report's zero unresolved-label count is a pre-reconciliation snapshot; current labels are counted from canonical records and preserved as unresolved provenance.",
+            "A migration PASS verifies provenance preservation and lifecycle invariants only; it does not imply approval, canonical readiness, or evidence completeness.",
             "This migration validator does not grade conceptual tests or independent content-review outcomes; those are reported separately.",
         ],
     }

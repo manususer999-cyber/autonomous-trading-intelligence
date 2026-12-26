@@ -395,6 +395,16 @@ def lifecycle_errors(record: dict[str, Any], corpus: PinnedCorpus,
         errors.append("knowledge_layer_not_operational")
     if record.get("migration_state") in {"QUARANTINED", "UNRESOLVED"}:
         errors.append(f"migration_state_not_operational:{record.get('migration_state')}")
+    claims = record.get("claims")
+    if not isinstance(claims, list):
+        errors.append("claims_invalid_for_provenance_gate")
+    else:
+        for index, claim in enumerate(claims):
+            if not isinstance(claim, dict) or not isinstance(claim.get("unresolved_source_labels"), list):
+                errors.append(f"unresolved_source_labels_invalid:{index}")
+            elif claim["unresolved_source_labels"]:
+                errors.append("unresolved_source_labels_present")
+                break
     history = record.get("review_history")
     if not isinstance(history, list):
         return errors + ["review_history_missing"]

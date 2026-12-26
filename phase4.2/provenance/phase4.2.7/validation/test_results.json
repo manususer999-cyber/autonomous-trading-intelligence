@@ -1,0 +1,138 @@
+{
+  "phase": "4.2.7",
+  "observed_at_utc": "2026-12-25T08:00:57Z",
+  "repository": "manususer999-cyber/autonomous-trading-intelligence",
+  "starting_branch": "phase4.2.7/migration-contract-20261224",
+  "verified_base_branch": "phase4.2.6/evidence-recovery-20261224",
+  "verified_base_commit": "28ffeb1d2ca69d11f306f995697af418ebbf9d0c",
+  "comparative_results": {
+    "before": {
+      "json_schema": {
+        "command": "python3 validate_phase4_2_schema.py",
+        "exit_code": 0,
+        "status": "PASS",
+        "records_checked": 13
+      },
+      "semantic": {
+        "command": "python3 validate_phase4_2_semantics.py",
+        "exit_code": 1,
+        "status": "FAIL",
+        "errors": 255,
+        "negative_and_protocol_tests": {
+          "passed": 8,
+          "total": 9,
+          "failed_case": "synthetic_valid_owner_approval_protocol; historical registry archive_hash/quality_notes differ from reconciled candidate references"
+        }
+      },
+      "consistency": {
+        "command": "python3 validate_phase4_2_3_consistency.py",
+        "exit_code": 1,
+        "status": "FAIL",
+        "positive_registry_mismatches": 50
+      },
+      "migration": {
+        "command": "python3 validate_phase4_2_migration.py",
+        "exit_code": 1,
+        "status": "FAIL",
+        "first_error": "unresolved source label: K-P4-001/K-P4-001-C01",
+        "failure_location": "validate_phase4_2_migration.py:113"
+      },
+      "phase_4_2_6_evidence_integrity": {
+        "command": "python3 phase4.2/provenance/phase4.2.6/validation/validate_phase4_2_6_manifest.py",
+        "exit_code": 0,
+        "status": "PASS",
+        "evidence_files_checked": 33,
+        "all_candidate_records_draft_pending": true
+      },
+      "runtime_tests": {
+        "command": "python3 -m unittest tests.test_canonical_retrieval_runtime -v",
+        "exit_code": 0,
+        "tests_passed": 9,
+        "tests_total": 9
+      }
+    },
+    "after": {
+      "json_schema": {
+        "command": "python3 validate_phase4_2_schema.py",
+        "exit_code": 0,
+        "status": "PASS",
+        "records_checked": 13,
+        "schema_file_changed": false
+      },
+      "semantic": {
+        "command": "python3 validate_phase4_2_semantics.py",
+        "exit_code": 1,
+        "status": "FAIL_UNCHANGED_FROM_BASELINE",
+        "errors": 255,
+        "negative_and_protocol_tests": {
+          "passed": 8,
+          "total": 9,
+          "failed_case": "synthetic_valid_owner_approval_protocol; historical registry archive_hash/quality_notes differ from reconciled candidate references"
+        }
+      },
+      "consistency": {
+        "command": "python3 validate_phase4_2_3_consistency.py",
+        "exit_code": 1,
+        "status": "FAIL_UNCHANGED_FROM_BASELINE",
+        "positive_registry_mismatches": 50
+      },
+      "migration": {
+        "command": "python3 validate_phase4_2_migration.py",
+        "exit_code": 0,
+        "status": "PASS_PROVENANCE_PRESERVED_DRAFT_PENDING",
+        "canonical_records_schema_validated": 13,
+        "claim_level_source_links_preserved": 137,
+        "current_unresolved_source_labels": 120,
+        "claims_with_unresolved_source_labels": 97,
+        "unique_unresolved_source_ids": 17,
+        "all_DRAFT": true,
+        "all_approval_PENDING": true,
+        "historical_migration_report_unresolved_label_count": 0,
+        "historical_migration_report_file_modified": false,
+        "historical_zero_counter_used_as_current_requirement": false
+      },
+      "phase_4_2_6_evidence_integrity": {
+        "command": "python3 phase4.2/provenance/phase4.2.6/validation/validate_phase4_2_6_manifest.py",
+        "exit_code": 0,
+        "status": "PASS",
+        "base_commit_in_manifest": "d30b634f9a1268272647535a33f37cb45ac18392",
+        "evidence_files_checked": 33,
+        "all_candidate_records_draft_pending": true
+      },
+      "unit_tests": {
+        "command": "python3 -m unittest discover -s tests -v",
+        "exit_code": 0,
+        "tests_passed": 15,
+        "tests_total": 15,
+        "new_migration_contract_test_methods": 5,
+        "runtime_tests_including_new_unresolved_label_gate": 10
+      },
+      "reconciliation_builder_idempotency": {
+        "method": "Run the actual Phase 4.2.5 reconciliation builder twice in a disposable copy; compare record/source identifiers, raw claim payloads, source refs, labels, and lifecycle states.",
+        "result": "PASS",
+        "record_payload_changed_between_runs": false,
+        "unresolved_labels_added_on_second_run": 0
+      },
+      "git_diff_check": {
+        "command": "git diff --check",
+        "exit_code": 0,
+        "status": "PASS"
+      }
+    }
+  },
+  "test_coverage": [
+    "Empty labels with fully recovered source references remain valid.",
+    "One and multiple labels are preserved from actual reconciled records.",
+    "Partially recovered claims retain both verified and unresolved references.",
+    "Fully recovered claims with nonblank archive hashes remain accepted.",
+    "Malformed labels, unknown source IDs, non-claim-linked IDs, duplicates, and label/hash contradictions are rejected.",
+    "Actual Phase 4.2.5 reconciliation output is idempotent in a disposable copy.",
+    "Knowledge/approval promotion attempts and owner-approval events are rejected by the migration validator.",
+    "The canonical consumer blocks an approval-shaped synthetic record while any unresolved label remains."
+  ],
+  "scope_limits": [
+    "No candidate record, source-recovery artifact, schema, approval state, or main branch was changed.",
+    "The migration pass is not evidence of claim correctness, retrieval quality, conceptual validity, or market/trading performance.",
+    "PR2 and PR7 snapshots contain zero data rows; migration checks cover their headers and field mappings only."
+  ]
+}

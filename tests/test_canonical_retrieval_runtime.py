@@ -272,6 +272,19 @@ class CanonicalRuntimeE2E(unittest.TestCase):
         self.assertEqual(receipt["retrieved"][0]["claims"][0]["claim_id"], f"{KID}-C01")
         self.assertIn("TEST_FIXTURE", receipt["retrieved"][0]["claims"][0]["text"])
 
+    def test_approved_record_with_unresolved_source_label_is_excluded(self) -> None:
+        self.record["claims"][0]["unresolved_source_labels"] = [
+            f"{SID}: unresolved TEST_FIXTURE provenance; archive_hash intentionally blank"
+        ]
+        self._write_record()
+        self._write_canonical()
+        self._approve()
+        result = self._run()
+        self.assertEqual(result.returncode, 0, result.stderr)
+        receipt = json.loads(result.stdout)["receipts"][0]
+        self.assertEqual(receipt["retrieved"], [])
+        self.assertIn("unresolved_source_labels_present", receipt["excluded"][0]["reasons"])
+
     def test_stale_approved_content_is_rejected(self) -> None:
         self._approve()
         self.record["claims"][0]["text"] = "Changed after the approval commit; TEST_FIXTURE only."
