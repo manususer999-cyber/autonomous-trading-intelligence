@@ -2,7 +2,7 @@
 
 ## Non-destructive disposition
 
-The original Phase 4.2.9 manifest was **not edited**. Its byte length remains 6,320 and SHA-256 remains `eabd21bd1c3177c3987937258a41bd5eed0627e756a8a14257a8a7363b64f9bc`. A corrected derivative is created at [`phase4.2/provenance/phase4.2.10.1/phase4.2.9_proposed_record_corrections.corrected.json`](https://github.com/manususer999-cyber/autonomous-trading-intelligence/blob/phase4.2.10/patch-review-20261226/phase4.2/provenance/phase4.2.10.1/phase4.2.9_proposed_record_corrections.corrected.json). It removes exactly one line: the first RC-03 `expected_validator_effect` member. No other original bytes were changed in making the derivative; the corrected derivative has SHA-256 `86d61b23524556ead97db481ec42b9f439644a8589f516afab91e03d2634ca7d` and size 6098 bytes.
+The original Phase 4.2.9 manifest was **not edited**. Its byte length remains 6,320 and SHA-256 remains `eabd21bd1c3177c3987937258a41bd5eed0627e756a8a14257a8a7363b64f9bc`. A corrected derivative is created at [`phase4.2/provenance/phase4.2.10.1/phase4.2.9_proposed_record_corrections.corrected.json`](https://github.com/manususer999-cyber/autonomous-trading-intelligence/blob/a2e99baec49e211fb0857b045a6b66cbd31975aa/phase4.2/provenance/phase4.2.10.1/phase4.2.9_proposed_record_corrections.corrected.json). It removes exactly one line: the first RC-03 `expected_validator_effect` member. No other original bytes were changed in making the derivative; the corrected derivative has SHA-256 `86d61b23524556ead97db481ec42b9f439644a8589f516afab91e03d2634ca7d` and size 6098 bytes.
 
 The derivative has one `expected_validator_effect` in each correction object—one for RC-02 and one for RC-03—and no duplicate object member anywhere. The duplicate was local to RC-03; one total member across the whole two-correction manifest would incorrectly remove the legitimate RC-02 member.
 
@@ -23,7 +23,7 @@ No inference is made that the two original descriptions are literally equivalent
 
 ## Duplicate-key regression guard
 
-[`tests/test_phase4_2_10_1_manifest_json_strict.py`](https://github.com/manususer999-cyber/autonomous-trading-intelligence/blob/phase4.2.10/patch-review-20261226/tests/test_phase4_2_10_1_manifest_json_strict.py) adds four focused tests: generic duplicate rejection, exact rejection of the preserved original at `/corrections/1/expected_validator_effect`, verification of Python's last-value behavior used by the reproduction helper, and strict parsing of the corrected derivative with one member per correction. The parser rejects duplicate names at any object depth and reports the JSON Pointer.
+[`tests/test_phase4_2_10_1_manifest_json_strict.py`](https://github.com/manususer999-cyber/autonomous-trading-intelligence/blob/a2e99baec49e211fb0857b045a6b66cbd31975aa/tests/test_phase4_2_10_1_manifest_json_strict.py) adds four focused tests: generic duplicate rejection, exact rejection of the preserved original at `/corrections/1/expected_validator_effect`, verification of Python's last-value behavior used by the reproduction helper, and strict parsing of the corrected derivative with one member per correction. The parser rejects duplicate names at any object depth and reports the JSON Pointer.
 
 This is an audit-manifest-specific regression test; it does not redesign or change production validators.
 
