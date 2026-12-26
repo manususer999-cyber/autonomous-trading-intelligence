@@ -1,0 +1,144 @@
+{
+  "phase": "4.2.10",
+  "observed_utc": "2026-12-26T10:06:46Z",
+  "repository": "manususer999-cyber/autonomous-trading-intelligence",
+  "audited_phase4_2_9": {
+    "branch": "phase4.2.9/final-consistency-20261226",
+    "head": "a36598c8d21bdddbf1cef43a33b90ad2ef3c4dbd",
+    "parent": "a4074495dfe2d2e225a09384084e3f2ab04c7d31",
+    "pr21": {
+      "number": 21,
+      "url": "https://github.com/manususer999-cyber/autonomous-trading-intelligence/pull/21",
+      "state": "OPEN",
+      "draft": true,
+      "base_branch": "phase4.2.8/semantic-consistency-20261225",
+      "base_sha": "a4074495dfe2d2e225a09384084e3f2ab04c7d31",
+      "head_branch": "phase4.2.9/final-consistency-20261226",
+      "head_sha": "a36598c8d21bdddbf1cef43a33b90ad2ef3c4dbd"
+    },
+    "main_sha": "7cd2c09840a898d75aa5b3da7550eba292be50a7",
+    "pr19": {
+      "number": 19,
+      "url": "https://github.com/manususer999-cyber/autonomous-trading-intelligence/pull/19",
+      "state": "OPEN",
+      "draft": true,
+      "base_branch": "phase4.2.6/evidence-recovery-20261224",
+      "base_sha": "28ffeb1d2ca69d11f306f995697af418ebbf9d0c",
+      "head_branch": "phase4.2.7/migration-contract-20261224",
+      "head_sha": "0d4d59a989e854f78f0e2233ad09c85bf55f7e69"
+    },
+    "pr20": {
+      "number": 20,
+      "url": "https://github.com/manususer999-cyber/autonomous-trading-intelligence/pull/20",
+      "state": "OPEN",
+      "draft": true,
+      "base_branch": "phase4.2.7/migration-contract-20261224",
+      "base_sha": "0d4d59a989e854f78f0e2233ad09c85bf55f7e69",
+      "head_branch": "phase4.2.8/semantic-consistency-20261225",
+      "head_sha": "a4074495dfe2d2e225a09384084e3f2ab04c7d31"
+    },
+    "phase4_2_9_artifacts_committed": {
+      "11_test_methods": true,
+      "validation_results_json": true,
+      "trust_anchor_implementation": true,
+      "regression_tests": true
+    },
+    "trust_anchor": {
+      "registry_path": "phase4.2/provenance/phase4.2.8/reference_provenance_registry.json",
+      "sha256": "cc3edd61b1a9db98d0de7f3f33a36e71a81462b7f4d7b844f62d9624c51567bf",
+      "digest_matches": true,
+      "registry_reference_rows": 166,
+      "source_registry_rows": 19
+    },
+    "phase4_2_9_integration_tests": {
+      "result": "PASS",
+      "passed": 11,
+      "command": "pytest -q tests/test_phase4_2_9_validator_integrity.py"
+    },
+    "pristine_full_pytest": {
+      "result": "PASS",
+      "passed": 84,
+      "subtests_passed": 66,
+      "command": "pytest -q"
+    },
+    "additional_test_groups": {
+      "migration_contract": {
+        "result": "PASS",
+        "passed": 5
+      },
+      "canonical_retrieval_runtime": {
+        "result": "PASS",
+        "passed": 10
+      }
+    },
+    "compileall": {
+      "result": "PASS",
+      "scope": "phase4.2 scripts tests"
+    },
+    "schema": {
+      "result": "PASS",
+      "errors": 0,
+      "records": 13
+    },
+    "semantic": {
+      "result": "PASS",
+      "errors": 0,
+      "reference_level_provenance_lineage": "PASS"
+    },
+    "consistency_on_pristine_records": {
+      "result": "EXPECTED_BASELINE_FAILURE",
+      "exit_code": 1,
+      "errors": 2,
+      "negative_checks_passed": 8,
+      "negative_checks_total": 8,
+      "interpretation": "The two baseline findings correspond to the uncorrected RC-02 and RC-03 consistency issues. These are not reported as passing."
+    },
+    "migration": {
+      "result": "PASS_PROVENANCE_PRESERVED_DRAFT_PENDING",
+      "records": 13,
+      "all_states_DRAFT_PENDING": true
+    },
+    "phase4_2_6_integrity": {
+      "result": "PASS",
+      "evidence_files_checked": 33,
+      "unique_source_entries": 17,
+      "preserved_prior_verified": 9,
+      "all_13_DRAFT_PENDING": true,
+      "validator_base_commit": "d30b634f9a1268272647535a33f37cb45ac18392"
+    },
+    "git_diff_check": {
+      "result": "PASS",
+      "baseline_worktree_clean_before_deliverable_creation": true
+    }
+  },
+  "proposal_copies": {
+    "result": "PASS",
+    "isolated_copies": 2,
+    "schema_semantic_consistency_migration_provenance_passed_in_both": true,
+    "provenance_regression_tests": "9/9 in each copy",
+    "all_13_DRAFT_PENDING_in_each": true,
+    "details_file": "canonical_regeneration_reproducibility.json"
+  },
+  "audit_finding": {
+    "duplicate_json_member": "corrections[1].expected_validator_effect",
+    "occurrences": 2,
+    "standard_python_json_parser_keeps_latter_value": true,
+    "manifest_modified": false
+  },
+  "authorization_boundary": {
+    "candidate_record_or_card_changes_authorized": false,
+    "candidate_records_edited": false,
+    "canonical_records_edited": false,
+    "merge_or_approval_authorized": false,
+    "main_modified": false,
+    "all_13_records_remain_DRAFT_PENDING": true
+  },
+  "source_urls": [
+    "https://github.com/manususer999-cyber/autonomous-trading-intelligence/tree/phase4.2.9/final-consistency-20261226",
+    "https://github.com/manususer999-cyber/autonomous-trading-intelligence/blob/a36598c8d21bdddbf1cef43a33b90ad2ef3c4dbd/tests/test_phase4_2_9_validator_integrity.py",
+    "https://github.com/manususer999-cyber/autonomous-trading-intelligence/blob/a36598c8d21bdddbf1cef43a33b90ad2ef3c4dbd/phase4.2/migration/provenance_contract.py",
+    "https://github.com/manususer999-cyber/autonomous-trading-intelligence/blob/a36598c8d21bdddbf1cef43a33b90ad2ef3c4dbd/phase4.2/provenance/phase4.2.9/validation_results.json",
+    "https://github.com/manususer999-cyber/autonomous-trading-intelligence/blob/a36598c8d21bdddbf1cef43a33b90ad2ef3c4dbd/phase4.2/provenance/phase4.2.9/proposed_record_corrections.json",
+    "https://github.com/manususer999-cyber/autonomous-trading-intelligence/blob/a36598c8d21bdddbf1cef43a33b90ad2ef3c4dbd/phase4.2/migration/build_phase4_2_records.py"
+  ]
+}
