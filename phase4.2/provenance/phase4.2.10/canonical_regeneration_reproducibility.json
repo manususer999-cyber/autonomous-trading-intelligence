@@ -1,0 +1,175 @@
+{
+  "phase": "4.2.10",
+  "source_repository": "manususer999-cyber/autonomous-trading-intelligence",
+  "source_commit": "a36598c8d21bdddbf1cef43a33b90ad2ef3c4dbd",
+  "method": {
+    "isolated_copies": 2,
+    "official_writer": "phase4.2/migration/build_phase4_2_records.py lines 554-556: json.dumps(record, ensure_ascii=False, separators=(\",\", \":\")) plus newline, in PR8 fixture order",
+    "why_not_run_full_builder": "The full builder constructs and overwrites all candidate records from frozen PR8 input rows. It is not a canonical-only regeneration command and would replace the curated current records. The exact official canonical serialization loop was therefore replayed against the temporary modified current records.",
+    "temporary_only": true,
+    "temporary_roots_removed_after_run": true
+  },
+  "proposals": {
+    "K-P4-001": {
+      "scope_timeframe": "source-defined bars; for K-P4-001-C04 only, l=35 and d=3 in the Section III example, giving a 38-trading-day window; d is the paper-specific post-completion detection delay",
+      "scope_units": [
+        "OHLC price fields",
+        "For K-P4-001-C04 only, d is measured in trading days in the named paper-specific procedure."
+      ]
+    },
+    "K-P4-003": {
+      "search_examples": "Positive: describe CME’s bounded higher-volume activity/interest wording without turning it into participant counts or net direction. Hypothetical, untested counterexample: infer buying versus selling, opening versus closing, unique participant count, or crypto/Bybit performance from the cited source statements."
+    }
+  },
+  "deterministic_across_independent_copies": true,
+  "copies": [
+    {
+      "copy": "copy_a",
+      "candidate_records_modified_in_this_copy_only": true,
+      "current_worktree_modified": false,
+      "proposal_values_loaded_from_phase4_2_9_manifest": true,
+      "record_diff_paths": {
+        "K-P4-001": [
+          "/scope/timeframe",
+          "/scope/units/1"
+        ],
+        "K-P4-003": [
+          "/retrieval/search_fields/5/value"
+        ]
+      },
+      "canonical_changed_ids": [
+        "K-P4-001",
+        "K-P4-003"
+      ],
+      "canonical_diff_paths": {
+        "K-P4-001": [
+          "/scope/timeframe",
+          "/scope/units/1"
+        ],
+        "K-P4-003": [
+          "/retrieval/search_fields/5/value"
+        ]
+      },
+      "changed_isolated_files": [
+        "phase4.2/migration/canonical_records.jsonl",
+        "phase4.2/migration/records/K-P4-001.json",
+        "phase4.2/migration/records/K-P4-003.json"
+      ],
+      "all_changed_files_in_copy": [
+        "phase4.2/migration/canonical_records.jsonl",
+        "phase4.2/migration/records/K-P4-001.json",
+        "phase4.2/migration/records/K-P4-003.json"
+      ],
+      "canonical_sha256_after_build_1": "6cb386908e13597c881061c22176197077e29b6b661317b57b6b1f42b48a58c9",
+      "canonical_sha256_after_build_2": "6cb386908e13597c881061c22176197077e29b6b661317b57b6b1f42b48a58c9",
+      "consecutive_builds_byte_identical": true,
+      "all_13_states_DRAFT_PENDING": true,
+      "validation": {
+        "schema": {
+          "result": "PASS",
+          "exit_code": 0
+        },
+        "semantic": {
+          "result": "PASS",
+          "exit_code": 0,
+          "provenance_lineage": "PASS",
+          "provenance_reference_rows": 166,
+          "source_registry_rows": 19
+        },
+        "consistency": {
+          "result": "PASS",
+          "errors": 0,
+          "negative_tests": 8
+        },
+        "migration": {
+          "result": "PASS_PROVENANCE_PRESERVED_DRAFT_PENDING",
+          "rows": 13
+        },
+        "provenance_registry_sha256": "cc3edd61b1a9db98d0de7f3f33a36e71a81462b7f4d7b844f62d9624c51567bf",
+        "phase4_2_9_provenance_integration_tests": "9 passed in 3.21s"
+      },
+      "positive_example_unchanged_in_RC03": true,
+      "K-P4-003_claims_sha256_unchanged": "0aaf247397fb7a6fd7e2e1ff9b8d7d3553e0529d54a7cff0e7416cfcdc9d4ca2",
+      "K-P4-003_all_claim_objects_unchanged": true
+    },
+    {
+      "copy": "copy_b",
+      "candidate_records_modified_in_this_copy_only": true,
+      "current_worktree_modified": false,
+      "proposal_values_loaded_from_phase4_2_9_manifest": true,
+      "record_diff_paths": {
+        "K-P4-001": [
+          "/scope/timeframe",
+          "/scope/units/1"
+        ],
+        "K-P4-003": [
+          "/retrieval/search_fields/5/value"
+        ]
+      },
+      "canonical_changed_ids": [
+        "K-P4-001",
+        "K-P4-003"
+      ],
+      "canonical_diff_paths": {
+        "K-P4-001": [
+          "/scope/timeframe",
+          "/scope/units/1"
+        ],
+        "K-P4-003": [
+          "/retrieval/search_fields/5/value"
+        ]
+      },
+      "changed_isolated_files": [
+        "phase4.2/migration/canonical_records.jsonl",
+        "phase4.2/migration/records/K-P4-001.json",
+        "phase4.2/migration/records/K-P4-003.json"
+      ],
+      "all_changed_files_in_copy": [
+        "phase4.2/migration/canonical_records.jsonl",
+        "phase4.2/migration/records/K-P4-001.json",
+        "phase4.2/migration/records/K-P4-003.json"
+      ],
+      "canonical_sha256_after_build_1": "6cb386908e13597c881061c22176197077e29b6b661317b57b6b1f42b48a58c9",
+      "canonical_sha256_after_build_2": "6cb386908e13597c881061c22176197077e29b6b661317b57b6b1f42b48a58c9",
+      "consecutive_builds_byte_identical": true,
+      "all_13_states_DRAFT_PENDING": true,
+      "validation": {
+        "schema": {
+          "result": "PASS",
+          "exit_code": 0
+        },
+        "semantic": {
+          "result": "PASS",
+          "exit_code": 0,
+          "provenance_lineage": "PASS",
+          "provenance_reference_rows": 166,
+          "source_registry_rows": 19
+        },
+        "consistency": {
+          "result": "PASS",
+          "errors": 0,
+          "negative_tests": 8
+        },
+        "migration": {
+          "result": "PASS_PROVENANCE_PRESERVED_DRAFT_PENDING",
+          "rows": 13
+        },
+        "provenance_registry_sha256": "cc3edd61b1a9db98d0de7f3f33a36e71a81462b7f4d7b844f62d9624c51567bf",
+        "phase4_2_9_provenance_integration_tests": "9 passed in 3.32s"
+      },
+      "positive_example_unchanged_in_RC03": true,
+      "K-P4-003_claims_sha256_unchanged": "0aaf247397fb7a6fd7e2e1ff9b8d7d3553e0529d54a7cff0e7416cfcdc9d4ca2",
+      "K-P4-003_all_claim_objects_unchanged": true
+    }
+  ],
+  "result": "PASS",
+  "canonical_sha256_before": "a401cfce0903daf0aaa58fea5804fbf637d360cdc7515781b13bc92188d24aea",
+  "canonical_sha256_after_proposed_regeneration": "6cb386908e13597c881061c22176197077e29b6b661317b57b6b1f42b48a58c9",
+  "provenance_reference_rows": 166,
+  "source_registry_rows": 19,
+  "source_urls": [
+    "https://github.com/manususer999-cyber/autonomous-trading-intelligence/blob/a36598c8d21bdddbf1cef43a33b90ad2ef3c4dbd/phase4.2/migration/build_phase4_2_records.py",
+    "https://github.com/manususer999-cyber/autonomous-trading-intelligence/blob/a36598c8d21bdddbf1cef43a33b90ad2ef3c4dbd/phase4.2/provenance/phase4.2.9/proposed_record_corrections.json",
+    "https://github.com/manususer999-cyber/autonomous-trading-intelligence/blob/a36598c8d21bdddbf1cef43a33b90ad2ef3c4dbd/phase4.2/provenance/phase4.2.8/reference_provenance_registry.json"
+  ]
+}

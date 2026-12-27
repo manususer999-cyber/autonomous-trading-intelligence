@@ -1,0 +1,94 @@
+{
+  "phase": "4.2.10.1",
+  "observed_at_utc": "2026-12-26T12:33:41Z",
+  "repository": "manususer999-cyber/autonomous-trading-intelligence",
+  "live_starting_state": {
+    "main_sha": "7cd2c09840a898d75aa5b3da7550eba292be50a7",
+    "phase4_2_9_branch": "phase4.2.9/final-consistency-20261226",
+    "phase4_2_9_sha": "a36598c8d21bdddbf1cef43a33b90ad2ef3c4dbd",
+    "phase4_2_10_branch": "phase4.2.10/patch-review-20261226",
+    "phase4_2_10_sha": "e689fe9c923dcc33d07f87207073da2d04e658b0",
+    "pr19": {
+      "state": "OPEN",
+      "draft": true,
+      "base_sha": "28ffeb1d2ca69d11f306f995697af418ebbf9d0c",
+      "head_sha": "0d4d59a989e854f78f0e2233ad09c85bf55f7e69"
+    },
+    "pr20": {
+      "state": "OPEN",
+      "draft": true,
+      "base_sha": "0d4d59a989e854f78f0e2233ad09c85bf55f7e69",
+      "head_sha": "a4074495dfe2d2e225a09384084e3f2ab04c7d31"
+    },
+    "pr21": {
+      "state": "OPEN",
+      "draft": true,
+      "base_sha": "a4074495dfe2d2e225a09384084e3f2ab04c7d31",
+      "head_sha": "a36598c8d21bdddbf1cef43a33b90ad2ef3c4dbd"
+    },
+    "pr22_before_authorized_phase4_2_10_1_update": {
+      "state": "OPEN",
+      "draft": true,
+      "base_sha": "a36598c8d21bdddbf1cef43a33b90ad2ef3c4dbd",
+      "head_sha": "e689fe9c923dcc33d07f87207073da2d04e658b0"
+    },
+    "status": "Verified before edits. Only the dedicated Phase 4.2.10 branch/PR #22 is authorized to advance in this task."
+  },
+  "raw_file_integrity": {
+    "original_path": "phase4.2/provenance/phase4.2.9/proposed_record_corrections.json",
+    "original_byte_length": 6320,
+    "original_sha256": "eabd21bd1c3177c3987937258a41bd5eed0627e756a8a14257a8a7363b64f9bc",
+    "original_bytes_preserved_base64_in": "duplicate_key_regression_results.json",
+    "historical_original_modified": false,
+    "corrected_derivative_path": "phase4.2/provenance/phase4.2.10.1/phase4.2.9_proposed_record_corrections.corrected.json",
+    "corrected_derivative_byte_length": 6098,
+    "corrected_derivative_sha256": "86d61b23524556ead97db481ec42b9f439644a8589f516afab91e03d2634ca7d",
+    "derivative_duplicate_key_count": 0,
+    "one_expected_validator_effect_per_correction_object": true
+  },
+  "strict_json": {
+    "original_strict_parse": "EXPECTED_REJECTION",
+    "pointer": "/corrections/1/expected_validator_effect",
+    "corrected_derivative_strict_parse": "PASS",
+    "duplicate_key_rejection_test": "PASS"
+  },
+  "consumer_impact": {
+    "tracked_runtime_consumers_found": 0,
+    "default_parser_last_value_behavior_confirmed": true,
+    "manifest_duplicate_field_used_by_reproduction": false,
+    "validator_or_canonical_execution_result_affected": false,
+    "audit_metadata_ambiguity_present": true
+  },
+  "tests": {
+    "new_strict_json_regression": {
+      "command": "pytest -q tests/test_phase4_2_10_1_manifest_json_strict.py",
+      "passed": 4,
+      "failed": 0,
+      "result": "PASS"
+    },
+    "phase4_2_9_integration": {
+      "command": "pytest -q tests/test_phase4_2_9_validator_integrity.py",
+      "passed": 11,
+      "failed": 0,
+      "result": "PASS"
+    },
+    "full_suite": {
+      "command": "pytest -q",
+      "passed": 88,
+      "subtests_passed": 66,
+      "failed": 0,
+      "result": "PASS"
+    },
+    "strict_derivative_parse": "PASS"
+  },
+  "candidate_lifecycle": {
+    "record_count": 13,
+    "knowledge_state_DRAFT": 13,
+    "approval_state_PENDING": 13,
+    "candidate_records_changed": false
+  },
+  "protected_paths_changed": [],
+  "main_modified": false,
+  "merge_or_approval_performed": false,
+  "completion_outcome": "DUPLICATE_KEY_RESOLVED_AND_VERIFIED"
+}
