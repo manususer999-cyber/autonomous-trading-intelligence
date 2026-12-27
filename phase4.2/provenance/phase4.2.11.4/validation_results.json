@@ -1,0 +1,298 @@
+{
+  "initial_attempt": {
+    "cause": "Synthetic fixture omitted required prohibitions from pinned policy; corrected before the final expanded run.",
+    "errors": 9,
+    "failed": 10,
+    "passed": 21,
+    "run_count": 40
+  },
+  "interpretation": "Synthetic contract and disposable local ledger only; no live integration readiness claim.",
+  "live_github_authorization_performed": false,
+  "phase": "4.2.11.4",
+  "production_data_loaded_or_modified": false,
+  "prohibited_test_executed": false,
+  "python_version": "3.12.3",
+  "rc_02_or_rc_03_executed": false,
+  "run_utc": "2026-12-27T10:23:12.112937Z",
+  "source_base_commit": "59b764bd73e876c459f97f22e4c59683b01cc807",
+  "sqlite_version": "3.45.1",
+  "static_inspection": {
+    "prohibited_test_import": false,
+    "project_tree_copy_or_candidate_file_io": false,
+    "scanned_python_files": [
+      "phase4.2/provenance/phase4.2.11.4/owner_edit_authorization_v1.py",
+      "tests/owner_edit_authorization_synthetic/__init__.py",
+      "tests/owner_edit_authorization_synthetic/fixtures.py",
+      "tests/owner_edit_authorization_synthetic/test_ledger_transactions.py",
+      "tests/owner_edit_authorization_synthetic/test_protocol_contract.py"
+    ],
+    "status": "PASS_STATIC_ONLY",
+    "test_count": 2,
+    "test_files": [
+      "test_ledger_transactions.py",
+      "test_protocol_contract.py"
+    ],
+    "validator_subprocess": false
+  },
+  "suite_command": "PYTHONPATH=\"$PWD/phase4.2/provenance/phase4.2.11.4\" python3 -m unittest discover -s tests/owner_edit_authorization_synthetic -p 'test_*.py' -v",
+  "suite_result": {
+    "elapsed_seconds": 0.392,
+    "errors": 0,
+    "failed": 0,
+    "passed": 50,
+    "run_count": 50,
+    "status": "PASS",
+    "tests": [
+      {
+        "class": "test_ledger_transactions.LedgerTransactionTests.test_01_event_id_is_unique",
+        "result": "OK",
+        "test": "test_01_event_id_is_unique"
+      },
+      {
+        "class": "test_ledger_transactions.LedgerTransactionTests.test_02_nonce_is_unique_across_event_ids",
+        "result": "OK",
+        "test": "test_02_nonce_is_unique_across_event_ids"
+      },
+      {
+        "class": "test_ledger_transactions.LedgerTransactionTests.test_03_revocation_is_transactional_and_audited",
+        "result": "OK",
+        "test": "test_03_revocation_is_transactional_and_audited"
+      },
+      {
+        "class": "test_ledger_transactions.LedgerTransactionTests.test_04_repeated_consume_rejects_replay",
+        "result": "OK",
+        "test": "test_04_repeated_consume_rejects_replay"
+      },
+      {
+        "class": "test_ledger_transactions.LedgerTransactionTests.test_05_revision_binding_mismatch_fails_closed",
+        "result": "OK",
+        "test": "test_05_revision_binding_mismatch_fails_closed"
+      },
+      {
+        "class": "test_ledger_transactions.LedgerTransactionTests.test_06_two_concurrent_consumers_have_exactly_one_winner",
+        "result": "OK",
+        "test": "test_06_two_concurrent_consumers_have_exactly_one_winner"
+      },
+      {
+        "class": "test_ledger_transactions.LedgerTransactionTests.test_07_partial_transaction_failure_rolls_back_and_retries_safely",
+        "result": "OK",
+        "test": "test_07_partial_transaction_failure_rolls_back_and_retries_safely"
+      },
+      {
+        "class": "test_ledger_transactions.LedgerTransactionTests.test_08_unavailable_ledger_storage_fails_closed",
+        "result": "OK",
+        "test": "test_08_unavailable_ledger_storage_fails_closed"
+      },
+      {
+        "class": "test_ledger_transactions.LedgerTransactionTests.test_09_unmarked_storage_root_is_rejected",
+        "result": "OK",
+        "test": "test_09_unmarked_storage_root_is_rejected"
+      },
+      {
+        "class": "test_ledger_transactions.LedgerTransactionTests.test_10_storage_outside_exact_disposable_root_is_rejected",
+        "result": "OK",
+        "test": "test_10_storage_outside_exact_disposable_root_is_rejected"
+      },
+      {
+        "class": "test_ledger_transactions.LedgerTransactionTests.test_11_process_crash_before_commit_rolls_back_and_retry_consumes_once",
+        "result": "OK",
+        "test": "test_11_process_crash_before_commit_rolls_back_and_retry_consumes_once"
+      },
+      {
+        "class": "test_protocol_contract.ProtocolContractTests.test_01_exact_synthetic_authorization_is_consumed_once",
+        "result": "OK",
+        "test": "test_01_exact_synthetic_authorization_is_consumed_once"
+      },
+      {
+        "class": "test_protocol_contract.ProtocolContractTests.test_02_invalid_numeric_owner_identity_is_rejected",
+        "result": "OK",
+        "test": "test_02_invalid_numeric_owner_identity_is_rejected"
+      },
+      {
+        "class": "test_protocol_contract.ProtocolContractTests.test_03_forged_owner_association_is_rejected",
+        "result": "OK",
+        "test": "test_03_forged_owner_association_is_rejected"
+      },
+      {
+        "class": "test_protocol_contract.ProtocolContractTests.test_04_comment_login_and_numeric_id_mismatch_is_rejected",
+        "result": "OK",
+        "test": "test_04_comment_login_and_numeric_id_mismatch_is_rejected"
+      },
+      {
+        "class": "test_protocol_contract.ProtocolContractTests.test_05_authenticated_actor_must_match_owner_id_and_login",
+        "result": "OK",
+        "test": "test_05_authenticated_actor_must_match_owner_id_and_login"
+      },
+      {
+        "class": "test_protocol_contract.ProtocolContractTests.test_06_wrong_repository_identity_is_rejected",
+        "result": "OK",
+        "test": "test_06_wrong_repository_identity_is_rejected"
+      },
+      {
+        "class": "test_protocol_contract.ProtocolContractTests.test_07_wrong_pull_request_number_is_rejected",
+        "result": "OK",
+        "test": "test_07_wrong_pull_request_number_is_rejected"
+      },
+      {
+        "class": "test_protocol_contract.ProtocolContractTests.test_08_changed_base_revision_is_rejected",
+        "result": "OK",
+        "test": "test_08_changed_base_revision_is_rejected"
+      },
+      {
+        "class": "test_protocol_contract.ProtocolContractTests.test_09_changed_pull_request_head_is_rejected_before_consumption",
+        "result": "OK",
+        "test": "test_09_changed_pull_request_head_is_rejected_before_consumption"
+      },
+      {
+        "class": "test_protocol_contract.ProtocolContractTests.test_10_changed_record_before_hash_is_rejected",
+        "result": "OK",
+        "test": "test_10_changed_record_before_hash_is_rejected"
+      },
+      {
+        "class": "test_protocol_contract.ProtocolContractTests.test_11_changed_correction_value_is_rejected",
+        "result": "OK",
+        "test": "test_11_changed_correction_value_is_rejected"
+      },
+      {
+        "class": "test_protocol_contract.ProtocolContractTests.test_12_candidate_record_path_is_rejected_without_access",
+        "result": "OK",
+        "test": "test_12_candidate_record_path_is_rejected_without_access"
+      },
+      {
+        "class": "test_protocol_contract.ProtocolContractTests.test_13_production_canonical_filename_is_rejected",
+        "result": "OK",
+        "test": "test_13_production_canonical_filename_is_rejected"
+      },
+      {
+        "class": "test_protocol_contract.ProtocolContractTests.test_14_unauthorized_changed_path_set_is_rejected",
+        "result": "OK",
+        "test": "test_14_unauthorized_changed_path_set_is_rejected"
+      },
+      {
+        "class": "test_protocol_contract.ProtocolContractTests.test_15_generator_is_identity_pinned_not_a_changed_file",
+        "result": "OK",
+        "test": "test_15_generator_is_identity_pinned_not_a_changed_file"
+      },
+      {
+        "class": "test_protocol_contract.ProtocolContractTests.test_16_expired_authorization_is_rejected_and_marked_expired",
+        "result": "OK",
+        "test": "test_16_expired_authorization_is_rejected_and_marked_expired"
+      },
+      {
+        "class": "test_protocol_contract.ProtocolContractTests.test_17_edited_comment_is_rejected",
+        "result": "OK",
+        "test": "test_17_edited_comment_is_rejected"
+      },
+      {
+        "class": "test_protocol_contract.ProtocolContractTests.test_18_duplicate_json_keys_are_rejected",
+        "result": "OK",
+        "test": "test_18_duplicate_json_keys_are_rejected"
+      },
+      {
+        "class": "test_protocol_contract.ProtocolContractTests.test_19_approval_marker_or_extra_payload_field_is_rejected",
+        "result": "OK",
+        "test": "test_19_approval_marker_or_extra_payload_field_is_rejected"
+      },
+      {
+        "class": "test_protocol_contract.ProtocolContractTests.test_20_knowledge_state_promotion_is_rejected",
+        "result": "OK",
+        "test": "test_20_knowledge_state_promotion_is_rejected"
+      },
+      {
+        "class": "test_protocol_contract.ProtocolContractTests.test_21_approval_state_promotion_is_rejected",
+        "result": "OK",
+        "test": "test_21_approval_state_promotion_is_rejected"
+      },
+      {
+        "class": "test_protocol_contract.ProtocolContractTests.test_22_knowledge_layer_change_is_rejected",
+        "result": "OK",
+        "test": "test_22_knowledge_layer_change_is_rejected"
+      },
+      {
+        "class": "test_protocol_contract.ProtocolContractTests.test_23_review_history_mutation_is_rejected",
+        "result": "OK",
+        "test": "test_23_review_history_mutation_is_rejected"
+      },
+      {
+        "class": "test_protocol_contract.ProtocolContractTests.test_24_owner_approval_event_is_rejected",
+        "result": "OK",
+        "test": "test_24_owner_approval_event_is_rejected"
+      },
+      {
+        "class": "test_protocol_contract.ProtocolContractTests.test_25_canonical_row_lifecycle_change_is_rejected",
+        "result": "OK",
+        "test": "test_25_canonical_row_lifecycle_change_is_rejected"
+      },
+      {
+        "class": "test_protocol_contract.ProtocolContractTests.test_26_revision_reuse_on_another_head_is_rejected",
+        "result": "OK",
+        "test": "test_26_revision_reuse_on_another_head_is_rejected"
+      },
+      {
+        "class": "test_protocol_contract.ProtocolContractTests.test_27_malformed_policy_structure_fails_closed",
+        "result": "OK",
+        "test": "test_27_malformed_policy_structure_fails_closed"
+      },
+      {
+        "class": "test_protocol_contract.ProtocolContractTests.test_28_path_traversal_is_rejected",
+        "result": "OK",
+        "test": "test_28_path_traversal_is_rejected"
+      },
+      {
+        "class": "test_protocol_contract.ProtocolContractTests.test_29_owner_approval_prohibition_is_exact",
+        "result": "OK",
+        "test": "test_29_owner_approval_prohibition_is_exact"
+      },
+      {
+        "class": "test_protocol_contract.ProtocolContractTests.test_30_payload_correction_id_must_match_the_pinned_id",
+        "result": "OK",
+        "test": "test_30_payload_correction_id_must_match_the_pinned_id"
+      },
+      {
+        "class": "test_protocol_contract.ProtocolContractTests.test_31_record_object_identity_must_match_record_map_key",
+        "result": "OK",
+        "test": "test_31_record_object_identity_must_match_record_map_key"
+      },
+      {
+        "class": "test_protocol_contract.ProtocolContractTests.test_32_canonical_before_row_hash_is_enforced",
+        "result": "OK",
+        "test": "test_32_canonical_before_row_hash_is_enforced"
+      },
+      {
+        "class": "test_protocol_contract.ProtocolContractTests.test_33_generator_evidence_must_match_pinned_generator_digest",
+        "result": "OK",
+        "test": "test_33_generator_evidence_must_match_pinned_generator_digest"
+      },
+      {
+        "class": "test_protocol_contract.ProtocolContractTests.test_34_canonical_output_must_be_in_the_exact_changed_path_set",
+        "result": "OK",
+        "test": "test_34_canonical_output_must_be_in_the_exact_changed_path_set"
+      },
+      {
+        "class": "test_protocol_contract.ProtocolContractTests.test_35_comment_url_must_match_the_expected_synthetic_comment",
+        "result": "OK",
+        "test": "test_35_comment_url_must_match_the_expected_synthetic_comment"
+      },
+      {
+        "class": "test_protocol_contract.ProtocolContractTests.test_36_authenticated_actor_type_must_be_user",
+        "result": "OK",
+        "test": "test_36_authenticated_actor_type_must_be_user"
+      },
+      {
+        "class": "test_protocol_contract.ProtocolContractTests.test_37_nonstandard_json_numeric_constant_is_rejected",
+        "result": "OK",
+        "test": "test_37_nonstandard_json_numeric_constant_is_rejected"
+      },
+      {
+        "class": "test_protocol_contract.ProtocolContractTests.test_38_expiry_beyond_policy_window_is_rejected",
+        "result": "OK",
+        "test": "test_38_expiry_beyond_policy_window_is_rejected"
+      },
+      {
+        "class": "test_protocol_contract.ProtocolContractTests.test_39_malformed_pull_request_base_repository_fails_closed",
+        "result": "OK",
+        "test": "test_39_malformed_pull_request_base_repository_fails_closed"
+      }
+    ]
+  }
+}
