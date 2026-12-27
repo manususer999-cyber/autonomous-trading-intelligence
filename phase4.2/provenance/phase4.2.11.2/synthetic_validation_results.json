@@ -1,0 +1,86 @@
+{
+  "phase": "4.2.11.2",
+  "outcome": "GOVERNANCE_BOUNDARY_VIOLATION",
+  "scope": "protocol_design_and_isolated_synthetic_validation; prior_existing_suite_boundary_breach_disclosed",
+  "live_github_api_calls_from_reference_validator": false,
+  "real_owner_authorization_event_created": false,
+  "rc_02_executed_in_disposable_project_copy": true,
+  "rc_03_executed_in_disposable_project_copy": true,
+  "production_candidate_records_or_cards_modified": false,
+  "production_canonical_data_regenerated": false,
+  "candidate_record_hashes_after_final_validation": {
+    "K-P4-001": "6615cdd5638f36f38298f810a203ac1d474ab392dbf8ddab08b440075b2ba527",
+    "K-P4-003": "e7b4b0ab6276887610fca12d8e042d2c71791ac64e6306fe8e8baac7ba37c7c4"
+  },
+  "synthetic_suite": {
+    "command": "python3 phase4.2/provenance/phase4.2.11.2/test_owner_edit_authorization.py",
+    "test_methods": 11,
+    "result": "PASS",
+    "execution_scope": "synthetic fixtures only; no GitHub calls and no project candidate-record reads or writes",
+    "covered_cases": [
+      "valid synthetic owner API identity and exact edit scope",
+      "unknown or wrong numeric author ID and wrong user type",
+      "author_association OWNER without matching account ID",
+      "repository ID/name, PR, base, head and comment-target mismatch",
+      "edited authorization comment",
+      "wrong correction ID, record hash, field pointer or before/after value",
+      "wrong canonical row hash and unlisted changed path/row",
+      "expiry, prior use, revocation, nonce replay and changed head",
+      "replacement requires a new comment ID and nonce and a revoked prior event",
+      "knowledge_state, approval_state, knowledge_layer and review_history mutation",
+      "attempted OWNER_APPROVAL event",
+      "duplicate JSON keys, unknown payload key and APPROVE_KNOWLEDGE marker separation",
+      "proposal schema constraints and exact RC-03 JSON pointer"
+    ]
+  },
+  "schema_validation": {
+    "json_syntax": "PASS",
+    "draft_2020_12_meta_validation": "PASS",
+    "note": "Schema validity is separate from protocol correctness and live identity verification."
+  },
+  "prior_existing_pr22_suite": {
+    "result": "30/30 tests passed in the earlier run",
+    "rerun": false,
+    "boundary_assessment": "GOVERNANCE_BOUNDARY_VIOLATION",
+    "violating_test": "test_proposed_rc02_and_rc03_corrections_clear_only_the_two_findings",
+    "behavior": "The test copied the project tree to a disposable directory, applied the exact proposed RC-02 scope values and RC-03 search_examples label replacement to copies of the actual candidate records, then ran the consistency CLI and asserted both findings cleared.",
+    "impact": "No original worktree candidate files, committed files, remote branch, or production canonical data were modified. Nevertheless, both correction transformations were executed in temporary project-record copies, contrary to the unqualified instruction not to execute RC-02/RC-03.",
+    "do_not_rerun": true
+  },
+  "prior_invocation_history": [
+    {
+      "command": "python3 -m unittest -v phase4.2.provenance.phase4.2.11.2.test_owner_edit_authorization",
+      "result": "FAIL_BEFORE_TESTS",
+      "reason": "The dotted phase directory is not a Python package; ModuleNotFoundError: No module named 'phase4'."
+    },
+    {
+      "command": "python3 phase4.2/provenance/phase4.2.11.2/test_owner_edit_authorization.py",
+      "result": "FAIL_TEST_HARNESS",
+      "reason": "The convenience fixture contained a payload key not accepted by the evaluator; one assertion expected the wrong denial label."
+    },
+    {
+      "command": "python3 phase4.2/provenance/phase4.2.11.2/test_owner_edit_authorization.py",
+      "result": "PASS",
+      "summary": "10 methods passed before the final added test method."
+    },
+    {
+      "command": "python3 phase4.2/provenance/phase4.2.11.2/test_owner_edit_authorization.py",
+      "result": "PASS",
+      "summary": "Final isolated rerun: 11 test methods passed."
+    }
+  ],
+  "existing_approval_behavior": {
+    "APPROVE_KNOWLEDGE_code_changed": false,
+    "approval_marker_reused": false,
+    "synthetic_separation_test": "PASS",
+    "existing_retrieval_and_migration_tests": "The earlier 30-test run passed; because it included the boundary-violating correction test, this result is not treated as a clean authorization-boundary validation."
+  },
+  "live_use_gates_not_satisfied": [
+    "durable single-use authorization-consumption ledger not implemented or verified",
+    "effective GitHub branch/ruleset protections not fully verified; administrative detail API returned 403",
+    "no live owner authorization event exists",
+    "RC-02 and RC-03 after-row hashes were not computed because production/candidate corrections and canonical regeneration were not authorized or performed",
+    "no code implementing a live authorization reader/writer was added"
+  ],
+  "final_assessment": "The protocol design and synthetic contract tests pass their isolated checks, but the required project outcome is GOVERNANCE_BOUNDARY_VIOLATION because an existing suite test executed both proposed corrections in disposable copies of actual project records. No production records or remote state were changed."
+}
