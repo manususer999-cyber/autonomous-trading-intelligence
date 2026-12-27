@@ -1,0 +1,123 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/manususer999-cyber/autonomous-trading-intelligence/blob/ebaac8ee9dd7c125ddc5ef7f8106275e34fd934a/phase4.2/provenance/phase4.2.11.2/owner_edit_authorization.schema.json",
+  "title": "Owner edit authorization payload — proposal only",
+  "description": "Strict payload carried by a GitHub PR issue comment. Shape validation does not authenticate identity or authorize live execution.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "protocol", "nonce", "issued_at_utc", "expires_at_utc", "repository",
+    "pull_request", "corrections", "canonical_effects", "changed_paths", "prohibitions",
+    "supersedes_event_id"
+  ],
+  "properties": {
+    "protocol": { "const": "OWNER_EDIT_AUTHORIZATION_V1" },
+    "nonce": { "type": "string", "minLength": 20, "maxLength": 128, "pattern": "^[A-Za-z0-9_-]+$" },
+    "issued_at_utc": { "type": "string", "format": "date-time", "pattern": "Z$" },
+    "expires_at_utc": { "type": "string", "format": "date-time", "pattern": "Z$" },
+    "supersedes_event_id": {
+      "oneOf": [
+        { "type": "null" },
+        { "type": "string", "pattern": "^github-comment:[0-9]+:[0-9]+$" }
+      ]
+    },
+    "repository": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "full_name"],
+      "properties": {
+        "id": { "const": 1488325950 },
+        "full_name": { "const": "manususer999-cyber/autonomous-trading-intelligence" }
+      }
+    },
+    "pull_request": {
+      "type": "object", "additionalProperties": false,
+      "required": ["number", "head_sha", "base_ref", "base_sha"],
+      "properties": {
+        "number": { "const": 22 },
+        "head_sha": { "type": "string", "pattern": "^[0-9a-f]{40}$" },
+        "base_ref": { "const": "phase4.2.9/final-consistency-20261226" },
+        "base_sha": { "const": "a36598c8d21bdddbf1cef43a33b90ad2ef3c4dbd" }
+      }
+    },
+    "corrections": {
+      "type": "array", "minItems": 1, "maxItems": 2,
+      "items": { "$ref": "#/$defs/correction" },
+      "uniqueItems": true
+    },
+    "canonical_effects": {
+      "type": "array", "minItems": 1, "maxItems": 2,
+      "items": { "$ref": "#/$defs/canonical_effect" },
+      "uniqueItems": true
+    },
+    "changed_paths": {
+      "type": "array", "minItems": 2, "maxItems": 3,
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "phase4.2/migration/records/K-P4-001.json",
+          "phase4.2/migration/records/K-P4-003.json",
+          "phase4.2/migration/canonical_records.jsonl"
+        ]
+      }
+    },
+    "prohibitions": {
+      "const": [
+        "NO_KNOWLEDGE_STATE_CHANGE",
+        "NO_APPROVAL_STATE_CHANGE",
+        "NO_KNOWLEDGE_LAYER_CHANGE",
+        "NO_REVIEW_HISTORY_CHANGE",
+        "NO_OWNER_APPROVAL_EVENT",
+        "NO_CARD_OR_SOURCE_REGISTRY_CHANGE",
+        "NO_UNLISTED_RECORD_OR_CANONICAL_ROW_CHANGE"
+      ]
+    }
+  },
+  "$defs": {
+    "correction": {
+      "type": "object", "additionalProperties": false,
+      "required": ["correction_id", "record_id", "record_path", "before_record_sha256", "changes"],
+      "properties": {
+        "correction_id": { "enum": ["RC-02", "RC-03"] },
+        "record_id": { "enum": ["K-P4-001", "K-P4-003"] },
+        "record_path": {
+          "enum": [
+            "phase4.2/migration/records/K-P4-001.json",
+            "phase4.2/migration/records/K-P4-003.json"
+          ]
+        },
+        "before_record_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+        "changes": {
+          "type": "array", "minItems": 1, "maxItems": 2,
+          "items": { "$ref": "#/$defs/field_change" },
+          "uniqueItems": true
+        }
+      }
+    },
+    "field_change": {
+      "type": "object", "additionalProperties": false,
+      "required": ["pointer", "before", "after"],
+      "properties": {
+        "pointer": {
+          "enum": [
+            "/scope/timeframe",
+            "/scope/units/1",
+            "/retrieval/search_fields/5/value"
+          ]
+        },
+        "before": { "type": "string" },
+        "after": { "type": "string" }
+      }
+    },
+    "canonical_effect": {
+      "type": "object", "additionalProperties": false,
+      "required": ["record_id", "before_row_sha256", "after_row_sha256", "generator_path", "generator_blob_sha256"],
+      "properties": {
+        "record_id": { "enum": ["K-P4-001", "K-P4-003"] },
+        "before_row_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+        "after_row_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+        "generator_path": { "const": "phase4.2/migration/build_phase4_2_records.py" },
+        "generator_blob_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" }
+      }
+    }
+  }
+}
