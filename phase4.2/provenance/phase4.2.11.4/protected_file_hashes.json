@@ -1,0 +1,301 @@
+{
+  "all_match_head": true,
+  "baseline_commit": "59b764bd73e876c459f97f22e4c59683b01cc807",
+  "protected_file_count": 49,
+  "protected_files": [
+    {
+      "git_head_sha256": "98ef8d37e9698edb82916a92830831705aa4cf160a55df0c482fbce48be00b1b",
+      "matches_head": true,
+      "path": "phase4.2/cards/K-P4-001.md",
+      "working_tree_sha256": "98ef8d37e9698edb82916a92830831705aa4cf160a55df0c482fbce48be00b1b"
+    },
+    {
+      "git_head_sha256": "0436febc8d9f073ad784d7dd8f160b029ef1af95524a5c64c07b2fbf2152a907",
+      "matches_head": true,
+      "path": "phase4.2/cards/K-P4-002.md",
+      "working_tree_sha256": "0436febc8d9f073ad784d7dd8f160b029ef1af95524a5c64c07b2fbf2152a907"
+    },
+    {
+      "git_head_sha256": "2b67e8ee19ebf3a8365ac9e92458572f81f50f73cb06813d79acfa6c1afa8cfd",
+      "matches_head": true,
+      "path": "phase4.2/cards/K-P4-003.md",
+      "working_tree_sha256": "2b67e8ee19ebf3a8365ac9e92458572f81f50f73cb06813d79acfa6c1afa8cfd"
+    },
+    {
+      "git_head_sha256": "0a03c40db061c6abbbe0ee5fffad13c8a060c242945c9a942bf0a1c94a3097ca",
+      "matches_head": true,
+      "path": "phase4.2/cards/K-P4-004.md",
+      "working_tree_sha256": "0a03c40db061c6abbbe0ee5fffad13c8a060c242945c9a942bf0a1c94a3097ca"
+    },
+    {
+      "git_head_sha256": "f3c023210ce5cfd14d2fb90e005152eab19ab8f75f254fc6547562feb4ab6903",
+      "matches_head": true,
+      "path": "phase4.2/cards/K-P4-005.md",
+      "working_tree_sha256": "f3c023210ce5cfd14d2fb90e005152eab19ab8f75f254fc6547562feb4ab6903"
+    },
+    {
+      "git_head_sha256": "f7e449f03ff08babe666cbaf22620368a96d84f0ce4be1e9d399fcd4f5a34642",
+      "matches_head": true,
+      "path": "phase4.2/cards/K-P4-006.md",
+      "working_tree_sha256": "f7e449f03ff08babe666cbaf22620368a96d84f0ce4be1e9d399fcd4f5a34642"
+    },
+    {
+      "git_head_sha256": "c36618d3475a791dcfb254358be7736023f9698c4cfdbfdef9bded72fcbe65e9",
+      "matches_head": true,
+      "path": "phase4.2/cards/K-P4-007.md",
+      "working_tree_sha256": "c36618d3475a791dcfb254358be7736023f9698c4cfdbfdef9bded72fcbe65e9"
+    },
+    {
+      "git_head_sha256": "8a904da12e03783b3201b2680a1cc3e4436bf69e72aa3207686795713671d714",
+      "matches_head": true,
+      "path": "phase4.2/cards/K-P4-008.md",
+      "working_tree_sha256": "8a904da12e03783b3201b2680a1cc3e4436bf69e72aa3207686795713671d714"
+    },
+    {
+      "git_head_sha256": "142a4edb93bb9e0f35e3d029d8361b70a410081adbb52ed1ec3b7bf95037011f",
+      "matches_head": true,
+      "path": "phase4.2/cards/K-P4-009.md",
+      "working_tree_sha256": "142a4edb93bb9e0f35e3d029d8361b70a410081adbb52ed1ec3b7bf95037011f"
+    },
+    {
+      "git_head_sha256": "7898ebaee14afdd6bfa2b180ac5f8d70efb65277f637762ef0d990c26cee062e",
+      "matches_head": true,
+      "path": "phase4.2/cards/K-P4-010.md",
+      "working_tree_sha256": "7898ebaee14afdd6bfa2b180ac5f8d70efb65277f637762ef0d990c26cee062e"
+    },
+    {
+      "git_head_sha256": "719a6bc4383c4471119864b1212ae55d3f521ca5c6feca83682cc21c384e4bd0",
+      "matches_head": true,
+      "path": "phase4.2/cards/K-P4-011.md",
+      "working_tree_sha256": "719a6bc4383c4471119864b1212ae55d3f521ca5c6feca83682cc21c384e4bd0"
+    },
+    {
+      "git_head_sha256": "fe9d56da515520d3257358ebd48e7008eb5d146b4fa6f5d95e39143bdd8179c4",
+      "matches_head": true,
+      "path": "phase4.2/cards/K-P4-012.md",
+      "working_tree_sha256": "fe9d56da515520d3257358ebd48e7008eb5d146b4fa6f5d95e39143bdd8179c4"
+    },
+    {
+      "git_head_sha256": "289f5b1dd3ce57cd62a74dc71c34c15b1f07acf7879888bc6bbe2478e659eacd",
+      "matches_head": true,
+      "path": "phase4.2/cards/K-P4-013.md",
+      "working_tree_sha256": "289f5b1dd3ce57cd62a74dc71c34c15b1f07acf7879888bc6bbe2478e659eacd"
+    },
+    {
+      "git_head_sha256": "a401cfce0903daf0aaa58fea5804fbf637d360cdc7515781b13bc92188d24aea",
+      "matches_head": true,
+      "path": "phase4.2/migration/canonical_records.jsonl",
+      "working_tree_sha256": "a401cfce0903daf0aaa58fea5804fbf637d360cdc7515781b13bc92188d24aea"
+    },
+    {
+      "git_head_sha256": "066ea75343cce9619b2a0c022d301a65fee9b4cdf0ac8fa2fb04349cc0730689",
+      "matches_head": true,
+      "path": "phase4.2/migration/fixtures/pr8_source_registry.csv",
+      "working_tree_sha256": "066ea75343cce9619b2a0c022d301a65fee9b4cdf0ac8fa2fb04349cc0730689"
+    },
+    {
+      "git_head_sha256": "6615cdd5638f36f38298f810a203ac1d474ab392dbf8ddab08b440075b2ba527",
+      "matches_head": true,
+      "path": "phase4.2/migration/records/K-P4-001.json",
+      "working_tree_sha256": "6615cdd5638f36f38298f810a203ac1d474ab392dbf8ddab08b440075b2ba527"
+    },
+    {
+      "git_head_sha256": "2cb5744d108aad44ebf4943e0245b56000192e2d2de44e4eb60ffaada15cd1e4",
+      "matches_head": true,
+      "path": "phase4.2/migration/records/K-P4-002.json",
+      "working_tree_sha256": "2cb5744d108aad44ebf4943e0245b56000192e2d2de44e4eb60ffaada15cd1e4"
+    },
+    {
+      "git_head_sha256": "e7b4b0ab6276887610fca12d8e042d2c71791ac64e6306fe8e8baac7ba37c7c4",
+      "matches_head": true,
+      "path": "phase4.2/migration/records/K-P4-003.json",
+      "working_tree_sha256": "e7b4b0ab6276887610fca12d8e042d2c71791ac64e6306fe8e8baac7ba37c7c4"
+    },
+    {
+      "git_head_sha256": "fcaa68cec31d7ee3ebec7b5311c90859fbc8ad2b783e676e550729b581cf8842",
+      "matches_head": true,
+      "path": "phase4.2/migration/records/K-P4-004.json",
+      "working_tree_sha256": "fcaa68cec31d7ee3ebec7b5311c90859fbc8ad2b783e676e550729b581cf8842"
+    },
+    {
+      "git_head_sha256": "f44fc366ae451c2b22eb8a6a20a885e993e25cd88cd40d39da5847846db3d907",
+      "matches_head": true,
+      "path": "phase4.2/migration/records/K-P4-005.json",
+      "working_tree_sha256": "f44fc366ae451c2b22eb8a6a20a885e993e25cd88cd40d39da5847846db3d907"
+    },
+    {
+      "git_head_sha256": "80e83ffd6ae82baf2e77cc14b495ae06a01019f3d130ce4c580cb9885e7c54f2",
+      "matches_head": true,
+      "path": "phase4.2/migration/records/K-P4-006.json",
+      "working_tree_sha256": "80e83ffd6ae82baf2e77cc14b495ae06a01019f3d130ce4c580cb9885e7c54f2"
+    },
+    {
+      "git_head_sha256": "7a852920a2c5d2957a42f7578ee3b539cee7e71259f9deb13c6a3d3d11b9c38b",
+      "matches_head": true,
+      "path": "phase4.2/migration/records/K-P4-007.json",
+      "working_tree_sha256": "7a852920a2c5d2957a42f7578ee3b539cee7e71259f9deb13c6a3d3d11b9c38b"
+    },
+    {
+      "git_head_sha256": "9629fe5fb56370ec2d47c05c124985be74f324562ac4906472a9c2eabf44ff21",
+      "matches_head": true,
+      "path": "phase4.2/migration/records/K-P4-008.json",
+      "working_tree_sha256": "9629fe5fb56370ec2d47c05c124985be74f324562ac4906472a9c2eabf44ff21"
+    },
+    {
+      "git_head_sha256": "7c32dbad9a4061b1bc36bcb17f9e7bebd6eed8e65a5e68f4e9f1249571865eb9",
+      "matches_head": true,
+      "path": "phase4.2/migration/records/K-P4-009.json",
+      "working_tree_sha256": "7c32dbad9a4061b1bc36bcb17f9e7bebd6eed8e65a5e68f4e9f1249571865eb9"
+    },
+    {
+      "git_head_sha256": "35e7c281ba11f9d675800257d3028c17128dc513e0b1acf98fafd46066a06e8a",
+      "matches_head": true,
+      "path": "phase4.2/migration/records/K-P4-010.json",
+      "working_tree_sha256": "35e7c281ba11f9d675800257d3028c17128dc513e0b1acf98fafd46066a06e8a"
+    },
+    {
+      "git_head_sha256": "cf140230d374d60573d673efc32bc2cd5594034c8c082ce511d66561c7f68bd7",
+      "matches_head": true,
+      "path": "phase4.2/migration/records/K-P4-011.json",
+      "working_tree_sha256": "cf140230d374d60573d673efc32bc2cd5594034c8c082ce511d66561c7f68bd7"
+    },
+    {
+      "git_head_sha256": "7bd0af5a9ab44e1b9b4220ac3cdcc58c59a64cafdcbb4fdf5a93633ed9ce935b",
+      "matches_head": true,
+      "path": "phase4.2/migration/records/K-P4-012.json",
+      "working_tree_sha256": "7bd0af5a9ab44e1b9b4220ac3cdcc58c59a64cafdcbb4fdf5a93633ed9ce935b"
+    },
+    {
+      "git_head_sha256": "a5110a2e5ae9e7af3c4b9564826cd00fb15ea37f93cb15976b7ab29960e7d521",
+      "matches_head": true,
+      "path": "phase4.2/migration/records/K-P4-013.json",
+      "working_tree_sha256": "a5110a2e5ae9e7af3c4b9564826cd00fb15ea37f93cb15976b7ab29960e7d521"
+    },
+    {
+      "git_head_sha256": "700f777c81947e90980c4843c9711f19f9b1917ecbfb2d892dddc08a16b4e19f",
+      "matches_head": true,
+      "path": "phase4.2/migration/source_registry_snapshot.json",
+      "working_tree_sha256": "700f777c81947e90980c4843c9711f19f9b1917ecbfb2d892dddc08a16b4e19f"
+    },
+    {
+      "git_head_sha256": "bf11c24719fccc2976eed0ef7e20d845c22b3e6a5bd6186c201295660a80f0a4",
+      "matches_head": true,
+      "path": "phase4.2/provenance/phase4.2.11.2/compatibility_and_migration_plan.md",
+      "working_tree_sha256": "bf11c24719fccc2976eed0ef7e20d845c22b3e6a5bd6186c201295660a80f0a4"
+    },
+    {
+      "git_head_sha256": "ab7337f93423afca2d42c48b1114b36ade8ba46426ae984f9942316bfdbbc0c2",
+      "matches_head": true,
+      "path": "phase4.2/provenance/phase4.2.11.2/governance_gap_analysis.md",
+      "working_tree_sha256": "ab7337f93423afca2d42c48b1114b36ade8ba46426ae984f9942316bfdbbc0c2"
+    },
+    {
+      "git_head_sha256": "af352ac7838e7db771d5069db0ebae0d02efa1b61f01f60286bc4721d10ec7e7",
+      "matches_head": true,
+      "path": "phase4.2/provenance/phase4.2.11.2/identity_verification_and_threat_model.md",
+      "working_tree_sha256": "af352ac7838e7db771d5069db0ebae0d02efa1b61f01f60286bc4721d10ec7e7"
+    },
+    {
+      "git_head_sha256": "2f26f30d135ffd5cfe7205bc5944c699a789708a4f34dd532ba05ccfab20d3a5",
+      "matches_head": true,
+      "path": "phase4.2/provenance/phase4.2.11.2/owner_edit_authorization.schema.json",
+      "working_tree_sha256": "2f26f30d135ffd5cfe7205bc5944c699a789708a4f34dd532ba05ccfab20d3a5"
+    },
+    {
+      "git_head_sha256": "8e1dd46f7b7ddd50e418718bdf9316ac446c38a80a41e779e3bf9d0310c99c74",
+      "matches_head": true,
+      "path": "phase4.2/provenance/phase4.2.11.2/owner_edit_authorization_protocol.md",
+      "working_tree_sha256": "8e1dd46f7b7ddd50e418718bdf9316ac446c38a80a41e779e3bf9d0310c99c74"
+    },
+    {
+      "git_head_sha256": "528b2c721def764e37eb1645e0fc5b439787892ed56064eda9efa2d887cb4c31",
+      "matches_head": true,
+      "path": "phase4.2/provenance/phase4.2.11.2/owner_edit_authorization_reference.py",
+      "working_tree_sha256": "528b2c721def764e37eb1645e0fc5b439787892ed56064eda9efa2d887cb4c31"
+    },
+    {
+      "git_head_sha256": "595193096346e51d6429af469880d7ec737e0ad66d0def540e4dbe4c7099f05a",
+      "matches_head": true,
+      "path": "phase4.2/provenance/phase4.2.11.2/phase4.2.11.2_governance_gap_analysis.md",
+      "working_tree_sha256": "595193096346e51d6429af469880d7ec737e0ad66d0def540e4dbe4c7099f05a"
+    },
+    {
+      "git_head_sha256": "30fbffc6268c0f5c930b29a1fbe94f112bd2e590caac40a7fe1522dc2864b55c",
+      "matches_head": true,
+      "path": "phase4.2/provenance/phase4.2.11.2/synthetic_validation_results.json",
+      "working_tree_sha256": "30fbffc6268c0f5c930b29a1fbe94f112bd2e590caac40a7fe1522dc2864b55c"
+    },
+    {
+      "git_head_sha256": "50ffbfd44e71560a161a86cdecdc0ebe6abb8dae55ab1959822e09bd1c39057c",
+      "matches_head": true,
+      "path": "phase4.2/provenance/phase4.2.11.2/test_owner_edit_authorization.py",
+      "working_tree_sha256": "50ffbfd44e71560a161a86cdecdc0ebe6abb8dae55ab1959822e09bd1c39057c"
+    },
+    {
+      "git_head_sha256": "84a94f0252698235d6879853f58465c1bf2563e773f8c07cff263aa1056b0cb0",
+      "matches_head": true,
+      "path": "phase4.2/provenance/phase4.2.11.3/README.md",
+      "working_tree_sha256": "84a94f0252698235d6879853f58465c1bf2563e773f8c07cff263aa1056b0cb0"
+    },
+    {
+      "git_head_sha256": "ddf6a96185943a5b6f277a5ac43ac440f5c0f58bbc89e5c6734b9bb3d30fa616",
+      "matches_head": true,
+      "path": "phase4.2/provenance/phase4.2.11.3/incident_containment_report.md",
+      "working_tree_sha256": "ddf6a96185943a5b6f277a5ac43ac440f5c0f58bbc89e5c6734b9bb3d30fa616"
+    },
+    {
+      "git_head_sha256": "0c93413807dd9cb8cf2c8c5c84ffc5ddc1b4fa58cba96b4a695145cbf7c1a28c",
+      "matches_head": true,
+      "path": "phase4.2/provenance/phase4.2.11.3/owner_edit_authorization_readiness_matrix.md",
+      "working_tree_sha256": "0c93413807dd9cb8cf2c8c5c84ffc5ddc1b4fa58cba96b4a695145cbf7c1a28c"
+    },
+    {
+      "git_head_sha256": "0769debbdea9924137a06146b20b26dbb47e947c1f0cfc0d58aa2804f63f2fe0",
+      "matches_head": true,
+      "path": "phase4.2/provenance/phase4.2.11.3/prohibited_test_static_inspection.md",
+      "working_tree_sha256": "0769debbdea9924137a06146b20b26dbb47e947c1f0cfc0d58aa2804f63f2fe0"
+    },
+    {
+      "git_head_sha256": "5a6d32858adf9548b3e6d7683a23c66ee5c9037c175a089513690021728297e1",
+      "matches_head": true,
+      "path": "phase4.2/provenance/phase4.2.11.3/repository_integrity_verification.md",
+      "working_tree_sha256": "5a6d32858adf9548b3e6d7683a23c66ee5c9037c175a089513690021728297e1"
+    },
+    {
+      "git_head_sha256": "95dfd2abac7c83231a1680ec4c649b49801a8a8645c9359dfaf98a0c6b6fe90c",
+      "matches_head": true,
+      "path": "phase4.2/provenance/phase4.2.11.3/synthetic_fixture_isolation_spec.md",
+      "working_tree_sha256": "95dfd2abac7c83231a1680ec4c649b49801a8a8645c9359dfaf98a0c6b6fe90c"
+    },
+    {
+      "git_head_sha256": "32850d1e951b7a7b1e1ac284b9129d565df94f46ed90e0a2828245631058cc03",
+      "matches_head": true,
+      "path": "phase4.2/provenance/phase4.2.11.3/test_boundary_safeguard_proposal.md",
+      "working_tree_sha256": "32850d1e951b7a7b1e1ac284b9129d565df94f46ed90e0a2828245631058cc03"
+    },
+    {
+      "git_head_sha256": "431ae126e62a3509b402d7eb95e6605443bd5304949a30443fbf891d77b93564",
+      "matches_head": true,
+      "path": "phase4.2/provenance/phase4.2.3/before/canonical_records.jsonl",
+      "working_tree_sha256": "431ae126e62a3509b402d7eb95e6605443bd5304949a30443fbf891d77b93564"
+    },
+    {
+      "git_head_sha256": "da5e67cc01be0e02de04852b018592b9238b2426f28f0aa2a909e0d729acb926",
+      "matches_head": true,
+      "path": "phase4.2/provenance/phase4.2.4-r1/source_registry_r1_overlay.json",
+      "working_tree_sha256": "da5e67cc01be0e02de04852b018592b9238b2426f28f0aa2a909e0d729acb926"
+    },
+    {
+      "git_head_sha256": "da495bb7b52d02e7df59041d10faeabec66368c5bf781cc0d72b7835f49cfbbb",
+      "matches_head": true,
+      "path": "phase4.2/provenance/phase4.2.5/source_registry_reconciliation.json",
+      "working_tree_sha256": "da495bb7b52d02e7df59041d10faeabec66368c5bf781cc0d72b7835f49cfbbb"
+    },
+    {
+      "git_head_sha256": "cc3edd61b1a9db98d0de7f3f33a36e71a81462b7f4d7b844f62d9624c51567bf",
+      "matches_head": true,
+      "path": "phase4.2/provenance/phase4.2.8/reference_provenance_registry.json",
+      "working_tree_sha256": "cc3edd61b1a9db98d0de7f3f33a36e71a81462b7f4d7b844f62d9624c51567bf"
+    }
+  ]
+}

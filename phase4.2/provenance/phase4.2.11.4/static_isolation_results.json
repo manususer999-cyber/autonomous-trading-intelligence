@@ -1,0 +1,62 @@
+{
+  "dependencies": {
+    "phase4.2/provenance/phase4.2.11.4/owner_edit_authorization_v1.py": [
+      "__future__",
+      "contextlib",
+      "datetime",
+      "hashlib",
+      "json",
+      "pathlib",
+      "re",
+      "sqlite3",
+      "typing"
+    ],
+    "tests/owner_edit_authorization_synthetic/__init__.py": [],
+    "tests/owner_edit_authorization_synthetic/fixtures.py": [
+      "__future__",
+      "copy",
+      "json",
+      "owner_edit_authorization_v1",
+      "pathlib",
+      "tempfile",
+      "typing"
+    ],
+    "tests/owner_edit_authorization_synthetic/test_ledger_transactions.py": [
+      "__future__",
+      "concurrent.futures",
+      "fixtures",
+      "multiprocessing",
+      "os",
+      "owner_edit_authorization_v1",
+      "pathlib",
+      "sqlite3",
+      "threading",
+      "unittest"
+    ],
+    "tests/owner_edit_authorization_synthetic/test_protocol_contract.py": [
+      "__future__",
+      "copy",
+      "fixtures",
+      "json",
+      "owner_edit_authorization_v1",
+      "unittest"
+    ]
+  },
+  "note": "Static AST inspection only; no tests, validators, correction transforms, or historical test modules executed.",
+  "prohibited_test_import": false,
+  "project_tree_copy_or_candidate_file_io": false,
+  "scanned_python_files": [
+    "phase4.2/provenance/phase4.2.11.4/owner_edit_authorization_v1.py",
+    "tests/owner_edit_authorization_synthetic/__init__.py",
+    "tests/owner_edit_authorization_synthetic/fixtures.py",
+    "tests/owner_edit_authorization_synthetic/test_ledger_transactions.py",
+    "tests/owner_edit_authorization_synthetic/test_protocol_contract.py"
+  ],
+  "status": "PASS_STATIC_ONLY",
+  "test_count": 2,
+  "test_files": [
+    "test_ledger_transactions.py",
+    "test_protocol_contract.py"
+  ],
+  "validator_subprocess": false
+}
