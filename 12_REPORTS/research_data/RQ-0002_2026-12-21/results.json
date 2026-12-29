@@ -1,0 +1,91 @@
+{
+  "calculation_completed_at_utc": "2026-12-21T06:19:35.597218+00:00",
+  "calculation_started_at_utc": "2026-12-21T06:19:35.596768+00:00",
+  "data_quality": {
+    "BTCUSDT": {
+      "duplicate_open_times": 0,
+      "expected_sample_rows_2025": 2190,
+      "first_sample_open_ms": 1735689600000,
+      "last_sample_open_ms": 1767211200000,
+      "rows_in_snapshot": 2214,
+      "sample_gap_count": 0,
+      "sample_rows_2025": 2190
+    },
+    "ETHUSDT": {
+      "duplicate_open_times": 0,
+      "expected_sample_rows_2025": 2190,
+      "first_sample_open_ms": 1735689600000,
+      "last_sample_open_ms": 1767211200000,
+      "rows_in_snapshot": 2214,
+      "sample_gap_count": 0,
+      "sample_rows_2025": 2190
+    }
+  },
+  "data_retrieval_window_start_utc": "2026-12-21T06:06:28Z run-start marker; exact per-request completion times unavailable",
+  "interval": "4h UTC",
+  "limitations": [
+    "The flow measure is Kline-implied signed taker-volume delta from documented taker-buy and total-base-volume fields; it is not independently reconstructed from raw aggregate trades.",
+    "Raw aggregate-trade validation is incomplete: no validation interval completed; 24 preselected intervals were not replaced.",
+    "Historical REST records were retrieved post hoc on 2026-12-21, not from immutable contemporaneous snapshots; not strict as-known-at-the-time point-in-time data.",
+    "Temporal holdout is a measurement-convergence holdout only; no prediction, future return, trading, fees, or profitability test.",
+    "Only BTCUSDT and ETHUSDT Binance Spot 4h data in calendar 2025; no cross-venue or market-wide generalization."
+  ],
+  "metrics": [
+    {
+      "development_valid_primary_rows": 1458,
+      "expected_2025_bars": 2190,
+      "holdout_first_open_utc": "2025-09-01T00:00:00+00:00",
+      "holdout_last_open_utc": "2025-07-18T08:00:00+00:00",
+      "holdout_valid_primary_n": 732,
+      "primary_bootstrap": {
+        "bootstrap_valid_replicates": 2000,
+        "lower_95": 0.2887429939457875,
+        "status": "COMPUTED",
+        "upper_95": 0.664708961632609
+      },
+      "primary_spearman_obv20_cvd20": 0.4927286515552618,
+      "requested_kline_rows": 2214,
+      "sample_2025_bars": 2190,
+      "secondary_spearman_rvol20_abs_bar_delta_ratio": -0.09046738978491276,
+      "secondary_valid_n": 732,
+      "sign_agreement": 0.6079234972677595,
+      "sign_agreement_denominator": 732,
+      "sign_agreement_numerator": 445,
+      "symbol": "BTCUSDT"
+    },
+    {
+      "development_valid_primary_rows": 1458,
+      "expected_2025_bars": 2190,
+      "holdout_first_open_utc": "2025-09-01T00:00:00+00:00",
+      "holdout_last_open_utc": "2025-07-18T08:00:00+00:00",
+      "holdout_valid_primary_n": 732,
+      "primary_bootstrap": {
+        "bootstrap_valid_replicates": 2000,
+        "lower_95": 0.19221621420846294,
+        "status": "COMPUTED",
+        "upper_95": 0.5615761285752912
+      },
+      "primary_spearman_obv20_cvd20": 0.37939378868168566,
+      "requested_kline_rows": 2214,
+      "sample_2025_bars": 2190,
+      "secondary_spearman_rvol20_abs_bar_delta_ratio": -0.06341897279940406,
+      "secondary_valid_n": 732,
+      "sign_agreement": 0.6188524590163934,
+      "sign_agreement_denominator": 732,
+      "sign_agreement_numerator": 453,
+      "symbol": "ETHUSDT"
+    }
+  ],
+  "mode": "Kline-only fallback; no raw-trade CVD verification",
+  "raw_aggtrades_path": null,
+  "raw_aggtrades_sha256": null,
+  "raw_kline_path": "binance_klines_4h_2024-12-28_to_2026-01-01.jsonl.gz",
+  "raw_kline_sha256": "391f18acc2b13224b7ed3fb2e889509cf7c11cac55ea7e3fa45aae12d1d4dfd9",
+  "raw_trade_validation_status": "INCOMPLETE_STOPPED_FOR_ACQUISITION_BURDEN",
+  "run_id": "LE-RQ0002-PREREG-2026-12-21-01",
+  "source": "https://api.binance.com/api/v3/klines",
+  "symbol_market": "Binance Spot",
+  "validation_records": [],
+  "validation_windows_complete_by_pagination": 0,
+  "validation_windows_expected": 24
+}
